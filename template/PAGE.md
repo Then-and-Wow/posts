@@ -9,6 +9,18 @@ The brief for one page. `PLAYBOOK.md` says how to run it; this says what it is. 
 - **Trends from:** [worldwide by default; list the countries in `page.json`]
 - **Goal:** [new people finding the page, then following. What should followers do later?]
 
+## The lens
+
+Take whatever's popular and ask: **"[The one question this page asks of everything.]"** It should work on a film, a football match and a phone launch. If it doesn't, find a better question. For example:
+
+- history: "What's the history of this?"
+- money: "Who's making money from this, and how?"
+- science: "How does this actually work?"
+- food: "What do they eat, and why?"
+- psychology: "Why do we do this?"
+
+[Three to five worked examples, using what's in the news today.]
+
 ## The fence
 
 - **Always in:** [the heart of the topic]
@@ -28,6 +40,10 @@ Start with 3 Reels and 4 carousels. Give each day its own format, with one thing
 | Fri | [format] | carousel |
 | Sat | [format] | Reel |
 | Sun | [the topical one] (slug `[slug]`) | carousel |
+
+## Kinds of story, and their colours
+
+[Four to six kinds, each with a colour that works beside the others. They go under `stories` in `page.json` and in `theme.css`.]
 
 ## Look
 

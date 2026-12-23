@@ -84,7 +84,6 @@ p b{font-weight:800}
 .reel .tag{font-size:84px}
 .reel .cd{font-size:640px}
 .reel .main{gap:44px}
-/* Month colours. Set "month" in week.js (jan is the default). */
-body.feb{--c:#BC1514;--i:#ffffff}body.mar{--c:#6E42A3;--i:#ffffff}body.apr{--c:#F2C212;--i:#1a1400}body.may{--c:#262D33;--i:#ffffff}body.jun{--c:#03846E;--i:#ffffff}
-.feb .kicker,.mar .kicker,.may .kicker,.jun .kicker,.feb .pill,.mar .pill,.may .pill,.jun .pill{color:var(--c)}
+/* Story colours: one per key under "stories" in page.json. */
+body.origins{--c:#67BFE9;--i:#0b1d2a}body.fame{--c:#BC1514;--i:#ffffff}body.rebels{--c:#6E42A3;--i:#ffffff}body.hoaxes{--c:#F2C212;--i:#1a1400}body.war{--c:#262D33;--i:#ffffff}body.power{--c:#03846E;--i:#ffffff}
 body.paper{--c:#F3F0E8;--i:#111111}

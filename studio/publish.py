@@ -7,9 +7,10 @@ into media/<id>/, and adds or updates the entry in schedule.json. It refuses
 to touch a post that has already gone out, or to schedule one less than two
 hours away (pass --force to allow that).
 
-Each post also needs a `source`, a `hook` and a `topic` from studio/tags.json,
-so its numbers can be compared later. The limits come from studio/page.json,
-and every full week needs one post with source 'new'. --labels updates only those labels, and
+Each post also needs a `story` from studio/page.json (it sets the colour), and a
+`source`, a `hook` and a `topic` from studio/tags.json, so its numbers can be
+compared later. The limits come from studio/page.json, and every full week needs
+one post with source 'new' and several kinds of story. --labels updates only those labels, and
 leaves pictures, captions and times alone.
 """
 import json, os, re, shutil, subprocess, sys
@@ -21,12 +22,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UK = ZoneInfo('Europe/London')
 
 
+PAGE = json.load(open(os.path.join(ROOT, 'studio', 'page.json')))
+
+
 def labels(post, tags):
     """What this post was trying, for studio/report.mjs."""
+    if post.get('story') not in PAGE['stories'] and not post.get('theme'):
+        sys.exit(f"{post['slug']}: story is {post.get('story')!r}; pick one from studio/page.json: {', '.join(PAGE['stories'])}")
     for k in ('source', 'hook', 'topic'):
         if post.get(k) not in tags[k]:
             sys.exit(f"{post['slug']}: {k} is {post.get(k)!r}; pick one from studio/tags.json: {', '.join(tags[k])}")
-    out = {'format': post['format'], 'source': post['source'], 'hook': post['hook'], 'topic': post['topic']}
+    out = {'format': post['format'], 'source': post['source'], 'hook': post['hook'], 'story': post.get('story', 'page'), 'topic': post['topic']}
     if post.get('test'):
         if not re.fullmatch(r'[a-z0-9-]+:[AB]', post['test']):
             sys.exit(f"{post['slug']}: test should look like 'length:A' or 'length:B', not {post['test']!r}")
@@ -43,8 +49,8 @@ def labels(post, tags):
 
 
 def check_week(week, by_id, only):
-    page = json.load(open(os.path.join(ROOT, 'studio', 'page.json')))
-    """Two promises to the owner that no run of good numbers may override."""
+    """Promises to the owner that no run of good numbers may override."""
+    page = PAGE
     plan = {k: v.get('labels', {}) for k, v in by_id.items()}
     for post in week['posts']:
         if not only or post['slug'] in only:
@@ -59,6 +65,9 @@ def check_week(week, by_id, only):
                 sys.exit(f'{name} has {n} {hook} posts; the limit is {most}, whatever the numbers say')
         if start >= datetime.fromisoformat(page['new_slot_from']) and len(mine) >= 6 and not any(v.get('source') == 'new' for v in mine):
             sys.exit(f"{name} only repeats what we've done before. Give one post something we haven't tried: source 'new', and say what in 'why'")
+        kinds = {v.get('story') for v in mine}
+        if start >= datetime.fromisoformat(page['new_slot_from']) and len(mine) >= 6 and len(kinds) < page['stories_a_week']:
+            sys.exit(f"{name} has only {len(kinds)} kinds of story; it needs at least {page['stories_a_week']}, so the page stays varied and we keep learning which kind people want")
 
 
 def main():

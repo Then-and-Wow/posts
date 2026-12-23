@@ -16,10 +16,10 @@ const PAGE = require('./page.json');
 const only = process.argv.slice(3);
 const CSS = 'file://' + path.join(STUDIO, 'theme.css');
 
-function page(body, { reel, paper, month, theme, week, n, total, first }) {
+function page(body, { reel, paper, story, theme, week, n, total, first }) {
   const bottom = reel ? '' : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
-<body class="${reel ? 'reel' : ''} ${month || ''} ${paper ? 'paper' : ''}"><div class="frame">
+<body class="${reel ? 'reel' : ''} ${story || ''} ${paper ? 'paper' : ''}"><div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
 <div class="main">${body}</div>${bottom}</div><script>
 const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;while((t=tw.nextNode())){t.nodeValue=t.nodeValue.replace(/(^|[\\s(\u2014])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/(\\d) (?=(January|February|March|April|May|June|July|August|September|October|November|December|days|minutes|seconds|years)\\b)/g,'$1\u00A0');}
@@ -53,12 +53,13 @@ function cues(post) {
     fs.rmSync(out, { recursive: true, force: true });
     fs.mkdirSync(out, { recursive: true });
     fs.mkdirSync(htmlDir, { recursive: true });
+    if (!post.theme && !PAGE.stories[post.story]) throw new Error(`${post.slug}: story is ${post.story}; pick one from page.json: ${Object.keys(PAGE.stories).join(', ')}`);
     const reel = post.kind === 'reel';
     const items = reel ? post.frames.map((f) => f[1]) : post.slides;
     const p = await b.newPage({ viewport: { width: 1080, height: reel ? 1920 : 1350 }, deviceScaleFactor: 1 });
     p.on('pageerror', (e) => problems.push(post.slug + ': ' + e.message));
     for (let k = 0; k < items.length; k++) {
-      const html = page(items[k], { reel, paper: post.paper, month: post.month || W.month, theme: post.theme || W.theme, week: post.week || W.week, n: k + 1, total: items.length, first: k === 0 });
+      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0 });
       const f = path.join(htmlDir, `${post.slug}-${k + 1}.html`);
       fs.writeFileSync(f, html);
       await p.goto('file://' + f);

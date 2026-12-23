@@ -6,11 +6,13 @@ How a page runs itself. These instructions are the same for every page. What the
 
 A loop that gets better at finding an audience, staying loosely around one topic:
 
-1. **Scout** what people are suddenly interested in, and what's taking off.
-2. **Pick** the ideas that fit the page and have a reason to travel.
+1. **Scout** what people are suddenly interested in, whatever it's about.
+2. **Pick:** put it through the page's lens, and keep the ideas with a reason to travel.
 3. **Make** something original from them.
 4. **Measure** how every post did.
 5. **Learn** what works, and do more of it.
+
+**The lens is the point.** Don't wait for news about our topic. Take what people are already talking about and ask this page's question of it (PAGE.md gives the question). If everyone's talking about films, a history page tells how cinema began. If everyone's talking about an actor, it tells the surprising story in their past.
 
 The topic is a loose fence, not a script. `bank.json` is a pile of ready ideas to fall back on, not a schedule to follow.
 
@@ -18,7 +20,7 @@ The topic is a loose fence, not a script. `bank.json` is a pile of ready ideas t
 
 1. **Every fact is checked.** Use web search for every claim, with two independent sources for numbers and dates. If sources disagree, say "about" or "reportedly", or pick another fact. No invented quotes. Ideas marked with an extra-check flag in `bank.json` get extra care. Something being viral is not evidence that it's true; viral claims are wrong more often than most.
 2. **Sources in every caption**, in a final line: "Sources: ...".
-3. **Respect.** No jokes or quiz formats about atrocities, disasters with living survivors, recent deaths or ongoing tragedies. Memorial days get one plain, respectful post. No party politics, no attacks on private individuals, nothing about living people beyond solid reporting.
+3. **Respect.** No jokes or quiz formats about atrocities, disasters with living survivors, recent deaths or ongoing tragedies. When a well-known person dies, one plain post about their place in our topic is fine once several major outlets have confirmed it: no quiz, no joke, nothing private, nothing about how they died. Memorial days get one plain, respectful post. No party politics, no attacks on private individuals, nothing about living people beyond solid reporting.
 4. **Borrow the pattern, never the post.** Copy why something worked (the kind of opening, the question it answers, the length). Never copy its words, pictures, sound, or its own particular list or order of facts, and never remake one post from one source. Since April 2026 Instagram has stopped recommending accounts that mostly recycle other people's work, carousels included, so copying would cost the page its reach as well as being wrong.
 5. **No fake images.** Designed graphics only (the components in `theme.css`), no AI "photos", no copyrighted pictures or music.
 6. **Don't touch:** `posted.json`, `stats.json`, `trends.json`, `token.enc`, `.github/`, `scripts/`, or anything already posted. Don't put secrets anywhere. If something there looks broken, say so in your final message instead.
@@ -30,27 +32,36 @@ The topic is a loose fence, not a script. `bank.json` is a pile of ready ideas t
 
 - `node studio/scout.mjs` lists the week's sudden searches around the world, with the countries they're trending in, and the articles people are reading far more than usual. Something trending in several countries is a much bigger wave than something trending in one. Searches in other languages count too: work out what the story is.
 - **Web search**, for: the biggest stories in the world this week, not just one country's; releases, matches, anniversaries, awareness days and TV in the next 14 days; and what's going viral in and around this page's topic (search for the topic with words like "viral", "TikTok", "Reels", "everyone is talking about").
+- `node studio/watch.mjs` asks YouTube what's big right now, in our topic and overall, and finds posts on other Instagram pages that are doing far better than usual for that page. Each half needs a key. If one says it isn't connected, use web search for that part and say so.
 - `node studio/report.mjs` and `studio/learnings.md`: our own hits are the best evidence there is, because they come from our audience.
 
 For anything viral, write down the **pattern** in one line before going further: *what made people share it?* ("It makes you doubt something you were sure of." "It settles an argument.") If you can't say, it isn't useful.
 
-We can't see Instagram's own trending list: it doesn't offer one to tools like ours. Say so if asked, and never claim to have checked it.
+Instagram has no list of what's trending that tools like ours can read. Never claim to have checked something you couldn't.
+
+### Then put it through the lens
+
+List the 15 biggest things of the week, **whatever they're about**: films, sport, a song, a new phone, the weather. Next to each, write one line answering the page's question. Look for the origin, the first time it happened, the version that went wrong, the person nobody credits, or what everyone believes about it that isn't so.
+
+Never drop something because it "isn't about our topic". That's what the lens is for. Drop it only when the honest answer is dull. Aim for five live ideas before you start picking.
 
 ## 2. Pick
 
 Give each candidate one point for each of these. Use it only if it scores 4 or 5.
 
-- **Fits:** inside the fence in PAGE.md, without stretching.
+- **Fits:** the lens gives a real story. Someone who'd missed the trend would still enjoy it, and a stranger would see at once why it's on this page.
 - **Surprising:** someone would say "no way" and check it.
 - **Shareable:** you can name who they'd send it to.
 - **Still alive on the day:** people will still care when it goes out. "Days seen" in the scout list helps.
 - **Solid:** it checks out, and it isn't something every other page has already posted.
 
+**Keep it varied.** Each page has a few kinds of story, listed in PAGE.md, each with its own colour. A full week has at least four kinds (`publish.py` checks), and never more than two of the same colour in a row. That keeps the grid lively, and shows us sooner which kind people want.
+
 Each post records its `source`, and in `why`, the one-line reason. That's how we find out whether trend-led posts really do better than planned ones.
 
 | `source` | What it is | How many of the six Monday-to-Saturday posts |
 | --- | --- | --- |
-| `trend` | built on something people are suddenly interested in | up to 2, plus Sunday's |
+| `trend` | built on something people are suddenly interested in | up to 3, plus Sunday's |
 | `proven` | more of what a `SIGNAL` or `TEST RESULT` says works, or a follow-up to one of our own clear hits | none until something is proven, then 2 or 3 |
 | `new` | a topic, opening or format we've never tried | exactly 1 |
 | `plan` | the best remaining idea from `bank.json` | the rest |
@@ -94,8 +105,8 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 2. **Learn.** Run the report and update `studio/learnings.md`.
 3. **Scout.**
 4. **Review what's already made** for the next 10 days. Has the news made any of it awkward or insensitive? Then remake it. Don't change anything due within 24 hours unless it would be insensitive to post it.
-5. **Pick** up to 2 trend posts for the coming week, and the mix for the week to make. For each trend post: write it into the coming week's `week.js` with the same date and slug as the post it replaces (so `publish.py` swaps them), and move the old post into the week to make, on the same weekday. Give the running tests their A and B posts.
-6. **Write the week** as `studio/weeks/<monday-date>/week.js`, following `studio/weeks/2026-12-28/week.js` (the worked example): slides as HTML strings using the theme's components; Reel frames as `[seconds, html, tag]`, with tags `q`, `count`, `reveal` (guess), `intro`, `twist1`, `twist2`, `explain` (same time) or `myth`/`fact` (myth vs fact). Give each Reel a new `music.seed` (for example the date as a number). Every post needs a `source`, `hook` and `topic` from `studio/tags.json` (honestly: label what the first slide does, not what you hoped), a `why` unless it's `plan`, and a `test` if it's part of one.
+5. **Pick** up to 3 trend posts for the coming week, and the mix for the week to make. For each trend post: write it into the coming week's `week.js` with the same date and slug as the post it replaces (so `publish.py` swaps them), and move the old post into the week to make, on the same weekday. If that day's format doesn't suit the story, change the slug, and take the old post out of `schedule.json` and `media/` by hand. Give the running tests their A and B posts.
+6. **Write the week** as `studio/weeks/<monday-date>/week.js` (if it's already there, it holds finished posts pushed back from an earlier week, so add to it), following `studio/weeks/2026-12-28/week.js` (the worked example): slides as HTML strings using the theme's components; Reel frames as `[seconds, html, tag]`, with tags `q`, `count`, `reveal` (guess), `intro`, `twist1`, `twist2`, `explain` (same time) or `myth`/`fact` (myth vs fact). Give each Reel a new `music.seed` (for example the date as a number). Every post needs a `story` from `page.json`, which sets its colour and heading, and a `source`, `hook` and `topic` from `studio/tags.json` (honestly: label what the first slide does, not what you hoped), a `why` unless it's `plan`, and a `test` if it's part of one.
 7. **Build and look:** `cd studio && npm install && node build.js weeks/<monday-date>`. Fix anything listed as overflowing. Then actually view every slide and the first frame of each Reel, and fix typos, cramped text and weak openings.
 8. **Schedule:** from the repo root, `python3 studio/publish.py studio/weeks/<monday-date>` (add slugs to publish only some posts). It must finish with "OK".
 9. **Record facts used:** add each post's main facts to `studio/used-facts.md`. Never reuse one.
@@ -109,17 +120,17 @@ Makes today's post from something happening this week. It goes out at 19:00, so 
 
 1. Run `node studio/report.mjs`. If a post is `TAKING OFF`, make its follow-up for Monday, Tuesday or Wednesday, whichever day's format suits it, as well as today's post.
    If `schedule.json` already has a post for today, check it's still fine and skip to saving.
-2. Scout, then pick the one story with the highest score. Good: something people are already talking about, with a side to it they haven't heard. Avoid: disasters, wars and crimes still unfolding, deaths in the last month, and anything divisive along party lines.
-3. Make one carousel: slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the story; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Its `source` is `trend` and its `hook` is `news`. Set its `week` to the Sunday format's name in PAGE.md.
+2. Scout, put the biggest things of the week through the lens, then pick the one story with the highest score. Good: something people are already talking about, with a side to it they haven't heard. Avoid: disasters, wars and crimes still unfolding, the deaths of private people, and anything divisive along party lines.
+3. Make one carousel: slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the story; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Its `source` is `trend` and its `hook` is `news`. Set its `week` to the subject in a few words.
 4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 7 to 11. Add it to that week's `week.js` (the folder for the Monday before) with today's date and the Sunday slug from PAGE.md, then publish just that post: `python3 studio/publish.py studio/weeks/<monday-date> <slug>`. If nothing scores 4, use a strong evergreen idea from `bank.json`, label it `plan`, and say so.
 
 ## Files
 
 The same for every page (the engine):
-- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `music.py`, `mux.py`, `scout.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
+- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
 
 Different for every page:
-- `studio/PAGE.md` and `studio/page.json`: the brief, in words and as settings.
+- `studio/PAGE.md` and `studio/page.json`: the brief, in words and as settings (kinds of story, limits, and what `watch.mjs` looks at).
 - `studio/theme.css`: how it looks. `studio/tags.json`: the labels (sources and hooks are shared; topics are the page's own).
 - `studio/bank.json`: ideas to fall back on. `studio/used-facts.md`: every fact used so far.
 - `studio/learnings.md`: what works, what's being tested, and why.

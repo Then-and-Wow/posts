@@ -1,7 +1,4 @@
-// Week 1 (launch week), kept as the worked example of the week format.
 module.exports = {
- "theme": "Origins &amp; oddities",
- "week": "How the calendar got weird",
  "posts": [
   {
    "slug": "start-here",
@@ -18,38 +15,42 @@ module.exports = {
    "week": "Then &amp; Wow",
    "slides": [
     "<div class=\"bigmark\">T&amp;<span class=\"w\">W</span></div><h1 class=\"xl\" style=\"text-align:center\">Start here</h1><p class=\"big\" style=\"text-align:center\">History's surprising side,<br>one post a day.</p>",
-    "<h2>Six themes, six colours. A different one each month.</h2><div class=\"rows\"><div class=\"row\"><span class=\"chip\" style=\"background:#67BFE9\"></span><b>Origins &amp; oddities</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#BC1514\"></span><b>Love, power &amp; scandal</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#6E42A3\"></span><b>Rebels &amp; rule-breakers</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#F2C212\"></span><b>Hoaxes, myths &amp; disasters</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#262D33\"></span><b>War, spies &amp; propaganda</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#03846E\"></span><b>Sport, power &amp; politics</b></div></div><p class=\"sm\">The colour tells you the theme, so you can find it on our grid.</p>",
+    "<h2>Six colours. Six kinds of story.</h2><div class=\"rows\"><div class=\"row\"><span class=\"chip\" style=\"background:#67BFE9\"></span><b>Origins &amp; oddities</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#BC1514\"></span><b>Love, fame &amp; scandal</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#6E42A3\"></span><b>Rebels &amp; rule-breakers</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#F2C212\"></span><b>Hoaxes, myths &amp; disasters</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#262D33\"></span><b>War, spies &amp; propaganda</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#03846E\"></span><b>Sport, power &amp; politics</b></div></div><p class=\"sm\">Pick your favourite colour on our grid and start there.</p>",
     "<h2>A different kind of post every day.</h2><div class=\"wk\"><b>Mon</b><span>Did you know?</span><b>Tue</b><span>Guess first</span><b>Wed</b><span>True or false?</span><b>Thu</b><span>Same time in history</span><b>Fri</b><span>The dark side</span><b>Sat</b><span>Myth vs fact</span><b>Sun</b><span>In the news</span></div>",
     "<h1>Sources on every post.</h1><p>We check every fact before it goes up. If we ever get one wrong, we'll fix it and say so in the comments.</p>",
     "<h2>Know someone who always says \"well, actually…\"?</h2><p>Send them this. Then follow for one surprise a day.</p><div class=\"pill\">@thenandwowhistory</div><div class=\"bar\"><span style=\"background:#67BFE9\"></span><span style=\"background:#BC1514\"></span><span style=\"background:#6E42A3\"></span><span style=\"background:#F2C212\"></span><span style=\"background:#262D33\"></span><span style=\"background:#03846E\"></span></div>"
    ],
-   "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery month has its own theme and colour, so you can find it on our grid. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up: how the calendar got weird. 📅\n\n#history #historyfacts #didyouknow",
+   "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery colour on our grid is a different kind of story, so you can find your favourite. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up tomorrow: the night cinema began. 🎬\n\n#history #historyfacts #didyouknow",
    "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
   },
   {
    "slug": "did-you-know",
-   "source": "plan",
+   "story": "origins",
+   "source": "trend",
+   "why": "films and actors lead this week's searches, and the first Lumière show was 131 years ago today",
    "hook": "surprise",
-   "topic": "calendar-time",
+   "topic": "art-culture",
    "date": "2026-12-28",
    "time": "19:00",
+   "week": "How cinema began",
    "format": "Did you know?",
-   "title": "Did you know? Britain deleted 11 days",
+   "title": "Did you know? Cinema began in a basement",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">Did you know?</div><h1>In 1752, Britain deleted 11 days.</h1><div class=\"card cal\">\n  <div class=\"ch\"><span>September</span><span>1752</span></div>\n  <div class=\"g\">\n    <div class=\"d\">Mo</div><div class=\"d\">Tu</div><div class=\"d\">We</div><div class=\"d\">Th</div><div class=\"d\">Fr</div><div class=\"d\">Sa</div><div class=\"d\">Su</div>\n    <div></div><div class=\"n\">1</div><div class=\"n hl\">2</div><div class=\"n hl\">14</div><div class=\"n\">15</div><div class=\"n\">16</div><div class=\"n\">17</div>\n    <div class=\"n\">18</div><div class=\"n\">19</div><div class=\"n\">20</div><div class=\"n\">21</div><div class=\"n\">22</div><div class=\"n\">23</div><div class=\"n\">24</div><div class=\"n\">25</div><div class=\"n\">26</div><div class=\"n\">27</div><div class=\"n\">28</div><div class=\"n\">29</div><div class=\"n\">30</div>\n  </div>\n  <div class=\"note\"><b>3 to 13</b> September never happened.</div>\n</div>",
-    "<h2>You went to bed on Wednesday 2&nbsp;September…</h2><p>…and woke up on Thursday 14 September. The days of the week carried on as normal. Only the dates jumped.</p>",
-    "<h2>The old calendar was 11 minutes too long.</h2><p>Julius Caesar's calendar made each year about 11 minutes longer than the real year. Over the centuries, the dates slowly drifted out of step with the seasons.</p>",
-    "<h2>Most of Europe fixed it in 1582.</h2><p>Pope Gregory XIII brought in a corrected calendar: the one we use today. Most Catholic countries switched within a few years. Protestant Britain held out for 170 years, partly because it was the Pope's idea.</p>",
-    "<h2>By 1752, Britain was 11 days behind.</h2><p>Merchants writing abroad often put two dates on their letters. So Parliament passed the Calendar Act and cut the gap out in one go.</p>",
-    "<div class=\"num\">282</div><h2>days: the length of 1751 in England.</h2><p>New Year's Day used to be 25 March. The same law moved it to 1 January, so 1751 ran from 25 March to 31 December. Scotland had already switched in 1600.</p>",
-    "<h1>Birthday between 3 and 13 September?</h1><p>In Britain in 1752, it never happened. Send this to someone who'd have lost theirs.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+    "<div class=\"kicker\">Did you know?</div><h1>131 years ago today, cinema began in a basement.</h1><p class=\"big\">About 35 people paid to get in.</p>",
+    "<h2>Paris, 28&nbsp;December 1895.</h2><p>The Lumière brothers showed moving pictures in a room under the Grand Café. It had been used for billiards. A ticket cost one franc.</p>",
+    "<div class=\"num\">10</div><h2>films. None of them lasted a full minute.</h2><p>The first showed workers leaving a factory. Another showed a baby being fed.</p>",
+    "<h2>One was a joke with a garden hose.</h2><p>A boy stands on the hose. The gardener peers into the nozzle to see what's wrong. The boy steps off.</p><p class=\"big\">It's often called the first film comedy.</p>",
+    "<h2>But didn't everyone run from the train?</h2><p>That famous film wasn't on the bill that night. When it was shown later, nobody at the time seems to have written about a crowd fleeing. Historians now treat it as a legend.</p>",
+    "<h2>A magician tried to buy the machine.</h2><p>Georges Méliès saw an early show and offered 10,000 francs. They turned him down, so he got a projector elsewhere.</p><p class=\"big\">In 1902 he made A&nbsp;Trip to the Moon.</p>",
+    "<h2>Were they really first?</h2><p>Not quite. In Berlin, the Skladanowsky brothers had charged an audience to see moving pictures eight weeks earlier.</p><p class=\"big\">But it was the Lumières' machine that caught on.</p>",
+    "<h1>What was the last film you saw at the cinema?</h1><p>Tell us below, then send this to whoever you went with.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
-   "caption": "In 1752, Britain deleted 11 days. 📅\n\nPeople went to bed on Wednesday 2 September and woke up on Thursday 14 September. Swipe to see why, and how 1751 ended up only 282 days long.\n\nBirthday between 3 and 13 September? In 1752 it didn't happen. Send this to someone who'd have lost theirs.\n\nSources: Calendar (New Style) Act 1750; History Today; JSTOR Daily.\n\n#history #historyfacts #didyouknow #britishhistory #calendar",
-   "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
+   "caption": "131 years ago today, cinema began in a basement in Paris. 🎬\n\nAbout 35 people paid one franc each to watch ten films, none of them a full minute long. No, they didn't run from a train. Swipe to see what was really on.\n\nWhat was the last film you saw at the cinema? 👇\n\nSources: Google Arts & Culture with La Cinémathèque française; Sotheby's; Hérodote; Martin Loiperdinger, \"Lumière's Arrival of the Train: Cinema's Founding Myth\" (2004); Visit Berlin.\n\n#history #historyfacts #didyouknow #cinema #filmhistory"
   },
   {
    "slug": "guess-first",
+   "story": "rebels",
    "source": "plan",
    "hook": "question",
    "topic": "calendar-time",
@@ -92,29 +93,34 @@ module.exports = {
    "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
   },
   {
-   "slug": "true-or-false",
-   "source": "plan",
-   "hook": "challenge",
-   "topic": "calendar-time",
+   "slug": "clint-eastwood",
+   "story": "fame",
+   "theme": "In the news",
+   "week": "Clint Eastwood, 1930–2026",
+   "source": "trend",
+   "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
+   "hook": "news",
+   "topic": "art-culture",
    "date": "2026-12-30",
    "time": "19:00",
-   "format": "True or false?",
-   "title": "True or false? Calendar claims",
+   "format": "In the news",
+   "title": "In the news: the Westerns that made Clint Eastwood",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">True or false?</div><h1>3 calendar claims. Only one is false.</h1><p class=\"big\">Keep score, then swipe.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"card\"><h2>Sweden once had a 30&nbsp;February.</h2></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1700 Sweden tried to switch calendars slowly, by skipping leap days. It got muddled, gave up, and added an extra day in 1712 to get back in line.</p><p class=\"big\">That day was 30 February.</p>",
-    "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h3>The UK tax year starts on 6 April because of the 11 days Britain skipped in 1752.</h3></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp\">True</div><p>The tax year used to start on 25 March. When 11 days were cut, the Treasury moved the start 11 days later, so it still got a full year of tax. A leap-year mismatch in 1800 added one more day: 6 April.</p>",
-    "<div class=\"label\">Claim 3 of 3</div><div class=\"card\"><h2>The calendar we use today is perfectly accurate.</h2></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 3 of 3</div><div class=\"stamp f\">False</div><p>It's about 26 seconds a year too long. That adds up to a whole extra day roughly every 3,000 years.</p><p class=\"big\">Not our problem.</p>",
-    "<h1>How many did you get?</h1><p>Comment your score out of 3, then send this to someone and see if they beat it.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+    "<div class=\"kicker\">The story behind</div><h1>The Wild West that made Clint Eastwood a star was in Spain.</h1>",
+    "<h2>In 1964, he was an actor in a TV Western.</h2><p>Americans knew him from the series Rawhide. Then an Italian director, Sergio Leone, cast him in a low-budget film: A&nbsp;Fistful of Dollars.</p>",
+    "<h2>Spain played the American West.</h2><p>Most of it was filmed near Madrid, with some scenes in the dry hills of Almería. Because Italians made them, films like it became known as Spaghetti Westerns.</p>",
+    "<h2>The story came from Japan.</h2><p>It closely followed Akira Kurosawa's samurai film Yojimbo, without permission. The studio took action, and the case was settled, reportedly for 15% of the takings.</p>",
+    "<div class=\"num\" style=\"font-size:240px\">5,000</div><h2>graves, and nobody in them.</h2><p>For the final scene of The Good, the Bad and the Ugly (1966), Spanish soldiers built a whole cemetery near Burgos.</p>",
+    "<h2>They built the bridge twice.</h2><p>It was blown up by mistake before the scene was ready. The army put it back up, so it could be blown up again.</p>",
+    "<h2>Fans dug the cemetery back up.</h2><p>For almost 50 years, grass grew over it. In 2015, volunteers began to dig. Just below the surface, they found the stone circle where the final duel was filmed. You can visit it today.</p>",
+    "<h1>Clint Eastwood, 1930–2026.</h1><p class=\"big\">Which of his films has stayed with you?</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
-   "caption": "True or false? Three calendar claims, and only one is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: timeanddate.com (30 February 1712); The Conversation and Country Life (the UK tax year); Monash University and timeanddate.com (calendar accuracy).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia"
+   "caption": "The Wild West that made Clint Eastwood a star was in Spain.\n\nAn Italian director, a story from Japan, and a cemetery built by the Spanish army. Swipe for the story behind the films that made him famous.\n\nClint Eastwood died on 22 December, aged 96. Which of his films has stayed with you?\n\nSources: NPR; The Film Foundation; Atlas Obscura (Sad Hill Cemetery); SlashFilm and Mental Floss (the bridge); the documentary Sad Hill Unearthed.\n\n#history #filmhistory #clinteastwood #westerns #cinema"
   },
   {
    "slug": "same-time",
+   "story": "origins",
    "source": "plan",
    "hook": "contrast",
    "topic": "art-culture",
@@ -153,6 +159,7 @@ module.exports = {
   },
   {
    "slug": "dark-side",
+   "story": "power",
    "source": "plan",
    "hook": "grim",
    "topic": "work-money",
@@ -175,6 +182,7 @@ module.exports = {
   },
   {
    "slug": "myth-vs-fact",
+   "story": "hoaxes",
    "source": "plan",
    "hook": "myth",
    "topic": "calendar-time",
@@ -190,8 +198,8 @@ module.exports = {
      "myth"
     ],
     [
-     4.2,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">There's little evidence the riots ever happened. The slogan was made famous by a Hogarth painting from about 1755 that mocked an election.</p>",
+     5.4,
+     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Britain did skip 11&nbsp;days that year, to fix its calendar. But there's little evidence anyone rioted. A Hogarth painting from about 1755 made the slogan famous.</p>",
      "fact"
     ],
     [
@@ -219,28 +227,30 @@ module.exports = {
     "kind": "myth",
     "seed": 102
    },
-   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? There's little evidence they happened.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
+   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
   },
   {
    "slug": "week-in-5",
+   "theme": "The week in 5 facts",
+   "paper": true,
    "source": "plan",
    "hook": "list",
-   "topic": "calendar-time",
+   "topic": "page",
    "date": "2027-01-03",
    "time": "19:00",
    "format": "The week in 5 facts",
    "title": "The week in 5 facts",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">The week in 5 facts</div><h1>How the calendar got weird.</h1><p class=\"big\">Save this for your next pub quiz.</p>",
-    "<div class=\"num\">1</div><h3>Britain skipped 11 days in 1752.</h3><p>Wednesday 2 September was followed by Thursday 14 September.</p>",
+    "<div class=\"kicker\">The week in 5 facts</div><h1>5 things that sound made up.</h1><p class=\"big\">Save this for your next pub quiz.</p>",
+    "<div class=\"num\">1</div><h3>Cinema began in a basement.</h3><p>On 28 December 1895, about 35 people in Paris paid one franc each to watch ten very short films.</p>",
     "<div class=\"num\">2</div><h3>Russia's October Revolution happened in November.</h3><p>Russia was still on the old calendar, 13&nbsp;days behind.</p>",
-    "<div class=\"num\">3</div><h3>Sweden once had a 30&nbsp;February.</h3><p>In 1712, after a botched attempt to change calendars.</p>",
+    "<div class=\"num\">3</div><h3>The Spanish army built a cemetery for a Western.</h3><p>About 5,000 graves with nobody in them, for the end of The Good, the Bad and the Ugly.</p>",
     "<div class=\"num\">4</div><h3>Shakespeare and Cervantes \"died on the same date\".</h3><p>23 April 1616, but England and Spain used different calendars, so they died more than a week apart.</p>",
     "<div class=\"num\">5</div><h3>The Soviet Union tried a five-day week with no shared weekend.</h3><p>It was mostly abandoned within two years.</p>",
     "<div class=\"kicker\">Next week</div><h1>Everyday things with surprising origins.</h1><p class=\"big\">Clue: you've probably eaten one this week.</p>"
    ],
-   "caption": "The week in 5 facts: how the calendar got weird. 📅\n\nSave this for your next pub quiz. Which one surprised you most: 1, 2, 3, 4 or 5? 👇\n\nNext week: everyday things with surprising origins. Clue: you've probably eaten one this week. 👀\n\nSources: in each day's post this week.\n\n#history #historyfacts #didyouknow #pubquiz #calendar"
+   "caption": "The week in 5 facts, and all of them sound made up. 🤯\n\nSave this for your next pub quiz. Which one surprised you most: 1, 2, 3, 4 or 5? 👇\n\nNext week: everyday things with surprising origins. Clue: you've probably eaten one this week. 👀\n\nSources: in each day's post this week.\n\n#history #historyfacts #didyouknow #pubquiz #trivia"
   }
  ]
 };

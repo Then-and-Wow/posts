@@ -2,6 +2,23 @@
   "_about": "This page's settings for the tools. The words version is PAGE.md. Both change for every page; the tools and PLAYBOOK.md don't.",
   "account": "thenandwowhistory",
   "countries": ["US", "GB", "IN", "CA", "AU", "IE", "NZ", "ZA", "PH", "NG", "DE", "FR", "ES", "IT", "BR", "MX", "JP"],
+  "stories": {
+    "origins": "Origins &amp; oddities",
+    "fame": "Love, fame &amp; scandal",
+    "rebels": "Rebels &amp; rule-breakers",
+    "hoaxes": "Hoaxes, myths &amp; disasters",
+    "war": "War, spies &amp; propaganda",
+    "power": "Sport, power &amp; politics"
+  },
+  "watch": {
+    "youtube": {
+      "searches": ["history facts", "history documentary", "history explained", "ancient history", "world war history", "the history of"],
+      "language": "en",
+      "charts": ["US", "GB", "IN"]
+    },
+    "instagram": ["history", "historyphotographed", "historyinmemes", "historycoolkids", "historyhit", "historyextra", "smithsonianmagazine", "britishmuseum", "metmuseum", "imperialwarmuseums", "worldhistoryencyclopedia", "worldhistoryart", "tastinghistorywithmaxmiller", "museumofartifacts", "archaeologymag"]
+  },
   "limits": { "grim": 2 },
+  "stories_a_week": 4,
   "new_slot_from": "2027-01-11"
 }

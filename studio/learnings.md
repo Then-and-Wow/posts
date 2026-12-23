@@ -18,6 +18,7 @@ One Reel test and one carousel test at a time. Label posts `test: '<name>:A'` or
 These come from general advice, not our numbers.
 
 - Trend-led posts reach more people than planned ones. (The whole approach rests on this, so check it every month: `source` in the report.)
+- Some kinds of story (the six colours) reach more people than others. Every full week mixes at least four, so this answers itself in time: `story` in the report.
 - Openings about the reader ("Your lunch is named after an earl") beat plain statements.
 - Food, everyday things and royals travel further than calendars and politics.
 
@@ -27,4 +28,5 @@ Nothing yet.
 
 ## Log
 
+- 23 December 2026: colours now show the kind of story instead of the month (the owner's choice). Films and actors were the week's biggest interest, so two posts in launch week were swapped for the birth of cinema and the Westerns that made Clint Eastwood. The two they replaced are finished and waiting in the week of 11 January. The week of 4 January is still five blue posts out of six: swap up to three of them on 31 December for whatever is popular then, in other colours.
 - 23 December 2026: set up. Weeks of 28 December and 4 January were made before any numbers existed.

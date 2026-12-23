@@ -16,6 +16,14 @@ One line per fact. Check here before using any fact, and never repeat one.
 - September means "seventh month" (early Roman calendar).
 - Leap year rule: not if divisible by 100 unless divisible by 400 (1900 no, 2000 yes).
 
+- (The 1752, Sweden, UK tax year and 26-seconds facts are in two finished posts moved to the week of 11 January.)
+- First Lumière paying show: 28 December 1895, basement of the Grand Café, Paris; about 35 people, one franc, ten films under a minute; the hose joke is often called the first film comedy.
+- The Lumière train film wasn't shown that night, and the fleeing crowd is a legend (Loiperdinger, 2004).
+- Méliès offered 10,000 francs for the Lumières' machine; made A Trip to the Moon in 1902.
+- The Skladanowsky brothers charged an audience for moving pictures in Berlin on 1 November 1895.
+- A Fistful of Dollars (1964) was filmed in Spain and closely followed Kurosawa's Yojimbo; settled, reportedly for 15%.
+- Spanish soldiers built the Sad Hill cemetery (about 5,000 graves, near Burgos) for The Good, the Bad and the Ugly; fans dug it out from 2015. The film's bridge was blown up by mistake and rebuilt by the army.
+
 ## Week of 4 Jan 2027: Everyday things, surprising origins
 - The sandwich and the 4th Earl of Sandwich: the gambling story comes from Pierre-Jean Grosley (visited London 1765); biographer N.A.M. Rodger thinks he ate at his desk; Gibbon's journal mentions "a Sandwich" in 1762.
 - Alexander Bain patented an early fax (image down a telegraph wire) in 1843, 33 years before Bell's telephone patent (1876).
