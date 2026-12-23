@@ -5,6 +5,7 @@ module.exports = {
  "posts": [
   {
    "slug": "start-here",
+   "source": "plan",
    "hook": "welcome",
    "topic": "page",
    "date": "2026-12-27",
@@ -27,6 +28,7 @@ module.exports = {
   },
   {
    "slug": "did-you-know",
+   "source": "plan",
    "hook": "surprise",
    "topic": "calendar-time",
    "date": "2026-12-28",
@@ -48,6 +50,7 @@ module.exports = {
   },
   {
    "slug": "guess-first",
+   "source": "plan",
    "hook": "question",
    "topic": "calendar-time",
    "date": "2026-12-29",
@@ -90,6 +93,7 @@ module.exports = {
   },
   {
    "slug": "true-or-false",
+   "source": "plan",
    "hook": "challenge",
    "topic": "calendar-time",
    "date": "2026-12-30",
@@ -111,6 +115,7 @@ module.exports = {
   },
   {
    "slug": "same-time",
+   "source": "plan",
    "hook": "contrast",
    "topic": "art-culture",
    "date": "2026-12-31",
@@ -148,6 +153,7 @@ module.exports = {
   },
   {
    "slug": "dark-side",
+   "source": "plan",
    "hook": "grim",
    "topic": "work-money",
    "date": "2027-01-01",
@@ -169,6 +175,7 @@ module.exports = {
   },
   {
    "slug": "myth-vs-fact",
+   "source": "plan",
    "hook": "myth",
    "topic": "calendar-time",
    "date": "2027-01-02",
@@ -216,6 +223,7 @@ module.exports = {
   },
   {
    "slug": "week-in-5",
+   "source": "plan",
    "hook": "list",
    "topic": "calendar-time",
    "date": "2027-01-03",

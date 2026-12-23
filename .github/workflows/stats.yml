@@ -27,6 +27,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           node scripts/stats.mjs
+      - name: Note what's trending
+        if: always()
+        run: node scripts/trends.mjs
       - name: Tell the owner something went wrong
         if: failure()
         env:

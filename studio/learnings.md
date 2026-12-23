@@ -17,6 +17,7 @@ One Reel test and one carousel test at a time. Label posts `test: '<name>:A'` or
 
 These come from general advice, not our numbers.
 
+- Trend-led posts reach more people than planned ones. (The whole approach rests on this, so check it every month: `source` in the report.)
 - Openings about the reader ("Your lunch is named after an earl") beat plain statements.
 - Food, everyday things and royals travel further than calendars and politics.
 

@@ -57,13 +57,13 @@ export function judge(rows) {
   const ready = rows.filter((r) => r.ready), found = [], thin = [], tried = [];
   for (const kind of ['carousel', 'reel']) {
     const set = ready.filter((r) => r.kind === kind), seen = new Set();
-    for (const dim of ['format', 'hook', 'topic']) {
+    for (const dim of ['source', 'format', 'hook', 'topic']) {
       for (const name of new Set(set.map((r) => r[dim]).filter(Boolean))) {
         const mine = set.filter((r) => r[dim] === name), rest = set.filter((r) => r[dim] !== name);
         const key = mine.map((r) => r.id).join();
         if (seen.has(key)) continue; // the same posts under another label: one comparison, not two
         seen.add(key);
-        const also = ['format', 'hook', 'topic'].filter((d) => d !== dim && mine.length > 1 && new Set(mine.map((r) => r[d])).size === 1 && !rest.some((r) => r[d] === mine[0][d])).map((d) => `${d} "${mine[0][d]}"`);
+        const also = ['source', 'format', 'hook', 'topic'].filter((d) => d !== dim && mine.length > 1 && new Set(mine.map((r) => r[d])).size === 1 && !rest.some((r) => r[d] === mine[0][d])).map((d) => `${d} "${mine[0][d]}"`);
         if (mine.length < MIN || rest.length < MIN) { thin.push(`${kind} ${dim} "${name}" (${mine.length})`); continue; }
         for (const [k, [label, good]] of Object.entries(MEASURES[kind])) {
           const c = compare(mine, rest, k);

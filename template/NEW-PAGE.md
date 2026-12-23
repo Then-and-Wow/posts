@@ -1,0 +1,17 @@
+# Starting a new page
+
+For Claude, when the owner asks for a new page. Each page is its own folder on GitHub, with its own key, look and brief, so a problem on one can't stop the others.
+
+**Before anything, check it's worth it.** The owner's rule of thumb: the first page has posted by itself for 4 weeks without needing help, and the new topic is different enough to teach us something new.
+
+1. **Fill in `PAGE.md` with the owner.** Ask for the topic and anything off limits, then propose the rest: three names (check they're free on Instagram), the promise, the fence, seven formats and a look. Search for what already does well in that topic and say what gap this page fills. If there isn't one, say so.
+2. **Copy the engine** into a new public folder in the same organisation: `.github/`, `scripts/`, `studio/` (without `weeks/` and `node_modules/`), `index.html`, `.nojekyll`, `.gitignore`, `README.md`.
+3. **Make it this page's own:** `PAGE.md`, `page.json`, `theme.css` and the logo in `build.js`, the topics in `tags.json`, `README.md`, `index.html`, and the account and `media_base` in `schedule.json`. Reset `posted.json` to `{}`; empty `used-facts.md`; delete `stats.json`, `trends.json`, `token.enc` and `state.json`.
+4. **Carry over what we've learned.** Copy other pages' "proven" items into the new `learnings.md` as *hunches*. A different audience may not agree, so they're tests, not rules.
+5. **Fill `bank.json`** with 4 weeks of checked ideas, not 6 months. The scout and the numbers will do the rest.
+6. **Make the first week** and a "Start here" post to pin. Show the owner before it goes live.
+7. **Owner's part, about 20 minutes:** create the Instagram professional account; add it to the same Meta app and generate its key; add the two secrets; switch on GitHub Pages.
+8. **Scheduled runs:** copy the two tasks from the first page, on a different day or hour, with the new folder attached.
+9. **Check** with a dry run before the first post.
+
+**After 8 weeks, decide.** Growing: keep going. Flat: one big change, then 4 more weeks. Fading after that: stop, and use the slot for another topic. Stopping a page is a result, not a failure.

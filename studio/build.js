@@ -12,11 +12,12 @@ if (!fs.existsSync(path.join(WEEK_DIR, 'week.js'))) {
   process.exit(1);
 }
 const W = require(path.join(WEEK_DIR, 'week.js'));
+const PAGE = require('./page.json');
 const only = process.argv.slice(3);
 const CSS = 'file://' + path.join(STUDIO, 'theme.css');
 
 function page(body, { reel, paper, month, theme, week, n, total, first }) {
-  const bottom = reel ? '' : `<div class="bottom"><span class="h">@thenandwowhistory</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
+  const bottom = reel ? '' : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
 <body class="${reel ? 'reel' : ''} ${month || ''} ${paper ? 'paper' : ''}"><div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>

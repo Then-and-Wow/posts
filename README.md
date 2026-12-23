@@ -10,6 +10,9 @@ This folder posts to Instagram ([@thenandwowhistory](https://www.instagram.com/t
 - Every Monday, a second job renews the Instagram key, which otherwise expires after 60 days. The renewed key is saved in `token.enc`, encrypted with the `TOKEN_PASSWORD` secret, so it's useless to anyone who copies it.
 
 - Every morning, a third job saves how each post is doing (views, reach, shares, saves, watch time) to `stats.json`. Claude reads it every Thursday when choosing what to make next, and keeps notes in `studio/learnings.md`. This folder is public, so those numbers are too.
+- The same job notes what people are suddenly searching for and reading about, in `trends.json`.
+
+**How Claude decides what to post:** `studio/PLAYBOOK.md` is the method, the same for every page. `studio/PAGE.md` is the brief for this one. `template/` has what's needed to start another.
 
 ## What the owner does
 

@@ -1,5 +1,11 @@
 {
   "_about": "The labels every post gets, so its numbers can be compared. Keep the lists short: a label used once teaches nothing. Add one only when nothing fits.",
+  "source": {
+    "trend": "people are suddenly interested in this right now",
+    "proven": "more of something our own numbers say works",
+    "new": "something we haven't tried before",
+    "plan": "from the ideas list in bank.json"
+  },
   "hook": {
     "surprise": "states something hard to believe",
     "question": "asks something with one answer",

@@ -7,9 +7,9 @@ into media/<id>/, and adds or updates the entry in schedule.json. It refuses
 to touch a post that has already gone out, or to schedule one less than two
 hours away (pass --force to allow that).
 
-Each post also needs a `hook` and a `topic` from studio/tags.json, so its
-numbers can be compared later. Every full week from 11 January 2027 needs one
-post with `new`, saying what it tries for the first time. --labels updates only those labels, and
+Each post also needs a `source`, a `hook` and a `topic` from studio/tags.json,
+so its numbers can be compared later. The limits come from studio/page.json,
+and every full week needs one post with source 'new'. --labels updates only those labels, and
 leaves pictures, captions and times alone.
 """
 import json, os, re, shutil, subprocess, sys
@@ -23,16 +23,18 @@ UK = ZoneInfo('Europe/London')
 
 def labels(post, tags):
     """What this post was trying, for studio/report.mjs."""
-    for k in ('hook', 'topic'):
+    for k in ('source', 'hook', 'topic'):
         if post.get(k) not in tags[k]:
             sys.exit(f"{post['slug']}: {k} is {post.get(k)!r}; pick one from studio/tags.json: {', '.join(tags[k])}")
-    out = {'format': post['format'], 'hook': post['hook'], 'topic': post['topic']}
+    out = {'format': post['format'], 'source': post['source'], 'hook': post['hook'], 'topic': post['topic']}
     if post.get('test'):
         if not re.fullmatch(r'[a-z0-9-]+:[AB]', post['test']):
             sys.exit(f"{post['slug']}: test should look like 'length:A' or 'length:B', not {post['test']!r}")
         out['test'] = post['test']
-    if post.get('new'):
-        out['new'] = post['new']
+    if post['source'] != 'plan':
+        if not post.get('why'):
+            sys.exit(f"{post['slug']}: say why in one line (the trend, the proof, or what's new about it), so we can check later whether that reason was any good")
+        out['why'] = post['why']
     if post['kind'] == 'reel':
         out['seconds'] = round(sum(f[0] for f in post['frames']), 1)
     else:
@@ -41,6 +43,7 @@ def labels(post, tags):
 
 
 def check_week(week, by_id, only):
+    page = json.load(open(os.path.join(ROOT, 'studio', 'page.json')))
     """Two promises to the owner that no run of good numbers may override."""
     plan = {k: v.get('labels', {}) for k, v in by_id.items()}
     for post in week['posts']:
@@ -50,11 +53,12 @@ def check_week(week, by_id, only):
     for start in {monday(f"{p['date']}-") for p in week['posts']}:
         mine = [v for k, v in plan.items() if monday(k) == start]
         name = f'the week of {start:%d %B %Y}'
-        grim = sum(v.get('hook') == 'grim' for v in mine)
-        if grim > 2:
-            sys.exit(f'{name} has {grim} grim posts; the limit is 2, whatever the numbers say')
-        if start >= datetime(2027, 1, 11) and len(mine) >= 6 and not any(v.get('new') for v in mine):
-            sys.exit(f"{name} only repeats what we've done before. Give one post something we haven't tried, and say what: new: 'first post about sport'")
+        for hook, most in page['limits'].items():
+            n = sum(v.get('hook') == hook for v in mine)
+            if n > most:
+                sys.exit(f'{name} has {n} {hook} posts; the limit is {most}, whatever the numbers say')
+        if start >= datetime.fromisoformat(page['new_slot_from']) and len(mine) >= 6 and not any(v.get('source') == 'new' for v in mine):
+            sys.exit(f"{name} only repeats what we've done before. Give one post something we haven't tried: source 'new', and say what in 'why'")
 
 
 def main():

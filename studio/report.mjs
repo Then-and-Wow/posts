@@ -1,5 +1,5 @@
 // Turns stats.json into a report for the weekly run: how each post did, and
-// which labels (format, hook, topic) really do better.
+// which labels (source, format, hook, topic) really do better.
 //   node studio/report.mjs [stats.json] [schedule.json]
 //
 // Views swing wildly from post to post, so most apparent winners are luck. The
@@ -58,9 +58,9 @@ if (last) console.log(`Followers: ${last[1]} (7 days: ${back(7)}, 28 days: ${bac
 
 console.log('\nPOSTS (newest first; the reading is at 7 days old, or marked "early")');
 console.log('reach x = against the usual for that kind of post. Shares, saves, comments and follows are per 1,000 people reached.\n');
-console.log(pad('post', 30), pad('hook', 10), pad('topic', 15), pad('reach', 8), pad('reach x', 8), pad('shares', 7), pad('saves', 7), pad('comm.', 6), pad('follows', 8), pad('watched', 8), pad('skipped', 8));
+console.log(pad('post', 30), pad('source', 7), pad('hook', 10), pad('topic', 15), pad('reach', 8), pad('reach x', 8), pad('shares', 7), pad('saves', 7), pad('comm.', 6), pad('follows', 8), pad('watched', 8), pad('skipped', 8));
 for (const r of rows.slice(0, 60)) {
-  console.log(pad(r.id, 30), pad(r.hook, 10), pad(r.topic, 15), pad(r.reach ?? '-', 8), pad(r.ready ? f1(r.x, 'x') : 'early', 8), pad(f1(r.shares), 7), pad(f1(r.saves), 7), pad(f1(r.comments), 6), pad(f1(r.follows), 8), pad(f1(r.watched, '%'), 8), pad(f1(r.skipped, '%'), 8));
+  console.log(pad(r.id, 30), pad(r.source, 7), pad(r.hook, 10), pad(r.topic, 15), pad(r.reach ?? '-', 8), pad(r.ready ? f1(r.x, 'x') : 'early', 8), pad(f1(r.shares), 7), pad(f1(r.saves), 7), pad(f1(r.comments), 6), pad(f1(r.follows), 8), pad(f1(r.watched, '%'), 8), pad(f1(r.skipped, '%'), 8));
 }
 
 const { found, thin, ready } = judge(rows);
