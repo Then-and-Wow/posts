@@ -98,7 +98,7 @@ module.exports = {
   },
   {
    "slug": "same-time",
-   "story": "origins",
+   "story": "fame",
    "source": "trend",
    "why": "Christmas Eve, when everyone is singing it",
    "hook": "contrast",
