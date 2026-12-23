@@ -48,7 +48,7 @@ module.exports = {
    "source": "trend",
    "why": "films and actors lead this week's searches, and the first Lumière show was 131 years ago today",
    "hook": "surprise",
-   "topic": "art-culture",
+   "topic": "film-tv",
    "date": "2026-12-28",
    "time": "19:00",
    "week": "How cinema began",

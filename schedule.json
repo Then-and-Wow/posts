@@ -35,7 +35,7 @@
         "source": "trend",
         "hook": "news",
         "story": "fame",
-        "topic": "art-culture",
+        "topic": "film-tv",
         "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
         "slides": 8
       },
@@ -376,7 +376,7 @@
         "source": "trend",
         "hook": "surprise",
         "story": "origins",
-        "topic": "art-culture",
+        "topic": "film-tv",
         "why": "films and actors lead this week's searches, and the first Lumière show was 131 years ago today",
         "slides": 8
       },

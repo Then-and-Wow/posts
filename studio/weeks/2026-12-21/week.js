@@ -31,7 +31,7 @@ module.exports = {
    "source": "trend",
    "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
    "hook": "news",
-   "topic": "art-culture",
+   "topic": "film-tv",
    "date": "2026-12-23",
    "time": "19:00",
    "format": "In the news",

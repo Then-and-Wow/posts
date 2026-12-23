@@ -53,7 +53,7 @@ function compare(a, b, k) {
   return { ma, mb, na: va.length, nb: vb.length, up: ratio > 1, big: ratio >= RATIO || ratio <= 1 / RATIO, p: pValue(va, vb) };
 }
 
-export function judge(rows) {
+export function judge(rows, topic) {
   const ready = rows.filter((r) => r.ready), found = [], thin = [], tried = [];
   for (const kind of ['carousel', 'reel']) {
     const set = ready.filter((r) => r.kind === kind), seen = new Set();
@@ -89,6 +89,14 @@ export function judge(rows) {
     if (pics.length < 12 || plain.length < 12 || !c) { found.push({ level: 0, text: `TEST RUNNING  ${kind} pictures: ${pics.length} with and ${plain.length} without are a week old; needs 12 each` }); continue; }
     const part = (name, f) => { const m = (a) => median(a.filter(f).map((r) => r.x).filter((v) => v != null)); return `${name} ${show(m(pics))}x vs ${show(m(plain))}x`; };
     found.push({ level: 0, text: `TEST RESULT   ${kind} pictures: ${c.p < CHANCE / 2 && (c.ma / c.mb >= 1.25 || c.mb / c.ma >= 1.25) ? (c.up ? 'pictures win' : 'plain wins') : 'no clear winner'}. Reach with ${show(c.ma)}x vs without ${show(c.mb)}x of the usual (${c.na} vs ${c.nb} posts); ${part('trend posts', (r) => r.source === 'trend')}, ${part('the rest', (r) => r.source !== 'trend')}` });
+  }
+  // One topic the owner wants an answer on (topic_test in page.json): also fixed in advance.
+  for (const kind of topic ? ['carousel', 'reel'] : []) {
+    const set = ready.filter((r) => r.kind === kind), mine = set.filter((r) => r.topic === topic), rest = set.filter((r) => r.topic !== topic);
+    const c = compare(mine, rest, 'x'), s = compare(mine, rest, 'shares');
+    if (mine.length < 6 || rest.length < 6 || !c) { found.push({ level: 0, text: `TEST RUNNING  ${kind} topic "${topic}": ${mine.length} are a week old; needs 6` }); continue; }
+    const verdict = (v) => (!v ? 'too few numbers' : v.p < CHANCE / 2 && (v.ma >= 1.25 * v.mb || v.mb >= 1.25 * v.ma) ? (v.up ? 'better' : 'worse') : 'no clear difference');
+    found.push({ level: 0, text: `TEST RESULT   ${kind} topic "${topic}": reach ${verdict(c)} (${show(c.ma)}x vs ${show(c.mb)}x of the usual), shares ${verdict(s)}${s ? ` (${show(s.ma)} vs ${show(s.mb)} per 1,000)` : ''}; ${c.na} vs ${c.nb} posts` });
   }
   // Allow for the number of comparisons (Holm's method).
   tried.sort((a, b) => a.p - b.p);

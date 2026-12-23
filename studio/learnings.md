@@ -16,6 +16,8 @@ One Reel test and one carousel test at a time. Label posts `test: '<name>:A'` or
 
 - **Pictures on the front** (started 24 December 2026). One post in three has a genuine old picture, the rest are plain. Even dates: a news post. Odd dates: one that isn't (25 December is the exception). The report compares them once there are 12 of each kind a week old; the owner decides after two or three months.
 
+- **Film and TV, `topic: 'film-tv'`** (4 January to 15 April 2027; the owner asked for it). Question: do film and TV posts reach more people than the rest, and get sent to friends more? Two a week, one Reel and one carousel, normally among the extra posts (Job C); if Monday comes and last week was short, make up the gap. They're still history posts, so the lens and the fence apply. Try these four, turn about, so the answer isn't about one format: guess the film from three clues; what it cost against what it made; who nearly got the part; how something in films or TV began. Never use stills, posters, clips or logos: the test is whether film works *without* them (a free old photograph is fine under the usual rules). Not all from one decade or one country, and at most one in four about someone who has just died. The report compares them once there are 6 of a kind a week old. On Thursday 15 April, put the result at the top of the final message.
+
 ## Hunches to test next
 
 These come from general advice, not our numbers.
@@ -35,6 +37,7 @@ The best and worst front slides so far, word for word, with their "skipped" scor
 
 ## Log
 
+- 23 December 2026: the owner wants to know how film and TV does, so it has its own label and a comparison in the report. The Clint Eastwood post and the birth of cinema (28 December) were relabelled from `art-culture`.
 - 23 December 2026: the owner approved picture fronts, one a day from 24 December. Chosen for 24 to 29 and 31 December; from 30 December Job C picks them as it goes.
 - 23 December 2026: the owner asked for posts that read really well and really easily. Most Reels ended on 25 to 35 words shown for 6 seconds. Every one was cut to about 20, long sentences in the carousels were split, and `publish.py` now refuses posts that fail `readable.py`.
 - 23 December 2026: the owner asked for every front slide to be a deliberate hook. Nine waiting openings were rewritten (mostly ones that named the format or the topic instead of the surprise), front headlines now grow to fill the slide, and `publish.py` won't take a new post without the openings that were turned down.

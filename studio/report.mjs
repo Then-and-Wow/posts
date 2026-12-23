@@ -74,7 +74,7 @@ for (const r of rows.slice(0, 60)) {
   console.log(pad(r.id, 30), pad(r.source, 7), pad(r.hook, 10), pad(r.story, 9), pad(r.time, 8), pad(r.reach ?? '-', 8), pad(r.ready ? f1(r.x, 'x') : 'early', 8), pad(f1(r.shares), 7), pad(f1(r.saves), 7), pad(f1(r.comments), 6), pad(f1(r.follows), 8), pad(f1(r.watched, '%'), 8), pad(f1(r.skipped, '%'), 8));
 }
 
-const { found, thin, ready } = judge(rows);
+const { found, thin, ready } = judge(rows, read(ROOT + 'studio/page.json', {}).topic_test);
 console.log(`\nWHAT STANDS OUT (${ready.length} posts are a week old or more)`);
 console.log(found.length ? found.map((f) => f.text).join('\n') : 'Nothing yet. No label stands out clearly enough to act on.');
 if (thin.length) console.log(`\nToo few posts to judge (count in brackets; needs ${MIN}): ${thin.join(', ')}`);

@@ -26,5 +26,6 @@
   "posts_a_day": [
     { "from": "2026-12-24", "times": ["12:00", "19:00", "23:00"] }
   ],
-  "new_slot_from": "2027-01-11"
+  "new_slot_from": "2027-01-11",
+  "topic_test": "film-tv"
 }
