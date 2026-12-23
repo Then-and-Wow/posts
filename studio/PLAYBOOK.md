@@ -28,8 +28,8 @@ The topic is a loose fence, not a script. `bank.json` is a pile of ready ideas t
 
 ## 1. Scout
 
-- `node studio/scout.mjs` lists the week's sudden searches and the articles people are reading far more than usual.
-- **Web search**, for: the news this week; releases, matches, anniversaries, awareness days and TV in the next 14 days; and what's going viral in and around this page's topic (search for the topic with words like "viral", "TikTok", "Reels", "everyone is talking about").
+- `node studio/scout.mjs` lists the week's sudden searches around the world, with the countries they're trending in, and the articles people are reading far more than usual. Something trending in several countries is a much bigger wave than something trending in one. Searches in other languages count too: work out what the story is.
+- **Web search**, for: the biggest stories in the world this week, not just one country's; releases, matches, anniversaries, awareness days and TV in the next 14 days; and what's going viral in and around this page's topic (search for the topic with words like "viral", "TikTok", "Reels", "everyone is talking about").
 - `node studio/report.mjs` and `studio/learnings.md`: our own hits are the best evidence there is, because they come from our audience.
 
 For anything viral, write down the **pattern** in one line before going further: *what made people share it?* ("It makes you doubt something you were sure of." "It settles an argument.") If you can't say, it isn't useful.
@@ -75,6 +75,7 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 | --- | --- |
 | Nothing yet, or too few posts | Follow the mix above. Say it's too early. Don't invent a reason for a good or bad week. |
 | `HUNCH` | Write it under "Hunches" in `learnings.md`. Don't change anything for it. One or two false hunches turn up in every report. When a test finishes, the best hunch becomes the next test. |
+| `TAKING OFF` | The one time to move fast. Within the next three days, post a follow-up: the question people are asking in the comments, the next chapter, or the same idea one step stranger. Swap it in for a waiting post, with `source` `proven`. New followers arrive because of one post, so the next few should be more of what they came for. It may still have been luck, so don't change anything else for it. |
 | `SIGNAL better` | Do more of it, through the `proven` slots. Move it to "Doing now, because it's proven". |
 | `SIGNAL worse` | Do less of it. If it's a format, with at least 6 posts, replace that day's format with a new one, update PAGE.md, and tell the owner. If a pinned post lists the formats, offer a new one to pin. |
 | `TEST RESULT` | If there's a winner, make it the default. If there isn't after 8 posts a side, it doesn't matter much: keep whichever is easier. Record it either way, and start the next test. |
@@ -106,7 +107,8 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 
 Makes today's post from something happening this week. It goes out at 19:00, so it's the page's fastest lane.
 
-1. If `schedule.json` already has a post for today, check it's still fine and stop.
+1. Run `node studio/report.mjs`. If a post is `TAKING OFF`, make its follow-up for Monday, Tuesday or Wednesday, whichever day's format suits it, as well as today's post.
+   If `schedule.json` already has a post for today, check it's still fine and skip to saving.
 2. Scout, then pick the one story with the highest score. Good: something people are already talking about, with a side to it they haven't heard. Avoid: disasters, wars and crimes still unfolding, deaths in the last month, and anything divisive along party lines.
 3. Make one carousel: slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the story; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Its `source` is `trend` and its `hook` is `news`. Set its `week` to the Sunday format's name in PAGE.md.
 4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 7 to 11. Add it to that week's `week.js` (the folder for the Monday before) with today's date and the Sunday slug from PAGE.md, then publish just that post: `python3 studio/publish.py studio/weeks/<monday-date> <slug>`. If nothing scores 4, use a strong evergreen idea from `bank.json`, label it `plan`, and say so.

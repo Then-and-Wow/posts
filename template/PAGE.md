@@ -6,6 +6,7 @@ The brief for one page. `PLAYBOOK.md` says how to run it; this says what it is. 
 - **Promise:** "[One line a stranger would follow for.]"
 - **For:** [who, where, what mood they're in when they scroll]. [Spelling and dates to use.]
 - **Voice:** [three words], never [the thing to avoid].
+- **Trends from:** [worldwide by default; list the countries in `page.json`]
 - **Goal:** [new people finding the page, then following. What should followers do later?]
 
 ## The fence

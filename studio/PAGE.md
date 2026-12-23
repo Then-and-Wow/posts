@@ -4,7 +4,7 @@ The brief for one page. `PLAYBOOK.md` says how to run it; this says what it is.
 
 - **Account:** @thenandwowhistory, "Then & Wow | History Facts". Faceless.
 - **Promise:** "The past was weirder than you were taught."
-- **For:** people in the UK, mostly 18 to 40, scrolling for something surprising. UK spelling and dates (3 May 2027).
+- **For:** English speakers anywhere, mostly 18 to 40, scrolling for something surprising. The page is made in Britain and sounds it (UK spelling, dates like 3 May 2027), but no post should need British knowledge to work: say what the thing is, and give the country. Pick stories from anywhere. `bank.json` was written with British readers in mind, so use only the ideas that travel, and replace the rest with stories from other places.
 - **Voice:** curious and punchy, never smug. Lead with the surprise and make the payoff land. Serious topics are told straight.
 - **Goal:** new people finding the page, then following. Later, some of them play a daily history game.
 

@@ -56,6 +56,13 @@ if (Date.now() - Date.parse(stats.updated) > 3 * 864e5) console.log('WARNING: th
 if (stats.permission_warned) console.log('WARNING: the Instagram key isn\'t allowed to read the numbers. Only likes and comments are coming in. Tell the owner.');
 if (last) console.log(`Followers: ${last[1]} (7 days: ${back(7)}, 28 days: ${back(28)})`);
 
+// A young post that has already passed what's usual for a week-old one.
+const hot = rows.filter((r) => !r.ready && r.reach != null).map((r) => {
+  const base = rows.filter((o) => o.ready && o.kind === r.kind && o.reach != null).slice(0, 12).map((o) => o.reach);
+  return { r, base: base.length >= MIN ? r.reach / median(base) : 0 };
+}).filter((h) => h.base >= 3);
+for (const h of hot) console.log(`TAKING OFF: ${h.r.id} has reached ${h.r.reach} people in ${h.r.age} days, already ${h.base.toFixed(1)} times a typical ${h.r.kind}. Follow it up now.`);
+
 console.log('\nPOSTS (newest first; the reading is at 7 days old, or marked "early")');
 console.log('reach x = against the usual for that kind of post. Shares, saves, comments and follows are per 1,000 people reached.\n');
 console.log(pad('post', 30), pad('source', 7), pad('hook', 10), pad('topic', 15), pad('reach', 8), pad('reach x', 8), pad('shares', 7), pad('saves', 7), pad('comm.', 6), pad('follows', 8), pad('watched', 8), pad('skipped', 8));
