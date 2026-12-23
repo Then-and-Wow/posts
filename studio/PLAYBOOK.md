@@ -55,7 +55,7 @@ Makes today's "In the news" post, which goes out at 19:00.
 1. If `schedule.json` already has a post for today, check it's still fine and stop.
 2. Search this week's UK and world news, sport and culture for one story with a strong, surprising, well-sourced history angle. Good: a sports final with a strange origin, a royal or political ritual's roots, a place in the news with an extraordinary past, a new discovery. Avoid: disasters, wars and crimes still unfolding, deaths in the last month, and anything divisive along party lines.
 3. Make one carousel: slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the history; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Use the current month's colour; set the post's `week` to "In the news".
-4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 6 to 10. Its id is `<date>-in-the-news`. If nothing is good enough, use a strong evergreen fact from the current theme and say so.
+4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 6 to 10. Add it to that week's `week.js` (the folder for the Monday before) with slug `in-the-news` and today's date, then publish just that post: `python3 studio/publish.py studio/weeks/<monday-date> in-the-news`. If nothing is good enough, use a strong evergreen fact from the current theme and say so.
 
 ## Design notes
 
