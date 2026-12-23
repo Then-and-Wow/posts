@@ -9,10 +9,12 @@ This folder posts to Instagram ([@thenandwowhistory](https://www.instagram.com/t
 - Every 15 minutes, GitHub runs the robot (`.github/workflows/post.yml`). If a post is due, it posts it and records it in `posted.json`, so nothing is ever posted twice.
 - Every Monday, a second job renews the Instagram key, which otherwise expires after 60 days. The renewed key is saved in `token.enc`, encrypted with the `TOKEN_PASSWORD` secret, so it's useless to anyone who copies it.
 
+- Every morning, a third job saves how each post is doing (views, reach, shares, saves, watch time) to `stats.json`. Claude reads it every Thursday when choosing what to make next, and keeps notes in `studio/learnings.md`. This folder is public, so those numbers are too.
+
 ## What the owner does
 
 1. Once: add two secrets under **Settings → Secrets and variables → Actions**:
-   - `IG_TOKEN`: the key from the Meta app (Instagram → API setup → Generate token).
+   - `IG_TOKEN`: the key from the Meta app (Instagram → API setup → Generate token). When it asks what to allow, tick both publishing content and insights.
    - `TOKEN_PASSWORD`: any long random password, at least 16 characters. You never need to type it again.
 2. Pin the "Start here" post after it goes up. The robot can't pin posts.
 3. If something goes wrong, the robot opens an issue in this folder, and GitHub emails you. The issue says what happened in plain English.
@@ -26,7 +28,7 @@ This folder posts to Instagram ([@thenandwowhistory](https://www.instagram.com/t
 
 ## Checking without posting
 
-On GitHub: **Actions → Post to Instagram → Run workflow** (leave "Only check" ticked). It checks that the key works, that it belongs to the right account, and that next week's files are online.
+On GitHub: **Actions → Post to Instagram → Run workflow** (leave "Only check" ticked). It checks that the key works, that it can read the numbers, that it belongs to the right account, and that next week's files are online.
 
 ## Music
 

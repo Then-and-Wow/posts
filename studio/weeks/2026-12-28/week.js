@@ -5,6 +5,8 @@ module.exports = {
  "posts": [
   {
    "slug": "start-here",
+   "hook": "welcome",
+   "topic": "page",
    "date": "2026-12-27",
    "time": "19:00",
    "format": "Welcome post",
@@ -16,15 +18,17 @@ module.exports = {
    "slides": [
     "<div class=\"bigmark\">T&amp;<span class=\"w\">W</span></div><h1 class=\"xl\" style=\"text-align:center\">Start here</h1><p class=\"big\" style=\"text-align:center\">History's surprising side,<br>one post a day.</p>",
     "<h2>Six themes, six colours. A different one each month.</h2><div class=\"rows\"><div class=\"row\"><span class=\"chip\" style=\"background:#67BFE9\"></span><b>Origins &amp; oddities</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#BC1514\"></span><b>Love, power &amp; scandal</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#6E42A3\"></span><b>Rebels &amp; rule-breakers</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#F2C212\"></span><b>Hoaxes, myths &amp; disasters</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#262D33\"></span><b>War, spies &amp; propaganda</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#03846E\"></span><b>Sport, power &amp; politics</b></div></div><p class=\"sm\">The colour tells you the theme, so you can find it on our grid.</p>",
-    "<h2>Every week, the same rhythm.</h2><div class=\"wk\"><b>Mon</b><span>Did you know?</span><b>Tue</b><span>Guess first</span><b>Wed</b><span>True or false?</span><b>Thu</b><span>Same time in history</span><b>Fri</b><span>The dark side</span><b>Sat</b><span>Myth vs fact</span><b>Sun</b><span>The week in 5 facts</span></div>",
+    "<h2>A different kind of post every day.</h2><div class=\"wk\"><b>Mon</b><span>Did you know?</span><b>Tue</b><span>Guess first</span><b>Wed</b><span>True or false?</span><b>Thu</b><span>Same time in history</span><b>Fri</b><span>The dark side</span><b>Sat</b><span>Myth vs fact</span><b>Sun</b><span>In the news</span></div>",
     "<h1>Sources on every post.</h1><p>We check every fact before it goes up. If we ever get one wrong, we'll fix it and say so in the comments.</p>",
     "<h2>Know someone who always says \"well, actually…\"?</h2><p>Send them this. Then follow for one surprise a day.</p><div class=\"pill\">@thenandwowhistory</div><div class=\"bar\"><span style=\"background:#67BFE9\"></span><span style=\"background:#BC1514\"></span><span style=\"background:#6E42A3\"></span><span style=\"background:#F2C212\"></span><span style=\"background:#262D33\"></span><span style=\"background:#03846E\"></span></div>"
    ],
-   "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery month has its own theme and colour, so you can find it on our grid. Every week has the same rhythm, from Monday's \"Did you know?\" to Sunday's week in 5 facts.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up: how the calendar got weird. 📅\n\n#history #historyfacts #didyouknow",
+   "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery month has its own theme and colour, so you can find it on our grid. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up: how the calendar got weird. 📅\n\n#history #historyfacts #didyouknow",
    "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
   },
   {
    "slug": "did-you-know",
+   "hook": "surprise",
+   "topic": "calendar-time",
    "date": "2026-12-28",
    "time": "19:00",
    "format": "Did you know?",
@@ -44,6 +48,8 @@ module.exports = {
   },
   {
    "slug": "guess-first",
+   "hook": "question",
+   "topic": "calendar-time",
    "date": "2026-12-29",
    "time": "19:00",
    "format": "Guess first",
@@ -84,6 +90,8 @@ module.exports = {
   },
   {
    "slug": "true-or-false",
+   "hook": "challenge",
+   "topic": "calendar-time",
    "date": "2026-12-30",
    "time": "19:00",
    "format": "True or false?",
@@ -103,6 +111,8 @@ module.exports = {
   },
   {
    "slug": "same-time",
+   "hook": "contrast",
+   "topic": "art-culture",
    "date": "2026-12-31",
    "time": "12:00",
    "format": "Same time in history",
@@ -138,6 +148,8 @@ module.exports = {
   },
   {
    "slug": "dark-side",
+   "hook": "grim",
+   "topic": "work-money",
    "date": "2027-01-01",
    "time": "12:00",
    "format": "The dark side",
@@ -157,6 +169,8 @@ module.exports = {
   },
   {
    "slug": "myth-vs-fact",
+   "hook": "myth",
+   "topic": "calendar-time",
    "date": "2027-01-02",
    "time": "19:00",
    "format": "Myth vs fact",
@@ -202,6 +216,8 @@ module.exports = {
   },
   {
    "slug": "week-in-5",
+   "hook": "list",
+   "topic": "calendar-time",
    "date": "2027-01-03",
    "time": "19:00",
    "format": "The week in 5 facts",

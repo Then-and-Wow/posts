@@ -14,7 +14,7 @@ module.exports = {
   month: 'jan',
   posts: [
     {
-      slug: 'did-you-know', date: '2027-01-04', time: '19:00', format: 'Did you know?',
+      slug: 'did-you-know', hook: 'personal', topic: 'food-drink', date: '2027-01-04', time: '19:00', format: 'Did you know?',
       title: 'Did you know? The sandwich is named after an earl', kind: 'post',
       slides: [
         '<div class="kicker">Did you know?</div><h1>Your lunch is named after an earl.</h1><p class="big">And the famous story about him may be gossip.</p>',
@@ -28,7 +28,7 @@ module.exports = {
       caption: `Your lunch is named after an earl. 🥪\n\nJohn Montagu, 4th Earl of Sandwich, supposedly wouldn't leave the card table to eat. But that story comes from a French travel writer repeating London gossip. His biographer thinks he was more likely working at his desk.\n\nCard table or desk: which do you believe? 👇\n\nSources: N.A.M. Rodger, The Insatiable Earl (1993); History.com; Wordorigins.org; Word Histories.\n\n${TAGS} #foodhistory #britishhistory`,
     },
     {
-      slug: 'guess-first', date: '2027-01-05', time: '19:00', format: 'Guess first',
+      slug: 'guess-first', hook: 'question', topic: 'technology', date: '2027-01-05', time: '19:00', format: 'Guess first',
       title: 'Guess first: fax machine or telephone?', kind: 'reel',
       frames: [
         [3, `<div class="kicker">Guess first</div><h1>${guessQ}</h1><p class="big">Answer in 3 seconds.</p>`, 'q'],
@@ -39,7 +39,7 @@ module.exports = {
       caption: `The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, "Alexander Bain"; ITPro, "Fax machine patented"; Hackaday, "Faxing in 1843".\n\n${TAGS} #inventions #historytrivia`,
     },
     {
-      slug: 'true-or-false', date: '2027-01-06', time: '19:00', format: 'True or false?',
+      slug: 'true-or-false', hook: 'challenge', topic: 'everyday-life', date: '2027-01-06', time: '19:00', format: 'True or false?',
       title: 'True or false? Everyday things', kind: 'post',
       slides: [
         '<div class="kicker">True or false?</div><h1>3 everyday things. Only one claim is false.</h1><p class="big">Keep score, then swipe.</p>',
@@ -54,7 +54,7 @@ module.exports = {
       caption: `True or false? Three everyday things, and only one claim is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: JSTOR Daily and Mental Floss (tomato pills); Smithsonian Magazine and Mental Floss (bubble wrap); Bank of England (the £ sign).\n\n${TAGS} #trueorfalse #historytrivia`,
     },
     {
-      slug: 'same-time', date: '2027-01-07', time: '19:00', format: 'Same time in history',
+      slug: 'same-time', hook: 'contrast', topic: 'technology', date: '2027-01-07', time: '19:00', format: 'Same time in history',
       title: 'Same time in history: the first transatlantic phone service', kind: 'reel',
       frames: [
         [3.6, `${ST}<h1>100 years ago today, New&nbsp;York rang London.</h1><p class="big">It opened the first transatlantic phone service.</p>`, 'intro'],
@@ -66,7 +66,7 @@ module.exports = {
       caption: `100 years ago today, you could phone New York from London. You just couldn't buy a sliced loaf. 📞🍞\n\nOn 7 January 1927, the head of the American phone company AT&T rang the head of the British Post Office to open the first transatlantic phone service. The call crossed the ocean by radio. Three minutes cost $75, or about £15 at the time.\n\nMachine-sliced bread first went on sale in Missouri in July 1928.\n\nWho would you have rung? 👇\n\nSources: IEEE Communications Society; History.com; Rugby Radio Station history; Smithsonian Magazine (sliced bread).\n\n${TAGS} #onthisday #1920s`,
     },
     {
-      slug: 'dark-side', date: '2027-01-08', time: '19:00', format: 'The dark side',
+      slug: 'dark-side', hook: 'grim', topic: 'art-culture', date: '2027-01-08', time: '19:00', format: 'The dark side',
       title: 'The dark side: paint made from mummies', kind: 'post',
       slides: [
         '<div class="kicker">The dark side</div><h1>Artists used to paint with ground-up mummies.</h1>',
@@ -81,7 +81,7 @@ module.exports = {
       caption: `For centuries, artists painted with a brown made from ground-up Egyptian mummies.\n\nIt was called mummy brown. In 1964 a London paint maker said it had run out of mummies to make it with. Swipe for how human remains ended up on the palette.\n\nShould galleries label paintings that may contain it? 👇\n\nSources: Smithsonian Magazine; Art UK; JSTOR Daily; National Geographic.\n\n${TAGS} #arthistory #ancientegypt`,
     },
     {
-      slug: 'myth-vs-fact', date: '2027-01-09', time: '19:00', format: 'Myth vs fact',
+      slug: 'myth-vs-fact', hook: 'myth', topic: 'everyday-life', date: '2027-01-09', time: '19:00', format: 'Myth vs fact',
       title: 'Myth vs fact: everyday origins', kind: 'reel',
       frames: [
         myth(1, 'Thomas Crapper invented the toilet.'),

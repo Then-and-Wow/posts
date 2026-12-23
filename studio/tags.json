@@ -1,0 +1,21 @@
+{
+  "_about": "The labels every post gets, so its numbers can be compared. Keep the lists short: a label used once teaches nothing. Add one only when nothing fits.",
+  "hook": {
+    "surprise": "states something hard to believe",
+    "question": "asks something with one answer",
+    "challenge": "dares them to score or beat someone",
+    "contrast": "two things that don't seem to belong together",
+    "myth": "something they believe that's wrong",
+    "grim": "dark or unsettling",
+    "personal": "about them: their lunch, their birthday, their street",
+    "news": "tied to something happening now",
+    "list": "a round-up",
+    "welcome": "about the page itself"
+  },
+  "topic": {
+    "calendar-time": "", "food-drink": "", "technology": "", "language": "", "art-culture": "",
+    "royals-power": "", "crime-scandal": "", "love-sex": "", "medicine-body": "", "war-spies": "",
+    "sport": "", "religion-ritual": "", "science-nature": "", "work-money": "", "everyday-life": "",
+    "protest-rights": "", "places-travel": "", "hoaxes": "", "page": ""
+  }
+}

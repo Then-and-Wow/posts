@@ -1,0 +1,69 @@
+// Turns stats.json into a report for the weekly run: how each post did, and
+// which labels (format, hook, topic) really do better.
+//   node studio/report.mjs [stats.json] [schedule.json]
+//
+// Views swing wildly from post to post, so most apparent winners are luck. The
+// report sorts what it finds into three kinds:
+//   TEST RESULT  a planned A/B test (posts labelled test: "name:A" / "name:B")
+//   SIGNAL       a label that stands out even allowing for every comparison made
+//   HUNCH        looks different, but is often luck; test it before believing it
+// All need at least 4 week-old posts on each side and a 1.5 times difference.
+import fs from 'node:fs';
+import { judge, median, MIN } from './judge.mjs';
+
+const ROOT = new URL('..', import.meta.url).pathname;
+const read = (f, or) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return or; } };
+const stats = read(process.argv[2] || ROOT + 'stats.json', null);
+const sched = read(process.argv[3] || ROOT + 'schedule.json', { posts: [] });
+const MIN_REACH = 100;
+
+if (!stats || !Object.keys(stats.posts || {}).length) {
+  console.log('No numbers yet. Follow the plan as it is, and write "no numbers yet" in studio/learnings.md.');
+  process.exit(0);
+}
+
+const f1 = (v, unit = '') => (v == null ? '-' : (Math.abs(v) >= 100 ? Math.round(v) : v.toFixed(1)) + unit);
+const pad = (v, n) => String(v).slice(0, n).padEnd(n);
+const byId = Object.fromEntries(sched.posts.map((p) => [p.id, p]));
+
+const rows = Object.entries(stats.posts).filter(([id]) => byId[id]?.labels && byId[id].labels.hook !== 'welcome').map(([id, s]) => {
+  const p = byId[id], n = s.d7 || s.d3 || s.latest || {}, L = p.labels;
+  const per = (v) => (n.reach >= MIN_REACH && v != null ? (v / n.reach) * 1000 : null);
+  // Instagram gives watch time in milliseconds.
+  const secs = n.ig_reels_avg_watch_time == null ? null : n.ig_reels_avg_watch_time / 1000;
+  return {
+    id, at: Date.parse(s.posted), kind: p.type === 'reel' ? 'reel' : 'carousel', ...L, ready: !!s.d7, age: n.age_days,
+    day: new Date(s.posted).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'Europe/London' }),
+    reach: n.reach ?? null, views: n.views ?? null,
+    shares: per(n.shares), saves: per(n.saved), comments: per(n.comments), follows: per(n.follows),
+    watched: secs != null && L.seconds ? (secs / L.seconds) * 100 : null, skipped: n.reels_skip_rate ?? null,
+  };
+}).sort((a, b) => b.at - a.at);
+
+// Reach against what was usual for that kind of post around then, so a growing
+// page doesn't make every recent post look like a winner.
+for (const r of rows) {
+  const near = rows.filter((o) => o.ready && o.kind === r.kind && o.reach != null && Math.abs(o.at - r.at) <= 28 * 864e5);
+  const m = median(near.map((o) => o.reach));
+  r.x = r.ready && near.length >= MIN && m ? r.reach / m : null;
+}
+
+const fol = Object.entries(stats.followers || {}).sort();
+const last = fol.at(-1);
+const back = (d) => { const t = Date.parse(last[0]) - d * 864e5; const e = fol.filter(([k]) => Date.parse(k) <= t).at(-1); return e ? `${last[1] - e[1] >= 0 ? '+' : ''}${last[1] - e[1]}` : 'not known yet'; };
+console.log(`Numbers as of ${stats.updated?.slice(0, 16).replace('T', ' ')} UTC.`);
+if (Date.now() - Date.parse(stats.updated) > 3 * 864e5) console.log('WARNING: these are more than 3 days old. The daily job may be failing; check the GitHub issues.');
+if (stats.permission_warned) console.log('WARNING: the Instagram key isn\'t allowed to read the numbers. Only likes and comments are coming in. Tell the owner.');
+if (last) console.log(`Followers: ${last[1]} (7 days: ${back(7)}, 28 days: ${back(28)})`);
+
+console.log('\nPOSTS (newest first; the reading is at 7 days old, or marked "early")');
+console.log('reach x = against the usual for that kind of post. Shares, saves, comments and follows are per 1,000 people reached.\n');
+console.log(pad('post', 30), pad('hook', 10), pad('topic', 15), pad('reach', 8), pad('reach x', 8), pad('shares', 7), pad('saves', 7), pad('comm.', 6), pad('follows', 8), pad('watched', 8), pad('skipped', 8));
+for (const r of rows.slice(0, 60)) {
+  console.log(pad(r.id, 30), pad(r.hook, 10), pad(r.topic, 15), pad(r.reach ?? '-', 8), pad(r.ready ? f1(r.x, 'x') : 'early', 8), pad(f1(r.shares), 7), pad(f1(r.saves), 7), pad(f1(r.comments), 6), pad(f1(r.follows), 8), pad(f1(r.watched, '%'), 8), pad(f1(r.skipped, '%'), 8));
+}
+
+const { found, thin, ready } = judge(rows);
+console.log(`\nWHAT STANDS OUT (${ready.length} posts are a week old or more)`);
+console.log(found.length ? found.map((f) => f.text).join('\n') : 'Nothing yet. No label stands out clearly enough to act on.');
+if (thin.length) console.log(`\nToo few posts to judge (count in brackets; needs ${MIN}): ${thin.join(', ')}`);

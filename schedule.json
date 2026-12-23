@@ -7,6 +7,12 @@
       "id": "2026-12-27-start-here",
       "title": "Start here",
       "when": "2026-12-27T19:00:00+00:00",
+      "labels": {
+        "format": "Welcome post",
+        "hook": "welcome",
+        "topic": "page",
+        "slides": 5
+      },
       "type": "carousel",
       "media": [
         "media/2026-12-27-start-here/01.jpg",
@@ -15,7 +21,7 @@
         "media/2026-12-27-start-here/04.jpg",
         "media/2026-12-27-start-here/05.jpg"
       ],
-      "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery month has its own theme and colour, so you can find it on our grid. Every week has the same rhythm, from Monday's \"Did you know?\" to Sunday's week in 5 facts.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up: how the calendar got weird. 📅\n\n#history #historyfacts #didyouknow",
+      "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery month has its own theme and colour, so you can find it on our grid. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up: how the calendar got weird. 📅\n\n#history #historyfacts #didyouknow",
       "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
     },
     {
@@ -33,7 +39,13 @@
         "media/2026-12-28-did-you-know/07.jpg"
       ],
       "caption": "In 1752, Britain deleted 11 days. 📅\n\nPeople went to bed on Wednesday 2 September and woke up on Thursday 14 September. Swipe to see why, and how 1751 ended up only 282 days long.\n\nBirthday between 3 and 13 September? In 1752 it didn't happen. Send this to someone who'd have lost theirs.\n\nSources: Calendar (New Style) Act 1750; History Today; JSTOR Daily.\n\n#history #historyfacts #didyouknow #britishhistory #calendar",
-      "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
+      "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it).",
+      "labels": {
+        "format": "Did you know?",
+        "hook": "surprise",
+        "topic": "calendar-time",
+        "slides": 7
+      }
     },
     {
       "id": "2026-12-29-guess-first",
@@ -42,7 +54,13 @@
       "type": "reel",
       "video": "media/2026-12-29-guess-first/reel.mp4",
       "cover": "media/2026-12-29-guess-first/cover.jpg",
-      "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
+      "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia",
+      "labels": {
+        "format": "Guess first",
+        "hook": "question",
+        "topic": "calendar-time",
+        "seconds": 10.9
+      }
     },
     {
       "id": "2026-12-30-true-or-false",
@@ -59,7 +77,13 @@
         "media/2026-12-30-true-or-false/07.jpg",
         "media/2026-12-30-true-or-false/08.jpg"
       ],
-      "caption": "True or false? Three calendar claims, and only one is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: timeanddate.com (30 February 1712); The Conversation and Country Life (the UK tax year); Monash University and timeanddate.com (calendar accuracy).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia"
+      "caption": "True or false? Three calendar claims, and only one is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: timeanddate.com (30 February 1712); The Conversation and Country Life (the UK tax year); Monash University and timeanddate.com (calendar accuracy).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia",
+      "labels": {
+        "format": "True or false?",
+        "hook": "challenge",
+        "topic": "calendar-time",
+        "slides": 8
+      }
     },
     {
       "id": "2026-12-31-same-time",
@@ -68,7 +92,13 @@
       "type": "reel",
       "video": "media/2026-12-31-same-time/reel.mp4",
       "cover": "media/2026-12-31-same-time/cover.jpg",
-      "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books"
+      "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books",
+      "labels": {
+        "format": "Same time in history",
+        "hook": "contrast",
+        "topic": "art-culture",
+        "seconds": 12.4
+      }
     },
     {
       "id": "2027-01-01-dark-side",
@@ -85,7 +115,13 @@
         "media/2027-01-01-dark-side/07.jpg",
         "media/2027-01-01-dark-side/08.jpg"
       ],
-      "caption": "Enjoying the bank holiday? In 1929, the Soviet Union abolished the weekend.\n\nThe new week was five days long: four days on, one off. Your day off depended on which group you were put in, so a couple in different groups might only get the national holidays off together. Swipe for how it worked, and why it fell apart.\n\nFour days on, one off, every week. Would you take it? 👇\n\nSources: TIME magazine, \"Staggerers Unstaggered\" (1931); International Labour Office report (1931); Seventeen Moments in Soviet History, Michigan State University; History.com.\n\n#history #historyfacts #didyouknow #sovietunion #ussr"
+      "caption": "Enjoying the bank holiday? In 1929, the Soviet Union abolished the weekend.\n\nThe new week was five days long: four days on, one off. Your day off depended on which group you were put in, so a couple in different groups might only get the national holidays off together. Swipe for how it worked, and why it fell apart.\n\nFour days on, one off, every week. Would you take it? 👇\n\nSources: TIME magazine, \"Staggerers Unstaggered\" (1931); International Labour Office report (1931); Seventeen Moments in Soviet History, Michigan State University; History.com.\n\n#history #historyfacts #didyouknow #sovietunion #ussr",
+      "labels": {
+        "format": "The dark side",
+        "hook": "grim",
+        "topic": "work-money",
+        "slides": 8
+      }
     },
     {
       "id": "2027-01-02-myth-vs-fact",
@@ -94,7 +130,13 @@
       "type": "reel",
       "video": "media/2027-01-02-myth-vs-fact/reel.mp4",
       "cover": "media/2027-01-02-myth-vs-fact/cover.jpg",
-      "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? There's little evidence they happened.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
+      "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? There's little evidence they happened.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar",
+      "labels": {
+        "format": "Myth vs fact",
+        "hook": "myth",
+        "topic": "calendar-time",
+        "seconds": 18.8
+      }
     },
     {
       "id": "2027-01-03-week-in-5",
@@ -110,7 +152,13 @@
         "media/2027-01-03-week-in-5/06.jpg",
         "media/2027-01-03-week-in-5/07.jpg"
       ],
-      "caption": "The week in 5 facts: how the calendar got weird. 📅\n\nSave this for your next pub quiz. Which one surprised you most: 1, 2, 3, 4 or 5? 👇\n\nNext week: everyday things with surprising origins. Clue: you've probably eaten one this week. 👀\n\nSources: in each day's post this week.\n\n#history #historyfacts #didyouknow #pubquiz #calendar"
+      "caption": "The week in 5 facts: how the calendar got weird. 📅\n\nSave this for your next pub quiz. Which one surprised you most: 1, 2, 3, 4 or 5? 👇\n\nNext week: everyday things with surprising origins. Clue: you've probably eaten one this week. 👀\n\nSources: in each day's post this week.\n\n#history #historyfacts #didyouknow #pubquiz #calendar",
+      "labels": {
+        "format": "The week in 5 facts",
+        "hook": "list",
+        "topic": "calendar-time",
+        "slides": 7
+      }
     },
     {
       "id": "2027-01-04-did-you-know",
@@ -126,7 +174,13 @@
         "media/2027-01-04-did-you-know/06.jpg",
         "media/2027-01-04-did-you-know/07.jpg"
       ],
-      "caption": "Your lunch is named after an earl. 🥪\n\nJohn Montagu, 4th Earl of Sandwich, supposedly wouldn't leave the card table to eat. But that story comes from a French travel writer repeating London gossip. His biographer thinks he was more likely working at his desk.\n\nCard table or desk: which do you believe? 👇\n\nSources: N.A.M. Rodger, The Insatiable Earl (1993); History.com; Wordorigins.org; Word Histories.\n\n#history #historyfacts #didyouknow #foodhistory #britishhistory"
+      "caption": "Your lunch is named after an earl. 🥪\n\nJohn Montagu, 4th Earl of Sandwich, supposedly wouldn't leave the card table to eat. But that story comes from a French travel writer repeating London gossip. His biographer thinks he was more likely working at his desk.\n\nCard table or desk: which do you believe? 👇\n\nSources: N.A.M. Rodger, The Insatiable Earl (1993); History.com; Wordorigins.org; Word Histories.\n\n#history #historyfacts #didyouknow #foodhistory #britishhistory",
+      "labels": {
+        "format": "Did you know?",
+        "hook": "personal",
+        "topic": "food-drink",
+        "slides": 7
+      }
     },
     {
       "id": "2027-01-05-guess-first",
@@ -135,7 +189,13 @@
       "type": "reel",
       "video": "media/2027-01-05-guess-first/reel.mp4",
       "cover": "media/2027-01-05-guess-first/cover.jpg",
-      "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia"
+      "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia",
+      "labels": {
+        "format": "Guess first",
+        "hook": "question",
+        "topic": "technology",
+        "seconds": 10.9
+      }
     },
     {
       "id": "2027-01-06-true-or-false",
@@ -152,7 +212,13 @@
         "media/2027-01-06-true-or-false/07.jpg",
         "media/2027-01-06-true-or-false/08.jpg"
       ],
-      "caption": "True or false? Three everyday things, and only one claim is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: JSTOR Daily and Mental Floss (tomato pills); Smithsonian Magazine and Mental Floss (bubble wrap); Bank of England (the £ sign).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia"
+      "caption": "True or false? Three everyday things, and only one claim is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: JSTOR Daily and Mental Floss (tomato pills); Smithsonian Magazine and Mental Floss (bubble wrap); Bank of England (the £ sign).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia",
+      "labels": {
+        "format": "True or false?",
+        "hook": "challenge",
+        "topic": "everyday-life",
+        "slides": 8
+      }
     },
     {
       "id": "2027-01-07-same-time",
@@ -161,7 +227,13 @@
       "type": "reel",
       "video": "media/2027-01-07-same-time/reel.mp4",
       "cover": "media/2027-01-07-same-time/cover.jpg",
-      "caption": "100 years ago today, you could phone New York from London. You just couldn't buy a sliced loaf. 📞🍞\n\nOn 7 January 1927, the head of the American phone company AT&T rang the head of the British Post Office to open the first transatlantic phone service. The call crossed the ocean by radio. Three minutes cost $75, or about £15 at the time.\n\nMachine-sliced bread first went on sale in Missouri in July 1928.\n\nWho would you have rung? 👇\n\nSources: IEEE Communications Society; History.com; Rugby Radio Station history; Smithsonian Magazine (sliced bread).\n\n#history #historyfacts #didyouknow #onthisday #1920s"
+      "caption": "100 years ago today, you could phone New York from London. You just couldn't buy a sliced loaf. 📞🍞\n\nOn 7 January 1927, the head of the American phone company AT&T rang the head of the British Post Office to open the first transatlantic phone service. The call crossed the ocean by radio. Three minutes cost $75, or about £15 at the time.\n\nMachine-sliced bread first went on sale in Missouri in July 1928.\n\nWho would you have rung? 👇\n\nSources: IEEE Communications Society; History.com; Rugby Radio Station history; Smithsonian Magazine (sliced bread).\n\n#history #historyfacts #didyouknow #onthisday #1920s",
+      "labels": {
+        "format": "Same time in history",
+        "hook": "contrast",
+        "topic": "technology",
+        "seconds": 13.0
+      }
     },
     {
       "id": "2027-01-08-dark-side",
@@ -178,7 +250,13 @@
         "media/2027-01-08-dark-side/07.jpg",
         "media/2027-01-08-dark-side/08.jpg"
       ],
-      "caption": "For centuries, artists painted with a brown made from ground-up Egyptian mummies.\n\nIt was called mummy brown. In 1964 a London paint maker said it had run out of mummies to make it with. Swipe for how human remains ended up on the palette.\n\nShould galleries label paintings that may contain it? 👇\n\nSources: Smithsonian Magazine; Art UK; JSTOR Daily; National Geographic.\n\n#history #historyfacts #didyouknow #arthistory #ancientegypt"
+      "caption": "For centuries, artists painted with a brown made from ground-up Egyptian mummies.\n\nIt was called mummy brown. In 1964 a London paint maker said it had run out of mummies to make it with. Swipe for how human remains ended up on the palette.\n\nShould galleries label paintings that may contain it? 👇\n\nSources: Smithsonian Magazine; Art UK; JSTOR Daily; National Geographic.\n\n#history #historyfacts #didyouknow #arthistory #ancientegypt",
+      "labels": {
+        "format": "The dark side",
+        "hook": "grim",
+        "topic": "art-culture",
+        "slides": 8
+      }
     },
     {
       "id": "2027-01-09-myth-vs-fact",
@@ -187,7 +265,13 @@
       "type": "reel",
       "video": "media/2027-01-09-myth-vs-fact/reel.mp4",
       "cover": "media/2027-01-09-myth-vs-fact/cover.jpg",
-      "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n2. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia"
+      "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n2. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia",
+      "labels": {
+        "format": "Myth vs fact",
+        "hook": "myth",
+        "topic": "everyday-life",
+        "seconds": 21.0
+      }
     }
   ]
 }

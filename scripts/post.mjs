@@ -1,7 +1,7 @@
 // Posts whatever in schedule.json is due, one post per run, and records it in
 // posted.json so nothing is ever posted twice.
 // DRY_RUN=1 checks the key, the account and the next week's files without posting.
-import { readJSON, writeJSON, ig, getToken, commitPush, problem, log, sleep, iso, ukTime, validateSchedule } from './lib.mjs';
+import { readJSON, writeJSON, ig, getToken, commitPush, problem, log, sleep, iso, ukTime, validateSchedule, noPermission } from './lib.mjs';
 
 const DRY = !!process.env.DRY_RUN;
 const LATE_HOURS = 12; // later than this, skip and flag rather than post out of order
@@ -100,9 +100,17 @@ async function main() {
     }
     log(`Checked the files for ${soon.length} post(s) in the next 7 days: ${bad ? bad + ' problem(s)' : 'all fine'}.`);
     try {
-      const { me, src } = await getToken();
+      const { me, src, token, uid } = await getToken();
       log(`Key works (${src}). Account: @${me.username}.`);
       if (me.username !== sched.account) problem(`The key belongs to @${me.username}, not @${sched.account}.`);
+      try {
+        await ig('GET', `/${uid}/insights`, { metric: 'reach', period: 'day', metric_type: 'total_value' }, token);
+        log('The key can read the numbers too.');
+      } catch (e) {
+        log('::warning::' + (noPermission(e)
+          ? 'The key can\'t read the numbers (how posts are doing). Posting still works. To fix it, make the key again in the Meta app with "insights" ticked.'
+          : `Couldn't check whether the key can read the numbers: ${e.message}`));
+      }
     } catch (e) { problem(e.message); }
     log('Coming up:\n' + waiting.slice(0, 8).map((p) => `  ${ukTime(p.when)}  ${p.title}`).join('\n'));
     const held = sched.posts.filter((p) => p.auto === false && !status(p));

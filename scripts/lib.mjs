@@ -58,6 +58,9 @@ export async function ig(method, path, params, token, { retry = true } = {}) {
   return data;
 }
 
+// True when Instagram refuses because the key wasn't given that permission.
+export const noPermission = (e) => e.code === 10 || (e.code >= 200 && e.code < 300) || /permission/i.test(e.message || '');
+
 // ---------- The Instagram key, stored encrypted after each renewal ----------
 const KDF = { N: 1 << 15, r: 8, p: 1, maxmem: 128 * 1024 * 1024 };
 

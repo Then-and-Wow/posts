@@ -1,0 +1,35 @@
+name: Collect the numbers
+
+on:
+  schedule:
+    - cron: '41 5 * * *'   # every day, 5:41am UTC, before the weekly run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect the numbers
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TOKEN_PASSWORD: ${{ secrets.TOKEN_PASSWORD }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/stats.mjs
+      - name: Tell the owner something went wrong
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHAT: collecting the posts' numbers
+        run: bash scripts/alert.sh
