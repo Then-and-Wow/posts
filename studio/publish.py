@@ -23,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UK = ZoneInfo('Europe/London')
 
 
+MAX_HEADLINE = 13  # words on the front slide
 PAGE = json.load(open(os.path.join(ROOT, 'studio', 'page.json')))
 
 
@@ -85,6 +86,19 @@ def check_week(week, by_id, only):
             sys.exit(f"{name} has only {len(kinds)} kinds of story; it needs at least {page['stories_a_week']}, so the page stays varied and we keep learning which kind people want")
 
 
+def check_opening(post, scheduled):
+    """The front slide decides whether anyone stops, so it has to be chosen, not just written."""
+    first = post['slides'][0] if post.get('slides') else post['frames'][0][1]
+    head = re.search(r'<h[12][^>]*>(.*?)</h[12]>', first, re.S)
+    words = describe(head.group(1)).split() if head else []
+    if len(words) > MAX_HEADLINE:
+        sys.exit(f"{post['slug']}: the front slide's headline has {len(words)} words ({' '.join(words)}). Get it down to {MAX_HEADLINE} or fewer")
+    if post.get('hook') == 'welcome' or (scheduled and scheduled['title'] == post['title']):
+        return
+    if len(set(post.get('openings') or [])) < 4:
+        sys.exit(f"{post['slug']}: write at least 4 other openings, compare them with the front slide, and list the ones you turned down in `openings` in week.js (see \"The front slide\" in PLAYBOOK.md)")
+
+
 def check_repeats(posts):
     """No post may tell the same story as another, or share a day with its twin."""
     everything = repeats.everything()
@@ -116,6 +130,10 @@ def main():
     check_week(week, by_id, only)
     if '--labels' not in sys.argv:
         check_repeats([p for p in week['posts'] if (not only or p['slug'] in only) and f"{p['date']}-{p['slug']}" not in posted])
+        for p in week['posts']:
+            pid = f"{p['date']}-{p['slug']}"
+            if (not only or p['slug'] in only) and pid not in posted:
+                check_opening(p, by_id.get(pid))
     now = datetime.now(timezone.utc)
     done = []
     for post in week['posts']:

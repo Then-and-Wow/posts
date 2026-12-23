@@ -26,6 +26,23 @@ const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;whi
 </script></body></html>`;
 }
 
+// The front slide has to stop someone scrolling, so its headline grows until it
+// fills the space. If it's still tiny or overflows, it has too many words. (Runs inside the page.)
+function growHeadline(max) {
+  const main = document.querySelector('.main'), h = main.querySelector('h1,h2');
+  if (!h) return;
+  const top = () => Math.min(...[...main.children].map((c) => c.getBoundingClientRect().top));
+  const bottom = () => Math.max(...[...main.children].map((c) => c.getBoundingClientRect().bottom));
+  const fits = () => h.scrollWidth <= h.clientWidth && bottom() - top() <= main.clientHeight * 0.86;
+  let size = 112;
+  while (size < max) {
+    h.style.fontSize = size + 4 + 'px';
+    if (!fits()) break;
+    size += 4;
+  }
+  h.style.fontSize = size + 'px';
+}
+
 // Music cue points come from the frame tags, so the sound follows the screen.
 function cues(post) {
   let t = 0;
@@ -64,6 +81,7 @@ function cues(post) {
       fs.writeFileSync(f, html);
       await p.goto('file://' + f);
       await p.evaluate(() => document.fonts.ready);
+      if (k === 0) await p.evaluate(growHeadline, 176);
       const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;
@@ -77,6 +95,7 @@ function cues(post) {
       await p.setViewportSize({ width: 1080, height: 1920 });
       await p.goto('file://' + f);
       await p.evaluate(() => document.fonts.ready);
+      await p.evaluate(growHeadline, 176);
       const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} story picture overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       await p.screenshot({ path: path.join(out, 'story.png') });

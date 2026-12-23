@@ -97,12 +97,27 @@ Post at the times in `page.json`, which are chosen to catch different parts of t
 ## 3. Make
 
 - Each day has a format, listed in PAGE.md. Keep the day's format and bend the idea to it.
-- **The first slide or frame decides everything.** Write five openings, then pick the one that's most surprising in the fewest words. No throat-clearing.
+- **The first slide or frame decides everything.** See "The front slide" below.
 - Reels: the point is clear within the first 2 seconds, with the payoff held back to the end.
 - **Write for someone who knows nothing about it.** They haven't seen the film, read the book or heard the legend. Never say "the bridge" or "the famous match" before saying what it is, and explain any name, place or word they might not know.
 - **Every slide follows from the one before.** Finish one thread before starting another. If a fact doesn't fit the story, leave it out, however good it is, and save it for its own post.
 - One idea per slide. The last slide asks something people can answer, or gives them a reason to send it to someone.
 - Captions: a hook line, two or three short lines, a question or a "send this to..." line, then sources, then at most 5 hashtags (Instagram's limit). Use the words people would search for in the first line.
+
+### The front slide
+
+Most people see only this, for about a second. Its one job is to stop them. Write at least five openings for every post, put the best one on the front, and list the ones you turned down in `openings` in week.js (`publish.py` won't schedule a new post without them). The winner has to pass all of these:
+
+1. **It stops someone who doesn't care about the subject.** Imagine it between a friend's holiday photo and a football clip.
+2. **The strangest part is in the headline.** Never the topic, the format or a promise. "3 calendar claims" is a label. "30 February was once a real date" is a hook.
+3. **It leaves a question they need answered.** How? Why? Which one? Don't answer it on the front.
+4. **It makes sense by itself,** to someone who has never heard of any of it.
+5. **It's short.** Aim for 10 words or fewer; 13 is the limit. `build.js` makes the headline as big as will fit, so fewer words means bigger letters.
+6. **It's true, and the post pays it off.** A trick opening gets a swipe and loses a follower.
+
+Shapes that work: something impossible that happened ("Columbus threatened to take the Moon away"), two things that don't belong together, something they believe that's wrong, something about their own life, or a question they think they can answer. Don't use the same shape three posts running. Start with a date only if the date is part of the surprise.
+
+The caption's first line is the second hook. It adds something new instead of repeating the headline.
 
 ### Built in: the things Instagram rewards
 
@@ -131,7 +146,7 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 - **Never compare Reels with carousels** on reach. Instagram shows them to people in different ways. The report keeps them apart.
 - **Format, opening and weekday often move together**, so a signal about one could be any of them. The report says so when it applies; a planned test is the way to find out. Run one Reel test and one carousel test at a time: label posts `test: '<name>:A'` or `'<name>:B'`, with each format on both sides equally.
 - **Proven things expire.** If a proven idea's last 4 posts were all below usual (`reach x` under 1), move it back to "Hunches".
-- **The "skipped" column** (the share who swipe away in the first 3 seconds) is about the first frame only. If a Reel's is much higher than the others', rewrite that kind of first frame.
+- **The "skipped" column** (the share who swipe away in the first 3 seconds) is about the first frame only, so it's the score for our hooks. Each week, write the best and worst openings under "Openings" in `learnings.md`, word for word, with their scores. Write new ones more like the best. If a Reel's is much higher than the others', stop using that kind of first frame.
 - **Follow the audience, slowly.** If a topic near the edge of the fence is proven, lean that way. Moving the fence itself is the owner's decision: suggest it, with the numbers.
 - **Monthly check.** On the first Thursday of each month, add a line to the log: followers, the month's gain, the typical reach of a carousel and a Reel, and how `trend` posts compare with `plan`. After 8 weeks, say plainly whether the page is growing, flat or fading, and what you'd change. If it's flat, suggest something bigger than swapping topics.
 

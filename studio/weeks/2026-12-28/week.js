@@ -55,7 +55,7 @@ module.exports = {
    "title": "Did you know? Cinema began in a basement",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">Did you know?</div><h1>131 years ago today, cinema began in a basement.</h1><p class=\"big\">About 35 people paid to get in.</p>",
+    "<div class=\"kicker\">Did you know?</div><h1>The night cinema began, about 35 people turned up.</h1><p class=\"big\">131 years ago today, in a Paris basement.</p>",
     "<h2>Paris, 28&nbsp;December 1895.</h2><p>The Lumière brothers showed moving pictures in a room under the Grand Café. It had been used for billiards. A ticket cost one franc.</p>",
     "<div class=\"num\">10</div><h2>films. None of them lasted a full minute.</h2><p>The first showed workers leaving a factory. Another showed a baby being fed.</p>",
     "<h2>One was a joke with a garden hose.</h2><p>A boy stands on the hose. The gardener peers into the nozzle to see what's wrong. The boy steps off.</p><p class=\"big\">It's often called the first film comedy.</p>",
@@ -173,8 +173,7 @@ module.exports = {
    "title": "True or false? Calendar claims",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">True or false?</div><h1>3 calendar claims. Only one is false.</h1><p class=\"big\">Keep score, then swipe.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"card\"><h2>Sweden once had a 30&nbsp;February.</h2></div><p class=\"big\">True or false? Swipe.</p>",
+    "<div class=\"kicker\">True or false?</div><h1>30&nbsp;February was once a real date.</h1><p class=\"big\">Claim 1 of 3. Only one is false, so keep score.</p>",
     "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1700 Sweden tried to switch calendars slowly, by skipping leap days. It got muddled, gave up, and added an extra day in 1712 to get back in line.</p><p class=\"big\">That day was 30 February.</p>",
     "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h3>The UK tax year starts on 6 April because of the 11 days Britain skipped in 1752.</h3></div><p class=\"big\">True or false? Swipe.</p>",
     "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp\">True</div><p>The tax year used to start on 25 March. When 11 days were cut, the Treasury moved the start 11 days later, so it still got a full year of tax. A leap-year mismatch in 1800 added one more day: 6 April.</p>",
@@ -199,22 +198,22 @@ module.exports = {
    "frames": [
     [
      3.4,
-     "<div class=\"kicker\">Same time in history</div><h1>Shakespeare and Cervantes both died on \"23&nbsp;April 1616\".</h1>",
+     "<div class=\"kicker\">Same time in history</div><h1>Shakespeare and Cervantes died on the same date, over a week apart.</h1>",
      "intro"
     ],
     [
      1.6,
-     "<div class=\"kicker\">Same time in history</div><h1 class=\"xl\">Same date.</h1>",
+     "<div class=\"kicker\">Same time in history</div><h1>Both died on 23&nbsp;April 1616.</h1>",
      "twist1"
     ],
     [
      1.8,
-     "<div class=\"kicker\">Same time in history</div><h1 class=\"xl\">Not the same day.</h1>",
+     "<div class=\"kicker\">Same time in history</div><h1>But England was 10 days behind.</h1>",
      "twist2"
     ],
     [
      5.6,
-     "<div class=\"kicker\">Same time in history</div><h2>England and Spain used different calendars.</h2><p class=\"big\">In today's dates, Shakespeare died on 3&nbsp;May: more than a week after Cervantes.</p>",
+     "<div class=\"kicker\">Same time in history</div><h2>England and Spain used different calendars.</h2><p class=\"big\">In today's dates, Shakespeare died on 3&nbsp;May. Cervantes, who wrote Don Quixote, had been dead for more than a week.</p>",
      "explain"
     ]
    ],
@@ -261,13 +260,13 @@ module.exports = {
    "kind": "reel",
    "frames": [
     [
-     2.4,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag\">Myth</div><h2>Crowds rioted in 1752, chanting \"Give us our 11 days!\"</h2>",
+     2.2,
+     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag\">Myth</div><h2>Every 4th year is a leap year.</h2>",
      "myth"
     ],
     [
-     5.4,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Britain did skip 11&nbsp;days that year, to fix its calendar. But there's little evidence anyone rioted. A Hogarth painting from about 1755 made the slogan famous.</p>",
+     4.2,
+     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Not if it divides by 100, unless it also divides by 400.</p><h2>1900 wasn't a leap year. 2000 was.</h2>",
      "fact"
     ],
     [
@@ -281,13 +280,13 @@ module.exports = {
      "fact"
     ],
     [
-     2.2,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag\">Myth</div><h2>Every 4th year is a leap year.</h2>",
+     2.4,
+     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag\">Myth</div><h2>Crowds rioted in 1752, chanting \"Give us our 11 days!\"</h2>",
      "myth"
     ],
     [
-     4.2,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Not if it divides by 100, unless it also divides by 400.</p><h2>1900 wasn't a leap year. 2000 was.</h2>",
+     5.4,
+     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Britain did skip 11&nbsp;days that year, to fix its calendar. But there's little evidence anyone rioted. A Hogarth painting from about 1755 made the slogan famous.</p>",
      "fact"
     ]
    ],
@@ -295,7 +294,7 @@ module.exports = {
     "kind": "myth",
     "seed": 102
    },
-   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar",
+   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. Every 4th year is a leap year? 1900 wasn't. 2000 was.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar",
    "test": "music:A"
   },
   {
@@ -311,9 +310,9 @@ module.exports = {
    "title": "The week in 5 facts",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">The week in 5 facts</div><h1>5 things that sound made up.</h1><p class=\"big\">Save this for your next pub quiz.</p>",
-    "<div class=\"num\">1</div><h3>Cinema began in a basement.</h3><p>On 28 December 1895, about 35 people in Paris paid one franc each to watch ten very short films.</p>",
-    "<div class=\"num\">2</div><h3>Russia's October Revolution happened in November.</h3><p>Russia was still on the old calendar, 13&nbsp;days behind.</p>",
+    "<div class=\"kicker\">The week in 5 facts</div><h1>The October Revolution happened in November.</h1><p class=\"big\">Here's why, plus 4 more facts that sound made up.</p>",
+    "<div class=\"num\">1</div><h3>Russia's October Revolution happened in November.</h3><p>Russia was still on the old calendar, 13&nbsp;days behind.</p>",
+    "<div class=\"num\">2</div><h3>Cinema began in a basement.</h3><p>On 28 December 1895, about 35 people in Paris paid one franc each to watch ten very short films.</p>",
     "<div class=\"num\">3</div><h3>Sweden once had a 30&nbsp;February.</h3><p>In 1712, after a botched attempt to change calendars.</p>",
     "<div class=\"num\">4</div><h3>Shakespeare and Cervantes \"died on the same date\".</h3><p>23 April 1616, but England and Spain used different calendars, so they died more than a week apart.</p>",
     "<div class=\"num\">5</div><h3>The Soviet Union tried a five-day week with no shared weekend.</h3><p>It was mostly abandoned within two years.</p>",

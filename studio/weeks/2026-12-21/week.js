@@ -270,7 +270,7 @@ module.exports = {
    "kind": "post",
    "week": "Christmas",
    "slides": [
-    "<div class=\"kicker\">Did you know?</div><h1>On Christmas Eve 1914, the trenches started singing.</h1>",
+    "<div class=\"kicker\">Did you know?</div><h1>On Christmas Eve 1914, enemies sang to each other.</h1>",
     "<h2>It began with carols.</h2><p class=\"big\">Along parts of the Western Front, German and British soldiers sang to each other in the dark.</p>",
     "<h2>In the morning, they climbed&nbsp;out.</h2><p class=\"big\">Men who had been shooting at each other met in no man's land. They shook hands, swapped small gifts and took photographs.</p>",
     "<h2>They also buried their dead.</h2><p class=\"big\">For many, it was the first chance to bring in friends who had been killed between the lines.</p>",
@@ -297,27 +297,27 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">Guess first</div><h1>In Britain, today is Boxing&nbsp;Day. What's it named after?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "<div class=\"kicker\">Guess first</div><h1>Boxing&nbsp;Day isn't about boxing. What's it named after?</h1><p class=\"big\">Answer in 3 seconds.</p>",
      "q"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In Britain, today is Boxing&nbsp;Day. What's it named after?</h3><div class=\"cd\">3</div>",
+     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">3</div>",
      "count"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In Britain, today is Boxing&nbsp;Day. What's it named after?</h3><div class=\"cd\">2</div>",
+     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">2</div>",
      "count"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In Britain, today is Boxing&nbsp;Day. What's it named after?</h3><div class=\"cd\">1</div>",
+     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">1</div>",
      "count"
     ],
     [
      5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Tips.</h1><p class=\"big\">Workers and servants used to be given a \"Christmas box\": money or gifts to thank them for the year.</p><p>That's the likeliest answer. Historians still argue about it.</p>",
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Tips.</h1><p class=\"big\">Just after Christmas, British workers and servants used to be given a \"Christmas box\": money or gifts to thank them for the year.</p><p>That's the likeliest answer. Historians still argue about it.</p>",
      "reveal"
     ]
    ],
@@ -325,7 +325,7 @@ module.exports = {
     "kind": "guess",
     "seed": 12261
    },
-   "caption": "Boxing Day has nothing to do with boxing. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
+   "caption": "No gloves involved. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
   },
   {
    "slug": "myth-vs-fact",
@@ -343,7 +343,7 @@ module.exports = {
    "frames": [
     [
      2.4,
-     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag\">Myth</div><h2>Coca-Cola made Santa wear red.</h2>",
+     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag\">Myth</div><h2>Coca&#8209;Cola made Santa wear red.</h2>",
      "myth"
     ],
     [

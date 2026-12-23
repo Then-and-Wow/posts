@@ -80,8 +80,7 @@ module.exports = {
    "title": "True or false? Everyday things",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">True or false?</div><h1>3 everyday things. Only one claim is false.</h1><p class=\"big\">Keep score, then swipe.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"card\"><h2>Tomato pills were once sold as medicine.</h2></div><p class=\"big\">True or false? Swipe.</p>",
+    "<div class=\"kicker\">True or false?</div><h1>Tomato pills were once sold as medicine.</h1><p class=\"big\">Claim 1 of 3. Only one is false, so keep score.</p>",
     "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1834 an American doctor, John Cook Bennett, began promoting tomatoes as a cure for all sorts of illnesses. By 1837 \"tomato pills\" were on sale.</p><p class=\"big\">Some were found to contain no tomato.</p>",
     "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h2>Bubble wrap was invented to protect parcels.</h2></div><p class=\"big\">True or false? Swipe.</p>",
     "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp f\">False</div><p>In 1957, two engineers in New Jersey were trying to make textured wallpaper. It didn't catch on. Neither did using it to insulate greenhouses.</p><p class=\"big\">Packaging came later.</p>",
@@ -105,22 +104,22 @@ module.exports = {
    "frames": [
     [
      3.6,
-     "<div class=\"kicker\">Same time in history</div><h1>100 years ago today, New&nbsp;York rang London.</h1><p class=\"big\">It opened the first transatlantic phone service.</p>",
+     "<div class=\"kicker\">Same time in history</div><h1>London could phone New&nbsp;York before it could buy sliced bread.</h1>",
      "intro"
     ],
     [
      1.8,
-     "<div class=\"kicker\">Same time in history</div><h1>You could phone across an ocean…</h1>",
+     "<div class=\"kicker\">Same time in history</div><h1>The phone service opened 100 years ago today.</h1>",
      "twist1"
     ],
     [
      2,
-     "<div class=\"kicker\">Same time in history</div><h1>…but not buy sliced bread.</h1>",
+     "<div class=\"kicker\">Same time in history</div><h1>Sliced bread came 18 months later.</h1>",
      "twist2"
     ],
     [
      5.6,
-     "<div class=\"kicker\">Same time in history</div><h2>Machine-sliced bread went on sale in 1928.</h2><p class=\"big\">The phone service opened on 7&nbsp;January 1927. Three minutes cost $75.</p>",
+     "<div class=\"kicker\">Same time in history</div><h2>It wasn't a cheap call.</h2><p class=\"big\">In January 1927, three minutes cost $75. Bread sliced by machine first went on sale in Missouri in July 1928.</p>",
      "explain"
     ]
    ],
