@@ -9,15 +9,25 @@ const LATE_HOURS = 12; // later than this, skip and flag rather than post out of
 const sched = readJSON('schedule.json');
 const posted = readJSON('posted.json');
 const base = sched.media_base.replace(/\/?$/, '/');
+// Fallback for pictures if GitHub Pages is off. (It labels videos wrongly, so videos need Pages.)
+const RAW = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY || 'Then-and-Wow/posts'}/main/`;
 const byWhen = (a, b) => Date.parse(a.when) - Date.parse(b.when);
 const label = (p) => `"${p.title}" (${ukTime(p.when)})`;
 const save = (msg) => { writeJSON('posted.json', posted); if (!DRY) commitPush(['posted.json'], msg); };
 
-async function checkFile(f) {
-  const res = await fetch(base + f, { method: 'HEAD' });
-  const type = res.headers.get('content-type') || '';
-  if (!res.ok) throw new Error(`the file ${f} isn't online yet (HTTP ${res.status})`);
-  if (!/^(image\/jpeg|video\/mp4)/.test(type)) throw new Error(`the file ${f} is served as "${type}", which Instagram may refuse`);
+// Finds a web address for a file that Instagram will accept.
+async function urlFor(f) {
+  const want = /\.mp4$/i.test(f) ? /^video\/mp4/ : /^image\/jpeg/;
+  let why = '';
+  for (const b of [base, RAW]) {
+    try {
+      const res = await fetch(b + f, { method: 'HEAD' });
+      const type = res.headers.get('content-type') || '';
+      if (res.ok && want.test(type)) return b + f;
+      why = res.ok ? `served as "${type}"` : `HTTP ${res.status}`;
+    } catch (e) { why = e.message; }
+  }
+  throw new Error(`the file ${f} isn't online in a form Instagram accepts (${why}). Is GitHub Pages switched on (Settings > Pages)?`);
 }
 const filesOf = (p) => (p.type === 'carousel' ? p.media : p.type === 'reel' ? [p.video, p.cover].filter(Boolean) : [p.image]);
 
@@ -32,8 +42,8 @@ async function waitReady(id, token, minutes) {
   }
 }
 
-async function makeContainer(p, uid, token) {
-  const url = (f) => base + f;
+async function makeContainer(p, uid, token, urls) {
+  const url = (f) => urls[f];
   if (p.type === 'carousel') {
     const kids = [];
     for (const f of p.media) kids.push((await ig('POST', `/${uid}/media`, { image_url: url(f), is_carousel_item: 'true' }, token)).id);
@@ -83,14 +93,17 @@ async function main() {
   const due = waiting.filter((p) => Date.parse(p.when) <= now);
 
   if (DRY) {
-    const { me, src } = await getToken();
-    log(`Key works (${src}). Account: @${me.username}.`);
-    if (me.username !== sched.account) return problem(`The key belongs to @${me.username}, not @${sched.account}.`);
     const soon = waiting.filter((p) => Date.parse(p.when) < now + 7 * 864e5);
+    let bad = 0;
     for (const p of soon) {
-      for (const f of filesOf(p)) await checkFile(f).catch((e) => problem(`${label(p)}: ${e.message}`));
+      for (const f of filesOf(p)) await urlFor(f).catch((e) => { bad++; problem(`${label(p)}: ${e.message}`); });
     }
-    log(`Checked the files for ${soon.length} post(s) in the next 7 days.`);
+    log(`Checked the files for ${soon.length} post(s) in the next 7 days: ${bad ? bad + ' problem(s)' : 'all fine'}.`);
+    try {
+      const { me, src } = await getToken();
+      log(`Key works (${src}). Account: @${me.username}.`);
+      if (me.username !== sched.account) problem(`The key belongs to @${me.username}, not @${sched.account}.`);
+    } catch (e) { problem(e.message); }
     log('Coming up:\n' + waiting.slice(0, 8).map((p) => `  ${ukTime(p.when)}  ${p.title}`).join('\n'));
     const held = sched.posts.filter((p) => p.auto === false && !status(p));
     if (held.length) log('Held back (posted by hand or waiting for a decision):\n' + held.map((p) => `  ${ukTime(p.when)}  ${p.title}`).join('\n'));
@@ -112,7 +125,8 @@ async function main() {
   const { token, me, uid } = await getToken();
   if (me.username !== sched.account) return problem(`The key belongs to @${me.username}, not @${sched.account}. Nothing was posted.`);
 
-  try { for (const f of filesOf(p)) await checkFile(f); } catch (e) {
+  const urls = {};
+  try { for (const f of filesOf(p)) urls[f] = await urlFor(f); } catch (e) {
     return problem(`${label(p)} wasn't posted yet: ${e.message}. The robot will try again in 15 minutes.`);
   }
 
@@ -129,7 +143,7 @@ async function main() {
   };
 
   let creation;
-  try { creation = await makeContainer(p, uid, token); } catch (e) { return failed(e); }
+  try { creation = await makeContainer(p, uid, token, urls); } catch (e) { return failed(e); }
 
   let media;
   try {
