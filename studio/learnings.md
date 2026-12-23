@@ -4,13 +4,14 @@ The page's memory. Every weekly run reads this, updates it, and uses it to choos
 
 ## Doing now, because it's proven
 
-Nothing yet. Launched 27 December 2026.
+Nothing yet. Launched 23 December 2026.
 
 ## Tests running
 
 One Reel test and one carousel test at a time. Label posts `test: '<name>:A'` or `'<name>:B'`, alternating so that each format ends up on both sides equally.
 
-- **Reels, `length`** (starts with the week of 11 January 2027). A: the usual length. B: at least a quarter shorter, with the same facts in fewer words. Question: do shorter Reels reach more people?
+- **Reels, `music`** (started 24 December 2026). A: our own music. B: a trending song from `audio.json`. Both sides spread across the noon and evening times. The report goes by the music the Reel really had. Our music is timed to the reveal, so a trending song has to win clearly to be worth it.
+- **Reels, `length`** (starts when `music` has its result; not before the week of 11 January 2027). A: the usual length. B: at least a quarter shorter, with the same facts in fewer words. Question: do shorter Reels reach more people?
 - **Carousels, `slides`** (starts with the week of 11 January 2027). A: the usual 7 or 8 slides. B: 5 slides. Question: do people drop off before the end?
 
 ## Hunches to test next
@@ -28,5 +29,6 @@ Nothing yet.
 
 ## Log
 
+- 23 December 2026: went live, five days early, because Clint Eastwood's death the day before made his post timely. The owner wants to aim for three posts a day. Started with two (noon and 19:00) from 24 December; the third is due on 11 January if the check in PLAYBOOK.md passes.
 - 23 December 2026: colours now show the kind of story instead of the month (the owner's choice). Films and actors were the week's biggest interest, so two posts in launch week were swapped for the birth of cinema and the Westerns that made Clint Eastwood. The two they replaced are finished and waiting in the week of 11 January. The week of 4 January is still five blue posts out of six: swap up to three of them on 31 December for whatever is popular then, in other colours.
 - 23 December 2026: set up. Weeks of 28 December and 4 January were made before any numbers existed.

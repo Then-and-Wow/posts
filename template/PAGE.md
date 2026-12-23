@@ -41,6 +41,8 @@ Start with 3 Reels and 4 carousels. Give each day its own format, with one thing
 | Sat | [format] | Reel |
 | Sun | [the topical one] (slug `[slug]`) | carousel |
 
+**Extra posts and times:** [the times in `posts_a_day`, and why: which parts of the world they catch. Start with one post a day until the page has run for two weeks without a correction, then two, then three, using the check in PLAYBOOK.md. One very short Reel format that suits the extras.]
+
 ## Kinds of story, and their colours
 
 [Four to six kinds, each with a colour that works beside the others. They go under `stories` in `page.json` and in `theme.css`.]

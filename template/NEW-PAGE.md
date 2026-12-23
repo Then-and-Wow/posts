@@ -11,7 +11,7 @@ For Claude, when the owner asks for a new page. Each page is its own folder on G
 5. **Fill `bank.json`** with 4 weeks of checked ideas, not 6 months. The scout and the numbers will do the rest.
 6. **Make the first week** and a "Start here" post to pin. Show the owner before it goes live.
 7. **Owner's part, about 20 minutes:** create the Instagram professional account; add it to the same Meta app and generate its key; add the two secrets; switch on GitHub Pages.
-8. **Scheduled runs:** copy the two tasks from the first page, on a different day or hour, with the new folder attached.
+8. **Scheduled runs:** copy the tasks from the first page (weekly, Sunday and, if it posts more than once a day, daily), at a different hour, with the new folder attached. Stories, descriptions, trending music, trial Reels and on-time posting come with the engine: there's nothing to set up.
 9. **Check** with a dry run before the first post.
 
 **After 8 weeks, decide.** Growing: keep going. Flat: one big change, then 4 more weeks. Fading after that: stop, and use the slot for another topic. Stopping a page is a result, not a failure.

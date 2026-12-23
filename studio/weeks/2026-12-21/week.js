@@ -50,6 +50,53 @@ module.exports = {
    "caption": "The Wild West that made Clint Eastwood a star was in Spain.\n\nAn Italian director, a story from Japan, and a cemetery built by the Spanish army. Swipe for the story behind the films that made him famous.\n\nClint Eastwood died on 22 December, aged 96. Which of his films has stayed with you?\n\nSources: NPR; The Film Foundation; Atlas Obscura (Sad Hill Cemetery); SlashFilm and Mental Floss (the bridge); the documentary Sad Hill Unearthed.\n\n#history #filmhistory #clinteastwood #westerns #cinema"
   },
   {
+   "slug": "santa-tracker",
+   "story": "origins",
+   "source": "trend",
+   "why": "Children all over the world follow the Santa tracker on Christmas Eve",
+   "hook": "question",
+   "topic": "technology",
+   "date": "2026-12-24",
+   "time": "12:00",
+   "format": "Guess first",
+   "title": "Guess first: why the military tracks Santa",
+   "kind": "reel",
+   "week": "Christmas",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>The military tracks Santa every year. What started it?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>The military tracks Santa every year. What started it?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>The military tracks Santa every year. What started it?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>The military tracks Santa every year. What started it?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.5,
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">A wrong number.</h1><p class=\"big\">In 1955, a child trying to ring Santa got a US air defence command centre instead.</p><p>The colonel who picked up played along. They've done it ever since.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 12241
+   },
+   "caption": "The military tracks Santa every Christmas Eve because of a wrong number. 🎅\n\nIn 1955, a shop advert in Colorado Springs told children to ring Santa. One call came through to Colonel Harry Shoup at the command centre that watched American skies for an attack. He played along, and his team started reporting Santa's position. NORAD, which took over in 1958, still does it tonight.\n\n(Was the number misprinted, or did a child misdial? Nobody's sure.)\n\nSend this to someone who'll be tracking him tonight. 👇\n\nSources: Smithsonian National Air and Space Museum; Military Times; Snopes.\n\n#history #historyfacts #christmas #santatracker #didyouknow"
+  },
+  {
    "slug": "same-time",
    "story": "origins",
    "source": "trend",
@@ -93,7 +140,55 @@ module.exports = {
     "title": "All I Want for Christmas Is You",
     "artist": "Mariah Carey"
    },
-   "caption": "Silent Night and Frankenstein are the same age. 🎄\n\nMary Shelley's novel was published in London on 1 January 1818, without her name on it. That Christmas Eve, Joseph Mohr and Franz Xaver Gruber sang Silent Night for the first time, in Oberndorf, near Salzburg. Mohr played the guitar.\n\nYou may have heard it was because mice had eaten the organ. It's a good story, but there's no evidence for it.\n\nSend this to whoever's in charge of the carols tonight. 👇\n\nSources: History Today; History Hit; University of Sydney Library.\n\n#history #historyfacts #christmas #silentnight #frankenstein"
+   "caption": "Silent Night and Frankenstein are the same age. 🎄\n\nMary Shelley's novel was published in London on 1 January 1818, without her name on it. That Christmas Eve, Joseph Mohr and Franz Xaver Gruber sang Silent Night for the first time, in Oberndorf, near Salzburg. Mohr played the guitar.\n\nYou may have heard it was because mice had eaten the organ. It's a good story, but there's no evidence for it.\n\nSend this to whoever's in charge of the carols tonight. 👇\n\nSources: History Today; History Hit; University of Sydney Library.\n\n#history #historyfacts #christmas #silentnight #frankenstein",
+   "test": "music:B"
+  },
+  {
+   "slug": "christmas-ufo",
+   "story": "hoaxes",
+   "source": "new",
+   "why": "A new, very short story format; and everyone is hearing Jingle Bells today",
+   "hook": "surprise",
+   "topic": "technology",
+   "date": "2026-12-25",
+   "time": "12:00",
+   "format": "True story",
+   "title": "True story: the Christmas UFO",
+   "kind": "reel",
+   "week": "Christmas",
+   "test": "music:B",
+   "audio": {
+    "id": "2134199177972212",
+    "title": "It’s the Most Wonderful Time of the Year",
+    "artist": "Coco Jones"
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>In 1965, two astronauts reported a UFO.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>It was \"going from north to&nbsp;south\".</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>Then they started playing Jingle&nbsp;Bells.</h1>",
+     "twist2"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">True story</div><h2>It was Santa.</h2><p class=\"big\">They'd taken a harmonica and some bells aboard: the first instruments ever played in space.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12251
+   },
+   "caption": "The first instruments ever played in space were part of a Christmas prank. 🔔\n\nOn 16 December 1965, Tom Stafford told Mission Control that he could see an object \"going from north to south, probably in a polar orbit\". Then he and Wally Schirra played Jingle Bells, on a tiny harmonica and a set of bells they had taken aboard Gemini 6.\n\nBoth instruments are now in the Smithsonian.\n\nMerry Christmas! Who do you know who'd have done this? 👇\n\nSources: NASA; Smithsonian National Air and Space Museum; Guinness World Records.\n\n#history #spacehistory #nasa #christmas #jinglebells"
   },
   {
    "slug": "dark-side",
@@ -119,6 +214,53 @@ module.exports = {
     "<h1>Would you have risked it?</h1><p class=\"big\">Send this to the person who loves Christmas the most.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
    "caption": "Merry Christmas! In 1647, this was against the law. 🎄\n\nEngland's Parliament abolished Christmas, ordered the shops to open, and got a riot in Canterbury for its trouble. Twelve years later, Massachusetts brought in a fine for celebrating.\n\nWould you have kept Christmas in secret? 👇\n\nSources: National Geographic; Nottingham Trent University; RTÉ Brainstorm; History.com.\n\n#history #historyfacts #didyouknow #christmas #christmashistory"
+  },
+  {
+   "slug": "boxing-day",
+   "story": "origins",
+   "source": "trend",
+   "why": "It's Boxing Day, and most of the world has no idea what that means",
+   "hook": "question",
+   "topic": "language",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "format": "Guess first",
+   "title": "Guess first: why it's called Boxing Day",
+   "kind": "reel",
+   "week": "Christmas",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>In Britain, today is Boxing&nbsp;Day. What's it named after?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>In Britain, today is Boxing&nbsp;Day. What's it named after?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>In Britain, today is Boxing&nbsp;Day. What's it named after?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>In Britain, today is Boxing&nbsp;Day. What's it named after?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.5,
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Tips.</h1><p class=\"big\">Workers and servants used to be given a \"Christmas box\": money or gifts to thank them for the year.</p><p>That's the likeliest answer. Historians still argue about it.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 12261
+   },
+   "caption": "Boxing Day has nothing to do with boxing. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
   },
   {
    "slug": "myth-vs-fact",
@@ -169,12 +311,54 @@ module.exports = {
     "kind": "myth",
     "seed": 1226
    },
+   "caption": "Three Christmas myths, busted in 20 seconds. ⏱️\n\n1. Coca-Cola didn't put Santa in red. He was already wearing it.\n2. The Bible never says how many wise men there were.\n3. The X in Xmas is the Greek letter chi, for Christ.\n\nWhich one did someone tell you over Christmas dinner? Send it to them. 👇\n\nSources: Snopes; The Ferret; National Gallery of Art; Online Etymology Dictionary.\n\n#history #historyfacts #didyouknow #christmas #mythbusting",
+   "test": "music:A"
+  },
+  {
+   "slug": "marathon-by-car",
+   "story": "power",
+   "source": "new",
+   "why": "A new, very short story format, tried on something with no link to Christmas",
+   "hook": "surprise",
+   "topic": "sport",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "format": "True story",
+   "title": "True story: the marathon winner who took a car",
+   "kind": "reel",
+   "test": "music:B",
    "audio": {
-    "id": "2058998797514397",
-    "title": "Last Christmas",
-    "artist": "Wham!"
+    "id": "675991622951253",
+    "title": "Back In Black",
+    "artist": "AC/DC"
    },
-   "caption": "Three Christmas myths, busted in 20 seconds. ⏱️\n\n1. Coca-Cola didn't put Santa in red. He was already wearing it.\n2. The Bible never says how many wise men there were.\n3. The X in Xmas is the Greek letter chi, for Christ.\n\nWhich one did someone tell you over Christmas dinner? Send it to them. 👇\n\nSources: Snopes; The Ferret; National Gallery of Art; Online Etymology Dictionary.\n\n#history #historyfacts #didyouknow #christmas #mythbusting"
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>The first man to finish the 1904 Olympic marathon took a&nbsp;car.</h1>",
+     "intro"
+    ],
+    [
+     2,
+     "<div class=\"kicker\">True story</div><h1>For about 11&nbsp;miles.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>The real winner had been given rat&nbsp;poison.</h1>",
+     "twist2"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">They gave Thomas Hicks strychnine and brandy to keep him going. He had to be helped over the line, and still got the gold.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12271
+   },
+   "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
   }
  ]
 };

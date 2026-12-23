@@ -30,6 +30,10 @@ One line per fact. Check here before using any fact, and never repeat one.
 - England's Parliament abolished Christmas, Easter and Whitsun in June 1647; shops had to open on 25 December; the Canterbury "Plum Pudding Riots" that Christmas Day; ban ended 1660.
 - Massachusetts fined people five shillings for keeping Christmas, 1659 to 1681; no prosecution has been found (Nissenbaum).
 - Red-suited Santas came decades before Coca-Cola's 1931 adverts. Matthew never says how many wise men, or calls them kings. The X in Xmas is the Greek letter chi; spellings like it go back to the 1500s.
+- NORAD's Santa tracking began in 1955, when a child's wrong number reached Colonel Harry Shoup at CONAD.
+- Gemini 6, 16 December 1965: Schirra and Stafford reported an object "going from north to south", then played Jingle Bells; first instruments played in space.
+- Boxing Day is probably named after "Christmas boxes" for servants and tradespeople.
+- 1904 Olympic marathon: Fred Lorz rode about 11 miles in a car; Thomas Hicks won after strychnine and brandy.
 
 ## Week of 4 Jan 2027: Everyday things, surprising origins
 - The sandwich and the 4th Earl of Sandwich: the gambling story comes from Pierre-Jean Grosley (visited London 1765); biographer N.A.M. Rodger thinks he ate at his desk; Gibbon's journal mentions "a Sandwich" in 1762.

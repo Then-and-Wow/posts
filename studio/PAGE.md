@@ -36,6 +36,14 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | Sat | Myth vs fact (three myths, three corrections) | Reel, about 19 s, music `myth` |
 | Sun | In the news (slug `in-the-news`): the history behind something happening this week | carousel, 5 to 7 slides |
 
+**Extra posts** (Job C) use any of these, or:
+
+| Format | What it is |
+| --- | --- |
+| True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
+
+**Times:** 12:00 UK (lunch in Britain, breakfast in New York), 19:00 (evening in Britain, afternoon in New York) and, from the third step, 23:00 (6pm in New York, 3pm in Los Angeles).
+
 ## Kinds of story, and their colours
 
 The colour says what kind of story it is, all year round. Set `story` in week.js; the heading and colours follow. Pick the kind that best says why it's surprising.
@@ -61,4 +69,4 @@ Charcoal disappears in Instagram's dark mode, so those posts need a big white he
 ## Limits
 
 - At most 2 `grim` posts a week.
-- Leave the launch week (27 December 2026 to 3 January 2027) as it is unless something in it becomes insensitive: Sunday's recap refers back to each day.
+- Leave the 19:00 posts from 28 December 2026 to 3 January 2027 as they are unless something in it becomes insensitive: Sunday's recap refers back to each day.

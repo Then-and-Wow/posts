@@ -1,5 +1,5 @@
 // Turns stats.json into a report for the weekly run: how each post did, and
-// which labels (source, format, hook, story) really do better.
+// which labels (source, format, hook, story, time of day) really do better.
 //   node studio/report.mjs [stats.json] [schedule.json]
 //
 // Views swing wildly from post to post, so most apparent winners are luck. The
@@ -24,6 +24,7 @@ if (!stats || !Object.keys(stats.posts || {}).length) {
 
 const f1 = (v, unit = '') => (v == null ? '-' : (Math.abs(v) >= 100 ? Math.round(v) : v.toFixed(1)) + unit);
 const pad = (v, n) => String(v).slice(0, n).padEnd(n);
+const posted = read(ROOT + 'posted.json', {});
 const byId = Object.fromEntries(sched.posts.map((p) => [p.id, p]));
 
 const rows = Object.entries(stats.posts).filter(([id]) => byId[id]?.labels && byId[id].labels.hook !== 'welcome' && !byId[id].trial).map(([id, s]) => {
@@ -33,6 +34,9 @@ const rows = Object.entries(stats.posts).filter(([id]) => byId[id]?.labels && by
   const secs = n.ig_reels_avg_watch_time == null ? null : n.ig_reels_avg_watch_time / 1000;
   return {
     id, at: Date.parse(s.posted), kind: p.type === 'reel' ? 'reel' : 'carousel', ...L, ready: !!s.d7, age: n.age_days,
+    // Songs get withdrawn, so go by the music it really had.
+    ...(L.test?.startsWith('music:') && { test: posted[id]?.music === 'trending' ? 'music:B' : 'music:A' }),
+    time: ((h) => (h < 10 ? 'morning' : h < 15 ? 'midday' : h < 21 ? 'evening' : 'late'))(+new Date(s.posted).toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Europe/London' })),
     day: new Date(s.posted).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'Europe/London' }),
     reach: n.reach ?? null, views: n.views ?? null,
     shares: per(n.shares), saves: per(n.saved), comments: per(n.comments), follows: per(n.follows),
@@ -65,9 +69,9 @@ for (const h of hot) console.log(`TAKING OFF: ${h.r.id} has reached ${h.r.reach}
 
 console.log('\nPOSTS (newest first; the reading is at 7 days old, or marked "early")');
 console.log('reach x = against the usual for that kind of post. Shares, saves, comments and follows are per 1,000 people reached.\n');
-console.log(pad('post', 30), pad('source', 7), pad('hook', 10), pad('story', 9), pad('reach', 8), pad('reach x', 8), pad('shares', 7), pad('saves', 7), pad('comm.', 6), pad('follows', 8), pad('watched', 8), pad('skipped', 8));
+console.log(pad('post', 30), pad('source', 7), pad('hook', 10), pad('story', 9), pad('time', 8), pad('reach', 8), pad('reach x', 8), pad('shares', 7), pad('saves', 7), pad('comm.', 6), pad('follows', 8), pad('watched', 8), pad('skipped', 8));
 for (const r of rows.slice(0, 60)) {
-  console.log(pad(r.id, 30), pad(r.source, 7), pad(r.hook, 10), pad(r.story, 9), pad(r.reach ?? '-', 8), pad(r.ready ? f1(r.x, 'x') : 'early', 8), pad(f1(r.shares), 7), pad(f1(r.saves), 7), pad(f1(r.comments), 6), pad(f1(r.follows), 8), pad(f1(r.watched, '%'), 8), pad(f1(r.skipped, '%'), 8));
+  console.log(pad(r.id, 30), pad(r.source, 7), pad(r.hook, 10), pad(r.story, 9), pad(r.time, 8), pad(r.reach ?? '-', 8), pad(r.ready ? f1(r.x, 'x') : 'early', 8), pad(f1(r.shares), 7), pad(f1(r.saves), 7), pad(f1(r.comments), 6), pad(f1(r.follows), 8), pad(f1(r.watched, '%'), 8), pad(f1(r.skipped, '%'), 8));
 }
 
 const { found, thin, ready } = judge(rows);
