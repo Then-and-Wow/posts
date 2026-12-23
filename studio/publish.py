@@ -17,6 +17,7 @@ import html, json, os, re, shutil, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from PIL import Image
+import repeats
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UK = ZoneInfo('Europe/London')
@@ -84,6 +85,22 @@ def check_week(week, by_id, only):
             sys.exit(f"{name} has only {len(kinds)} kinds of story; it needs at least {page['stories_a_week']}, so the page stays varied and we keep learning which kind people want")
 
 
+def check_repeats(posts):
+    """No post may tell the same story as another, or share a day with its twin."""
+    everything = repeats.everything()
+    for post in posts:
+        if post.get('hook') in ('list', 'welcome'):
+            continue
+        problem, notes = repeats.check(post, everything)
+        if problem:
+            sys.exit(problem)
+        for n in notes:
+            print('CHECK:', n)
+        for other in everything:
+            if other['date'] == post['date'] and other['slug'] != post['slug'] and other.get('format') == post.get('format'):
+                sys.exit(f"{post['date']} would have two \"{post['format']}\" posts ({post['slug']} and {other['slug']}). Give one of them another format")
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     force = '--force' in sys.argv
@@ -97,6 +114,8 @@ def main():
     posted = json.load(open(os.path.join(ROOT, 'posted.json')))
     by_id = {p['id']: p for p in sched['posts']}
     check_week(week, by_id, only)
+    if '--labels' not in sys.argv:
+        check_repeats([p for p in week['posts'] if (not only or p['slug'] in only) and f"{p['date']}-{p['slug']}" not in posted])
     now = datetime.now(timezone.utc)
     done = []
     for post in week['posts']:

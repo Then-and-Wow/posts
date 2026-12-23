@@ -74,12 +74,21 @@ If no trend scores 4, use a planned idea instead. A forced trend is worse than n
 
 More posts means more chances to be shown to strangers, and faster answers from our tests. It only works if each one is a real attempt: ten versions of the same weak idea are one chance, not ten.
 
-- `posts_a_day` in `page.json` gives the times. **The owner has asked for every slot to be filled, every day.** The **main post** (19:00 for this page) follows the weekly formats and is made about 10 days ahead, by Job A. The **extra posts** are made the day before by Job C, from whatever people are talking about now.
+- `posts_a_day` in `page.json` gives the times. **The owner has asked for every slot to be filled, every day.** The **main post** (19:00 for this page) follows the weekly formats and is made about 10 days ahead, by Job A. The **extra posts** are made by Job C the same morning or the day before, half from what people are talking about now and half from great stories that need no news.
 - **At least half the extras are Reels.** Reels are what Instagram shows to people who don't follow us.
 - **Two posts on the same day never share a format, a subject or a colour**, unless a holiday makes the subject unavoidable.
-- **Keep a reserve, so the bar never drops.** Always have at least 6 finished posts that suit any date, in the furthest week's `week.js`, unscheduled. When no trend scores 4, use one of those, and make another. Never skip a fact check, reuse a fact or force a trend to fill a slot. If a slot really can't be filled honestly, leave it and tell the owner why.
+- **Keep a reserve, so the bar never drops.** Always have at least 6 finished posts that suit any date, in `studio/weeks/reserve/week.js` with `date: 'reserve'`. To use one, move it to the right week's `week.js`, give it a date and time, and build it again. When no trend scores 4, use one of those, and make another. Never skip a fact check, reuse a fact or force a trend to fill a slot. If a slot really can't be filled honestly, leave it and tell the owner why.
 - **Spread them out.** Each post then gets its own time zone and its own chance, and the robot posts one thing at a time.
 - **Check it every month:** is the *total* number of people reached per week growing, and has every post gone out without a correction? If the total is flat, we may only be splitting the same audience. Show the owner the numbers and recommend a change; the number of posts is the owner's decision.
+
+### Never the same post twice
+
+Two posts can share a topic. They can't tell the same story, make the same point, or reuse the same fact.
+
+- **Before writing:** `python3 studio/repeats.py "the idea in one line"` lists the closest posts we've made, and `used-facts.md` lists every fact used. The tool compares words, so it misses the same fact told in different words. Read the list too.
+- **When scheduling:** `publish.py` compares the new post with everything ever made, and refuses it if it's too alike. Fix the post; don't get round the check. Use `again: '<what's different>'` in week.js only when it honestly is a different story that happens to use the same words. A `CHECK:` line means look at both posts side by side before going on.
+- **A follow-up to a hit** must add something: the next chapter, the other side, the answer to a question in the comments.
+- **The idea itself, not only the facts.** Don't ask the same kind of question about the same kind of thing twice in a fortnight ("which came first?", "what's it named after?").
 
 ### When
 
@@ -134,40 +143,46 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 6. **Write the week** as `studio/weeks/<monday-date>/week.js` (if it's already there, it holds finished posts pushed back from an earlier week, so add to it), following `studio/weeks/2026-12-28/week.js` (the worked example): slides as HTML strings using the theme's components; Reel frames as `[seconds, html, tag]`, with tags `q`, `count`, `reveal` (guess), `intro`, `twist1`, `twist2`, `explain` (same time) or `myth`/`fact` (myth vs fact). Give each Reel a new `music.seed` (for example the date as a number). Every post needs a `story` from `page.json`, which sets its colour and heading, and a `source`, `hook` and `topic` from `studio/tags.json` (honestly: label what the first slide does, not what you hoped), a `why` unless it's `plan`, and a `test` if it's part of one.
 7. **Build and look:** `cd studio && npm install && node build.js weeks/<monday-date>`. Fix anything listed as overflowing. Then actually view every slide and the first frame of each Reel, and fix typos, cramped text and weak openings.
 8. **Schedule:** from the repo root, `python3 studio/publish.py studio/weeks/<monday-date>` (add slugs to publish only some posts). It must finish with "OK".
-9. **Record facts used:** add each post's main facts to `studio/used-facts.md`. Never reuse one. **Then the extra posts:** if `daily_run` in `studio/state.json` is `false`, fill the empty times as in "If there's no daily run", building, checking, scheduling and recording them the same way. Do this before the week to make if time is short: those slots come first.
+9. **Record facts used:** add each post's main facts to `studio/used-facts.md`. Never reuse one. **Then the extra posts,** but only if the daily run has stopped (see below): fill the empty times, building, checking, scheduling and recording them the same way. Do this before the week to make if time is short: those slots come first.
 10. **Save:** commit with a clear message and `git push origin main`. If the push is refused, `git pull --rebase origin main` and push again. Never force-push.
 11. **Preview for the owner:** write two or three sentences on what the numbers say (followers, the best and worst post of the last week, what's proven, what's being tested) as HTML paragraphs in a temporary file, and run `python3 studio/preview.py <that file>`. Then publish everything in `studio/preview/` to the "coming up" artifact, whose slug is in `studio/state.json`, and remove files there for posts that have gone out. If there isn't an artifact yet, create it and save its slug.
 12. **Final message**, in plain English for a non-developer: what's scheduled; which trends you used and which you turned down; what the numbers say in two or three sentences (including "too early to tell" when it is); anything that needs the owner; and the preview link. Also check `posted.json` and the open GitHub issues for robot problems, and mention any.
 
-### If there's no daily run
+### If the daily run has stopped
 
-`daily_run` in `studio/state.json` says whether Job C exists. While it's `false`, Jobs A and B also make the extra posts: fill the empty times in `posts_a_day`, starting with the first day that has one, up to 8 posts a run, trend-led ones first. (On holidays the main post sometimes goes out at noon; then it's 19:00 that's empty.)
+`daily_last_run` in `studio/state.json` is the date Job C last finished. If that isn't today or yesterday, tell the owner, and Jobs A and B make the extra posts too: fill the empty times in `posts_a_day`, starting with the first day that has one, up to 8 posts a run, trend-led ones first. (On holidays the main post sometimes goes out at noon; then it's 19:00 that's empty.)
 
 ## Job B: the topical run (Sunday mornings)
 
 Makes today's post from something happening this week. It goes out at 19:00, so it's the page's fastest lane.
 
 1. Run `node studio/report.mjs`. If a post is `TAKING OFF`, make its follow-up for Monday, Tuesday or Wednesday, whichever day's format suits it, as well as today's post.
-   Posts at noon and 23:00 today are expected. If `schedule.json` already has a post for **19:00** today, check it's still fine and go straight to the extra posts ("If there's no daily run").
+   Posts at noon and 23:00 today are expected. If `schedule.json` already has a post for **19:00** today, check it's still fine and go straight to the extra posts ("If the daily run has stopped").
 2. Scout, put the biggest things of the week through the lens, then pick the one story with the highest score. Good: something people are already talking about, with a side to it they haven't heard. Avoid: disasters, wars and crimes still unfolding, the deaths of private people, and anything divisive along party lines.
 3. Make one carousel: slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the story; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Its `source` is `trend` and its `hook` is `news`. Set its `week` to the subject in a few words.
 4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 7 to 11. Add it to that week's `week.js` (the folder for the Monday before) with today's date and the Sunday slug from PAGE.md, then publish just that post: `python3 studio/publish.py studio/weeks/<monday-date> <slug>`. If nothing scores 4, use a strong evergreen idea from `bank.json`, label it `plan`, and say so.
 
-## Job C: the daily run (mornings)
+## Job C: the daily run (every morning)
 
-Makes **tomorrow's** extra posts. `page.json` says how many and when; the 19:00 slot belongs to Jobs A and B.
+Looks at what people care about today, and makes the next two extra posts: **tonight's 23:00** and **tomorrow's noon**. The 19:00 slot belongs to Jobs A and B, but if tonight's is empty, fill that first.
 
-1. Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Check that yesterday's posts and stories went out. Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is tomorrow's first extra.
-2. Scout quickly: `node studio/scout.mjs`, `node studio/watch.mjs` and two or three web searches. Put the biggest things through the lens.
-3. Pick one idea for each empty slot tomorrow, scoring at least 4, following "How many posts a day". Prefer very short Reels: three or four frames, under 15 seconds. If nothing scores 4, use a post from the reserve, then top the reserve back up from `bank.json`.
-4. Check every fact with two sources. Give each post its own slug, named after the subject (`santa-tracker`, not `guess-first`), and add it to `week.js` for the Monday before.
-5. Build, look at every frame, publish just those posts, record the facts, save and update the preview, as in Job A steps 7 to 11.
-6. Final message, three or four lines: what's going out tomorrow and why, how yesterday did, and anything that needs the owner.
+1. **Look first.** Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Did yesterday's three posts and their stories go out? Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is today's first post.
+2. **Research today and yesterday.** `node studio/scout.mjs`, `node studio/watch.mjs`, and web searches for the biggest stories, sport, releases, birthdays and anniversaries of today and tomorrow, anywhere in the world. Put them through the lens.
+3. **Pick two:**
+   - **One from today's interest**, if it scores 4 or 5 (`source` `trend`).
+   - **One that's simply a great story**, whatever the news is doing (`source` `plan`, `new` or `proven`). Most big history posts have no news hook at all, so give this one as much care.
+   - If nothing in the news scores 4, make both great stories. If two trends score 5, use both.
+4. **Check it's new.** Before writing, run `python3 studio/repeats.py "the idea in one line"` and read `used-facts.md`. See "Never the same post twice".
+5. **Make them.** Every fact checked with two sources. Prefer very short Reels: three or four frames, under 15 seconds. Name each `slug` after its subject (`santa-tracker`, not `guess-first`), and add it to `week.js` for the Monday of that week.
+6. **Build, look at every frame, schedule** just those posts, record the facts, save and update the preview, as in Job A steps 7 to 11. In the same commit, set `daily_last_run` in `studio/state.json` to today's date.
+7. **If those times are already filled** (posts made earlier), swap one only for a trend that scores 5, and move the old post to the reserve. Otherwise use the time to make one post for the reserve, up to 10.
+8. **If something huge happens** (a famous person dies, a record falls, a story the whole world is on), it can take tonight's 19:00 too. The post it replaces moves to the reserve or a later week.
+9. **Final message,** three or four lines: what's going out tonight and tomorrow and why, how yesterday did, and anything that needs the owner.
 
 ## Files
 
 The same for every page (the engine):
-- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `preview.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
+- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `repeats.py`, `preview.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
 
 Different for every page:
 - `studio/PAGE.md` and `studio/page.json`: the brief, in words and as settings (kinds of story, limits, and what `watch.mjs` looks at).
