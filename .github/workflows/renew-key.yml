@@ -1,0 +1,35 @@
+name: Renew the Instagram key
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'   # Mondays, 3:17am UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  renew:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renew the key
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TOKEN_PASSWORD: ${{ secrets.TOKEN_PASSWORD }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/refresh.mjs
+      - name: Tell the owner something went wrong
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHAT: renewing the Instagram key
+        run: bash scripts/alert.sh

@@ -1,0 +1,33 @@
+# Then & Wow: the posting robot
+
+This folder posts to Instagram ([@thenandwowhistory](https://www.instagram.com/thenandwowhistory/)) on a schedule, with no one needing to be online.
+
+## How it works
+
+- `schedule.json` lists every post: when it goes out, its slides or video, and its caption.
+- `media/` holds the pictures and videos. They're public because Instagram collects them from a web address.
+- Every 15 minutes, GitHub runs the robot (`.github/workflows/post.yml`). If a post is due, it posts it and records it in `posted.json`, so nothing is ever posted twice.
+- Every Monday, a second job renews the Instagram key, which otherwise expires after 60 days. The renewed key is saved in `token.enc`, encrypted with the `TOKEN_PASSWORD` secret, so it's useless to anyone who copies it.
+
+## What the owner does
+
+1. Once: add two secrets under **Settings → Secrets and variables → Actions**:
+   - `IG_TOKEN`: the key from the Meta app (Instagram → API setup → Generate token).
+   - `TOKEN_PASSWORD`: any long random password, at least 16 characters. You never need to type it again.
+2. Pin the "Start here" post after it goes up. The robot can't pin posts.
+3. If something goes wrong, the robot opens an issue in this folder, and GitHub emails you. The issue says what happened in plain English.
+
+## Rules the robot follows
+
+- It only posts to @thenandwowhistory. If the key belongs to another account, it stops.
+- It posts one thing per run. If it's more than 12 hours late for a post, it skips it and flags it rather than posting out of order.
+- If it isn't sure whether a post went up (for example, the connection dropped at the last second), it flags it for a human instead of trying again.
+- Posts marked `"auto": false` in the schedule are skipped.
+
+## Checking without posting
+
+On GitHub: **Actions → Post to Instagram → Run workflow** (leave "Only check" ticked). It checks that the key works, that it belongs to the right account, and that next week's files are online.
+
+## Music
+
+The Reels' music is original, made by Claude from scratch for this page (no samples or library tracks). It shows on Instagram as original audio.

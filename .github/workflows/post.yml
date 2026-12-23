@@ -1,0 +1,41 @@
+name: Post to Instagram
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'   # every 15 minutes
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only check the key and files, post nothing'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post anything that's due
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TOKEN_PASSWORD: ${{ secrets.TOKEN_PASSWORD }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/post.mjs
+      - name: Tell the owner something went wrong
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHAT: posting
+        run: bash scripts/alert.sh

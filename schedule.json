@@ -1,0 +1,116 @@
+{
+  "_about": "What the robot posts and when. Times are UK time written with their UTC offset (+00:00 in winter, +01:00 in summer). 'auto': false means the robot skips that post.",
+  "account": "thenandwowhistory",
+  "media_base": "https://then-and-wow.github.io/posts/",
+  "posts": [
+    {
+      "id": "2026-12-27-start-here",
+      "title": "Start here",
+      "when": "2026-12-27T19:00:00+00:00",
+      "type": "carousel",
+      "media": [
+        "media/2026-12-27-start-here/01.jpg",
+        "media/2026-12-27-start-here/02.jpg",
+        "media/2026-12-27-start-here/03.jpg",
+        "media/2026-12-27-start-here/04.jpg",
+        "media/2026-12-27-start-here/05.jpg"
+      ],
+      "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery month has its own theme and colour, so you can find it on our grid. Every week has the same rhythm, from Monday's \"Did you know?\" to Sunday's week in 5 facts.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up: how the calendar got weird. 📅\n\n#history #historyfacts #didyouknow",
+      "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
+    },
+    {
+      "id": "2026-12-28-did-you-know",
+      "title": "Did you know? Britain deleted 11 days",
+      "when": "2026-12-28T19:00:00+00:00",
+      "type": "carousel",
+      "media": [
+        "media/2026-12-28-did-you-know/01.jpg",
+        "media/2026-12-28-did-you-know/02.jpg",
+        "media/2026-12-28-did-you-know/03.jpg",
+        "media/2026-12-28-did-you-know/04.jpg",
+        "media/2026-12-28-did-you-know/05.jpg",
+        "media/2026-12-28-did-you-know/06.jpg",
+        "media/2026-12-28-did-you-know/07.jpg"
+      ],
+      "caption": "In 1752, Britain deleted 11 days. 📅\n\nPeople went to bed on Wednesday 2 September and woke up on Thursday 14 September. Swipe to see why, and how 1751 ended up only 282 days long.\n\nBirthday between 3 and 13 September? In 1752 it didn't happen. Send this to someone who'd have lost theirs.\n\nSources: Calendar (New Style) Act 1750; History Today; JSTOR Daily.\n\n#history #historyfacts #didyouknow #britishhistory #calendar",
+      "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
+    },
+    {
+      "id": "2026-12-29-guess-first",
+      "title": "Guess first: the October Revolution",
+      "when": "2026-12-29T19:00:00+00:00",
+      "type": "reel",
+      "video": "media/2026-12-29-guess-first/reel.mp4",
+      "cover": "media/2026-12-29-guess-first/cover.jpg",
+      "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
+    },
+    {
+      "id": "2026-12-30-true-or-false",
+      "title": "True or false? Calendar claims",
+      "when": "2026-12-30T19:00:00+00:00",
+      "type": "carousel",
+      "media": [
+        "media/2026-12-30-true-or-false/01.jpg",
+        "media/2026-12-30-true-or-false/02.jpg",
+        "media/2026-12-30-true-or-false/03.jpg",
+        "media/2026-12-30-true-or-false/04.jpg",
+        "media/2026-12-30-true-or-false/05.jpg",
+        "media/2026-12-30-true-or-false/06.jpg",
+        "media/2026-12-30-true-or-false/07.jpg",
+        "media/2026-12-30-true-or-false/08.jpg"
+      ],
+      "caption": "True or false? Three calendar claims, and only one is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: timeanddate.com (30 February 1712); The Conversation and Country Life (the UK tax year); Monash University and timeanddate.com (calendar accuracy).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia"
+    },
+    {
+      "id": "2026-12-31-same-time",
+      "title": "Same time in history: Shakespeare and Cervantes",
+      "when": "2026-12-31T12:00:00+00:00",
+      "type": "reel",
+      "video": "media/2026-12-31-same-time/reel.mp4",
+      "cover": "media/2026-12-31-same-time/cover.jpg",
+      "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books"
+    },
+    {
+      "id": "2027-01-01-dark-side",
+      "title": "The dark side: the Soviet Union abolished the weekend",
+      "when": "2027-01-01T12:00:00+00:00",
+      "type": "carousel",
+      "media": [
+        "media/2027-01-01-dark-side/01.jpg",
+        "media/2027-01-01-dark-side/02.jpg",
+        "media/2027-01-01-dark-side/03.jpg",
+        "media/2027-01-01-dark-side/04.jpg",
+        "media/2027-01-01-dark-side/05.jpg",
+        "media/2027-01-01-dark-side/06.jpg",
+        "media/2027-01-01-dark-side/07.jpg",
+        "media/2027-01-01-dark-side/08.jpg"
+      ],
+      "caption": "Enjoying the bank holiday? In 1929, the Soviet Union abolished the weekend.\n\nThe new week was five days long: four days on, one off. Your day off depended on which group you were put in, so a couple in different groups might only get the national holidays off together. Swipe for how it worked, and why it fell apart.\n\nFour days on, one off, every week. Would you take it? 👇\n\nSources: TIME magazine, \"Staggerers Unstaggered\" (1931); International Labour Office report (1931); Seventeen Moments in Soviet History, Michigan State University; History.com.\n\n#history #historyfacts #didyouknow #sovietunion #ussr"
+    },
+    {
+      "id": "2027-01-02-myth-vs-fact",
+      "title": "Myth vs fact: calendar myths",
+      "when": "2027-01-02T19:00:00+00:00",
+      "type": "reel",
+      "video": "media/2027-01-02-myth-vs-fact/reel.mp4",
+      "cover": "media/2027-01-02-myth-vs-fact/cover.jpg",
+      "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? There's little evidence they happened.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
+    },
+    {
+      "id": "2027-01-03-week-in-5",
+      "title": "The week in 5 facts",
+      "when": "2027-01-03T19:00:00+00:00",
+      "type": "carousel",
+      "media": [
+        "media/2027-01-03-week-in-5/01.jpg",
+        "media/2027-01-03-week-in-5/02.jpg",
+        "media/2027-01-03-week-in-5/03.jpg",
+        "media/2027-01-03-week-in-5/04.jpg",
+        "media/2027-01-03-week-in-5/05.jpg",
+        "media/2027-01-03-week-in-5/06.jpg",
+        "media/2027-01-03-week-in-5/07.jpg"
+      ],
+      "caption": "The week in 5 facts: how the calendar got weird. 📅\n\nSave this for your next pub quiz. Which one surprised you most: 1, 2, 3, 4 or 5? 👇\n\nNext week: everyday things with surprising origins. Clue: you've probably eaten one this week. 👀\n\nSources: in each day's post this week.\n\n#history #historyfacts #didyouknow #pubquiz #calendar"
+    }
+  ]
+}

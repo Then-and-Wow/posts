@@ -1,0 +1,155 @@
+// Posts whatever in schedule.json is due, one post per run, and records it in
+// posted.json so nothing is ever posted twice.
+// DRY_RUN=1 checks the key, the account and the next week's files without posting.
+import { readJSON, writeJSON, ig, getToken, commitPush, problem, log, sleep, iso, ukTime, validateSchedule } from './lib.mjs';
+
+const DRY = !!process.env.DRY_RUN;
+const LATE_HOURS = 12; // later than this, skip and flag rather than post out of order
+
+const sched = readJSON('schedule.json');
+const posted = readJSON('posted.json');
+const base = sched.media_base.replace(/\/?$/, '/');
+const byWhen = (a, b) => Date.parse(a.when) - Date.parse(b.when);
+const label = (p) => `"${p.title}" (${ukTime(p.when)})`;
+const save = (msg) => { writeJSON('posted.json', posted); if (!DRY) commitPush(['posted.json'], msg); };
+
+async function checkFile(f) {
+  const res = await fetch(base + f, { method: 'HEAD' });
+  const type = res.headers.get('content-type') || '';
+  if (!res.ok) throw new Error(`the file ${f} isn't online yet (HTTP ${res.status})`);
+  if (!/^(image\/jpeg|video\/mp4)/.test(type)) throw new Error(`the file ${f} is served as "${type}", which Instagram may refuse`);
+}
+const filesOf = (p) => (p.type === 'carousel' ? p.media : p.type === 'reel' ? [p.video, p.cover].filter(Boolean) : [p.image]);
+
+async function waitReady(id, token, minutes) {
+  const end = Date.now() + minutes * 60e3;
+  for (;;) {
+    const s = await ig('GET', `/${id}`, { fields: 'status_code,status' }, token);
+    if (s.status_code === 'FINISHED') return;
+    if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`Instagram couldn't process it (${s.status || s.status_code})`);
+    if (Date.now() > end) throw new Error('Instagram took too long to process it');
+    await sleep(5000);
+  }
+}
+
+async function makeContainer(p, uid, token) {
+  const url = (f) => base + f;
+  if (p.type === 'carousel') {
+    const kids = [];
+    for (const f of p.media) kids.push((await ig('POST', `/${uid}/media`, { image_url: url(f), is_carousel_item: 'true' }, token)).id);
+    for (const k of kids) await waitReady(k, token, 3);
+    const c = await ig('POST', `/${uid}/media`, { media_type: 'CAROUSEL', children: kids.join(','), caption: p.caption }, token);
+    await waitReady(c.id, token, 5);
+    return c.id;
+  }
+  if (p.type === 'reel') {
+    const params = { media_type: 'REELS', video_url: url(p.video), caption: p.caption, share_to_feed: 'true' };
+    if (p.cover) params.cover_url = url(p.cover);
+    const c = await ig('POST', `/${uid}/media`, params, token);
+    await waitReady(c.id, token, 15);
+    return c.id;
+  }
+  if (p.type === 'image') {
+    const c = await ig('POST', `/${uid}/media`, { image_url: url(p.image), caption: p.caption }, token);
+    await waitReady(c.id, token, 3);
+    return c.id;
+  }
+  if (p.type === 'story') {
+    const c = await ig('POST', `/${uid}/media`, { media_type: 'STORIES', image_url: url(p.image) }, token);
+    await waitReady(c.id, token, 3);
+    return c.id;
+  }
+  throw new Error('unknown post type ' + p.type);
+}
+
+async function main() {
+  const errs = validateSchedule(sched);
+  if (errs.length) { errs.forEach((e) => problem('Schedule problem: ' + e)); return; }
+
+  const now = Date.now();
+  const status = (p) => posted[p.id]?.status;
+
+  // A run that stopped between "publishing" and "posted" can't tell whether the
+  // post went up, so it is flagged once for a human to look, never retried.
+  for (const [id, r] of Object.entries(posted)) {
+    if (r.status === 'publishing' && now - Date.parse(r.at) > 30 * 60e3) {
+      posted[id] = { ...r, status: 'needs-check' };
+      save(`Flag ${id} for a check`);
+      problem(`A run stopped part-way through posting "${id}". Check Instagram: if it's there, nothing to do; if not, ask Claude to post it again.`);
+    }
+  }
+
+  const waiting = sched.posts.filter((p) => p.auto !== false && (!status(p) || status(p) === 'retry')).sort(byWhen);
+  const due = waiting.filter((p) => Date.parse(p.when) <= now);
+
+  if (DRY) {
+    const { me, src } = await getToken();
+    log(`Key works (${src}). Account: @${me.username}.`);
+    if (me.username !== sched.account) return problem(`The key belongs to @${me.username}, not @${sched.account}.`);
+    const soon = waiting.filter((p) => Date.parse(p.when) < now + 7 * 864e5);
+    for (const p of soon) {
+      for (const f of filesOf(p)) await checkFile(f).catch((e) => problem(`${label(p)}: ${e.message}`));
+    }
+    log(`Checked the files for ${soon.length} post(s) in the next 7 days.`);
+    log('Coming up:\n' + waiting.slice(0, 8).map((p) => `  ${ukTime(p.when)}  ${p.title}`).join('\n'));
+    const held = sched.posts.filter((p) => p.auto === false && !status(p));
+    if (held.length) log('Held back (posted by hand or waiting for a decision):\n' + held.map((p) => `  ${ukTime(p.when)}  ${p.title}`).join('\n'));
+    return;
+  }
+
+  if (!due.length) {
+    log(waiting.length ? `Nothing due. Next: ${label(waiting[0])}.` : 'Nothing due, and nothing else scheduled.');
+    return;
+  }
+
+  const p = due[0];
+  if ((now - Date.parse(p.when)) / 36e5 > LATE_HOURS) {
+    posted[p.id] = { status: 'missed', at: iso() };
+    save(`Skip ${p.id} (too late)`);
+    return problem(`${label(p)} was skipped: the robot didn't get to it within ${LATE_HOURS} hours. Ask Claude to reschedule it.`);
+  }
+
+  const { token, me, uid } = await getToken();
+  if (me.username !== sched.account) return problem(`The key belongs to @${me.username}, not @${sched.account}. Nothing was posted.`);
+
+  try { for (const f of filesOf(p)) await checkFile(f); } catch (e) {
+    return problem(`${label(p)} wasn't posted yet: ${e.message}. The robot will try again in 15 minutes.`);
+  }
+
+  // Claim it first. If this can't be saved, stop before posting anything.
+  const attempts = (posted[p.id]?.attempts || 0) + 1;
+  posted[p.id] = { status: 'publishing', at: iso(), attempts };
+  save(`Publishing ${p.id}`);
+  log(`Posting ${label(p)}...`);
+
+  const failed = (e) => {
+    posted[p.id] = { status: attempts >= 3 ? 'gave-up' : 'retry', at: iso(), attempts, error: e.message };
+    save(`${p.id}: attempt ${attempts} failed`);
+    problem(`${label(p)} didn't post: ${e.message}. ${attempts >= 3 ? 'It has failed 3 times, so the robot has stopped trying. Send this to Claude.' : 'The robot will try again in 15 minutes.'}`);
+  };
+
+  let creation;
+  try { creation = await makeContainer(p, uid, token); } catch (e) { return failed(e); }
+
+  let media;
+  try {
+    media = await ig('POST', `/${uid}/media_publish`, { creation_id: creation }, token, { retry: false });
+  } catch (e) {
+    if (e.network) {
+      // We don't know whether Instagram got it, so don't risk a double post.
+      posted[p.id] = { status: 'needs-check', at: iso(), attempts, error: e.message };
+      save(`${p.id}: needs a check`);
+      return problem(`The connection dropped while posting ${label(p)}. Check Instagram: if it isn't there, ask Claude to post it again.`);
+    }
+    return failed(e);
+  }
+
+  const info = await ig('GET', `/${media.id}`, { fields: 'permalink' }, token).catch(() => ({}));
+  posted[p.id] = { status: 'posted', at: iso(), media_id: media.id, permalink: info.permalink || null };
+  save(`Posted ${p.id}`);
+  log(`Posted: ${info.permalink || media.id}`);
+  if (p.note) log('Reminder: ' + p.note);
+  if (due.length > 1) log(`${due.length - 1} more due; the next run will post the next one.`);
+}
+
+main().catch((e) => problem(e.message));
