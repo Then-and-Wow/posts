@@ -16,13 +16,14 @@ const PAGE = require('./page.json');
 const only = process.argv.slice(3);
 const CSS = 'file://' + path.join(STUDIO, 'theme.css');
 
-// A picture on the front: `picture: { file, at }`. It fills the slide, with the
-// story's colour in the corner. The file lives in studio/pictures/.
+// A picture on the front: `picture: { file, at, shows }`. It fills the top of the
+// slide, with the story's colour in the corner. The file lives in studio/pictures/.
+// If the picture has lettering at the bottom, `dark: 28` blacks out its bottom 28%.
 function backdrop(pic) {
   if (!pic) return '';
   const f = path.join(STUDIO, 'pictures', pic.file);
   if (!fs.existsSync(f)) throw new Error(`picture not found: studio/pictures/${pic.file}`);
-  return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}"></div><div class="shade"></div><div class="corner"></div>`;
+  return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}"></div><div class="shade"${pic.dark ? ` style="background:linear-gradient(to top,#101114 ${pic.dark}%,rgba(16,17,20,.5) ${pic.dark + 9}%,rgba(16,17,20,0) ${pic.dark + 28}%)"` : ''}></div><div class="corner"></div>`;
 }
 
 function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture }) {

@@ -3,3 +3,4 @@ studio/weeks/*/out/
 studio/weeks/*/html/
 __pycache__/
 studio/preview/
+studio/look/

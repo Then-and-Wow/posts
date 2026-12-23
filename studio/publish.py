@@ -99,6 +99,29 @@ def check_opening(post, scheduled):
         sys.exit(f"{post['slug']}: write at least 4 other openings, compare them with the front slide, and list the ones you turned down in `openings` in week.js (see \"The front slide\" in PLAYBOOK.md)")
 
 
+def check_picture(post):
+    """A picture on the front has to be allowed yet, free to use, and explained."""
+    pic = post.get('picture')
+    if not pic:
+        return
+    start = PAGE.get('pictures_from')
+    if not start or post['date'] < start:
+        sys.exit(f"{post['slug']}: no pictures on the front {'before ' + start if start else 'yet'} (`pictures_from` in studio/page.json)")
+    book = os.path.join(ROOT, 'studio', 'pictures', 'sources.json')
+    if os.path.splitext(pic['file'])[0] not in (json.load(open(book)) if os.path.exists(book) else {}):
+        sys.exit(f"{post['slug']}: {pic['file']} isn't in studio/pictures/sources.json. Fetch it with pictures.py, which checks it's free to use")
+    if not pic.get('shows'):
+        sys.exit(f"{post['slug']}: say what the picture is, who made it and when, in `shows`. It goes in the caption")
+
+
+def with_credit(post):
+    """The caption, saying what the picture is just before the sources."""
+    if not post.get('picture'):
+        return post['caption']
+    text, mark, rest = post['caption'].partition('\n\nSources')
+    return f"{text}\n\nPicture: {post['picture']['shows']}{mark}{rest}"
+
+
 def check_repeats(posts):
     """No post may tell the same story as another, or share a day with its twin."""
     everything = repeats.everything()
@@ -134,6 +157,7 @@ def main():
             pid = f"{p['date']}-{p['slug']}"
             if (not only or p['slug'] in only) and pid not in posted:
                 check_opening(p, by_id.get(pid))
+                check_picture(p)
                 hard = readable.check(p)
                 if hard:
                     sys.exit(f"{p['slug']} isn't easy enough to read. Fix these (see \"Easy to read\" in PLAYBOOK.md):\n  " + '\n  '.join(hard))
@@ -170,7 +194,10 @@ def main():
             for k in range(1, len(post['slides']) + 1):
                 Image.open(os.path.join(src, f'slide-{k}.png')).convert('RGB').save(os.path.join(dst, f'{k:02d}.jpg'), 'JPEG', quality=92, subsampling=0, optimize=True)
                 files.append(f'{rel}/{k:02d}.jpg')
-            entry.update(type='carousel', media=files, alt=[describe(s) for s in post['slides']])
+            alt = [describe(s) for s in post['slides']]
+            if post.get('picture'):
+                alt[0] = f"{alt[0]} Picture: {post['picture']['shows']}"[:1000]
+            entry.update(type='carousel', media=files, alt=alt)
         if post.get('audio'):
             entry['audio'] = post['audio']
         if post.get('trial'):
@@ -185,7 +212,7 @@ def main():
         elif os.path.exists(os.path.join(src, 'story.png')):
             Image.open(os.path.join(src, 'story.png')).convert('RGB').save(os.path.join(dst, 'story.jpg'), 'JPEG', quality=92, subsampling=0, optimize=True)
             entry['story'] = f'{rel}/story.jpg'
-        entry['caption'] = post['caption']
+        entry['caption'] = with_credit(post)
         if post.get('note'):
             entry['note'] = post['note']
         if post.get('auto') is False:

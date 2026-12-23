@@ -137,11 +137,11 @@ People read these half-distracted, on a phone, often in their second language. I
 **Only from the date in `pictures_from` in `page.json`; if that's `null`, don't use any yet.** One of each day's three posts has a genuine old picture filling its front slide, with the story's colour in the corner. The other two stay plain, so we can see which does better.
 
 - **Which post.** On even dates, the one about what's in the news. On odd dates, one that isn't. If pictures only went on news posts, we'd never know whether the picture or the news did it. Move it between noon, 19:00 and 23:00, and between Reels and carousels.
-- **Finding one:** `python3 studio/pictures.py find "..."`, then `look` to see the candidates, then `get`. It's slow on purpose. In week.js: `picture: { file: '<slug>.jpg', at: '50% 30%' }`, where `at` says which part to keep in view.
+- **Finding one:** `python3 studio/pictures.py find "..."`, then `look` to see the candidates, then `get`. It's slow on purpose. In week.js: `picture: { file: '<slug>.jpg', at: '50% 30%', shows: 'The start of the race, 30 August 1904. Photographer unknown.' }`, where `at` says which part to keep in view. Add `dark: 28` to black out the bottom 28% if it has lettering there, so it never sits behind our words.
 - **It must be real and free.** Only photographs, prints and paintings from the time of the story, or a well-known later painting if the caption says so. Never AI, never a film still, never a modern photo. Britain protects a picture until 70 years after its maker's death, so check the maker died before 1956, or is unknown and it was made before 1931. The "public domain" label on the site is often only about America.
 - **It must show what the headline says.** Never let someone think the person in the picture did it if they didn't.
 - **It should stop someone by itself:** a face, an action, or something odd. A dull picture is worse than none. No bodies, no suffering.
-- **Say what it is in the caption,** before the sources: "Picture: the start of the race, 1904."
+- **`shows` says what it is, who made it and when.** `publish.py` puts it in the caption. If it was made later, or from imagination, `shows` says so.
 - If nothing good turns up in ten minutes, put the picture on another of that day's posts.
 
 ### Built in: the things Instagram rewards
