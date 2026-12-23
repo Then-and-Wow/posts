@@ -10,7 +10,7 @@ Nothing yet. Launched 23 December 2026.
 
 One Reel test and one carousel test at a time. Label posts `test: '<name>:A'` or `'<name>:B'`, alternating so that each format ends up on both sides equally.
 
-- **Reels, `music`** (started 24 December 2026). A: our own music. B: a trending song from `audio.json`. Both sides spread across the noon and evening times. The report goes by the music the Reel really had. Our music is timed to the reveal, so a trending song has to win clearly to be worth it.
+- **Reels, `music`** (started 24 December 2026). A: our own music. B: a trending song from `audio.json`. Both sides spread across the noon and evening times. The report goes by the music the Reel really had. Every Reel up to 9 January is in this test. Those on 2 and 7 January should get a trending song (`test: 'music:B'`), chosen from the list nearer the day. Our music is timed to the reveal, so a trending song has to win clearly to be worth it.
 - **Reels, `length`** (starts when `music` has its result; not before the week of 11 January 2027). A: the usual length. B: at least a quarter shorter, with the same facts in fewer words. Question: do shorter Reels reach more people?
 - **Carousels, `slides`** (starts with the week of 11 January 2027). A: the usual 7 or 8 slides. B: 5 slides. Question: do people drop off before the end?
 

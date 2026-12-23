@@ -1,6 +1,7 @@
 {
   "_about": "This page's settings for the tools. The words version is PAGE.md. Both change for every page; the tools and PLAYBOOK.md don't.",
   "account": "thenandwowhistory",
+  "name": "Then & Wow",
   "countries": ["US", "GB", "IN", "CA", "AU", "IE", "NZ", "ZA", "PH", "NG", "DE", "FR", "ES", "IT", "BR", "MX", "JP"],
   "stories": {
     "origins": "Origins &amp; oddities",

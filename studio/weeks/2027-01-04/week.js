@@ -65,7 +65,8 @@ module.exports = {
     "kind": "guess",
     "seed": 105
    },
-   "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia"
+   "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia",
+   "test": "music:A"
   },
   {
    "slug": "true-or-false",
@@ -127,7 +128,8 @@ module.exports = {
     "kind": "sametime",
     "seed": 107
    },
-   "caption": "100 years ago today, you could phone New York from London. You just couldn't buy a sliced loaf. 📞🍞\n\nOn 7 January 1927, the head of the American phone company AT&T rang the head of the British Post Office to open the first transatlantic phone service. The call crossed the ocean by radio. Three minutes cost $75, or about £15 at the time.\n\nMachine-sliced bread first went on sale in Missouri in July 1928.\n\nWho would you have rung? 👇\n\nSources: IEEE Communications Society; History.com; Rugby Radio Station history; Smithsonian Magazine (sliced bread).\n\n#history #historyfacts #didyouknow #onthisday #1920s"
+   "caption": "100 years ago today, you could phone New York from London. You just couldn't buy a sliced loaf. 📞🍞\n\nOn 7 January 1927, the head of the American phone company AT&T rang the head of the British Post Office to open the first transatlantic phone service. The call crossed the ocean by radio. Three minutes cost $75, or about £15 at the time.\n\nMachine-sliced bread first went on sale in Missouri in July 1928.\n\nWho would you have rung? 👇\n\nSources: IEEE Communications Society; History.com; Rugby Radio Station history; Smithsonian Magazine (sliced bread).\n\n#history #historyfacts #didyouknow #onthisday #1920s",
+   "test": "music:A"
   },
   {
    "slug": "dark-side",
@@ -199,7 +201,8 @@ module.exports = {
     "kind": "myth",
     "seed": 109
    },
-   "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n2. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia"
+   "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n2. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia",
+   "test": "music:A"
   }
  ]
 };

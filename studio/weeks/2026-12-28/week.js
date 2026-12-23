@@ -67,7 +67,13 @@ module.exports = {
     "kind": "guess",
     "seed": 1229
    },
-   "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
+   "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia",
+   "test": "music:B",
+   "audio": {
+    "id": "9232213250155726",
+    "title": "Turn The Lights Off",
+    "artist": "KATO, Jon"
+   }
   },
   {
    "slug": "true-or-false",
@@ -130,7 +136,8 @@ module.exports = {
     "kind": "sametime",
     "seed": 1231
    },
-   "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books"
+   "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books",
+   "test": "music:A"
   },
   {
    "slug": "dark-side",
@@ -202,7 +209,8 @@ module.exports = {
     "kind": "myth",
     "seed": 102
    },
-   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
+   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. 1900 wasn't a leap year. 2000 was.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar",
+   "test": "music:A"
   },
   {
    "slug": "week-in-5",

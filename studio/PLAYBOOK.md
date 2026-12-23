@@ -135,7 +135,7 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 8. **Schedule:** from the repo root, `python3 studio/publish.py studio/weeks/<monday-date>` (add slugs to publish only some posts). It must finish with "OK".
 9. **Record facts used:** add each post's main facts to `studio/used-facts.md`. Never reuse one.
 10. **Save:** commit with a clear message and `git push origin main`. If the push is refused, `git pull --rebase origin main` and push again. Never force-push.
-11. **Preview for the owner:** update the "coming up" artifact, whose slug is in `studio/state.json`. If there isn't one yet, create it and save its slug there. Start with "What the numbers say": followers, the best and worst post of the last week, what's proven, and what's being tested. Then each scheduled post with its day, time, slides or Reel cover, caption, and why it was picked, newest week first. Say clearly that it posts automatically unless the owner objects.
+11. **Preview for the owner:** write two or three sentences on what the numbers say (followers, the best and worst post of the last week, what's proven, what's being tested) as HTML paragraphs in a temporary file, and run `python3 studio/preview.py <that file>`. Then publish everything in `studio/preview/` to the "coming up" artifact, whose slug is in `studio/state.json`, and remove files there for posts that have gone out. If there isn't an artifact yet, create it and save its slug.
 12. **Final message**, in plain English for a non-developer: what's scheduled; which trends you used and which you turned down; what the numbers say in two or three sentences (including "too early to tell" when it is); anything that needs the owner; and the preview link. Also check `posted.json` and the open GitHub issues for robot problems, and mention any.
 
 ## Job B: the topical run (Sunday mornings)
@@ -162,7 +162,7 @@ Makes **tomorrow's** extra posts. `page.json` says how many and when; the 19:00 
 ## Files
 
 The same for every page (the engine):
-- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
+- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `preview.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
 
 Different for every page:
 - `studio/PAGE.md` and `studio/page.json`: the brief, in words and as settings (kinds of story, limits, and what `watch.mjs` looks at).

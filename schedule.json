@@ -282,11 +282,17 @@
         "hook": "question",
         "story": "rebels",
         "topic": "calendar-time",
+        "test": "music:B",
         "seconds": 10.9
       },
       "type": "reel",
       "video": "media/2026-12-29-guess-first/reel.mp4",
       "cover": "media/2026-12-29-guess-first/cover.jpg",
+      "audio": {
+        "id": "9232213250155726",
+        "title": "Turn The Lights Off",
+        "artist": "KATO, Jon"
+      },
       "story": "media/2026-12-29-guess-first/reel.mp4",
       "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
     },
@@ -336,6 +342,7 @@
         "hook": "contrast",
         "story": "origins",
         "topic": "art-culture",
+        "test": "music:A",
         "seconds": 12.4
       },
       "type": "reel",
@@ -390,6 +397,7 @@
         "hook": "myth",
         "story": "hoaxes",
         "topic": "calendar-time",
+        "test": "music:A",
         "seconds": 20.0
       },
       "type": "reel",
@@ -476,6 +484,7 @@
         "hook": "question",
         "story": "origins",
         "topic": "technology",
+        "test": "music:A",
         "seconds": 10.9
       },
       "type": "reel",
@@ -530,6 +539,7 @@
         "hook": "contrast",
         "story": "origins",
         "topic": "technology",
+        "test": "music:A",
         "seconds": 13.0
       },
       "type": "reel",
@@ -584,6 +594,7 @@
         "hook": "myth",
         "story": "hoaxes",
         "topic": "everyday-life",
+        "test": "music:A",
         "seconds": 21.0
       },
       "type": "reel",
