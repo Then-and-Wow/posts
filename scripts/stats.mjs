@@ -53,10 +53,10 @@ async function main() {
   const live = Object.entries(posted).filter(([id, r]) => r.status === 'posted' && r.media_id && METRICS[sched[id]?.type] && (now - Date.parse(r.at)) / DAY <= STOP_AFTER);
   if (!live.length) return log('Nothing has been posted in the last few weeks, so there are no numbers to collect.');
 
-  const { token, me } = await getToken();
+  const { token, me, self } = await getToken();
   if (me.username !== readJSON('schedule.json').account) return problem(`The key belongs to @${me.username}, so no numbers were collected.`);
 
-  const acc = await ig('GET', '/me', { fields: 'followers_count' }, token).catch(() => ({}));
+  const acc = await ig('GET', self, { fields: 'followers_count' }, token).catch(() => ({}));
   if (typeof acc.followers_count === 'number') stats.followers[iso().slice(0, 10)] = acc.followers_count;
 
   let blocked = null, failed = 0;

@@ -23,11 +23,16 @@ export function problem(msg) {
 }
 
 // ---------- Instagram ----------
-const GRAPH = 'https://graph.instagram.com';
+// Meta has two services, and a key only works on the one it was made for:
+//   instagram: keys from "API setup with Instagram login"
+//   facebook:  keys from "API setup with Unified login" or "Facebook login"
+// The paths for posting and for reading numbers are the same on both.
+const HOSTS = { instagram: 'https://graph.instagram.com', facebook: 'https://graph.facebook.com/v27.0' };
+const hostOf = new Map(); // which service each key turned out to belong to
 
 // retry: false for calls that must never run twice (publishing).
 export async function ig(method, path, params, token, { retry = true } = {}) {
-  const url = new URL(GRAPH + path);
+  const url = new URL(HOSTS[hostOf.get(token) || 'instagram'] + path);
   const opts = { method };
   if (method === 'GET') {
     for (const [k, v] of Object.entries(params || {})) url.searchParams.set(k, v);
@@ -84,14 +89,41 @@ function hide(secret) {
   if (process.env.GITHUB_ACTIONS && secret) console.log('::add-mask::' + secret);
 }
 
-// Tries the renewed key first (token.enc), then the IG_TOKEN secret, so a
-// freshly pasted key still works if the saved one has gone stale.
+// Which Instagram account a key is for, on one of the two services.
+async function whoIs(token, service) {
+  hostOf.set(token, service);
+  if (service === 'instagram') {
+    const me = await ig('GET', '/me', { fields: 'user_id,username' }, token);
+    return { service, me, uid: me.user_id || me.id, self: '/me' };
+  }
+  let found = [], why;
+  try { found = (await ig('GET', '/me/assigned_instagram_accounts', { fields: 'id,username' }, token)).data || []; } catch (e) { why = e; }
+  if (!found.length) {
+    try {
+      const pages = (await ig('GET', '/me/accounts', { fields: 'instagram_business_account{id,username}' }, token)).data || [];
+      found = pages.map((p) => p.instagram_business_account).filter(Boolean);
+    } catch (e) { why ||= e; }
+  }
+  if (!found.length) throw why || new Error('it isn\'t linked to any Instagram account');
+  // One key can cover several pages: use the one this folder is for.
+  const me = found.find((a) => a.username === readJSON('schedule.json').account) || found[0];
+  return { service, me, uid: me.id, self: `/${me.id}` };
+}
+
+// Marks which IG_TOKEN a renewed key came from, without revealing either.
+export const mark = (token, pw) => crypto.createHmac('sha256', pw).update((token || '').trim()).digest('hex').slice(0, 16);
+
+// Tries the renewed key first (token.enc), then the IG_TOKEN secret. If a new
+// key has been pasted into IG_TOKEN since, that one goes first.
 export async function getToken() {
   const tries = [];
   const pw = process.env.TOKEN_PASSWORD;
+  let replaced = false;
   if (exists('token.enc') && pw) {
     try {
-      const t = decrypt(readJSON('token.enc'), pw);
+      const saved = readJSON('token.enc');
+      const t = decrypt(saved, pw);
+      replaced = !!process.env.IG_TOKEN && saved.from !== mark(process.env.IG_TOKEN, pw);
       hide(t);
       tries.push(['renewed key', t]);
     } catch {
@@ -101,20 +133,29 @@ export async function getToken() {
   if (process.env.IG_TOKEN) {
     const t = process.env.IG_TOKEN.trim();
     hide(t);
-    tries.push(['IG_TOKEN', t]);
+    tries[replaced ? 'unshift' : 'push'](['IG_TOKEN', t]);
   }
   if (!tries.length) {
     throw new Error('There is no Instagram key yet. Add it as the IG_TOKEN secret: Settings > Secrets and variables > Actions.');
   }
   for (const [src, token] of tries) {
-    try {
-      const me = await ig('GET', '/me', { fields: 'user_id,username' }, token);
-      return { token, me, src, uid: me.user_id || me.id };
-    } catch (e) {
-      log(`The ${src} didn't work: ${e.message}`);
+    const order = /^IG/.test(token) ? ['instagram', 'facebook'] : ['facebook', 'instagram'];
+    for (const service of order) {
+      try {
+        return { token, src, ...(await whoIs(token, service)) };
+      } catch (e) {
+        log(`The ${src} didn't work as a key for the ${service} service: ${e.message}`);
+      }
     }
   }
   throw new Error('The Instagram key has stopped working (expired or cancelled). Make a new one in the Meta app (Generate token) and paste it over the IG_TOKEN secret.');
+}
+
+// For keys from the facebook service: when it runs out and what it may do.
+// expires is null if it never does; undefined if Meta won't say.
+export async function keyDetails(token) {
+  const d = (await ig('GET', '/debug_token', { input_token: token }, token)).data || {};
+  return { expires: d.expires_at === 0 ? null : d.expires_at ? new Date(d.expires_at * 1000) : undefined, scopes: d.scopes || [] };
 }
 
 // ---------- Saving progress back to GitHub ----------

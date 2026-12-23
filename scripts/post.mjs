@@ -1,7 +1,7 @@
 // Posts whatever in schedule.json is due, one post per run, and records it in
 // posted.json so nothing is ever posted twice.
 // DRY_RUN=1 checks the key, the account and the next week's files without posting.
-import { readJSON, writeJSON, ig, getToken, commitPush, problem, log, sleep, iso, ukTime, validateSchedule, noPermission } from './lib.mjs';
+import { readJSON, writeJSON, ig, getToken, keyDetails, commitPush, problem, log, sleep, iso, ukTime, validateSchedule, noPermission } from './lib.mjs';
 
 const DRY = !!process.env.DRY_RUN;
 const LATE_HOURS = 12; // later than this, skip and flag rather than post out of order
@@ -100,7 +100,7 @@ async function main() {
     }
     log(`Checked the files for ${soon.length} post(s) in the next 7 days: ${bad ? bad + ' problem(s)' : 'all fine'}.`);
     try {
-      const { me, src, token, uid } = await getToken();
+      const { me, src, token, uid, service } = await getToken();
       log(`Key works (${src}). Account: @${me.username}.`);
       if (me.username !== sched.account) problem(`The key belongs to @${me.username}, not @${sched.account}.`);
       try {
@@ -110,6 +110,18 @@ async function main() {
         log('::warning::' + (noPermission(e)
           ? 'The key can\'t read the numbers (how posts are doing). Posting still works. To fix it, make the key again in the Meta app with "insights" ticked.'
           : `Couldn't check whether the key can read the numbers: ${e.message}`));
+      }
+      if (service === 'facebook') {
+        const d = await keyDetails(token).catch(() => null);
+        if (d) {
+          log('The key ' + (d.expires === null ? 'never runs out.' : d.expires ? `runs out on ${d.expires.toISOString().slice(0, 10)}.` : 'has no end date that Meta would tell us.'));
+          if (d.scopes.length) log('It is allowed to: ' + d.scopes.join(', '));
+          if (d.scopes.length && !d.scopes.includes('instagram_content_publish')) problem('The key isn\'t allowed to post. Make it again in the Meta app with instagram_content_publish switched on.');
+        }
+        try {
+          const b = (await ig('GET', `/${uid}`, { fields: 'business_discovery.username(history){username,followers_count}' }, token)).business_discovery;
+          log(`It can look up other Instagram pages too (tested on @${b.username}).`);
+        } catch (e) { log(`It can't look up other Instagram pages yet: ${e.message}`); }
       }
     } catch (e) { problem(e.message); }
     log('Coming up:\n' + waiting.slice(0, 8).map((p) => `  ${ukTime(p.when)}  ${p.title}`).join('\n'));

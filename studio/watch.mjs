@@ -76,7 +76,8 @@ function youtube() {
 
 function instagram() {
   let me;
-  try { me = fb('me', { fields: 'instagram_business_account' }).instagram_business_account?.id; } catch (e) { if (e.off) throw e; }
+  try { me = (fb('me/assigned_instagram_accounts', { fields: 'id' }).data || [])[0]?.id; } catch (e) { if (e.off) throw e; }
+  if (!me) try { me = fb('me', { fields: 'instagram_business_account' }).instagram_business_account?.id; } catch (e) { if (e.off) throw e; }
   me ||= (fb('me/accounts', { fields: 'instagram_business_account' }).data || []).map((p) => p.instagram_business_account?.id).find(Boolean);
   if (!me) throw Object.assign(new Error('the key has no Instagram page linked to it'), { off: true });
   const hits = [], missing = [];
