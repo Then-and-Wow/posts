@@ -5,8 +5,8 @@ module.exports = {
    "source": "plan",
    "hook": "welcome",
    "topic": "page",
-   "date": "2026-12-27",
-   "time": "19:00",
+   "date": "2026-12-23",
+   "time": "18:00",
    "format": "Welcome post",
    "title": "Start here",
    "kind": "post",
@@ -20,7 +20,7 @@ module.exports = {
     "<h1>Sources on every post.</h1><p>We check every fact before it goes up. If we ever get one wrong, we'll fix it and say so in the comments.</p>",
     "<h2>Know someone who always says \"well, actually…\"?</h2><p>Send them this. Then follow for one surprise a day.</p><div class=\"pill\">@thenandwowhistory</div><div class=\"bar\"><span style=\"background:#67BFE9\"></span><span style=\"background:#BC1514\"></span><span style=\"background:#6E42A3\"></span><span style=\"background:#F2C212\"></span><span style=\"background:#262D33\"></span><span style=\"background:#03846E\"></span></div>"
    ],
-   "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery colour on our grid is a different kind of story, so you can find your favourite. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up tomorrow: the night cinema began. 🎬\n\n#history #historyfacts #didyouknow",
+   "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery colour on our grid is a different kind of story, so you can find your favourite. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up tonight: the Westerns that made Clint Eastwood a star.\n\n#history #historyfacts #didyouknow",
    "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
   },
   {
@@ -101,7 +101,7 @@ module.exports = {
    "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
    "hook": "news",
    "topic": "art-culture",
-   "date": "2026-12-30",
+   "date": "2026-12-23",
    "time": "19:00",
    "format": "In the news",
    "title": "In the news: the Westerns that made Clint Eastwood",

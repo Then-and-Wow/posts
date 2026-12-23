@@ -4,9 +4,9 @@
   "media_base": "https://then-and-wow.github.io/posts/",
   "posts": [
     {
-      "id": "2026-12-27-start-here",
+      "id": "2026-12-23-start-here",
       "title": "Start here",
-      "when": "2026-12-27T19:00:00+00:00",
+      "when": "2026-12-23T18:00:00+00:00",
       "labels": {
         "format": "Welcome post",
         "source": "plan",
@@ -17,14 +17,40 @@
       },
       "type": "carousel",
       "media": [
-        "media/2026-12-27-start-here/01.jpg",
-        "media/2026-12-27-start-here/02.jpg",
-        "media/2026-12-27-start-here/03.jpg",
-        "media/2026-12-27-start-here/04.jpg",
-        "media/2026-12-27-start-here/05.jpg"
+        "media/2026-12-23-start-here/01.jpg",
+        "media/2026-12-23-start-here/02.jpg",
+        "media/2026-12-23-start-here/03.jpg",
+        "media/2026-12-23-start-here/04.jpg",
+        "media/2026-12-23-start-here/05.jpg"
       ],
-      "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery colour on our grid is a different kind of story, so you can find your favourite. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up tomorrow: the night cinema began. 🎬\n\n#history #historyfacts #didyouknow",
+      "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery colour on our grid is a different kind of story, so you can find your favourite. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up tonight: the Westerns that made Clint Eastwood a star.\n\n#history #historyfacts #didyouknow",
       "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
+    },
+    {
+      "id": "2026-12-23-clint-eastwood",
+      "title": "In the news: the Westerns that made Clint Eastwood",
+      "when": "2026-12-23T19:00:00+00:00",
+      "labels": {
+        "format": "In the news",
+        "source": "trend",
+        "hook": "news",
+        "story": "fame",
+        "topic": "art-culture",
+        "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
+        "slides": 8
+      },
+      "type": "carousel",
+      "media": [
+        "media/2026-12-23-clint-eastwood/01.jpg",
+        "media/2026-12-23-clint-eastwood/02.jpg",
+        "media/2026-12-23-clint-eastwood/03.jpg",
+        "media/2026-12-23-clint-eastwood/04.jpg",
+        "media/2026-12-23-clint-eastwood/05.jpg",
+        "media/2026-12-23-clint-eastwood/06.jpg",
+        "media/2026-12-23-clint-eastwood/07.jpg",
+        "media/2026-12-23-clint-eastwood/08.jpg"
+      ],
+      "caption": "The Wild West that made Clint Eastwood a star was in Spain.\n\nAn Italian director, a story from Japan, and a cemetery built by the Spanish army. Swipe for the story behind the films that made him famous.\n\nClint Eastwood died on 22 December, aged 96. Which of his films has stayed with you?\n\nSources: NPR; The Film Foundation; Atlas Obscura (Sad Hill Cemetery); SlashFilm and Mental Floss (the bridge); the documentary Sad Hill Unearthed.\n\n#history #filmhistory #clinteastwood #westerns #cinema"
     },
     {
       "id": "2026-12-28-did-you-know",
@@ -68,32 +94,6 @@
       "video": "media/2026-12-29-guess-first/reel.mp4",
       "cover": "media/2026-12-29-guess-first/cover.jpg",
       "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
-    },
-    {
-      "id": "2026-12-30-clint-eastwood",
-      "title": "In the news: the Westerns that made Clint Eastwood",
-      "when": "2026-12-30T19:00:00+00:00",
-      "labels": {
-        "format": "In the news",
-        "source": "trend",
-        "hook": "news",
-        "story": "fame",
-        "topic": "art-culture",
-        "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
-        "slides": 8
-      },
-      "type": "carousel",
-      "media": [
-        "media/2026-12-30-clint-eastwood/01.jpg",
-        "media/2026-12-30-clint-eastwood/02.jpg",
-        "media/2026-12-30-clint-eastwood/03.jpg",
-        "media/2026-12-30-clint-eastwood/04.jpg",
-        "media/2026-12-30-clint-eastwood/05.jpg",
-        "media/2026-12-30-clint-eastwood/06.jpg",
-        "media/2026-12-30-clint-eastwood/07.jpg",
-        "media/2026-12-30-clint-eastwood/08.jpg"
-      ],
-      "caption": "The Wild West that made Clint Eastwood a star was in Spain.\n\nAn Italian director, a story from Japan, and a cemetery built by the Spanish army. Swipe for the story behind the films that made him famous.\n\nClint Eastwood died on 22 December, aged 96. Which of his films has stayed with you?\n\nSources: NPR; The Film Foundation; Atlas Obscura (Sad Hill Cemetery); SlashFilm and Mental Floss (the bridge); the documentary Sad Hill Unearthed.\n\n#history #filmhistory #clinteastwood #westerns #cinema"
     },
     {
       "id": "2026-12-31-same-time",
