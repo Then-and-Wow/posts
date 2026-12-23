@@ -3,286 +3,1092 @@
     "2026-12-23": {
       "searches": [
         {
-          "q": "james penrice",
-          "traffic": "100+",
+          "q": "cliff booth",
+          "traffic": 300,
+          "in": [
+            "ZA",
+            "PH",
+            "ES"
+          ],
           "news": [
-            "McInnes Keen To Build On Impressive Run",
-            "McInnes on 'greedy' Rangers, Penrice & attacking depth"
+            "Why Leonardo DiCaprio didn't return for Netflix's Cliff Booth – but Margot Robbie did",
+            "All Dressed Up for Trouble: Costume Designer Trish Summerville on Brad Pitt's Return as Cliff Booth"
           ]
         },
         {
-          "q": "nancy sinatra",
-          "traffic": "100+",
+          "q": "ryan joyce",
+          "traffic": 2500,
+          "in": [
+            "GB",
+            "DE"
+          ],
           "news": [
-            "Frankie Valli awarded star on Hollywood Walk of Fame in 2024",
-            "Bee Gees star pays tribute to music legend after death at 92: ‘My idol’"
+            "Licensable picture: 2027 PDC World Darts Championship",
+            "Licensable picture: Aftermath of an explosion at Chinakuri No. 3 coal mine near Asansol"
           ]
         },
         {
-          "q": "joey barton",
-          "traffic": "200+",
+          "q": "petroleum",
+          "traffic": 1100,
+          "in": [
+            "IE",
+            "NG"
+          ],
           "news": [
-            "Joey Barton: Former footballer to remain in prison over Christmas as bail application refused",
-            "Ex-Prem star Joey Barton to spend Xmas behind bars after judge refuses bail bid"
+            "Marathon Petroleum (MPC) Earned $26.59 a Share. How Much Did Buybacks Help?",
+            "Marathon Petroleum Stock Has More Than Doubled in Its Best Year Ever, and It Trades at 6 Times Forward Earnings"
           ]
         },
         {
-          "q": "sir edward troup",
-          "traffic": "500+",
+          "q": "sivasspor vs samsunspor",
+          "traffic": 1000,
+          "in": [
+            "ZA",
+            "NG"
+          ],
           "news": [
-            "'Pensioners should pay National Insurance', says former HMRC Permanent Secretary and tax lawyer",
-            "'Pensioners should pay more tax!' LBC star sparks outrage with bombshell statement"
+            "Sivasspor Taraftarlarından Filistin'e Destek Mesajı",
+            "Samsunspor 2 golle son 16'da"
+          ]
+        },
+        {
+          "q": "cutremur",
+          "traffic": 300,
+          "in": [
+            "GB",
+            "IT"
+          ],
+          "news": [
+            "Cutremur în România, azi, 23 decembrie 2026. Seism cu magnitudinea de 3,1 în zona Făgăraș",
+            "Cutremur în România, miercuri la prânz. Ce magnitudine a avut seismul?"
+          ]
+        },
+        {
+          "q": "michael jordan",
+          "traffic": 300,
+          "in": [
+            "AU",
+            "ZA"
+          ],
+          "news": [
+            "Stephen A. Smith says LeBron James ‘hasn't been him’ in Michael Jordan Nike comparison",
+            "Stephen A. Smith says LeBron James ‘hasn’t been him’ in Michael Jordan Nike comparison"
           ]
         },
         {
           "q": "sydney thunder vs adelaide strikers standings",
-          "traffic": "200+",
+          "traffic": 10000,
+          "in": [
+            "AU"
+          ],
           "news": [
-            "Big Bash League 2026-27 LIVE: Adelaide Strikers vs Sydney Thunder - cricket score & commentary",
-            "Cricket betting tips: Big Bash daily preview - Adelaide Strikers v Sydney Thunder"
+            "Thunder's Scott problems: Strikers cruise to BBL|16 victory",
+            "All-round Liam Scott stars as Strikers complete double over Thunder"
           ]
         },
         {
-          "q": "alternative christmas message",
-          "traffic": "1000+",
+          "q": "road warriors vs tnt katropa",
+          "traffic": 10000,
+          "in": [
+            "PH"
+          ],
           "news": [
-            "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
-            "Lucy Beaumont her show have been ‘turned down’ since Walliams whistleblowing"
+            "RHJ sets tone in Game 4 win as TNT levels finals series vs. NLEX",
+            "Game 4: Burton status holds key"
           ]
         },
         {
-          "q": "horner leclerc formula 1 news",
-          "traffic": "100+",
+          "q": "police",
+          "traffic": 5000,
+          "in": [
+            "ZA"
+          ],
           "news": [
-            "Why Horner should be Ferrari's first choice to replace Vasseur",
-            "Christian Horner receives Ferrari boost after demands of rival candidate emerge – report"
+            "This is a war we must not lose - Lesufi",
+            "Police at scene of suspected mass shooting in Joburg's West Rand"
           ]
         },
         {
-          "q": "richard taylor",
-          "traffic": "1000+",
+          "q": "pirates chiefs coca-cola partnership",
+          "traffic": 5000,
+          "in": [
+            "ZA"
+          ],
           "news": [
-            "Club Statement",
-            "Bolton Wanderers defender Richard Taylor charged with rape"
+            "Orlando Pirates and Coca-Cola Announce New Partnership",
+            "Orlando Pirates and Kaizer Chiefs announce commercial partnership with global beverage giants Coca-Cola"
           ]
         },
         {
-          "q": "uk argentina trade dispute falklands",
-          "traffic": "500+",
+          "q": "philippines",
+          "traffic": 5000,
+          "in": [
+            "PH"
+          ],
           "news": [
-            "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-            "Colonial Possession as Title by Default: The Coastal State Rule in ITLOS’s South-West Atlantic Ocean Order"
+            "Gloria Macapagal Arroyo congratulates Sotto on VP nomination",
+            "VP Sotto to take his oath before Justice Leonen Dec. 24 – SC"
           ]
         },
         {
-          "q": "bristol city f.c.",
-          "traffic": "200+",
+          "q": "bank",
+          "traffic": 5000,
+          "in": [
+            "NG"
+          ],
           "news": [
-            "A message to supporters",
-            "'Disappointing and embarrassing' - what now for Bristol City?"
+            "ProvidusUnity Bank Emerges Diaspora Bank of the Year",
+            "ProvidusUnity named Diaspora Bank of the Year award"
+          ]
+        },
+        {
+          "q": "defesa civil",
+          "traffic": 5000,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa",
+            "Primeira onda de calor do verão começa hoje"
+          ]
+        },
+        {
+          "q": "nitin kumar",
+          "traffic": 2000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "World Darts Championship: Nitin Kumar, Ryan Searle, Michael van Gerwen and Damon Heta all in second-round action at Alexandra Palace",
+            "World Darts Championship Day 13 Tips: Back MVG in four sets and 20/1 Acca Christmas cracker"
+          ]
+        },
+        {
+          "q": "executor",
+          "traffic": 2000,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "The Will Split Their Parents' $1.8 Million Four Ways. One Sister Drained the Accounts First. The Other Spent $90,000 on an Appeal, and Three Judges Ordered the Money Put Back",
+            "Paris Jackson Challenges Michael Jackson Estate Executor Over Alleged Lavish Spending"
+          ]
+        },
+        {
+          "q": "sigourney weaver",
+          "traffic": 2000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Sigourney Weaver set to become British citizen before Christmas",
+            "Alien star Sigourney Weaver reveals surprise move to become British citizen before Christmas"
+          ]
+        },
+        {
+          "q": "qantaslink",
+          "traffic": 2000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Christmas flights cut as Australian regional pilots battle Qantas",
+            "What Can a Regional Jet Tell You About a Pilot Contract?"
+          ]
+        },
+        {
+          "q": "luftstreitkräfte finnlands",
+          "traffic": 2000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Finnland: Luftwaffe fängt Flugobjekt ab",
+            "Finnische Luftwaffe fängt mutmaßliche Drohne ab - Herkunft unklar"
+          ]
+        },
+        {
+          "q": "schwedische königsfamilie",
+          "traffic": 2000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Königin Silvia wird 83: Hof veröffentlicht Geburtstagsporträt mit ungewöhnlichem Detail",
+            "Königin Silvia wird 83: Hof veröffentlicht Geburtstagsporträt mit ungewöhnlichem Detail"
+          ]
+        },
+        {
+          "q": "ingreso",
+          "traffic": 2000,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "La Seguridad Social concede entre 57,50 y 115 euros al mes a las parejas con un hijo menor de edad que no puedan cobrar el Ingreso Mínimo Vital por superar el límite de ingresos",
+            "Ayuda por hijo a cargo de la Seguridad Social: cómo solicitarla aunque no cobres el Ingreso Mínimo Vital"
+          ]
+        },
+        {
+          "q": "anticipazioni forbidden fruit",
+          "traffic": 2000,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Forbidden Fruit e Tutto per la mia famiglia: le anticipazioni di oggi 23 dicembre",
+            "\"Cagatay ha un'amante\""
+          ]
+        },
+        {
+          "q": "ristorante",
+          "traffic": 2000,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Tangente da 30mila euro al ristorante, video incastra due militari della Gdf",
+            "Ristoratore paga 30mila euro a due finanzieri: la mazzetta filmata in un locale di Gallarate, chiuse le indagini per induzione indebita"
+          ]
+        },
+        {
+          "q": "zazie beetz",
+          "traffic": 1000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Video Zazie Beetz talks season finale of 'Nocturne'",
+            "Who Is Zazie Beetz? Nocturne, Atlanta and Her Movie Roles"
+          ]
+        },
+        {
+          "q": "uncontacted tribe brazil",
+          "traffic": 1000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+            "Isolated Amazon Tribe Tests Brazil's No-Contact Policy"
+          ]
+        },
+        {
+          "q": "supermoon christmas eve",
+          "traffic": 1000,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "How to see the year's biggest supermoon just before Christmas",
+            "The Perigee Supermoon, 2026's biggest, brightest Full Moon, shines this week"
+          ]
+        },
+        {
+          "q": "church",
+          "traffic": 1000,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Jordan executes three men over deadly church shooting",
+            "Jordan executes three men over deadly church attack"
+          ]
+        },
+        {
+          "q": "boxing day",
+          "traffic": 1000,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Murphy, Konstas back in Test frame as injuries mar India plans",
+            "Renshaw in doubt for Boxing Day after battling through running session"
+          ]
+        },
+        {
+          "q": "daniel kinahan",
+          "traffic": 1000,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Daniel Kinahan to remain in prison over Christmas as bail hearing pushed back",
+            "Who is Joe Brolly, the sports pundit and barrister representing Daniel Kinahan?"
+          ]
+        },
+        {
+          "q": "airplane",
+          "traffic": 1000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Stowaway caught hiding in airplane bathroom delays flight 5 hours",
+            "Unauthorized passenger delays Hawaiian Airlines flight bound for LAX"
+          ]
+        },
+        {
+          "q": "warriors vs mavericks",
+          "traffic": 1000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Steve Kerr’s pregame madness screamed for Warriors to make a trade",
+            "Flagg’s poise at 20 is something to marvel at"
+          ]
+        },
+        {
+          "q": "wage",
+          "traffic": 1000,
+          "in": [
+            "NG"
+          ],
+          "news": [
+            "The Economic Dangers of a $25 Federal Minimum Wage",
+            "'Exactly What Our Constituents Are Demanding': Will a New Congress Raise the Federal Minimum Wage?"
+          ]
+        },
+        {
+          "q": "mehrwertsteuer-erhöhung",
+          "traffic": 1000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Merz öffnet die Tür zur Mehrwertsteuererhöhung",
+            "Steuern: Was Sie zur Mehrwertsteuer 2027 wissen müssen"
+          ]
+        },
+        {
+          "q": "auray",
+          "traffic": 1000,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "Accident mortel sur une route nationale du Morbihan : un piéton décédé et quatre personnes blessées",
+            "Piéton mortellement fauché sur la RN 165 à Auray : le parquet livre les premiers éléments de l’enquête"
+          ]
+        },
+        {
+          "q": "jalisco",
+          "traffic": 1000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Así se vio envuelto un escritor de fantasía en un feminicidio en México",
+            "Condenan detención de escritor en Jalisco"
+          ]
+        },
+        {
+          "q": "tormenta de nieve",
+          "traffic": 1000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Camiones volcados y viviendas dañadas: un tornado mortal azota Texas",
+            "Condiciones de ventisca complican los viajes de fin de año en EEUU; tornado en Texas deja 1 muerto"
+          ]
+        },
+        {
+          "q": "吉岡里帆",
+          "traffic": 1000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "川口春奈を抜いて次のCM女王に!? 「豊臣兄弟！」で一皮むけた人気女優が“カワイイ”だけから“演技派”に（デイリー新潮）",
+            "ええええ！ 吉岡里帆が大河『豊臣兄弟！』での“奇跡”告白 撮影後の裏話に「すごいタイミング」「お疲れ様でした」"
+          ]
+        },
+        {
+          "q": "みなみかわ",
+          "traffic": 1000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "今年日本一面白かった芸人決定★",
+            "みなみかわ、8年前に芸人を引退する予定だった 妻が明かす「絶対辞めるなと言って本当によかった」（スポニチアネックス）"
+          ]
+        },
+        {
+          "q": "ザギトワ",
+          "traffic": 1000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "フィギュア・ザギトワが競技引退",
+            "ロシア・フィギュアのザギトワ選手が競技引退 「日本でのイベント参加したい」"
+          ]
+        },
+        {
+          "q": "colossal biosciences dire wolf project",
+          "traffic": 500,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "There’s Disturbing News About the Dire Wolf Experiment. But Not As Disturbing As What Comes Next.",
+            "A Genetics Firm Said It Recreated Extinct Dire Wolves. Here’s What Really Happened."
+          ]
+        },
+        {
+          "q": "silas demary jr",
+          "traffic": 500,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+            "Silas Demary Jr. Set for Surgery, Latest on UConn Star's Timeline to Return from Injury"
+          ]
+        },
+        {
+          "q": "tini stoessel",
+          "traffic": 500,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "‘t&r 19.12.26’: TINI y Rodrigo De Paul comparten fotos oficiales de su boda",
+            "Así fue la exclusiva boda de Tini Stoessel y Rodrigo De Paul: \"La noche más increíble de mi vida\""
+          ]
+        },
+        {
+          "q": "canara bank",
+          "traffic": 500,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Your Bank OTPs And SMS Alerts Could Soon Look Different. Here's Why",
+            "New rules for SMS notifications for small digital transactions, including UPI: Here’s what to know"
+          ]
+        },
+        {
+          "q": "కమిందు మెండిస్",
+          "traffic": 500,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Naman Dhir: నమన్ ధీర్‌కు ఐసీసీ షాక్.. మ్యాచ్‌ ఫీజులో 15 శాతం కోత",
+            "IND vs SL T20: లంక బ్యాటర్‌కు సెండాఫ్ ఇచ్చిన నమన్ ధీర్.. ఐసీసీ భారీ జరిమానా..!"
+          ]
+        },
+        {
+          "q": "boeing 787-9",
+          "traffic": 500,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Air India to deploy new Boeing 787-9 aircraft on all Mumbai-New York flights from January 9",
+            "Air India Brings Premium Economy To Mumbai-New York Flights From January 9: What Changes For Flyers"
+          ]
+        },
+        {
+          "q": "কর্মকর্তা",
+          "traffic": 500,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "পলায়ন ও অসদাচরণ: চাকরি হারালেন ডিআইজিসহ দুই পুলিশ কর্মকর্তা",
+            "ডিআইজি বিপ্লবসহ পুলিশের তিন ঊর্ধ্বতন কর্মকর্তা বরখাস্ত"
+          ]
+        },
+        {
+          "q": "pce data",
+          "traffic": 500,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Gold holds steady ahead of key US inflation data",
+            "Gold holds ground ahead of US inflation data"
+          ]
+        },
+        {
+          "q": "bank investigator fraud ontario",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "A $25K Louis Vuitton bag was purchased with her cut-up credit card. Now she’s on the hook for the bill",
+            "Woman out almost $25K after fraudsters collect destroyed credit card"
+          ]
+        },
+        {
+          "q": "artificial intelligence",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Opinion | South Korea Sends America a Warning About A.I.",
+            "Modu AI: Trying out South Korea's government-backed 'AI for All' chatbot"
+          ]
+        },
+        {
+          "q": "mosaic",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+            "Alexander the Great's ancient 'paradise garden' mosaic is unearthed"
+          ]
+        },
+        {
+          "q": "qatar airways",
+          "traffic": 500,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Qatar Airways wins right to double number of Virgin flights to Doha",
+            "Western Sydney opens to Europe as first Qatar Airways flights go on sale"
+          ]
+        },
+        {
+          "q": "oil",
+          "traffic": 500,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Oil falls after Trump says no immediate plan on Iran",
+            "Oil climbs as tanker attacks escalate near Strait of Hormuz"
+          ]
+        },
+        {
+          "q": "house",
+          "traffic": 500,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Funerals being held for three killed in Derry house fire",
+            "‘There are no answers’: Derry area ‘shocked and grieving’ after three deaths in house fire"
+          ]
+        },
+        {
+          "q": "paul scholes",
+          "traffic": 500,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Paul Scholes suggests Man United make move for legendary 38-year-old striker",
+            "Paul Scholes tells Man United to make shock move for striker, 38, as Ivan Toney deal ruled out"
+          ]
+        },
+        {
+          "q": "salmonella",
+          "traffic": 500,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Cause of deadly UK salmonella outbreak identified",
+            "Deadly salmonella outbreak ‘most likely’ caused by pre-cut mango"
+          ]
+        },
+        {
+          "q": "countdown",
+          "traffic": 500,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "SpaceX successfully catches booster after Starship rocket launch",
+            "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success"
+          ]
+        },
+        {
+          "q": "rangiora",
+          "traffic": 500,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Two people taken to hospital after fire breaks out in Rangiora",
+            "Two injured, one seriously, in large Rangiora fire"
+          ]
+        },
+        {
+          "q": "full moon nz",
+          "traffic": 500,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Cold supermoon: 2026’s biggest, brightest full moon to light up NZ skies",
+            "How to see the supermoon this Christmas"
+          ]
+        },
+        {
+          "q": "burglary",
+          "traffic": 500,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Police seek three people seen on CCTV before 77yo assaulted in Hamilton burglary",
+            "Images released after woman, 77, assaulted in Heaphy Terrace"
+          ]
+        },
+        {
+          "q": "tinkler leaves durban city",
+          "traffic": 500,
+          "in": [
+            "ZA"
+          ],
+          "news": [
+            "Official: Tinkler And Durban City Call It Quits!",
+            "58 games, 4 coaches: Who's next in PSL club's firing line?"
+          ]
+        },
+        {
+          "q": "alden and marian issue",
+          "traffic": 500,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "Alden Richards breaks silence on alleged rift with Marian Rivera",
+            "Alden Richards breaks silence on Xian Gaza's allegations involving condo unit, borrowed watches"
+          ]
+        },
+        {
+          "q": "dangote refinery",
+          "traffic": 500,
+          "in": [
+            "NG"
+          ],
+          "news": [
+            "Dangote Refinery reviews measures to meet NGX’s new rule",
+            "Dangote Refinery to raise free float to meet new NGX rules"
+          ]
+        },
+        {
+          "q": "access bank entry level",
+          "traffic": 500,
+          "in": [
+            "NG"
+          ],
+          "news": [
+            "The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail) 2027 for young Nigerian graduates.",
+            "Apply now: Access Bank opens 2026 entry level training programme"
+          ]
+        },
+        {
+          "q": "karagümrük – rizespor",
+          "traffic": 500,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Fatih Karagümrük - Rizespor maçı ne zaman, saat kaçta, hangi kanalda? İşte muhtemel 11'ler",
+            "Atmacalar kupa turu için sahaya çıkıyor"
+          ]
+        },
+        {
+          "q": "logement social",
+          "traffic": 500,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "Logement social : six communes épinglées par le préfet des Pyrénées-Orientales, l'une d'entre elles n'a réalisé aucune de ses obligations alors que 20 000 demandes de HLM sont en cours",
+            "Logements sociaux : le Var fait des progrès, mais il reste encore beaucoup à faire"
+          ]
+        },
+        {
+          "q": "citroën",
+          "traffic": 500,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "Stellantis ferme Rennes et Sochaux ; bond de Leapmotor",
+            "Automobile : pourquoi autant d’usines à l’arrêt"
+          ]
+        },
+        {
+          "q": "tesla",
+          "traffic": 500,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Tesla Model 3 e Model Y diventano prese di corrente: arriva in Italia l'adattatore, ma non per tutti",
+            "Tesla Model 3 e Model Y diventano power bank: arriva il V2L in Europa"
+          ]
+        },
+        {
+          "q": "fatma ruffini",
+          "traffic": 500,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "“Iva Zanicchi conduceva in ciabatte perché aveva male ai piedi, Insinna carattere impossibile, Ambra mi ha delusa”: parla Fatma Ruffini",
+            "Ambra Angiolini umilia Fatma Ruffini: \"Mi costringeva a vestirmi nero perché ero grassa\" | \"Tante angherie\""
+          ]
+        },
+        {
+          "q": "advogado",
+          "traffic": 500,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Polícia Federal abre inquérito para investigar advogado que ameaçou matar Lula e apoiadores do PT",
+            "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula"
+          ]
+        },
+        {
+          "q": "clima hermosillo",
+          "traffic": 500,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Frente frío 14 mantiene mañanas frías en Hermosillo; temperaturas subirán hasta 24 °C en Navidad",
+            "Este miércoles será el día más frío de la semana en Hermosillo: Así es el pronóstico"
+          ]
+        },
+        {
+          "q": "エバース 佐々木 熱愛",
+          "traffic": 500,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "『かまいガチ』「ちょうど5kg太るねん」1時間SP ロケ当日にエバース佐々木の熱愛発覚で仲間割れ（TV LIFE web）",
+            "画像・写真 | エバース佐々木、熱愛報道“2時間前”に番組収録 共演芸人から総ツッコミ＆町田とケンカも 2枚目"
+          ]
+        },
+        {
+          "q": "forex factory",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Third-Quarter U.S. GDP Grew at 4.3% in Third Estimate",
+            "US economy grew at a 4.3% pace in third quarter"
+          ]
+        },
+        {
+          "q": "steelers mike mccarthy frustration",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Stephen A: 'Mike McCarthy should be fired the minute the season is over'",
+            "Maybe Aaron Rodgers was right about Mike McCarthy after all"
+          ]
+        },
+        {
+          "q": "curry barker",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Get Exclusive Sneak Peek at Curry Barker’s ‘Anything But Ghosts’",
+            "Curry Barker’s ‘Anything But Ghosts’ Trailer Reveals First Footage of Horror Comedy With Cooper Tomlinson, Bryce Dallas Howard, Aaron Paul"
+          ]
+        },
+        {
+          "q": "bryce underwood qb future",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Six fits for Michigan QB Bryce Underwood in transfer portal",
+            "QB Bryce Underwood, once a No. 1-ranked recruit, to leave Michigan"
+          ]
+        },
+        {
+          "q": "economic calendar",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "PPI, Retail Sales Test Hawkish Fed",
+            "US Retail Sales and PMIs Awaited as Traders Assess Fed Rate Path"
+          ]
+        },
+        {
+          "q": "jacksonville state football",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "College Football Picks, Predictions: Our 4 Best Bets for Wednesday, Dec. 23",
+            "Louisiana seeks tenth win in New Orleans Bowl rematch vs Jacksonville State"
+          ]
+        },
+        {
+          "q": "macaulay culkin",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Home Alone sequel: Macaulay Culkin returns as adult Kevin McCallister in new Disney film",
+            "Home Alone legend 'snubbed from reboot' of Christmas classic despite star Macaulay Culkin signing up"
+          ]
+        },
+        {
+          "q": "helen mirren",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Helen Mirren, 81: ‘It’s Not Particularly Different From Being 61, Honestly’"
+          ]
+        },
+        {
+          "q": "director banned over tax arrears",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Aberdeen security boss banned after his two companies failed to pay £270,000 tax debts",
+            "Scottish business director banned over unpaid £270,000 tax bill"
+          ]
+        },
+        {
+          "q": "majoras mask remake",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Zelda: Majora's Mask remake is unlikely, says ex-Nintendo dev, because unlike 26 years ago, \"there's no corners that they can cut\" after Ocarina of Time",
+            "Former Nintendo Dev Casts Doubt on Zelda: Majora's Mask Remake"
           ]
         }
       ],
       "wikipedia": [
         {
-          "article": "Rav Wilding",
-          "views": 118300,
-          "rise": 84.5
-        },
-        {
-          "article": "Nick Cannon",
-          "views": 25400,
-          "rise": 2
+          "article": "Tommy DeVito (American football)",
+          "views": 241253,
+          "rise": 34.2
         },
         {
           "article": "Frankie Valli",
-          "views": 24500,
-          "rise": 16.3
+          "views": 186284,
+          "rise": 23.7
         },
         {
           "article": "The Legend of Zelda (film)",
-          "views": 24400,
-          "rise": 20.3
-        },
-        {
-          "article": "Joanne Young",
-          "views": 22300,
-          "rise": 14.9
-        },
-        {
-          "article": "Henry Coates",
-          "views": 21100,
-          "rise": 15.1
-        },
-        {
-          "article": "Chantelle Houghton",
-          "views": 21100,
-          "rise": 17.6
-        },
-        {
-          "article": "Raye",
-          "views": 18300,
-          "rise": 8.7
-        },
-        {
-          "article": "The Secret Diary of Adrian Mole, Aged 13¾ (2026 TV series)",
-          "views": 18200,
-          "rise": 15.2
-        },
-        {
-          "article": "Raymond van Barneveld",
-          "views": 18200,
-          "rise": 12.1
-        },
-        {
-          "article": "Oliver Savell",
-          "views": 17400,
-          "rise": 11.6
-        },
-        {
-          "article": "Operation Mincemeat (film)",
-          "views": 17100,
-          "rise": 14.3
+          "views": 183252,
+          "rise": 26
         },
         {
           "article": "Richard Portnow",
-          "views": 16800,
+          "views": 158334,
+          "rise": 22.5
+        },
+        {
+          "article": "XXX: Return of Xander Cage",
+          "views": 138081,
+          "rise": 11.4
+        },
+        {
+          "article": "Rav Wilding",
+          "views": 121790,
+          "rise": 17.3
+        },
+        {
+          "article": "Nick Cannon",
+          "views": 99390,
+          "rise": 2.6
+        },
+        {
+          "article": "PMSF",
+          "views": 98887,
           "rise": 14
         },
         {
-          "article": "Jamie Laing",
-          "views": 16700,
-          "rise": 11.9
+          "article": "XXX: State of the Union",
+          "views": 96493,
+          "rise": 13.7
         },
         {
-          "article": "Operation Mincemeat",
-          "views": 16300,
-          "rise": 13.6
-        },
-        {
-          "article": "Alysson (footballer, born 2006)",
-          "views": 14300,
-          "rise": 11.9
+          "article": "XXX (2002 film)",
+          "views": 96086,
+          "rise": 2
         },
         {
           "article": "Bo Bragason",
-          "views": 14000,
-          "rise": 11.7
-        },
-        {
-          "article": "It's a Wonderful Life",
-          "views": 13400,
-          "rise": 5.2
-        },
-        {
-          "article": "Lisa McGrillis",
-          "views": 13000,
-          "rise": 8.7
-        },
-        {
-          "article": "Tamzin Outhwaite",
-          "views": 12400,
-          "rise": 10.3
-        },
-        {
-          "article": "Benjamin Evan Ainsworth",
-          "views": 12200,
-          "rise": 10.2
+          "views": 94089,
+          "rise": 13.4
         },
         {
           "article": "Sam Neill",
-          "views": 12100,
-          "rise": 10.1
+          "views": 84979,
+          "rise": 12.1
         },
         {
-          "article": "Diego Maradona",
-          "views": 11900,
-          "rise": 9.9
-        },
-        {
-          "article": "Jude Bellingham",
-          "views": 11600,
-          "rise": 7.7
-        },
-        {
-          "article": "Gary Anderson (darts player)",
-          "views": 11100,
-          "rise": 9.3
-        },
-        {
-          "article": "Anthony Barry (footballer)",
-          "views": 11100,
-          "rise": 9.3
+          "article": "Benjamin Evan Ainsworth",
+          "views": 82425,
+          "rise": 11.7
         },
         {
           "article": "Lance Henriksen",
-          "views": 11100,
-          "rise": 9.3
+          "views": 81652,
+          "rise": 11.6
         },
         {
-          "article": "James Stewart",
-          "views": 10800,
-          "rise": 4.2
+          "article": "Lauren Boebert",
+          "views": 81547,
+          "rise": 11.6
         },
         {
-          "article": "Rock Hudson",
-          "views": 10100,
-          "rise": 8.4
-        },
-        {
-          "article": "Chris Rea",
-          "views": 9900,
-          "rise": 2.5
-        },
-        {
-          "article": "Carol Kirkwood",
-          "views": 9500,
-          "rise": 7.9
+          "article": "John McEntee (political aide)",
+          "views": 76372,
+          "rise": 10.8
         },
         {
           "article": "Uli Latukefu",
-          "views": 9500,
-          "rise": 7.9
+          "views": 75873,
+          "rise": 10.8
         },
         {
           "article": "Amanda Bynes",
-          "views": 9400,
-          "rise": 7.8
+          "views": 75144,
+          "rise": 10.7
         },
         {
-          "article": "Gian van Veen",
-          "views": 9300,
-          "rise": 7.8
+          "article": "Mariah Carey",
+          "views": 67438,
+          "rise": 2.4
         },
         {
-          "article": "Michael Ball",
-          "views": 8700,
+          "article": "Sean P. Stellato",
+          "views": 51189,
           "rise": 7.3
         },
         {
-          "article": "Donna Reed",
-          "views": 8600,
-          "rise": 6.1
+          "article": "2026 in film",
+          "views": 50302,
+          "rise": 2.9
         },
         {
-          "article": "Tina Daheley",
-          "views": 8600,
-          "rise": 7.2
+          "article": "Simon Helberg",
+          "views": 43973,
+          "rise": 6.2
         },
         {
-          "article": "Adrian Mole",
-          "views": 8600,
-          "rise": 7.2
+          "article": "Dichen Lachman",
+          "views": 41446,
+          "rise": 5.9
         },
         {
-          "article": "Nick Park",
-          "views": 8500,
-          "rise": 7.1
+          "article": "John Bentinck, 5th Duke of Portland",
+          "views": 41232,
+          "rise": 5.9
         },
         {
-          "article": "Kelly Macdonald",
-          "views": 8200,
-          "rise": 6.8
+          "article": "Michael Bolton",
+          "views": 39741,
+          "rise": 5.6
+        },
+        {
+          "article": "Wes Ball",
+          "views": 39476,
+          "rise": 5.6
+        },
+        {
+          "article": "Diego Maradona",
+          "views": 38343,
+          "rise": 5.4
+        },
+        {
+          "article": "National Payments Corporation of India",
+          "views": 37903,
+          "rise": 3.7
+        },
+        {
+          "article": "Joanne Young",
+          "views": 36887,
+          "rise": 5.2
+        },
+        {
+          "article": "Henry Coates",
+          "views": 36065,
+          "rise": 4.9
+        },
+        {
+          "article": "The Four Seasons (band)",
+          "views": 35467,
+          "rise": 5
+        },
+        {
+          "article": "Starship flight 16",
+          "views": 34550,
+          "rise": 4.9
+        },
+        {
+          "article": "It's a Wonderful Life",
+          "views": 34087,
+          "rise": 2.1
+        },
+        {
+          "article": "Alysson (footballer, born 2006)",
+          "views": 33429,
+          "rise": 4.7
+        },
+        {
+          "article": "Universe of The Legend of Zelda",
+          "views": 30263,
+          "rise": 4.3
+        },
+        {
+          "article": "Winter solstice",
+          "views": 30025,
+          "rise": 4.3
+        },
+        {
+          "article": "The Legend of Zelda",
+          "views": 29947,
+          "rise": 4.3
+        },
+        {
+          "article": "Bob Gaudio",
+          "views": 29128,
+          "rise": 4.1
+        },
+        {
+          "article": "Brittany Bell",
+          "views": 28150,
+          "rise": 3.3
+        },
+        {
+          "article": "Carlos Tevez",
+          "views": 27926,
+          "rise": 4
         }
       ]
     }
