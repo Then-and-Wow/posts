@@ -62,8 +62,24 @@ async function makeContainer(p, uid, token, urls) {
     if (p.trial) params.trial_params = JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' });
     else params.share_to_feed = 'true';
     if (p.cover) params.cover_url = url(p.cover);
+    if (p.audio) {
+      // A song from Instagram's own list, over our video. Songs can be withdrawn
+      // at any time, so if it's refused the Reel goes out with our own music.
+      try {
+        const audio_configuration = JSON.stringify({ audio_id: String(p.audio.id), audio_volume: 100, video_volume: 1 });
+        const c = await ig('POST', `/${uid}/media`, { ...params, audio_configuration }, token);
+        await waitReady(c.id, token, 10);
+        log(`Music: ${p.audio.title} (${p.audio.artist}).`);
+        p.music = 'trending';
+        return c.id;
+      } catch (e) {
+        if (e.network) throw e;
+        log(`::warning::Instagram wouldn't use "${p.audio.title}", so this Reel has our own music instead: ${e.message}`);
+      }
+    }
     const c = await ig('POST', `/${uid}/media`, params, token);
     await waitReady(c.id, token, 15);
+    p.music = 'ours';
     return c.id;
   }
   if (p.type === 'image') {
@@ -228,7 +244,7 @@ async function main() {
   }
 
   const info = await ig('GET', `/${media.id}`, { fields: 'permalink' }, token).catch(() => ({}));
-  posted[p.id] = { status: 'posted', at: iso(), media_id: media.id, permalink: info.permalink || null };
+  posted[p.id] = { status: 'posted', at: iso(), media_id: media.id, permalink: info.permalink || null, ...(p.music && { music: p.music }) };
   save(`Posted ${p.id}`);
   if (p.story && !p.trial) {
     posted[p.id].story = await shareStory(p, uid, token);

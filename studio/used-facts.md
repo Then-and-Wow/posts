@@ -16,13 +16,20 @@ One line per fact. Check here before using any fact, and never repeat one.
 - September means "seventh month" (early Roman calendar).
 - Leap year rule: not if divisible by 100 unless divisible by 400 (1900 no, 2000 yes).
 
-- (The 1752, Sweden, UK tax year and 26-seconds facts are in two finished posts moved to the week of 11 January.)
+- Sweden's 30 February (1712), the UK tax year's 6 April, and today's calendar being 26 seconds a year too long (30 December).
+- (The 1752 facts are in a finished post moved to the week of 11 January.)
 - First Lumière paying show: 28 December 1895, basement of the Grand Café, Paris; about 35 people, one franc, ten films under a minute; the hose joke is often called the first film comedy.
 - The Lumière train film wasn't shown that night, and the fleeing crowd is a legend (Loiperdinger, 2004).
 - Méliès offered 10,000 francs for the Lumières' machine; made A Trip to the Moon in 1902.
 - The Skladanowsky brothers charged an audience for moving pictures in Berlin on 1 November 1895.
 - A Fistful of Dollars (1964) was filmed in Spain and closely followed Kurosawa's Yojimbo; settled, reportedly for 15%.
 - Spanish soldiers built the Sad Hill cemetery (about 5,000 graves, near Burgos) for The Good, the Bad and the Ugly; fans dug it out from 2015. The film's bridge was blown up by mistake and rebuilt by the army.
+
+## Launch week, 23 to 26 Dec 2026: Christmas
+- Frankenstein was published on 1 January 1818, without Mary Shelley's name; Silent Night was first sung on 24 December 1818 in Oberndorf (Mohr on guitar). No evidence that mice ate the organ.
+- England's Parliament abolished Christmas, Easter and Whitsun in June 1647; shops had to open on 25 December; the Canterbury "Plum Pudding Riots" that Christmas Day; ban ended 1660.
+- Massachusetts fined people five shillings for keeping Christmas, 1659 to 1681; no prosecution has been found (Nissenbaum).
+- Red-suited Santas came decades before Coca-Cola's 1931 adverts. Matthew never says how many wise men, or calls them kings. The X in Xmas is the Greek letter chi; spellings like it go back to the 1500s.
 
 ## Week of 4 Jan 2027: Everyday things, surprising origins
 - The sandwich and the 4th Earl of Sandwich: the gambling story comes from Pierre-Jean Grosley (visited London 1765); biographer N.A.M. Rodger thinks he ate at his desk; Gibbon's journal mentions "a Sandwich" in 1762.

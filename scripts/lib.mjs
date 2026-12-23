@@ -216,6 +216,7 @@ export function validateSchedule(sched) {
       if (!/\.(jpe?g|mp4)$/i.test(p.story)) errs.push(`${where}: the story must be a JPEG or an MP4`);
     }
     if (p.alt && p.alt.length !== p.media?.length) errs.push(`${where}: needs one description per slide`);
+    if (p.audio && (p.type !== 'reel' || !/^\d+$/.test(p.audio.id || '') || !p.audio.title)) errs.push(`${where}: music needs a Reel, an id from audio.json and a title`);
     if (p.trial && p.type !== 'reel') errs.push(`${where}: only a Reel can be a trial`);
     for (const f of files) if (!f || !exists(f)) errs.push(`${where}: missing file ${f}`);
     if (p.type !== 'story') {

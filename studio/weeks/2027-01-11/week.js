@@ -23,30 +23,6 @@ module.exports = {
    "caption": "In 1752, Britain deleted 11 days. 📅\n\nPeople went to bed on Wednesday 2 September and woke up on Thursday 14 September. Swipe to see why, and how 1751 ended up only 282 days long.\n\nBirthday between 3 and 13 September? In 1752 it didn't happen. Send this to someone who'd have lost theirs.\n\nSources: Calendar (New Style) Act 1750; History Today; JSTOR Daily.\n\n#history #historyfacts #didyouknow #britishhistory #calendar",
    "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it).",
    "week": "How the calendar got weird"
-  },
-  {
-   "slug": "true-or-false",
-   "story": "origins",
-   "source": "plan",
-   "hook": "challenge",
-   "topic": "calendar-time",
-   "date": "2027-01-13",
-   "time": "19:00",
-   "format": "True or false?",
-   "title": "True or false? Calendar claims",
-   "kind": "post",
-   "slides": [
-    "<div class=\"kicker\">True or false?</div><h1>3 calendar claims. Only one is false.</h1><p class=\"big\">Keep score, then swipe.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"card\"><h2>Sweden once had a 30&nbsp;February.</h2></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1700 Sweden tried to switch calendars slowly, by skipping leap days. It got muddled, gave up, and added an extra day in 1712 to get back in line.</p><p class=\"big\">That day was 30 February.</p>",
-    "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h3>The UK tax year starts on 6 April because of the 11 days Britain skipped in 1752.</h3></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp\">True</div><p>The tax year used to start on 25 March. When 11 days were cut, the Treasury moved the start 11 days later, so it still got a full year of tax. A leap-year mismatch in 1800 added one more day: 6 April.</p>",
-    "<div class=\"label\">Claim 3 of 3</div><div class=\"card\"><h2>The calendar we use today is perfectly accurate.</h2></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 3 of 3</div><div class=\"stamp f\">False</div><p>It's about 26 seconds a year too long. That adds up to a whole extra day roughly every 3,000 years.</p><p class=\"big\">Not our problem.</p>",
-    "<h1>How many did you get?</h1><p>Comment your score out of 3, then send this to someone and see if they beat it.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
-   ],
-   "caption": "True or false? Three calendar claims, and only one is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: timeanddate.com (30 February 1712); The Conversation and Country Life (the UK tax year); Monash University and timeanddate.com (calendar accuracy).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia",
-   "week": "How the calendar got weird"
   }
  ]
 };

@@ -131,6 +131,8 @@ def main():
                 Image.open(os.path.join(src, f'slide-{k}.png')).convert('RGB').save(os.path.join(dst, f'{k:02d}.jpg'), 'JPEG', quality=92, subsampling=0, optimize=True)
                 files.append(f'{rel}/{k:02d}.jpg')
             entry.update(type='carousel', media=files, alt=[describe(s) for s in post['slides']])
+        if post.get('audio'):
+            entry['audio'] = post['audio']
         if post.get('trial'):
             if post['kind'] != 'reel':
                 sys.exit(f'{pid}: only a Reel can be a trial')

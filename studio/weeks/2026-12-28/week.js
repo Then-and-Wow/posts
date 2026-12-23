@@ -1,29 +1,6 @@
 module.exports = {
  "posts": [
   {
-   "slug": "start-here",
-   "source": "plan",
-   "hook": "welcome",
-   "topic": "page",
-   "date": "2026-12-23",
-   "time": "18:00",
-   "format": "Welcome post",
-   "title": "Start here",
-   "kind": "post",
-   "paper": true,
-   "theme": "Start here",
-   "week": "Then &amp; Wow",
-   "slides": [
-    "<div class=\"bigmark\">T&amp;<span class=\"w\">W</span></div><h1 class=\"xl\" style=\"text-align:center\">Start here</h1><p class=\"big\" style=\"text-align:center\">History's surprising side,<br>one post a day.</p>",
-    "<h2>Six colours. Six kinds of story.</h2><div class=\"rows\"><div class=\"row\"><span class=\"chip\" style=\"background:#67BFE9\"></span><b>Origins &amp; oddities</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#BC1514\"></span><b>Love, fame &amp; scandal</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#6E42A3\"></span><b>Rebels &amp; rule-breakers</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#F2C212\"></span><b>Hoaxes, myths &amp; disasters</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#262D33\"></span><b>War, spies &amp; propaganda</b></div><div class=\"row\"><span class=\"chip\" style=\"background:#03846E\"></span><b>Sport, power &amp; politics</b></div></div><p class=\"sm\">Pick your favourite colour on our grid and start there.</p>",
-    "<h2>A different kind of post every day.</h2><div class=\"wk\"><b>Mon</b><span>Did you know?</span><b>Tue</b><span>Guess first</span><b>Wed</b><span>True or false?</span><b>Thu</b><span>Same time in history</span><b>Fri</b><span>The dark side</span><b>Sat</b><span>Myth vs fact</span><b>Sun</b><span>In the news</span></div>",
-    "<h1>Sources on every post.</h1><p>We check every fact before it goes up. If we ever get one wrong, we'll fix it and say so in the comments.</p>",
-    "<h2>Know someone who always says \"well, actually…\"?</h2><p>Send them this. Then follow for one surprise a day.</p><div class=\"pill\">@thenandwowhistory</div><div class=\"bar\"><span style=\"background:#67BFE9\"></span><span style=\"background:#BC1514\"></span><span style=\"background:#6E42A3\"></span><span style=\"background:#F2C212\"></span><span style=\"background:#262D33\"></span><span style=\"background:#03846E\"></span></div>"
-   ],
-   "caption": "Start here 👋\n\nThen & Wow is history's surprising side, one post a day.\n\nEvery colour on our grid is a different kind of story, so you can find your favourite. Every day has its own kind of post, from Monday's \"Did you know?\" to Sunday's history behind the headlines.\n\nSources are at the bottom of every caption. If we ever get something wrong, we'll fix it and say so.\n\nFirst up tonight: the Westerns that made Clint Eastwood a star.\n\n#history #historyfacts #didyouknow",
-   "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it)."
-  },
-  {
    "slug": "did-you-know",
    "story": "origins",
    "source": "trend",
@@ -93,30 +70,28 @@ module.exports = {
    "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
   },
   {
-   "slug": "clint-eastwood",
-   "story": "fame",
-   "theme": "In the news",
-   "week": "Clint Eastwood, 1930–2026",
-   "source": "trend",
-   "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
-   "hook": "news",
-   "topic": "art-culture",
-   "date": "2026-12-23",
+   "slug": "true-or-false",
+   "story": "origins",
+   "source": "plan",
+   "hook": "challenge",
+   "topic": "calendar-time",
+   "date": "2026-12-30",
    "time": "19:00",
-   "format": "In the news",
-   "title": "In the news: the Westerns that made Clint Eastwood",
+   "format": "True or false?",
+   "title": "True or false? Calendar claims",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">The story behind</div><h1>The Wild West that made Clint Eastwood a star was in Spain.</h1>",
-    "<h2>In 1964, he was an actor in a TV Western.</h2><p>Americans knew him from the series Rawhide. Then an Italian director, Sergio Leone, cast him in a low-budget film: A&nbsp;Fistful of Dollars.</p>",
-    "<h2>Spain played the American West.</h2><p>Most of it was filmed near Madrid, with some scenes in the dry hills of Almería. Because Italians made them, films like it became known as Spaghetti Westerns.</p>",
-    "<h2>The story came from Japan.</h2><p>It closely followed Akira Kurosawa's samurai film Yojimbo, without permission. The studio took action, and the case was settled, reportedly for 15% of the takings.</p>",
-    "<div class=\"num\" style=\"font-size:240px\">5,000</div><h2>graves, and nobody in them.</h2><p>For the final scene of The Good, the Bad and the Ugly (1966), Spanish soldiers built a whole cemetery near Burgos.</p>",
-    "<h2>They built the bridge twice.</h2><p>It was blown up by mistake before the scene was ready. The army put it back up, so it could be blown up again.</p>",
-    "<h2>Fans dug the cemetery back up.</h2><p>For almost 50 years, grass grew over it. In 2015, volunteers began to dig. Just below the surface, they found the stone circle where the final duel was filmed. You can visit it today.</p>",
-    "<h1>Clint Eastwood, 1930–2026.</h1><p class=\"big\">Which of his films has stayed with you?</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+    "<div class=\"kicker\">True or false?</div><h1>3 calendar claims. Only one is false.</h1><p class=\"big\">Keep score, then swipe.</p>",
+    "<div class=\"label\">Claim 1 of 3</div><div class=\"card\"><h2>Sweden once had a 30&nbsp;February.</h2></div><p class=\"big\">True or false? Swipe.</p>",
+    "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1700 Sweden tried to switch calendars slowly, by skipping leap days. It got muddled, gave up, and added an extra day in 1712 to get back in line.</p><p class=\"big\">That day was 30 February.</p>",
+    "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h3>The UK tax year starts on 6 April because of the 11 days Britain skipped in 1752.</h3></div><p class=\"big\">True or false? Swipe.</p>",
+    "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp\">True</div><p>The tax year used to start on 25 March. When 11 days were cut, the Treasury moved the start 11 days later, so it still got a full year of tax. A leap-year mismatch in 1800 added one more day: 6 April.</p>",
+    "<div class=\"label\">Claim 3 of 3</div><div class=\"card\"><h2>The calendar we use today is perfectly accurate.</h2></div><p class=\"big\">True or false? Swipe.</p>",
+    "<div class=\"label\">Claim 3 of 3</div><div class=\"stamp f\">False</div><p>It's about 26 seconds a year too long. That adds up to a whole extra day roughly every 3,000 years.</p><p class=\"big\">Not our problem.</p>",
+    "<h1>How many did you get?</h1><p>Comment your score out of 3, then send this to someone and see if they beat it.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
-   "caption": "The Wild West that made Clint Eastwood a star was in Spain.\n\nAn Italian director, a story from Japan, and a cemetery built by the Spanish army. Swipe for the story behind the films that made him famous.\n\nClint Eastwood died on 22 December, aged 96. Which of his films has stayed with you?\n\nSources: NPR; The Film Foundation; Atlas Obscura (Sad Hill Cemetery); SlashFilm and Mental Floss (the bridge); the documentary Sad Hill Unearthed.\n\n#history #filmhistory #clinteastwood #westerns #cinema"
+   "caption": "True or false? Three calendar claims, and only one is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: timeanddate.com (30 February 1712); The Conversation and Country Life (the UK tax year); Monash University and timeanddate.com (calendar accuracy).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia",
+   "week": "How the calendar got weird"
   },
   {
    "slug": "same-time",
@@ -245,7 +220,7 @@ module.exports = {
     "<div class=\"kicker\">The week in 5 facts</div><h1>5 things that sound made up.</h1><p class=\"big\">Save this for your next pub quiz.</p>",
     "<div class=\"num\">1</div><h3>Cinema began in a basement.</h3><p>On 28 December 1895, about 35 people in Paris paid one franc each to watch ten very short films.</p>",
     "<div class=\"num\">2</div><h3>Russia's October Revolution happened in November.</h3><p>Russia was still on the old calendar, 13&nbsp;days behind.</p>",
-    "<div class=\"num\">3</div><h3>The Spanish army built a cemetery for a Western.</h3><p>About 5,000 graves with nobody in them, for the end of The Good, the Bad and the Ugly.</p>",
+    "<div class=\"num\">3</div><h3>Sweden once had a 30&nbsp;February.</h3><p>In 1712, after a botched attempt to change calendars.</p>",
     "<div class=\"num\">4</div><h3>Shakespeare and Cervantes \"died on the same date\".</h3><p>23 April 1616, but England and Spain used different calendars, so they died more than a week apart.</p>",
     "<div class=\"num\">5</div><h3>The Soviet Union tried a five-day week with no shared weekend.</h3><p>It was mostly abandoned within two years.</p>",
     "<div class=\"kicker\">Next week</div><h1>Everyday things with surprising origins.</h1><p class=\"big\">Clue: you've probably eaten one this week.</p>"
