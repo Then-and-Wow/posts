@@ -1,0 +1,92 @@
+// Renders a week's posts: slides to PNG, Reel frames to MP4 with original music.
+// Usage (from the studio folder):  node build.js weeks/2027-01-04 [slug ...]
+// Output goes to weeks/<date>/out/<slug>/ (not saved in git).
+// Needs: npm install (fonts), Playwright with Chromium, ffmpeg, python3 with numpy.
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
+
+const STUDIO = __dirname;
+const WEEK_DIR = path.resolve(process.argv[2] || '');
+if (!fs.existsSync(path.join(WEEK_DIR, 'week.js'))) {
+  console.error('Usage: node build.js weeks/<monday-date> [slug ...]');
+  process.exit(1);
+}
+const W = require(path.join(WEEK_DIR, 'week.js'));
+const only = process.argv.slice(3);
+const CSS = 'file://' + path.join(STUDIO, 'theme.css');
+
+function page(body, { reel, paper, month, theme, week, n, total, first }) {
+  const bottom = reel ? '' : `<div class="bottom"><span class="h">@thenandwowhistory</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
+  return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
+<body class="${reel ? 'reel' : ''} ${month || ''} ${paper ? 'paper' : ''}"><div class="frame">
+<div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
+<div class="main">${body}</div>${bottom}</div><script>
+const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;while((t=tw.nextNode())){t.nodeValue=t.nodeValue.replace(/(^|[\\s(\u2014])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/(\\d) (?=(January|February|March|April|May|June|July|August|September|October|November|December|days|minutes|seconds|years)\\b)/g,'$1\u00A0');}
+</script></body></html>`;
+}
+
+// Music cue points come from the frame tags, so the sound follows the screen.
+function cues(post) {
+  let t = 0;
+  const at = {};
+  const starts = [];
+  for (const [dur, , tag] of post.frames) {
+    if (tag && !(tag in at)) at[tag] = t;
+    if (tag === 'myth' || tag === 'fact') starts.push(t);
+    t += dur;
+  }
+  const k = post.music.kind;
+  if (k === 'guess') return [at.count, at.reveal];
+  if (k === 'sametime') return [at.twist1, at.twist2, at.explain];
+  if (k === 'myth') return starts;
+  throw new Error(`${post.slug}: unknown music kind ${k}`);
+}
+
+(async () => {
+  const b = await chromium.launch();
+  const problems = [];
+  for (const post of W.posts) {
+    if (only.length && !only.includes(post.slug)) continue;
+    const out = path.join(WEEK_DIR, 'out', post.slug);
+    const htmlDir = path.join(WEEK_DIR, 'html');
+    fs.rmSync(out, { recursive: true, force: true });
+    fs.mkdirSync(out, { recursive: true });
+    fs.mkdirSync(htmlDir, { recursive: true });
+    const reel = post.kind === 'reel';
+    const items = reel ? post.frames.map((f) => f[1]) : post.slides;
+    const p = await b.newPage({ viewport: { width: 1080, height: reel ? 1920 : 1350 }, deviceScaleFactor: 1 });
+    p.on('pageerror', (e) => problems.push(post.slug + ': ' + e.message));
+    for (let k = 0; k < items.length; k++) {
+      const html = page(items[k], { reel, paper: post.paper, month: post.month || W.month, theme: post.theme || W.theme, week: post.week || W.week, n: k + 1, total: items.length, first: k === 0 });
+      const f = path.join(htmlDir, `${post.slug}-${k + 1}.html`);
+      fs.writeFileSync(f, html);
+      await p.goto('file://' + f);
+      await p.evaluate(() => document.fonts.ready);
+      const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
+      if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
+      const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;
+      await p.screenshot({ path: path.join(out, name) });
+    }
+    await p.close();
+    if (reel) {
+      const list = post.frames.map((f, k) => `file 'frame-${String(k + 1).padStart(2, '0')}.png'\nduration ${f[0]}`).join('\n') + `\nfile 'frame-${String(post.frames.length).padStart(2, '0')}.png'\n`;
+      fs.writeFileSync(path.join(out, 'frames.txt'), list);
+      const total = post.frames.reduce((s, f) => s + f[0], 0);
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'frames.txt',
+        '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-profile:v', 'high',
+        '-t', String(total), '-movflags', '+faststart', 'silent.mp4'], { cwd: out });
+      fs.unlinkSync(path.join(out, 'frames.txt'));
+      fs.copyFileSync(path.join(out, 'frame-01.png'), path.join(out, 'cover.png'));
+      const c = cues(post);
+      if (c.some((x) => x === undefined)) problems.push(`${post.slug}: frames are missing the tags its music needs`);
+      else {
+        execFileSync('python3', [path.join(STUDIO, 'music.py'), post.music.kind, path.join(out, 'music.wav'), String(post.music.seed), c.join(','), String(total)]);
+        execFileSync('python3', [path.join(STUDIO, 'mux.py'), path.join(out, 'silent.mp4'), path.join(out, 'music.wav'), path.join(out, 'reel.mp4')]);
+      }
+    }
+    console.log('built', post.slug);
+  }
+  await b.close();
+  console.log(problems.length ? 'PROBLEMS:\n' + problems.join('\n') : 'no problems');
+  if (problems.length) process.exitCode = 1;
+})();

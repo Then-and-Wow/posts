@@ -1,0 +1,90 @@
+@font-face{font-family:Archivo;font-weight:800;src:url(node_modules/@fontsource/archivo/files/archivo-latin-800-normal.woff2)}
+@font-face{font-family:Archivo;font-weight:700;src:url(node_modules/@fontsource/archivo/files/archivo-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+:root{--c:#67BFE9;--i:#0b1d2a;--p:#F3F0E8}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px}
+body{background:var(--c);color:var(--i);font-family:Inter;position:relative;overflow:hidden}
+body.reel{height:1920px}
+body.paper{--c:#F3F0E8;--i:#111111}
+.frame{position:absolute;inset:0;padding:72px 96px 66px;display:flex;flex-direction:column}
+.reel .frame{padding:150px 150px 430px 96px}
+.top{display:flex;justify-content:space-between;align-items:center;min-height:84px;gap:30px}
+.logo{flex:none;width:84px;height:84px;border-radius:50%;background:#F3F0E8;display:grid;place-items:center;font:800 33px/1 Archivo;letter-spacing:-1px;color:#111}
+.paper .logo{box-shadow:0 0 0 3px #111 inset}
+.w{background:linear-gradient(90deg,#67BFE9 0 16.66%,#BC1514 16.66% 33.33%,#6E42A3 33.33% 50%,#F2C212 50% 66.66%,#262D33 66.66% 83.33%,#03846E 83.33% 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme{font:800 21px/1.3 Inter;letter-spacing:.14em;text-transform:uppercase;text-align:right}
+.theme span{display:block;font-weight:600;letter-spacing:.02em;text-transform:none;font-size:22px;opacity:.78;margin-top:3px}
+.main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px;min-height:0}
+.bottom{display:flex;justify-content:space-between;align-items:center;font:700 24px Inter;min-height:40px}
+.bottom .h{opacity:.8;font-weight:600}
+.swipe{display:flex;align-items:center;gap:14px}
+.swipe i{display:block;width:46px;height:4px;background:currentColor;position:relative;border-radius:2px}
+.swipe i:after{content:"";position:absolute;right:-1px;top:-8px;width:16px;height:16px;border-top:4px solid currentColor;border-right:4px solid currentColor;transform:rotate(45deg);border-radius:2px}
+.kicker{align-self:flex-start;background:var(--i);color:var(--c);font:800 25px/1 Inter;letter-spacing:.13em;text-transform:uppercase;padding:15px 26px 14px;border-radius:999px}
+.paper .kicker{color:#F3F0E8}
+.label{font:800 25px Inter;letter-spacing:.13em;text-transform:uppercase;opacity:.8}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+h1{font:800 118px/1 Archivo;letter-spacing:-3px}
+h1.xl{font-size:150px;letter-spacing:-4px}
+h2{font:800 88px/1.03 Archivo;letter-spacing:-2px}
+h3{font:800 64px/1.06 Archivo;letter-spacing:-1.5px}
+p{font:500 44px/1.36 Inter}
+p.big{font-size:50px;line-height:1.3;font-weight:600}
+p.sm{font-size:34px}
+p b{font-weight:800}
+.card{background:#F3F0E8;color:#111;border-radius:30px;padding:46px 50px;box-shadow:12px 12px 0 var(--i)}
+.paper .card{background:#fff;box-shadow:10px 10px 0 #111;border:3px solid #111}
+.num{font:800 300px/.8 Archivo;letter-spacing:-12px}
+.stamp{align-self:flex-start;font:800 150px/1 Archivo;letter-spacing:-2px;text-transform:uppercase;padding:18px 40px 10px;border:12px solid var(--i);border-radius:22px;transform:rotate(-4deg);margin:10px 0 10px 8px}
+.stamp.f{background:var(--i);color:var(--c)}
+.tag{align-self:flex-start;font:800 64px/1 Archivo;letter-spacing:1px;padding:14px 26px 10px;border:8px solid var(--i);border-radius:16px}
+.tag.f{background:var(--i);color:var(--c)}
+.cd{font:800 520px/.8 Archivo;letter-spacing:-20px;text-align:center;margin-top:30px}
+.pill{align-self:flex-start;background:var(--i);color:var(--c);font:700 32px Inter;padding:18px 30px;border-radius:999px}
+.paper .pill{color:#F3F0E8}
+/* calendar */
+.cal{padding:34px 40px 30px}
+.cal .ch{display:flex;justify-content:space-between;font:800 44px Archivo;letter-spacing:-.5px;text-transform:uppercase;margin-bottom:16px}
+.cal .g{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;text-align:center}
+.cal .d{font:700 22px Inter;letter-spacing:.08em;opacity:.6;padding-bottom:6px}
+.cal .n{font:800 46px/1 Archivo;padding:16px 0;border-radius:14px}
+.cal .n.hl{background:#0b1d2a;color:#F3F0E8}
+.cal .note{margin-top:20px;font:700 30px Inter;text-align:center}
+.cal .note b{background:#0b1d2a;color:#F3F0E8;padding:2px 10px;border-radius:6px}
+/* soviet grid */
+.sg{display:grid;grid-template-columns:150px repeat(5,1fr);gap:10px;align-items:center;font:700 24px Inter}
+.sg .hd{text-align:center;opacity:.6;letter-spacing:.06em}
+.sg .w1{height:62px;border-radius:12px;background:#d9d4c7}
+.sg .off{height:62px;border-radius:12px;background:#111;color:#F3F0E8;display:grid;place-items:center;font:800 22px Inter;letter-spacing:.1em}
+/* lists */
+.rows{display:flex;flex-direction:column;gap:18px}
+.row{display:flex;align-items:center;gap:26px;font:600 36px/1.25 Inter}
+.row .chip{flex:none;width:70px;height:70px;border-radius:18px;border:3px solid #111}
+.row b{font-weight:800}
+.wk{display:grid;grid-template-columns:130px 1fr;row-gap:20px;font:600 38px/1.2 Inter}
+.wk b{font:800 38px Archivo}
+.src{font:500 34px/1.4 Inter;display:flex;flex-direction:column;gap:20px}
+.src li{list-style:none;padding-left:34px;position:relative}
+.src li:before{content:"";position:absolute;left:0;top:16px;width:14px;height:14px;border-radius:50%;background:var(--i)}
+.bigmark{font:800 260px/1 Archivo;letter-spacing:-8px;color:#111;align-self:center}
+.bar{display:flex;gap:12px;height:26px;width:100%}
+.bar span{flex:1;border-radius:999px}
+.reel h1{font-size:140px;letter-spacing:-4px}
+.reel h1.xl{font-size:170px}
+.reel h2{font-size:104px;letter-spacing:-2.5px}
+.reel h3{font-size:84px}
+.reel p{font-size:52px}
+.reel p.big{font-size:62px;line-height:1.28}
+.reel .kicker,.reel .label{font-size:30px}
+.reel .tag{font-size:84px}
+.reel .cd{font-size:640px}
+.reel .main{gap:44px}
+/* Month colours. Set "month" in week.js (jan is the default). */
+body.feb{--c:#BC1514;--i:#ffffff}body.mar{--c:#6E42A3;--i:#ffffff}body.apr{--c:#F2C212;--i:#1a1400}body.may{--c:#262D33;--i:#ffffff}body.jun{--c:#03846E;--i:#ffffff}
+.feb .kicker,.mar .kicker,.may .kicker,.jun .kicker,.feb .pill,.mar .pill,.may .pill,.jun .pill{color:var(--c)}
+body.paper{--c:#F3F0E8;--i:#111111}

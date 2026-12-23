@@ -1,0 +1,9 @@
+{
+  "name": "then-and-wow-studio",
+  "private": true,
+  "description": "Makes Then & Wow posts: slides, Reels and their music. See PLAYBOOK.md.",
+  "dependencies": {
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/inter": "^5.3.2"
+  }
+}

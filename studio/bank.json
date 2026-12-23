@@ -1,0 +1,1292 @@
+{
+ "about": "The six-month plan, written December 2026. Each post: [day, format, hook, payoff, extra-check flag]. A plan, not a promise: swap anything that is no longer the best choice.",
+ "months": [
+  {
+   "month": "January",
+   "theme": "Origins & oddities",
+   "c": "#67BFE9",
+   "i": "#0b1d2a",
+   "weeks": [
+    {
+     "d": "28 Dec",
+     "t": "How the calendar got weird",
+     "why": "Launch week, across New Year.",
+     "made": true,
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "In 1752, Britain deleted 11 days.",
+       "2 September was followed by 14 September."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Russia's October Revolution happened in which month?",
+       "November, by our calendar."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Three calendar claims, one false.",
+       "Sweden had a 30 February; the tax year moved; our calendar still drifts."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Shakespeare and Cervantes both died on \"23 April 1616\".",
+       "Different calendars: more than a week apart."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "In 1929, the Soviet Union abolished the weekend.",
+       "A five-day week with staggered days off."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Three calendar myths.",
+       "The 1752 riots, September, leap years."
+      ]
+     ]
+    },
+    {
+     "d": "4 Jan",
+     "t": "Everyday things with surprising origins",
+     "why": "Thursday 7 January is 100 years since the first phone call from London to New York.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The sandwich is named after an earl.",
+       "John Montagu, 4th Earl of Sandwich. The gambling-table story comes from a 1760s travel writer; his biographer thinks he ate at his desk."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Which came first: the fax machine or the telephone?",
+       "The fax. Alexander Bain patented an early version in 1843, 33 years before Bell's telephone."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Ketchup was sold as medicine. Bubble wrap was made for parcels. The £ sign comes from Latin.",
+       "Bubble wrap is false: it was invented in 1957 as textured wallpaper."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "100 years ago today, London rang New York for the first time.",
+       "That was a year before sliced bread went on sale (1928). Three minutes cost £15.",
+       1
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Artists used to paint with ground-up mummies.",
+       "\"Mummy brown\" paint was sold into the 20th century."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Crapper invented the toilet. \"Ring a Ring o' Roses\" is about the plague. Fortune cookies are Chinese.",
+       "Harington designed a flushing toilet in 1596; the rhyme was first printed in 1881 and the plague link came later; fortune cookies came from Japan via California."
+      ]
+     ]
+    },
+    {
+     "d": "11 Jan",
+     "t": "History's strange firsts",
+     "why": "Friday 15 January is 100 years since the first live sports commentary on British radio. Thursday and Friday are swapped so it lands on the day.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "Britain's first speeding conviction was for doing 8 mph.",
+       "Walter Arnold, Kent, 1896. A policeman chased him on a bicycle."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "The first photo of a person (1838) shows him doing what?",
+       "Having his boots polished. Everyone else in the Paris street moved too fast to appear."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "The first email was 1971. The first text said \"Merry Christmas\". The first YouTube video was a music video.",
+       "The last is false: it was \"Me at the zoo\" (2005)."
+      ],
+      [
+       "Thu",
+       "The dark side",
+       "The first person killed by a car in Britain.",
+       "Bridget Driscoll, 1896. The coroner hoped it would never happen again."
+      ],
+      [
+       "Fri",
+       "Same time in history",
+       "100 years ago today, the BBC broadcast its first live sports commentary.",
+       "England v Wales rugby, 1927: the same year as the first talking film."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "\"Back to square one\" comes from football commentary. Edison invented the light bulb. The first flight lasted minutes.",
+       "The phrase origin is unproven; Joseph Swan lit a bulb in Newcastle first; the Wright brothers' first flight lasted 12 seconds."
+      ]
+     ]
+    },
+    {
+     "d": "18 Jan",
+     "t": "The ancient world is closer than you think",
+     "why": "Evergreen. Good for the dark January scroll. The flex slot is open for news, such as an archaeology find.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid.",
+       "Pyramid about 2560 BC; Cleopatra died 30 BC; Moon landing 1969."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Which is older: Oxford University or the Aztec Empire?",
+       "Oxford. Teaching there had begun by 1096; the Aztec capital was founded in 1325."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Mammoths were alive when the pyramids were built. T. rex is closer to us than to Stegosaurus. You can see the Great Wall from space.",
+       "The Great Wall is false: you can't see it with the naked eye."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "The Roman Empire still existed when the printing press was invented.",
+       "The eastern half fell in 1453, after Gutenberg's press."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Herculaneum: the people who waited for rescue.",
+       "About 300 skeletons were found in the boat sheds by the shore."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Gladiators fought to the death. Thumbs down meant kill. Cleopatra was Egyptian.",
+       "Most bouts didn't end in death; the thumbs image comes from an 1872 painting; Cleopatra was of Greek descent."
+      ]
+     ]
+    },
+    {
+     "d": "25 Jan",
+     "t": "Scotland and the inventions Britain exported",
+     "why": "Burns Night (Monday 25 January). Holocaust Memorial Day (Wednesday 27 January) gets one respectful post in place of the quiz.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The first Burns supper was held five years after Burns died.",
+       "His friends held it in Alloway in 1801."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "The TV, the telephone or penicillin: which had a Scottish inventor?",
+       "All three: Baird, Bell and Fleming."
+      ],
+      [
+       "Wed",
+       "Remembrance post",
+       "27 January 1945: Soviet soldiers reached Auschwitz-Birkenau.",
+       "About 1.1 million people were murdered there. No quiz, no jokes, sources on the last slide."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "When England had two universities, Scotland had five.",
+       "St Andrews, Glasgow, Edinburgh and two in Aberdeen, while England had only Oxford and Cambridge until the 1830s."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Burke and Hare murdered 16 people to sell their bodies.",
+       "Edinburgh, 1828. Burke's skeleton is still in the university's anatomy museum."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Kilts are ancient. Clan tartans go back centuries. Haggis is Scottish.",
+       "The modern kilt dates from the 1700s; most clan tartans were set in the 1800s; an English recipe for haggis survives from about 1430.",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "month": "February",
+   "theme": "Love, power & scandal",
+   "c": "#BC1514",
+   "i": "#ffffff",
+   "weeks": [
+    {
+     "d": "1 Feb",
+     "t": "Royal scandals",
+     "why": "The Six Nations opens on Friday 5 February. A Story for Lunar New Year (Saturday 6 February, Year of the Goat).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "A queen was locked out of her own husband's coronation.",
+       "Queen Caroline, turned away from George IV's coronation in 1821."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Which king did The Times say was \"less regretted\" than anyone, when he died?",
+       "George IV, in 1830."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Edward VIII reigned under a year. Victoria proposed to Albert. Anne Boleyn had six fingers.",
+       "The six fingers are false: the claim came from a hostile writer decades after her death."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Queen Victoria was alive at the same time as Napoleon and the first cars.",
+       "Born 1819, two years before Napoleon died; she died in 1901."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The Princes in the Tower.",
+       "Two boys vanished in 1483. Bones found in 1674 have never been identified for certain."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "\"Let them eat cake.\" Henry VIII was always fat. \"We are not amused.\"",
+       "Rousseau wrote the cake line before Marie Antoinette arrived in France; Henry was athletic until a jousting accident in 1536; there's no reliable record of the Victoria quote."
+      ]
+     ]
+    },
+    {
+     "d": "8 Feb",
+     "t": "The strange history of love and marriage",
+     "why": "Pancake Day (Tuesday 9 February) and Valentine's Day (Sunday 14 February).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "Men sold their wives at markets in England.",
+       "It was never legal, but hundreds of cases are recorded into the 1800s."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "The Olney pancake race is said to date back to which century?",
+       "The 15th: tradition says 1445."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "You could once marry without a priest. Victoria made white dresses fashionable. Diamond rings are an ancient tradition.",
+       "Diamonds are false: they became the norm after a 1940s advertising campaign."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Valentine's cards took off the same year as the Penny Black.",
+       "Cheap post from 1840 made sending a card affordable."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Women had to quit their jobs when they married.",
+       "The civil service marriage bar lasted until 1946, and until 1973 in the Foreign Office."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "St Valentine was one man. The day was always romantic. \"Rule of thumb\" was a wife-beating law.",
+       "There were at least two Valentines; Chaucer first linked the day to love in the 1380s; no such law existed."
+      ]
+     ]
+    },
+    {
+     "d": "15 Feb",
+     "t": "Hidden histories (LGBT+ History Month)",
+     "why": "LGBT+ History Month runs through February.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "She wrote about 5 million words, partly in secret code.",
+       "Anne Lister's diaries, now on UNESCO's UK Memory of the World register."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "How many years after his death was Alan Turing pardoned?",
+       "59. He died in 1954; the royal pardon came in 2013."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Sex between women was never illegal in Britain. The first UK Pride march was 1972. Gay sex was decriminalised in 1957.",
+       "1957 is false: that was the Wolfenden report. The law changed in 1967 in England and Wales."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Gay sex was partly decriminalised in the summer of Sgt Pepper.",
+       "Both 1967."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The law that convicted Oscar Wilde and Alan Turing.",
+       "The Labouchere Amendment of 1885."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Victoria refused to believe in lesbians. The rainbow flag is ancient. The pink triangle was always a pride symbol.",
+       "No evidence for the Victoria story; the flag is from 1978; the triangle began as a Nazi camp badge."
+      ]
+     ]
+    },
+    {
+     "d": "22 Feb",
+     "t": "Great rivalries",
+     "why": "Six Nations weekends.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The first rugby international: Scotland v England, 1871.",
+       "Played in Edinburgh. Scotland won."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "The Calcutta Cup was made from what?",
+       "Melted-down silver rupees."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "The Boat Race once ended in a dead heat. Adidas and Puma were founded by feuding brothers. The first football international ended 5–0.",
+       "5–0 is false: Scotland v England in 1872 was 0–0."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Newton and Leibniz invented calculus at the same time.",
+       "Then they spent years accusing each other of stealing it."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The football match that sparked a war.",
+       "El Salvador and Honduras, 1969. Thousands died in about 100 hours."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Webb Ellis invented rugby. The Wars of the Roses had that name. Salieri poisoned Mozart.",
+       "The Webb Ellis story appeared after his death; Walter Scott popularised the name in the 1800s; there's no evidence of poison."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "month": "March",
+   "theme": "Rebels & rule-breakers",
+   "c": "#6E42A3",
+   "i": "#ffffff",
+   "weeks": [
+    {
+     "d": "1 Mar",
+     "t": "Rebellions and uprisings",
+     "why": "St David's Day (Monday 1 March).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The last native Welshman to be Prince of Wales.",
+       "Owain Glyndŵr, who rose in 1400 and was never captured."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Who captured the Tower of London in 1381?",
+       "Peasants: the Peasants' Revolt."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "A poll tax sparked the Peasants' Revolt. Boudica burned London. Robin Hood has been identified.",
+       "Robin Hood is false."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Glyndŵr's rising began the year Chaucer died.",
+       "Both 1400."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The Bloody Assizes.",
+       "After a failed rebellion in 1685, hundreds were hanged and hundreds more shipped to the Caribbean.",
+       1
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Guy Fawkes led the Gunpowder Plot. Wallace wore a kilt. The Boston Tea Party was about high taxes.",
+       "Robert Catesby led it; the kilt came centuries later; the Tea Act actually cut the price of tea."
+      ]
+     ]
+    },
+    {
+     "d": "8 Mar",
+     "t": "Women history sidelined",
+     "why": "International Women's Day (Monday 8 March). Thursday is a topical swap: the 150th anniversary Test starts in Melbourne.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The first computer program was written by a woman.",
+       "Ada Lovelace, 1843."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Whose photo proved DNA's double helix?",
+       "Rosalind Franklin's \"Photo 51\". She wasn't credited at the time."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Mothering Sunday is about mums. Women got the vote on equal terms in 1928. Marie Curie won Nobels in two sciences.",
+       "The first is false: it was about returning to your \"mother church\"."
+      ],
+      [
+       "Thu",
+       "Topical",
+       "Australia won the first Test by 45 runs (1877), and the Centenary Test 100 years later by exactly 45 runs.",
+       "Posted on the day the 150th anniversary Test begins."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The Cat and Mouse Act.",
+       "From 1913, hunger-striking suffragettes were released when weak, then re-arrested."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Suffragists and suffragettes were the same. Nightingale was the only famous Crimea nurse. Women couldn't have bank accounts until 1975.",
+       "Different groups and tactics; Mary Seacole too; women could open accounts, and the 1975 law banned refusing them credit or services because of their sex.",
+       1
+      ]
+     ]
+    },
+    {
+     "d": "15 Mar",
+     "t": "Pirates, outlaws and con artists",
+     "why": "St Patrick's Day (Wednesday 17 March). Isaac Newton died 300 years ago (20 March 1727).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "An Irish pirate queen met Elizabeth I face to face.",
+       "Grace O'Malley, 1593.",
+       1
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Which famous scientist hunted counterfeiters?",
+       "Isaac Newton, at the Royal Mint. His evidence sent a forger to the gallows in 1699."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Pirates made people walk the plank. St Patrick was born in Britain. Pirate crews had injury pay.",
+       "The plank is false: there are very few recorded cases."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Blackbeard was killed the year New Orleans was founded.",
+       "Both 1718."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Dick Turpin was no gentleman.",
+       "He ran with a gang that tortured people in their homes."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Pirates buried treasure. St Patrick drove out the snakes. St Patrick's colour is green.",
+       "Almost never; Ireland had no snakes after the Ice Age; it was originally blue."
+      ]
+     ]
+    },
+    {
+     "d": "22 Mar",
+     "t": "Protests that changed the rules",
+     "why": "Beethoven died 200 years ago (26 March 1827). Clocks go forward and Easter Sunday (28 March).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "At Peterloo, cavalry charged a peaceful crowd.",
+       "Manchester, 1819: at least 15 died. The Manchester Guardian was founded partly in response."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Whose name did Beethoven scratch off his Third Symphony?",
+       "Napoleon's, after he crowned himself emperor."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "The Tolpuddle Martyrs were transported for forming a union. The poll tax riot was in Trafalgar Square. British Summer Time was for farmers.",
+       "The farmers are false: it was to save fuel in the First World War."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Bristol's bus company dropped its colour bar on the day of \"I have a dream\".",
+       "28 August 1963."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The matchgirls who went on strike.",
+       "London, 1888. White phosphorus was rotting workers' jaws."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "The Easter Bunny is in the Bible. Hot cross buns were always everyday. Clocks only ever move one hour.",
+       "German folklore; Elizabethan London restricted their sale; in the Second World War Britain ran two hours ahead.",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "month": "April",
+   "theme": "Hoaxes, myths & disasters",
+   "c": "#F2C212",
+   "i": "#1a1400",
+   "weeks": [
+    {
+     "d": "29 Mar",
+     "t": "History's greatest hoaxes",
+     "why": "April Fools' Day (Thursday 1 April) is 70 years since the BBC's spaghetti-tree hoax. Easter Monday is 29 March. The yellow band starts this week so the hoaxes land on the day.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "A fake skull fooled scientists for over 40 years.",
+       "Piltdown Man, \"found\" in Sussex in 1912, exposed in 1953."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "The Cottingley Fairies photos fooled which famous writer?",
+       "Arthur Conan Doyle."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "The Hitler Diaries were fake. War of the Worlds caused mass panic. The BBC said Big Ben would go digital.",
+       "The panic is false: newspapers exaggerated it."
+      ],
+      [
+       "Thu",
+       "Topical",
+       "70 years ago today, the BBC showed spaghetti growing on trees.",
+       "Viewers asked how to grow it. The BBC told them to put a sprig in a tin of tomato sauce and hope for the best."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The forgery used to justify hatred.",
+       "The \"Protocols of the Elders of Zion\", exposed by The Times in 1921 as plagiarised."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "The Loch Ness photo was real. Marco Polo brought pasta from China. Columbus proved the Earth was round.",
+       "A toy submarine; a 1920s trade magazine started that story; educated Europeans already knew."
+      ]
+     ]
+    },
+    {
+     "d": "5 Apr",
+     "t": "Facts everyone gets wrong",
+     "why": "Evergreen myth-busting straight after Easter. The flex slot is open for news.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "Vikings never wore horned helmets.",
+       "The look comes from 1870s opera costumes."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "How tall was Napoleon?",
+       "About 1.69 metres: average for his time."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Medieval people thought the Earth was flat. Einstein failed maths. Egyptians had a pregnancy test.",
+       "Two are false. The Egyptian grain test is real.",
+       1
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "The last Tasmanian tiger died after TV was invented.",
+       "1936: the same year BBC television began."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "A Nobel Prize went to the inventor of the lobotomy.",
+       "Egas Moniz, 1949."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Chastity belts were common. Nero fiddled while Rome burned. Medieval people died at 30.",
+       "Most are later fakes; he was 35 miles away and fiddles didn't exist; child deaths pulled the average down."
+      ]
+     ]
+    },
+    {
+     "d": "12 Apr",
+     "t": "Titanic: myth and reality",
+     "why": "115 years since the Titanic sank (Thursday 15 April).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "Titanic's lifeboats had room for about half the people on board.",
+       "About 1,178 places for about 2,200 people."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Who survived the Titanic and her sister ship's sinking?",
+       "Violet Jessop, a stewardess. She survived the Britannic in 1916, and was on the Olympic when it crashed in 1911."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Titanic was advertised as \"unsinkable\". The band played to the end. The wreck was found in 1985.",
+       "The first is mostly false: a trade magazine called it \"practically unsinkable\"."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "The Titanic sank the month after Oreos went on sale.",
+       "Both 1912."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Who survived depended on your ticket.",
+       "About 6 in 10 first-class passengers survived; about 1 in 4 in third class."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "A cursed mummy sank her. Jack and Rose were real. She sank in one piece.",
+       "No mummy was on board; the film's couple is fiction, though a J. Dawson is buried in Halifax; the wreck showed she broke in two."
+      ]
+     ]
+    },
+    {
+     "d": "19 Apr",
+     "t": "Patron saints and national myths",
+     "why": "St George's Day (Friday 23 April). Friday and Saturday are swapped so the St George myths land on the day.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "St George never set foot in England.",
+       "He was a Roman soldier from the eastern Mediterranean."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "St George is patron saint of England and where else?",
+       "Georgia, Ethiopia, Portugal, Catalonia and more."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Shakespeare's birthday is recorded. \"Union Jack\" is only correct at sea. King Arthur appears in no records from his time.",
+       "The first two are false: only his baptism is recorded, and both names are correct."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Pocahontas came to London the year Shakespeare died.",
+       "1616."
+      ],
+      [
+       "Fri",
+       "Myth vs fact",
+       "St George killed a real dragon. Britannia is Victorian. George was always England's saint.",
+       "The dragon came centuries later; Britannia is on Roman coins; England's earlier patron was St Edmund."
+      ],
+      [
+       "Sat",
+       "The dark side",
+       "\"Britons never will be slaves\" was written in 1740.",
+       "At the time, Britain was the world's biggest slave-trading nation.",
+       1
+      ]
+     ]
+    },
+    {
+     "d": "26 Apr",
+     "t": "Disasters and near misses",
+     "why": "Chernobyl anniversary (Monday 26 April).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "A town of 49,000 was emptied in a day.",
+       "Pripyat, the day after the Chernobyl explosion in 1986."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "In 1908, what flattened 2,000 square km of Siberian forest?",
+       "An exploding space rock (Tunguska). It left no crater."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "A molasses flood killed 21 in Boston. The Great Fire of London killed thousands. A beer flood drowned 8 in London.",
+       "The Great Fire is false: only six deaths were recorded."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "The night one man stopped a nuclear war came the year Return of the Jedi came out.",
+       "Stanislav Petrov, 1983."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Aberfan, 1966.",
+       "A coal waste tip slid onto a school: 116 children and 28 adults died. Told with care."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "The Great Fire ended the plague. Chernobyl is lifeless. Pompeii was buried in lava.",
+       "The plague was already fading; wildlife thrives there; it was ash."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "month": "May",
+   "theme": "War, spies & propaganda",
+   "c": "#262D33",
+   "i": "#ffffff",
+   "weeks": [
+    {
+     "d": "3 May",
+     "t": "VE Day and the home front",
+     "why": "VE Day (Saturday 8 May). 500 years since the Sack of Rome (Thursday 6 May).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "Two princesses slipped into the VE Day crowds.",
+       "Elizabeth and Margaret, in 1945."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Which food was still rationed nine years after the war?",
+       "Meat, until July 1954."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Carrots helped pilots see in the dark. 1.5 million were evacuated in three days. Bananas vanished from shops.",
+       "The carrots are false: a cover story for radar."
+      ],
+      [
+       "Thu",
+       "Topical",
+       "Why new Swiss Guards are sworn in on 6 May.",
+       "On 6 May 1527, 147 guards died defending the Pope."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The tube disaster that was kept quiet.",
+       "Bethnal Green, 1943: 173 people died in a crush."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "\"Keep Calm and Carry On\" was everywhere. Churchill won in 1945. Britain stood alone.",
+       "It was barely used and rediscovered in 2000; he lost in a landslide; the Empire sent millions of troops."
+      ]
+     ]
+    },
+    {
+     "d": "10 May",
+     "t": "Music, politics and Eurovision",
+     "why": "Eurovision final in Burgas, Bulgaria (Saturday 15 May), after Bulgaria's first win.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The first Eurovision had seven countries.",
+       "Lugano, 1956. Each sang two songs."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Which band won Eurovision in Brighton?",
+       "ABBA, with \"Waterloo\", in 1974."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "The UK has hosted Eurovision more than anyone. Bulgaria had never won before 2026. Céline Dion won for Canada.",
+       "Céline is false: she won for Switzerland in 1988.",
+       1
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "The first Eurovision came the year of Elvis's first hit.",
+       "\"Heartbreak Hotel\", 1956."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "When the Nazis banned music.",
+       "The 1938 \"Degenerate Music\" exhibition targeted jazz and Jewish composers."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "The UK always gets nul points. Eurovision is only for EU countries. \"Waterloo\" is about the battle.",
+       "Only twice (2003, 2021); Israel and Australia take part; it's a love song."
+      ]
+     ]
+    },
+    {
+     "d": "17 May",
+     "t": "Spies and codebreakers",
+     "why": "Evergreen. Lindbergh's Atlantic flight turns 100 on 20 to 21 May, a flex-slot option.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "One of the first computers was a Bletchley secret for 30 years.",
+       "Colossus, 1944."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Who broke Enigma first?",
+       "Polish mathematicians, in 1932. They shared it with Britain in 1939."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Bletchley recruited through a crossword. MI5 and MI6 started as one office. Ian Fleming was never a spy.",
+       "Fleming is false: he was in naval intelligence."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Kim Philby fled to Moscow the year of the Beatles' first album.",
+       "1963."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Mata Hari was shot as a spy on thin evidence.",
+       "France, 1917."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Turing broke Enigma alone. Q was made up. Spies only watched spies.",
+       "A team built on Polish work; Q was based on a real gadget-maker; MI5 checked Agatha Christie over a character called Major Bletchley."
+      ]
+     ]
+    },
+    {
+     "d": "24 May",
+     "t": "Propaganda and strange weapons",
+     "why": "Star Wars turns 50 (Tuesday 25 May).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "A newspaper convinced New York there was life on the Moon.",
+       "The Sun, 1835."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "In 1932, Australia's army lost a \"war\" to which animal?",
+       "Emus."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "The US planned bombs strapped to bats. Britain tested an aircraft carrier made of ice. Lord Haw-Haw was German.",
+       "Haw-Haw is false: William Joyce was born in New York and hanged for treason in 1946."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Star Wars came out the year France last used the guillotine.",
+       "1977."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The fake atrocity story that may have made people doubt the real one.",
+       "First World War \"corpse factory\" propaganda.",
+       1
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Kitchener's poster filled the army. The Trojan Horse is history. Only humans get war medals.",
+       "Most men had joined before it spread; there's no evidence for the horse; 32 pigeons have the Dickin Medal.",
+       1
+      ]
+     ]
+    },
+    {
+     "d": "31 May",
+     "t": "D-Day and the art of deception",
+     "why": "D-Day anniversary (Sunday 6 June). The recap becomes a D-Day special.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The Allies faked an entire army.",
+       "Inflatable tanks and fake radio traffic, to point Germany away from Normandy."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "In 1943, a dead man fooled Hitler. How?",
+       "Operation Mincemeat: a body carrying fake plans washed up in Spain."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "A Scot made the D-Day weather call. The D stands for \"Deliverance\". Crossword answers caused an MI5 scare.",
+       "\"Deliverance\" is false: the D just means \"day\"."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Rome was freed two days before D-Day.",
+       "4 June 1944."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The D-Day rehearsal that killed 749.",
+       "Exercise Tiger, off Devon in April 1944, kept quiet for years."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Everyone landed on the beaches. Overlord was the landings. The weather was perfect.",
+       "Airborne troops landed first; the landings were Operation Neptune; storms delayed it a day."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "month": "June",
+   "theme": "Sport, power & politics",
+   "c": "#03846E",
+   "i": "#ffffff",
+   "weeks": [
+    {
+     "d": "7 Jun",
+     "t": "When sport met politics",
+     "why": "Summer sport season. Cheese rolling and the cricket summer give flex options.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The third man on the 1968 podium.",
+       "Australian Peter Norman wore a human rights badge. Australia's parliament apologised to him in 2012."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Did Britain go to the boycotted 1980 Moscow Olympics?",
+       "Yes, under the Olympic flag, despite the government."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Ping-pong opened up China. A dog found the stolen World Cup. The Olympics have never been cancelled.",
+       "The last is false: 1916, 1940 and 1944."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "In the year of the Mexico protest, a cricket tour was cancelled over one player.",
+       "The D'Oliveira affair, 1968."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "Berlin 1936: the signs taken down for visitors.",
+       "The Nazis removed antisemitic signs during the Games."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Hitler snubbed Owens. The Christmas truce was a proper match. Women had no part in the ancient Olympics.",
+       "The truth is more complicated; it was mostly kickabouts; a Spartan princess won as a chariot owner."
+      ]
+     ]
+    },
+    {
+     "d": "14 Jun",
+     "t": "Turning points: Magna Carta and Waterloo",
+     "why": "Magna Carta (Tuesday 15 June) and Waterloo (Friday 18 June) anniversaries.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "Magna Carta was cancelled within ten weeks.",
+       "The Pope annulled it in August 1215."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "How many of Magna Carta's clauses are still law in England?",
+       "Three."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Wellington called it \"the nearest-run thing\". Dentures were made from soldiers' teeth. The British beat Napoleon alone.",
+       "The last is false: Prussia was vital, and much of Wellington's army wasn't British."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "Waterloo was the year Jane Austen's \"Emma\" came out.",
+       "1815."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "What happened to the bones at Waterloo.",
+       "Reports say battlefield bones were ground into fertiliser.",
+       1
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "King John signed Magna Carta. It gave everyone rights. Waterloo is in France.",
+       "He sealed it; it mostly protected barons and free men; it's in Belgium."
+      ]
+     ]
+    },
+    {
+     "d": "21 Jun",
+     "t": "World Cups and power",
+     "why": "The Women's World Cup opens in Brazil (Thursday 24 June). Glastonbury returns (23 to 27 June). Machiavelli died 500 years ago (21 June).",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The FA banned women's football for 50 years.",
+       "1921 to 1971, after 53,000 watched a women's match at Goodison Park."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Which country has won the most Women's World Cups?",
+       "The USA, with four."
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Italy 1934 faced fixing claims. Argentina 1978 was under a dictatorship. Qatar's 6,500 figure is stadium workers.",
+       "Qatar is false: it counts all migrant deaths from five countries over ten years."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "The first Glastonbury was the day after Jimi Hendrix died.",
+       "1970: £1, free milk included."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The 1978 World Cup was played near a secret prison.",
+       "Buenos Aires, close to the River Plate stadium.",
+       1
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "England invented football. Brazil won the first World Cup. Machiavelli said \"the ends justify the means\".",
+       "England wrote the rules in 1863; Uruguay won in 1930; he never wrote that line."
+      ]
+     ]
+    },
+    {
+     "d": "28 Jun",
+     "t": "Wimbledon at 150",
+     "why": "Wimbledon starts Monday 28 June, 150 years after the first Championships.",
+     "p": [
+      [
+       "Mon",
+       "Did you know?",
+       "The first Wimbledon was held to pay for a roller.",
+       "1877: one event, 22 players, to fund a pony roller for the croquet lawns."
+      ],
+      [
+       "Tue",
+       "Guess first",
+       "Who won the first Wimbledon?",
+       "Spencer Gore, who later doubted the game would last.",
+       1
+      ],
+      [
+       "Wed",
+       "True or false?",
+       "Strawberries were served at the first Wimbledon. It used to be on another road. A British man won between Perry and Murray.",
+       "The last is false: 77 years without one."
+      ],
+      [
+       "Thu",
+       "Same time in history",
+       "1877: the first Test, the first Wimbledon and the phonograph.",
+       "All in one year."
+      ],
+      [
+       "Fri",
+       "The dark side",
+       "The champion turned away from hotels.",
+       "Althea Gibson, the first Black Wimbledon champion, in 1957."
+      ],
+      [
+       "Sat",
+       "Myth vs fact",
+       "Wimbledon always had a roof. \"Love\" comes from \"l'oeuf\". Tennis started on grass.",
+       "The Centre Court roof came in 2009; that theory is unproven; real tennis is centuries older."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "spares": [
+  [
+   "Origins & oddities",
+   "#67BFE9",
+   "Tea bags caught on by accident, when samples were sent in silk bags (1908).",
+   1
+  ],
+  [
+   "Origins & oddities",
+   "#67BFE9",
+   "The # sign was named \"octothorpe\" at Bell Labs in the 1960s."
+  ],
+  [
+   "Love, power & scandal",
+   "#BC1514",
+   "George I locked his wife away for 32 years."
+  ],
+  [
+   "Love, power & scandal",
+   "#BC1514",
+   "The Profumo affair: the scandal that helped bring down a government (1963)."
+  ],
+  [
+   "Rebels & rule-breakers",
+   "#6E42A3",
+   "The Cato Street plot (1820) planned to murder the entire Cabinet at dinner."
+  ],
+  [
+   "Rebels & rule-breakers",
+   "#6E42A3",
+   "Emily Davison at the 1913 Derby."
+  ],
+  [
+   "Hoaxes, myths & disasters",
+   "#F2C212",
+   "The Mary Celeste, found drifting with no one on board (1872)."
+  ],
+  [
+   "Hoaxes, myths & disasters",
+   "#F2C212",
+   "The Cardiff Giant: a stone \"fossil man\" that drew paying crowds (1869)."
+  ],
+  [
+   "War, spies & propaganda",
+   "#262D33",
+   "The shortest war in history: Britain and Zanzibar, 1896, under an hour."
+  ],
+  [
+   "War, spies & propaganda",
+   "#262D33",
+   "Hiroo Onoda kept fighting the Second World War in the Philippine jungle until 1974."
+  ],
+  [
+   "Sport, power & politics",
+   "#03846E",
+   "The 1908 London Olympics tug of war was won by a team of City of London police."
+  ],
+  [
+   "Sport, power & politics",
+   "#03846E",
+   "Cheese rolling at Cooper's Hill (late May bank holiday)."
+  ]
+ ]
+}
