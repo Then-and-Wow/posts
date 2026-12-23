@@ -33,8 +33,22 @@
           ]
         },
         {
+          "q": "olympiacos vs aek",
+          "traffic": 1100,
+          "in": [
+            "GB",
+            "CA",
+            "ZA",
+            "NG"
+          ],
+          "news": [
+            "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head",
+            "Football Bet of the Day: Jota Silva the man of the moment in Greece"
+          ]
+        },
+        {
           "q": "galatasaray - muş 1984 muşspor",
-          "traffic": 4200,
+          "traffic": 4500,
           "in": [
             "US",
             "ES",
@@ -43,19 +57,6 @@
           "news": [
             "Galatasaray'da Türkiye Kupası mesaisi: Okan Buruk'tan Muş Spor maçı kararı",
             "CANLI | Galatasaray - Muşspor maçı Canlı Anlatım - GS MUŞ maçı kadroları skoru ve istatistikleri"
-          ]
-        },
-        {
-          "q": "olympiacos vs aek",
-          "traffic": 900,
-          "in": [
-            "GB",
-            "ZA",
-            "NG"
-          ],
-          "news": [
-            "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head",
-            "Football Bet of the Day: Jota Silva the man of the moment in Greece"
           ]
         },
         {
@@ -96,11 +97,11 @@
           ]
         },
         {
-          "q": "paok fc",
+          "q": "paok",
           "traffic": 300,
           "in": [
-            "ZA",
-            "NG"
+            "NG",
+            "MX"
           ],
           "news": [
             "United as one for… qualification",
@@ -230,17 +231,6 @@
           ]
         },
         {
-          "q": "adc news",
-          "traffic": 2000,
-          "in": [
-            "NG"
-          ],
-          "news": [
-            "BREAKING: Appeal court affirms judgment nullifying Atiku’s candidacy, Mark-led ADC leadership",
-            "Appeal Court Upholds Judgement Sacking Mark-Led ADC Exco, Voiding Atiku’s Candidacy"
-          ]
-        },
-        {
           "q": "max eberl",
           "traffic": 2000,
           "in": [
@@ -259,7 +249,7 @@
           ],
           "news": [
             "Galatasaray-Muş Spor maçını TIKLA İZLE (Ziraat Türkiye Kupası 5. tur)",
-            "Galatasaray'da Türkiye Kupası mesaisi: Okan Buruk'tan Muş Spor maçı kararı"
+            "CANLI | Galatasaray - Muşspor maçı Canlı Anlatım - GS MUŞ maçı kadroları skoru ve istatistikleri"
           ]
         },
         {
@@ -391,7 +381,7 @@
           ],
           "news": [
             "Philippine Defense Secretary Sounds Alarm on Chinese Moves in South China Sea",
-            "Teodoro: China's aggressive actions in WPS intensified in 2026"
+            "China opens a new front on the Philippines' Pacific coast"
           ]
         },
         {
@@ -435,18 +425,7 @@
           ],
           "news": [
             "Valencia Basket cierra la primera vuelta en la pista del Zalgiris Kaunas",
-            "Xavi Albert: \"Que las piedras del camino nos hagan crecer\""
-          ]
-        },
-        {
-          "q": "supercopa de arabia saudita",
-          "traffic": 1000,
-          "in": [
-            "ES"
-          ],
-          "news": [
-            "Al Ahli 1-3 Al Nassr: goles, resumen y resultado",
-            "Postecoglou: \"Cristiano no es como tú y como yo, nosotros somos personas normales, él es especial\""
+            "Duda despejada con TJ Shorts"
           ]
         },
         {
@@ -556,7 +535,7 @@
           ],
           "news": [
             "From damsel in distress to pirate king: How Keira Knightley challenged Hollywood’s female action hero stereotypes",
-            "Netflix’s ‘Slow Horses’ Replacement Spy Series Is Officially Returning for Season 3"
+            "Keira Knightley Fought for a Sword in Pirates of the Caribbean"
           ]
         },
         {
@@ -582,6 +561,39 @@
           ]
         },
         {
+          "q": "canadian building damaged in kyiv",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
+            "Russian drone damages Canadian building in Ukraine"
+          ]
+        },
+        {
+          "q": "mario lirette",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Avis de décès - Morin, Jacinthe",
+            "L’animateur Mario Lirette pleure le décès de sa conjointe"
+          ]
+        },
+        {
+          "q": "andrew mahn russia",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+            "Hacker who made daring escape to Russia after abandoning plane in Canada speaks out"
+          ]
+        },
+        {
           "q": "al nassr",
           "traffic": 500,
           "in": [
@@ -589,7 +601,7 @@
           ],
           "news": [
             "Video: Ivan Toney punishes Al-Nassr with his favourite weapon, the source of more than half his goals",
-            "Al-Ahli Sets Global Record With 13 Penalties in 16 Matches"
+            "Video: did Al-Ahli deserve Toney's penalty in the Super Cup final amid Ronaldo's protests?"
           ]
         },
         {
@@ -610,8 +622,8 @@
             "IE"
           ],
           "news": [
-            "Supreme Court to examine Triple Lock bill in January",
-            "President goes ahead and makes her supporters’ day as Triple Lock heads to Supreme Court"
+            "Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits",
+            "Democrat pitches bill to remove conservative Supreme Court justices Samuel Alito, John Roberts, and Clarence Thomas"
           ]
         },
         {
@@ -621,8 +633,8 @@
             "NZ"
           ],
           "news": [
-            "Cold supermoon: 2026’s biggest, brightest full moon to light up NZ skies",
-            "Licensable picture: Cold Supermoon approaches over Kabul"
+            "How to see the supermoon this Christmas",
+            "Cold supermoon: 2026’s biggest, brightest full moon to light up NZ skies"
           ]
         },
         {
@@ -887,17 +899,6 @@
           "news": [
             "Lowe's Cos. stock underperforms Monday when compared to competitors",
             "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different"
-          ]
-        },
-        {
-          "q": "anna from mexico",
-          "traffic": 200,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "I want people to forget their worries and just enjoy Anna from Mexico, says Channaraj",
-            "Cinema, cricket, and politics share the stage for Anna From Mexico"
           ]
         }
       ],
