@@ -8,7 +8,8 @@ to touch a post that has already gone out, or to schedule one less than two
 hours away (pass --force to allow that).
 
 Each post also needs a `hook` and a `topic` from studio/tags.json, so its
-numbers can be compared later. --labels updates only those labels, and
+numbers can be compared later. Every full week from 11 January 2027 needs one
+post with `new`, saying what it tries for the first time. --labels updates only those labels, and
 leaves pictures, captions and times alone.
 """
 import json, os, re, shutil, subprocess, sys
@@ -30,11 +31,30 @@ def labels(post, tags):
         if not re.fullmatch(r'[a-z0-9-]+:[AB]', post['test']):
             sys.exit(f"{post['slug']}: test should look like 'length:A' or 'length:B', not {post['test']!r}")
         out['test'] = post['test']
+    if post.get('new'):
+        out['new'] = post['new']
     if post['kind'] == 'reel':
         out['seconds'] = round(sum(f[0] for f in post['frames']), 1)
     else:
         out['slides'] = len(post['slides'])
     return out
+
+
+def check_week(week, by_id, only):
+    """Two promises to the owner that no run of good numbers may override."""
+    plan = {k: v.get('labels', {}) for k, v in by_id.items()}
+    for post in week['posts']:
+        if not only or post['slug'] in only:
+            plan[f"{post['date']}-{post['slug']}"] = post
+    monday = lambda pid: (d := datetime.fromisoformat(pid[:10])) - timedelta(days=d.weekday())
+    for start in {monday(f"{p['date']}-") for p in week['posts']}:
+        mine = [v for k, v in plan.items() if monday(k) == start]
+        name = f'the week of {start:%d %B %Y}'
+        grim = sum(v.get('hook') == 'grim' for v in mine)
+        if grim > 2:
+            sys.exit(f'{name} has {grim} grim posts; the limit is 2, whatever the numbers say')
+        if start >= datetime(2027, 1, 11) and len(mine) >= 6 and not any(v.get('new') for v in mine):
+            sys.exit(f"{name} only repeats what we've done before. Give one post something we haven't tried, and say what: new: 'first post about sport'")
 
 
 def main():
@@ -49,6 +69,7 @@ def main():
     sched = json.load(open(sched_path))
     posted = json.load(open(os.path.join(ROOT, 'posted.json')))
     by_id = {p['id']: p for p in sched['posts']}
+    check_week(week, by_id, only)
     now = datetime.now(timezone.utc)
     done = []
     for post in week['posts']:

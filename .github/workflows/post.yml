@@ -34,7 +34,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           node scripts/post.mjs
       - name: Tell the owner something went wrong
-        if: failure()
+        if: failure() && !inputs.dry_run
         env:
           GH_TOKEN: ${{ github.token }}
           WHAT: posting

@@ -65,7 +65,7 @@ The robot saves every post's numbers to `stats.json` each morning. Run `node stu
 - **What counts as better.** Reach (new people finding us) first, then shares (what makes Instagram show it to more people). For Reels, also how much of it people watch. Likes hardly matter.
 - **Never compare Reels with carousels** on reach. Instagram shows them to people in different ways. The report keeps them apart.
 - **Format, opening and weekday always move together** here, so a signal about one could be any of them. The report says so when it applies; a test is the way to find out.
-- **Always keep one slot a week for something new** (a topic or opening we haven't tried). Only repeating winners wears an audience out, and it stops us finding the next one.
+- **Always keep one slot a week for something new** (a topic or opening we haven't tried), and say what's new about it in that post's `new` field. `publish.py` refuses a week without one, and any week with more than two `grim` posts. Only repeating winners wears an audience out, and it stops us finding the next one.
 - **Proven things expire.** If a proven idea's last 4 posts were all below usual (`reach x` under 1), move it back to "Hunches".
 - **Reading the "skipped" column** (the share who swipe away in the first 3 seconds): it's about the first frame only. If a Reel's is much higher than the others', rewrite that kind of first frame.
 - **Growth.** On the first Thursday of each month, add a line to the log: followers, the month's gain, and the typical reach of a carousel and a Reel. If followers have barely moved in two months, say so plainly and suggest something bigger than swapping topics.
