@@ -9,6 +9,10 @@ on:
         description: 'Only check the key and files, post nothing'
         type: boolean
         default: true
+      rehearse:
+        description: 'With the check: also upload the next posts to Instagram without publishing them'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,6 +33,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           TOKEN_PASSWORD: ${{ secrets.TOKEN_PASSWORD }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          REHEARSE: ${{ inputs.rehearse && '1' || '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

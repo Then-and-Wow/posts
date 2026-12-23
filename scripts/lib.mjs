@@ -154,7 +154,19 @@ export async function getToken() {
 // For keys from the facebook service: when it runs out and what it may do.
 // expires is null if it never does; undefined if Meta won't say.
 export async function keyDetails(token) {
-  const d = (await ig('GET', '/debug_token', { input_token: token }, token)).data || {};
+  let d;
+  try { d = (await ig('GET', '/debug_token', { input_token: token }, token)).data || {}; } catch (e) {
+    // Some keys may not ask about themselves that way, so try the other two.
+    const [info, perms] = await Promise.all([
+      ig('GET', '/oauth/access_token_info', {}, token).catch((x) => ({ why: x.message })),
+      ig('GET', '/me/permissions', {}, token).catch((x) => ({ why: x.message })),
+    ]);
+    if (info.why && perms.why) throw new Error([e.message, info.why, perms.why].join(' | '));
+    d = {
+      expires_at: info.expires_in ? Math.floor(Date.now() / 1000) + Number(info.expires_in) : undefined,
+      scopes: (perms.data || []).filter((p) => p.status === 'granted').map((p) => p.permission),
+    };
+  }
   return { expires: d.expires_at === 0 ? null : d.expires_at ? new Date(d.expires_at * 1000) : undefined, scopes: d.scopes || [] };
 }
 

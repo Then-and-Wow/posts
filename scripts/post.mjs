@@ -112,7 +112,7 @@ async function main() {
           : `Couldn't check whether the key can read the numbers: ${e.message}`));
       }
       if (service === 'facebook') {
-        const d = await keyDetails(token).catch(() => null);
+        const d = await keyDetails(token).catch((e) => log(`Meta wouldn't say when the key runs out or what it may do: ${e.message}`));
         if (d) {
           log('The key ' + (d.expires === null ? 'never runs out.' : d.expires ? `runs out on ${d.expires.toISOString().slice(0, 10)}.` : 'has no end date that Meta would tell us.'));
           if (d.scopes.length) log('It is allowed to: ' + d.scopes.join(', '));
@@ -122,6 +122,19 @@ async function main() {
           const b = (await ig('GET', `/${uid}`, { fields: 'business_discovery.username(history){username,followers_count}' }, token)).business_discovery;
           log(`It can look up other Instagram pages too (tested on @${b.username}).`);
         } catch (e) { log(`It can't look up other Instagram pages yet: ${e.message}`); }
+      }
+      // Uploads the next post of each kind and lets Instagram process it, but
+      // never publishes. Instagram throws unpublished uploads away after a day.
+      if (process.env.REHEARSE && me.username === sched.account) {
+        const next = ['carousel', 'reel', 'image'].map((t) => waiting.find((p) => p.type === t)).filter(Boolean);
+        await Promise.all(next.map(async (p) => {
+          const urls = {};
+          try {
+            for (const f of filesOf(p)) urls[f] = await urlFor(f);
+            await makeContainer(p, uid, token, urls);
+            log(`Rehearsal: Instagram accepted the ${p.type} ${label(p)}. Nothing was published.`);
+          } catch (e) { problem(`Rehearsal: Instagram refused the ${p.type} ${label(p)}: ${e.message}`); }
+        }));
       }
     } catch (e) { problem(e.message); }
     log('Coming up:\n' + waiting.slice(0, 8).map((p) => `  ${ukTime(p.when)}  ${p.title}`).join('\n'));
