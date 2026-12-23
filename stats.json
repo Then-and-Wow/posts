@@ -1,0 +1,24 @@
+{
+  "_about": "How each post is doing, collected daily by scripts/stats.mjs. d3, d7 and d28 are readings at 3, 7 and 28 days old, so posts can be compared fairly.",
+  "followers": {
+    "2026-12-23": 0
+  },
+  "posts": {
+    "2026-12-23-start-here": {
+      "posted": "2026-12-23T18:02:01.987Z",
+      "latest": {
+        "age_days": 0,
+        "likes": 0,
+        "comments": 0,
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      }
+    }
+  },
+  "updated": "2026-12-23T18:06:40.017Z"
+}
