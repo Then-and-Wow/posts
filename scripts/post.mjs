@@ -15,7 +15,9 @@ const byWhen = (a, b) => Date.parse(a.when) - Date.parse(b.when);
 const label = (p) => `"${p.title}" (${ukTime(p.when)})`;
 const save = (msg) => { writeJSON('posted.json', posted); if (!DRY) commitPush(['posted.json'], msg); };
 
-// Finds a web address for a file that Instagram will accept.
+// Finds a web address for a file that Instagram will accept. New files take a
+// minute or two to appear, so a check gives them time before calling it a problem.
+const patience = DRY ? Date.now() + 4 * 60e3 : 0;
 async function urlFor(f) {
   const want = /\.mp4$/i.test(f) ? /^video\/mp4/ : /^image\/jpeg/;
   let why = '';
@@ -27,6 +29,7 @@ async function urlFor(f) {
       why = res.ok ? `served as "${type}"` : `HTTP ${res.status}`;
     } catch (e) { why = e.message; }
   }
+  if (Date.now() < patience) { await sleep(10e3); return urlFor(f); }
   throw new Error(`the file ${f} isn't online in a form Instagram accepts (${why}). Is GitHub Pages switched on (Settings > Pages)?`);
 }
 const filesOf = (p) => (p.type === 'carousel' ? p.media : p.type === 'reel' ? [p.video, p.cover].filter(Boolean) : [p.image]);
