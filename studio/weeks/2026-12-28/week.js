@@ -31,7 +31,7 @@ module.exports = {
     ],
     [
      6.2,
-     "<div class=\"kicker\">True story</div><h2>It was all made up.</h2><p class=\"big\">The Sun ran six articles, and gave the credit to a real astronomer, who had nothing to do with it.</p>",
+     "<div class=\"kicker\">True story</div><h2>It was all made up.</h2><p class=\"big\">The paper, New York's Sun, ran six articles and gave the credit to a real astronomer, who had nothing to do with it.</p>",
      "explain"
     ]
    ],
@@ -59,7 +59,7 @@ module.exports = {
     "<h2>Paris, 28&nbsp;December 1895.</h2><p>The Lumière brothers showed moving pictures in a room under the Grand Café. It had been used for billiards. A ticket cost one franc.</p>",
     "<div class=\"num\">10</div><h2>films. None of them lasted a full minute.</h2><p>The first showed workers leaving a factory. Another showed a baby being fed.</p>",
     "<h2>One was a joke with a garden hose.</h2><p>A boy stands on the hose. The gardener peers into the nozzle to see what's wrong. The boy steps off.</p><p class=\"big\">It's often called the first film comedy.</p>",
-    "<h2>But didn't everyone run from the train?</h2><p>That famous film wasn't on the bill that night. When it was shown later, nobody at the time seems to have written about a crowd fleeing. Historians now treat it as a legend.</p>",
+    "<h2>Did people run from a film of a train?</h2><p>It's a famous story: a train came towards them on screen, and the audience fled. But that film wasn't shown that night, and nobody at the time seems to have written about a crowd running away. Historians now treat it as a legend.</p>",
     "<h2>A magician tried to buy the machine.</h2><p>Georges Méliès saw an early show and offered 10,000 francs. They turned him down, so he got a projector elsewhere.</p><p class=\"big\">In 1902 he made A&nbsp;Trip to the Moon.</p>",
     "<h2>Were they really first?</h2><p>Not quite. In Berlin, the Skladanowsky brothers had charged an audience to see moving pictures eight weeks earlier.</p><p class=\"big\">But it was the Lumières' machine that caught on.</p>",
     "<h1>What was the last film you saw at the cinema?</h1><p>Tell us below, then send this to whoever you went with.</p><div class=\"pill\">Follow @thenandwowhistory</div>"

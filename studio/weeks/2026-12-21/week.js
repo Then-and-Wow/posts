@@ -174,7 +174,7 @@ module.exports = {
     ],
     [
      6.2,
-     "<div class=\"kicker\">True story</div><h2>It was an eclipse.</h2><p class=\"big\">He was stranded in Jamaica, and the Taíno had stopped feeding his crew. His almanac said when the Moon would go dark. The food came back.</p>",
+     "<div class=\"kicker\">True story</div><h2>It was an eclipse.</h2><p class=\"big\">He was stranded in Jamaica, and the Taíno people there had stopped feeding his crew. His almanac said when the Moon would go dark. The food came back.</p>",
      "explain"
     ]
    ],
@@ -249,7 +249,7 @@ module.exports = {
     "<h2>In 1647, England's Parliament abolished it.</h2><p>The Puritans in charge said the Bible never told anyone to celebrate it, and that people used it as an excuse to get drunk. Easter was abolished too.</p>",
     "<h2>Shops had to open on 25&nbsp;December.</h2><p>It was meant to be a normal working day. Decorating with holly and ivy was banned as well.</p>",
     "<h2>Canterbury fought back.</h2><p>On Christmas Day 1647, the mayor tried to punish a shopkeeper for closing. A crowd gathered, and it turned into a riot. It's remembered as the Plum Pudding Riots.</p>",
-    "<div class=\"num\" style=\"font-size:240px\">5</div><h2>shillings: the fine for celebrating in Massachusetts.</h2><p>From 1659, the Puritan colony could fine anyone caught feasting or taking the day off. No record has been found of anyone being prosecuted.</p>",
+    "<div class=\"num\" style=\"font-size:240px\">5</div><h2>shillings: the fine for celebrating in Massachusetts.</h2><p>Puritans ran this American colony too. From 1659, anyone caught feasting or taking the day off could be fined. No record has been found of anyone being prosecuted.</p>",
     "<h2>The party came back.</h2><p>England's ban ended when the monarchy returned in 1660. Massachusetts held out until 1681.</p>",
     "<h2>Sources</h2><ul class=\"src\"><li>National Geographic: \"In 1647, Christmas was canceled, by Christians\"</li><li>Nottingham Trent University: \"The time Christmas was cancelled\"</li><li>RTÉ Brainstorm: \"The year Christmas was banned in Ireland and Britain\"</li><li>History.com: \"When Massachusetts Banned Christmas\"</li></ul>",
     "<h1>Would you have risked it?</h1><p class=\"big\">Send this to the person who loves Christmas the most.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
@@ -274,7 +274,7 @@ module.exports = {
     "<h2>It began with carols.</h2><p class=\"big\">Along parts of the Western Front, German and British soldiers sang to each other in the dark.</p>",
     "<h2>In the morning, they climbed&nbsp;out.</h2><p class=\"big\">Men who had been shooting at each other met in no man's land. They shook hands, swapped small gifts and took photographs.</p>",
     "<h2>They also buried their dead.</h2><p class=\"big\">For many, it was the first chance to bring in friends who had been killed between the lines.</p>",
-    "<h2>Was there a football match?</h2><p class=\"big\">There were kickabouts in a few places. The famous 3&#8209;2 match is much harder to prove.</p>",
+    "<h2>Was there a football match?</h2><p class=\"big\">There were kickabouts in a few places. The story of a proper match, won 3&#8209;2 by the Germans, is much harder to prove.</p>",
     "<h2>It wasn't everywhere.</h2><p class=\"big\">In other places the fighting went on, and men were killed on Christmas Day. Commanders were furious, and it never happened on that scale again.</p>",
     "<h1>Nobody ordered it.</h1><p class=\"big\">Send this to someone who'd like to know that tonight.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
@@ -456,7 +456,7 @@ module.exports = {
     ],
     [
      6,
-     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">They gave Thomas Hicks strychnine and brandy to keep him going. He had to be helped over the line, and still got the gold.</p>",
+     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">They gave Thomas Hicks brandy and strychnine, the rat poison, to keep him going. He had to be helped over the line, and still got the gold.</p>",
      "explain"
     ]
    ],
