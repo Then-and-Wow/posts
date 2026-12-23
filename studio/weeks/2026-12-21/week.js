@@ -144,6 +144,47 @@ module.exports = {
    "test": "music:B"
   },
   {
+   "slug": "columbus-moon",
+   "story": "power",
+   "source": "trend",
+   "why": "The biggest full Moon of the year is up tonight, and people all over the world are searching for it",
+   "hook": "surprise",
+   "topic": "science-nature",
+   "date": "2026-12-24",
+   "time": "23:00",
+   "format": "True story",
+   "title": "True story: Columbus and the Moon",
+   "kind": "reel",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>In 1504, Columbus threatened to take the Moon away.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>That night, it went&nbsp;dark.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>He'd looked it up in a&nbsp;book.</h1>",
+     "twist2"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">True story</div><h2>It was an eclipse.</h2><p class=\"big\">He was stranded in Jamaica, and the Taíno had stopped feeding his crew. His almanac said when the Moon would go dark. The food came back.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12242
+   },
+   "caption": "Look up tonight: it's the biggest full Moon of the year. 🌕\n\nIn 1504, Christopher Columbus used one to get out of trouble. Stranded in Jamaica, with the local Taíno people no longer willing to feed his crew, he told them his god was angry and would darken the Moon. He knew from an almanac that an eclipse was due on 29 February. It worked, and his crew was fed until rescue came that June.\n\nClever, or cruel? 👇\n\nSources: European Space Agency; Space.com; Euronews.\n\n#history #supermoon #fullmoon #historyfacts #columbus"
+  },
+  {
    "slug": "christmas-ufo",
    "story": "hoaxes",
    "source": "new",
@@ -214,6 +255,30 @@ module.exports = {
     "<h1>Would you have risked it?</h1><p class=\"big\">Send this to the person who loves Christmas the most.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
    "caption": "Merry Christmas! In 1647, this was against the law. 🎄\n\nEngland's Parliament abolished Christmas, ordered the shops to open, and got a riot in Canterbury for its trouble. Twelve years later, Massachusetts brought in a fine for celebrating.\n\nWould you have kept Christmas in secret? 👇\n\nSources: National Geographic; Nottingham Trent University; RTÉ Brainstorm; History.com.\n\n#history #historyfacts #didyouknow #christmas #christmashistory"
+  },
+  {
+   "slug": "christmas-truce",
+   "story": "war",
+   "source": "trend",
+   "why": "Christmas night: the best-known Christmas story of the First World War, told accurately",
+   "hook": "contrast",
+   "topic": "war-spies",
+   "date": "2026-12-25",
+   "time": "23:00",
+   "format": "Did you know?",
+   "title": "Did you know? The Christmas truce of 1914",
+   "kind": "post",
+   "week": "Christmas",
+   "slides": [
+    "<div class=\"kicker\">Did you know?</div><h1>On Christmas Eve 1914, the trenches started singing.</h1>",
+    "<h2>It began with carols.</h2><p class=\"big\">Along parts of the Western Front, German and British soldiers sang to each other in the dark.</p>",
+    "<h2>In the morning, they climbed&nbsp;out.</h2><p class=\"big\">Men who had been shooting at each other met in no man's land. They shook hands, swapped small gifts and took photographs.</p>",
+    "<h2>They also buried their dead.</h2><p class=\"big\">For many, it was the first chance to bring in friends who had been killed between the lines.</p>",
+    "<h2>Was there a football match?</h2><p class=\"big\">There were kickabouts in a few places. The famous 3&#8209;2 match is much harder to prove.</p>",
+    "<h2>It wasn't everywhere.</h2><p class=\"big\">In other places the fighting went on, and men were killed on Christmas Day. Commanders were furious, and it never happened on that scale again.</p>",
+    "<h1>Nobody ordered it.</h1><p class=\"big\">Send this to someone who'd like to know that tonight.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+   ],
+   "caption": "Christmas 1914. Nobody ordered it, and the generals were furious.\n\nAlong parts of the Western Front, soldiers on both sides stopped fighting, sang, met in the middle and buried their dead. In other places the war went on as usual, and men died that day.\n\nDid anyone in your family ever talk about it? 👇\n\nSources: Imperial War Museums; National Geographic; Smithsonian Magazine.\n\n#history #christmastruce #ww1 #firstworldwar #christmas"
   },
   {
    "slug": "boxing-day",
@@ -315,6 +380,47 @@ module.exports = {
    "test": "music:A"
   },
   {
+   "slug": "boxing-day-1963",
+   "story": "power",
+   "source": "trend",
+   "why": "Football fans everywhere are watching the Boxing Day games",
+   "hook": "surprise",
+   "topic": "sport",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "format": "True story",
+   "title": "True story: 66 goals in one day",
+   "kind": "reel",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>One day of English football in 1963 had 66&nbsp;goals.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>In just 10&nbsp;matches.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>One team won 10&#8209;1.</h1>",
+     "twist2"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">True story</div><h2>Two days later, they lost.</h2><p class=\"big\">Fulham beat Ipswich 10&#8209;1 on Boxing Day. The same two teams met again on 28&nbsp;December, and Ipswich won 4&#8209;2.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12262
+   },
+   "caption": "10 matches, 66 goals, one afternoon. ⚽\n\nOn Boxing Day 1963, England's top division averaged more than six goals a game. Fulham beat Ipswich 10-1, which is still Fulham's biggest league win. Two days later the same teams played again, and Ipswich won 4-2.\n\nWhat's the maddest score you've ever seen? 👇\n\nSources: ESPN; National Football Museum; FourFourTwo.\n\n#history #football #boxingday #footballhistory #soccer"
+  },
+  {
    "slug": "marathon-by-car",
    "story": "power",
    "source": "new",
@@ -359,6 +465,56 @@ module.exports = {
     "seed": 12271
    },
    "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
+  },
+  {
+   "slug": "emu-war",
+   "story": "war",
+   "source": "plan",
+   "hook": "question",
+   "topic": "war-spies",
+   "date": "2026-12-27",
+   "time": "23:00",
+   "format": "Guess first",
+   "title": "Guess first: the war Australia lost",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "1724757909231222",
+    "title": "Avengers: Doomsday Theme",
+    "artist": "Vagda Music"
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>In 1932, Australia's army lost a \"war\" to which animal?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>In 1932, Australia's army lost a \"war\" to which animal?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>In 1932, Australia's army lost a \"war\" to which animal?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>In 1932, Australia's army lost a \"war\" to which animal?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.5,
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Emus.</h1><p class=\"big\">Soldiers with two machine guns were sent to stop thousands of them eating the wheat.</p><p>After a week and about 2,500 bullets, they were pulled out. Most of the emus were fine.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 12272
+   },
+   "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow"
   }
  ]
 };

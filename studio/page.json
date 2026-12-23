@@ -23,8 +23,7 @@
   "stories_a_week": 4,
   "trial_from_followers": 200,
   "posts_a_day": [
-    { "from": "2026-12-24", "times": ["12:00", "19:00"] },
-    { "from": "2027-01-11", "times": ["12:00", "19:00", "23:00"], "if": "the check in PLAYBOOK.md, How many posts a day, passes" }
+    { "from": "2026-12-24", "times": ["12:00", "19:00", "23:00"] }
   ],
   "new_slot_from": "2027-01-11"
 }

@@ -74,11 +74,12 @@ If no trend scores 4, use a planned idea instead. A forced trend is worse than n
 
 More posts means more chances to be shown to strangers, and faster answers from our tests. It only works if each one is a real attempt: ten versions of the same weak idea are one chance, not ten.
 
-- `posts_a_day` in `page.json` gives the times and the date each step starts. The **main post** (19:00 for this page) follows the weekly formats and is made about 10 days ahead, by Job A. The **extra posts** are made the day before by Job C, from whatever people are talking about now.
+- `posts_a_day` in `page.json` gives the times. **The owner has asked for every slot to be filled, every day.** The **main post** (19:00 for this page) follows the weekly formats and is made about 10 days ahead, by Job A. The **extra posts** are made the day before by Job C, from whatever people are talking about now.
 - **At least half the extras are Reels.** Reels are what Instagram shows to people who don't follow us.
 - **Two posts on the same day never share a format, a subject or a colour**, unless a holiday makes the subject unavoidable.
-- **An empty slot beats a weak post.** An extra needs 4 out of 5, like any other. Never lower the bar, skip a fact check or reuse a fact to fill a slot.
-- **The check before adding another post a day** (and every month after): is the *total* number of people reached per week clearly higher than before the last step up? Has every post passed its checks, with no corrections? If both are yes, go up. If the total hasn't grown, go back down: we're only splitting the same audience. Tell the owner either way.
+- **Keep a reserve, so the bar never drops.** Always have at least 6 finished posts that suit any date, in the furthest week's `week.js`, unscheduled. When no trend scores 4, use one of those, and make another. Never skip a fact check, reuse a fact or force a trend to fill a slot. If a slot really can't be filled honestly, leave it and tell the owner why.
+- **Spread them out.** Each post then gets its own time zone and its own chance, and the robot posts one thing at a time.
+- **Check it every month:** is the *total* number of people reached per week growing, and has every post gone out without a correction? If the total is flat, we may only be splitting the same audience. Show the owner the numbers and recommend a change; the number of posts is the owner's decision.
 
 ### When
 
@@ -138,6 +139,10 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 11. **Preview for the owner:** write two or three sentences on what the numbers say (followers, the best and worst post of the last week, what's proven, what's being tested) as HTML paragraphs in a temporary file, and run `python3 studio/preview.py <that file>`. Then publish everything in `studio/preview/` to the "coming up" artifact, whose slug is in `studio/state.json`, and remove files there for posts that have gone out. If there isn't an artifact yet, create it and save its slug.
 12. **Final message**, in plain English for a non-developer: what's scheduled; which trends you used and which you turned down; what the numbers say in two or three sentences (including "too early to tell" when it is); anything that needs the owner; and the preview link. Also check `posted.json` and the open GitHub issues for robot problems, and mention any.
 
+### If there's no daily run
+
+`daily_run` in `studio/state.json` says whether Job C exists. While it's `false`, Jobs A and B also make the extra posts: fill the empty times in `posts_a_day`, starting with the first day that has one, up to 8 posts a run, trend-led ones first. (On holidays the main post sometimes goes out at noon; then it's 19:00 that's empty.)
+
 ## Job B: the topical run (Sunday mornings)
 
 Makes today's post from something happening this week. It goes out at 19:00, so it's the page's fastest lane.
@@ -154,7 +159,7 @@ Makes **tomorrow's** extra posts. `page.json` says how many and when; the 19:00 
 
 1. Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Check that yesterday's posts and stories went out. Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is tomorrow's first extra.
 2. Scout quickly: `node studio/scout.mjs`, `node studio/watch.mjs` and two or three web searches. Put the biggest things through the lens.
-3. Pick one idea for each empty slot tomorrow, scoring at least 4, following "How many posts a day". Prefer very short Reels: three or four frames, under 15 seconds. If nothing scores 4, use the best idea in `bank.json`; if that's weak too, leave the slot empty and say so.
+3. Pick one idea for each empty slot tomorrow, scoring at least 4, following "How many posts a day". Prefer very short Reels: three or four frames, under 15 seconds. If nothing scores 4, use a post from the reserve, then top the reserve back up from `bank.json`.
 4. Check every fact with two sources. Give each post its own slug, named after the subject (`santa-tracker`, not `guess-first`), and add it to `week.js` for the Monday before.
 5. Build, look at every frame, publish just those posts, record the facts, save and update the preview, as in Job A steps 7 to 11.
 6. Final message, three or four lines: what's going out tomorrow and why, how yesterday did, and anything that needs the owner.

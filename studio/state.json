@@ -1,5 +1,6 @@
 {
   "_about": "Shared state for the scheduled runs.",
+  "daily_run": false,
   "preview_artifact_slug": "c65a9945-a8b0-4cbc-980c-adb80a99e01c",
   "preview_url": "https://claude.ai/artifact/RVdRRghM2xVRH432q9gWAf"
 }

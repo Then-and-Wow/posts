@@ -34,6 +34,12 @@ One line per fact. Check here before using any fact, and never repeat one.
 - Gemini 6, 16 December 1965: Schirra and Stafford reported an object "going from north to south", then played Jingle Bells; first instruments played in space.
 - Boxing Day is probably named after "Christmas boxes" for servants and tradespeople.
 - 1904 Olympic marathon: Fred Lorz rode about 11 miles in a car; Thomas Hicks won after strychnine and brandy.
+- Columbus used the lunar eclipse of 29 February 1504 (from an almanac) to get the Taíno of Jamaica to feed his crew.
+- The Christmas truce of 1914: carols, gifts, photographs, burials, a few kickabouts; not everywhere.
+- 26 December 1963: 66 goals in 10 English top-division matches; Fulham 10-1 Ipswich, then Ipswich 4-2 Fulham two days later.
+- The Emu War, Western Australia, November 1932: Major Meredith, two Lewis guns, about 2,500 rounds in the first week.
+- The Great Moon Hoax: The Sun (New York), August 1835, six articles, biped beavers and bat-winged people, credited to Sir John Herschel; probably by Richard Adams Locke.
+- Isaac Newton joined the Mint in 1696, held 100+ interviews, and got the forger William Chaloner hanged in March 1699.
 
 ## Week of 4 Jan 2027: Everyday things, surprising origins
 - The sandwich and the 4th Earl of Sandwich: the gambling story comes from Pierre-Jean Grosley (visited London 1765); biographer N.A.M. Rodger thinks he ate at his desk; Gibbon's journal mentions "a Sandwich" in 1762.

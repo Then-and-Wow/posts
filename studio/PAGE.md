@@ -42,7 +42,7 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-**Times:** 12:00 UK (lunch in Britain, breakfast in New York), 19:00 (evening in Britain, afternoon in New York) and, from the third step, 23:00 (6pm in New York, 3pm in Los Angeles).
+**Times:** 12:00 UK (lunch in Britain, breakfast in New York), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles). Three posts every day, from 24 December 2026.
 
 ## Kinds of story, and their colours
 

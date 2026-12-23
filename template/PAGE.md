@@ -41,7 +41,7 @@ Start with 3 Reels and 4 carousels. Give each day its own format, with one thing
 | Sat | [format] | Reel |
 | Sun | [the topical one] (slug `[slug]`) | carousel |
 
-**Extra posts and times:** [the times in `posts_a_day`, and why: which parts of the world they catch. Start with one post a day until the page has run for two weeks without a correction, then two, then three, using the check in PLAYBOOK.md. One very short Reel format that suits the extras.]
+**Extra posts and times:** [the times in `posts_a_day`, and why: which parts of the world they catch. Aim for three a day, spread out, with 6 finished posts in reserve before the first one goes live. One very short Reel format that suits the extras.]
 
 ## Kinds of story, and their colours
 

@@ -29,6 +29,6 @@ Nothing yet.
 
 ## Log
 
-- 23 December 2026: went live, five days early, because Clint Eastwood's death the day before made his post timely. The owner wants to aim for three posts a day. Started with two (noon and 19:00) from 24 December; the third is due on 11 January if the check in PLAYBOOK.md passes.
+- 23 December 2026: went live, five days early, because Clint Eastwood's death the day before made his post timely. The owner wants to aim for three posts a day. Three a day from 24 December (noon, 19:00 and 23:00), the owner's decision. There's no "before" to compare with, so judge it by whether weekly total reach keeps growing and which of the three times does best.
 - 23 December 2026: colours now show the kind of story instead of the month (the owner's choice). Films and actors were the week's biggest interest, so two posts in launch week were swapped for the birth of cinema and the Westerns that made Clint Eastwood. The two they replaced are finished and waiting in the week of 11 January. The week of 4 January is still five blue posts out of six: swap up to three of them on 31 December for whatever is popular then, in other colours.
 - 23 December 2026: set up. Weeks of 28 December and 4 January were made before any numbers existed.
