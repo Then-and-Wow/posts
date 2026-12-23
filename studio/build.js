@@ -19,11 +19,12 @@ const CSS = 'file://' + path.join(STUDIO, 'theme.css');
 // A picture on the front: `picture: { file, at, shows }`. It fills the top of the
 // slide, with the story's colour in the corner. The file lives in studio/pictures/.
 // If the picture has lettering at the bottom, `dark: 28` blacks out its bottom 28%.
+// If a head is right at the top of the picture, `down: 200` starts it 200px lower (Reels).
 function backdrop(pic) {
   if (!pic) return '';
   const f = path.join(STUDIO, 'pictures', pic.file);
   if (!fs.existsSync(f)) throw new Error(`picture not found: studio/pictures/${pic.file}`);
-  return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}"></div><div class="shade"${pic.dark ? ` style="background:linear-gradient(to top,#101114 ${pic.dark}%,rgba(16,17,20,.5) ${pic.dark + 9}%,rgba(16,17,20,0) ${pic.dark + 28}%)"` : ''}></div><div class="corner"></div>`;
+  return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}${pic.down ? `;top:${pic.down}px;height:calc(66% - ${pic.down}px)` : ''}"></div><div class="shade"${pic.dark ? ` style="background:linear-gradient(to top,#101114 ${pic.dark}%,rgba(16,17,20,.5) ${pic.dark + 9}%,rgba(16,17,20,0) ${pic.dark + 28}%)"` : ''}></div><div class="corner"></div>${pic.down ? `<div class="strip" style="height:${pic.down}px"></div>` : ''}`;
 }
 
 function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture }) {
@@ -85,15 +86,23 @@ function cues(post) {
     if (!post.theme && !PAGE.stories[post.story]) throw new Error(`${post.slug}: story is ${post.story}; pick one from page.json: ${Object.keys(PAGE.stories).join(', ')}`);
     const reel = post.kind === 'reel';
     const items = reel ? post.frames.map((f) => f[1]) : post.slides;
+    // With a picture, a countdown keeps the front exactly as it is and only the number changes.
+    const front = new Set([0]);
+    if (post.picture && reel) items.forEach((it, k) => {
+      const n = it.match(/class="cd">(\d)</);
+      if (!n) return;
+      items[k] = items[0].replace(/<p class="big">.*?<\/p>/, `<p class="big">Answer in <span class="tick">${n[1]}</span></p>`);
+      front.add(k);
+    });
     const p = await b.newPage({ viewport: { width: 1080, height: reel ? 1920 : 1350 }, deviceScaleFactor: 1 });
     p.on('pageerror', (e) => problems.push(post.slug + ': ' + e.message));
     for (let k = 0; k < items.length; k++) {
-      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0, picture: k === 0 && post.picture });
+      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0, picture: front.has(k) && post.picture });
       const f = path.join(htmlDir, `${post.slug}-${k + 1}.html`);
       fs.writeFileSync(f, html);
       await p.goto('file://' + f);
       await p.evaluate(() => document.fonts.ready);
-      if (k === 0) await p.evaluate(growHeadline, !!post.picture);
+      if (front.has(k)) await p.evaluate(growHeadline, !!post.picture);
       const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;

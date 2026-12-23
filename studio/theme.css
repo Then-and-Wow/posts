@@ -98,10 +98,12 @@ body.pic{background:#101114}
 .photo{background-size:cover}
 .shade{background:linear-gradient(to top,#101114 0,rgba(16,17,20,.86) 16%,rgba(16,17,20,.35) 38%,rgba(16,17,20,0) 56%)}
 .corner{position:absolute;left:0;top:0;width:430px;height:430px;background:var(--c);clip-path:polygon(0 0,100% 0,0 100%)}
+.strip{position:absolute;left:0;top:0;width:100%;background:var(--c)}
 .pic .frame{color:#fff}
 .pic .main{justify-content:flex-end;padding-bottom:26px}
 .pic .kicker{background:var(--c);color:var(--i)}
 .pic .theme{display:none}
+.tick{display:inline-block;width:110px;height:110px;line-height:110px;margin:-34px 0 -34px 8px;border-radius:50%;background:var(--c);color:var(--i);text-align:center;font-weight:800;font-size:72px;vertical-align:middle}
 .pic .bottom .pill{background:#fff;color:#111}
 .pic.war .kicker{box-shadow:0 0 0 2px rgba(255,255,255,.55)}
 .pic.war .corner{background:linear-gradient(135deg,var(--c) calc(50% - 5px),rgba(255,255,255,.75) calc(50% - 5px))}

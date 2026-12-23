@@ -14,7 +14,7 @@ One Reel test and one carousel test at a time. Label posts `test: '<name>:A'` or
 - **Reels, `length`** (starts when `music` has its result; not before the week of 11 January 2027). A: the usual length. B: at least a quarter shorter, with the same facts in fewer words. Question: do shorter Reels reach more people?
 - **Carousels, `slides`** (starts with the week of 11 January 2027). A: the usual 7 or 8 slides. B: 5 slides. Question: do people drop off before the end?
 
-- **Pictures on the front** (waiting for the owner to approve the look). One post in three has a genuine old picture, the rest are plain. Alternates between news posts and the others so the two effects can be told apart. The report needs 12 of each kind; the owner wants to judge it over a few months.
+- **Pictures on the front** (started 24 December 2026). One post in three has a genuine old picture, the rest are plain. Even dates: a news post. Odd dates: one that isn't (25 December is the exception). The report compares them once there are 12 of each kind a week old; the owner decides after two or three months.
 
 ## Hunches to test next
 
@@ -35,6 +35,7 @@ The best and worst front slides so far, word for word, with their "skipped" scor
 
 ## Log
 
+- 23 December 2026: the owner approved picture fronts, one a day from 24 December. Chosen for 24 to 29 and 31 December; from 30 December Job C picks them as it goes.
 - 23 December 2026: the owner asked for posts that read really well and really easily. Most Reels ended on 25 to 35 words shown for 6 seconds. Every one was cut to about 20, long sentences in the carousels were split, and `publish.py` now refuses posts that fail `readable.py`.
 - 23 December 2026: the owner asked for every front slide to be a deliberate hook. Nine waiting openings were rewritten (mostly ones that named the format or the topic instead of the surprise), front headlines now grow to fill the slide, and `publish.py` won't take a new post without the openings that were turned down.
 - 23 December 2026: the owner was confused by the Clint Eastwood post. Slide 6 ("They built the bridge twice") cut into the cemetery story without saying which bridge or which film scene. It was a good fact in the wrong place. Six waiting posts had smaller versions of the same fault and were reworded, and the playbook now has a rule for it.

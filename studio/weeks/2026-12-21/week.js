@@ -98,6 +98,7 @@ module.exports = {
   },
   {
    "slug": "same-time",
+   "picture": { file: 'same-time-frankenstein.jpg', at: '50% 0%', shows: 'Victor Frankenstein runs from his creature. Drawn by Theodor von Holst for the 1831 edition of the book.' },
    "story": "fame",
    "source": "trend",
    "why": "Christmas Eve, when everyone is singing it",
@@ -258,6 +259,7 @@ module.exports = {
   },
   {
    "slug": "christmas-truce",
+   "picture": { file: 'christmas-truce.jpg', at: '50% 20%', shows: 'a German soldier with a Christmas tree, drawn by Frederic Villiers and printed in the Illustrated London News in January 1915.' },
    "story": "war",
    "source": "trend",
    "why": "Christmas night: the best-known Christmas story of the First World War, told accurately",
@@ -282,6 +284,7 @@ module.exports = {
   },
   {
    "slug": "boxing-day",
+   "picture": { file: 'boxing-day.jpg', at: '10% 0%', down: 215, shows: '"Dempsey and Firpo", a painting by George Bellows of a real 1923 fight. Nothing to do with Boxing Day!' },
    "story": "origins",
    "source": "trend",
    "why": "It's Boxing Day, and most of the world has no idea what that means",
@@ -422,6 +425,7 @@ module.exports = {
   },
   {
    "slug": "marathon-by-car",
+   "picture": { file: 'marathon-by-car.jpg', at: '40% 60%', shows: 'the start of the race in St Louis, 30 August 1904. Photographer unknown.' },
    "story": "power",
    "source": "new",
    "why": "A new, very short story format, tried on something with no link to Christmas",

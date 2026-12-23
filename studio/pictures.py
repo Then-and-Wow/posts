@@ -76,8 +76,8 @@ def named(titles, width):
     by = {p['title']: p for p in ask(titles='|'.join(titles), iiurlwidth=width)}
     missing = [t for t in titles if t.replace('_', ' ') not in by]
     if missing:
-        raise SystemExit('Not on Commons under that exact name: ' + '; '.join(missing))
-    return [by[t.replace('_', ' ')] for t in titles]
+        print('Not on Commons under that exact name: ' + '; '.join(missing), file=sys.stderr)
+    return [by[t.replace('_', ' ')] for t in titles if t not in missing]
 
 
 def main():
@@ -97,12 +97,14 @@ def main():
     elif job == 'look':
         folder = os.path.join(HERE, 'look')
         os.makedirs(folder, exist_ok=True)
-        for k, p in enumerate(named(args, 500), 1):
+        for k, p in enumerate((p for p in named(args, 500) if FREE.match(p['licence'])), 1):
             save(p, os.path.join(folder, f'{k}.jpg'))
-            print(f"studio/look/{k}.jpg  {p['title']}")
+            print(f"studio/look/{k}.jpg  {p['title']}  {p['width']}x{p['height']} | {p['date']} | {p['by']}")
     elif job == 'get':
         title, slug, crop = (args + [None])[:3]
-        p = named([title], 1920)[0]
+        p = (named([title], 1920) or [None])[0]
+        if not p:
+            raise SystemExit('Check the name, or search again.')
         if not FREE.match(p['licence']):
             raise SystemExit(f"{title} isn't free to use ({p['licence'] or 'no licence given'}). Pick another.")
         folder = os.path.join(HERE, 'pictures')

@@ -30,5 +30,37 @@
     "date": "1896",
     "by": "Marcellin Auzolle",
     "what": "the poster realised as a sand sculpture The poster advertising the Lumière brothers cinematographe, showing a famous comedy ( L'Arroseur Arrosé , 1895)."
+  },
+  "same-time-frankenstein": {
+    "title": "File:Frontispiece to Frankenstein 1831.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg",
+    "licence": "Public domain",
+    "date": "1831 date QS:P571,+1831-00-00T00:00:00Z/9",
+    "by": "Theodor von Holst",
+    "what": "Victor Frankenstein becoming disgusted at his creation. Illustration from the frontispiece of the 1831 edition. Steel engraving (993 x 71mm) to the revised edition of Frankenstein by Mary Shelley, published by Colburn and Bentley, London 18"
+  },
+  "guess-first-october": {
+    "title": "File:Kustodiev The Bolshevik.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kustodiev_The_Bolshevik.jpg",
+    "licence": "Public domain",
+    "date": "1920 date QS:P571,+1920-00-00T00:00:00Z/9",
+    "by": "Boris Kustodiev",
+    "what": ""
+  },
+  "same-time-shakespeare": {
+    "title": "File:William Shakespeare by John Taylor, edited.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg",
+    "licence": "Public domain",
+    "date": "1611",
+    "by": "Attributed to John Taylor",
+    "what": ""
+  },
+  "boxing-day": {
+    "title": "File:Bellows George Dempsey and Firpo 1924.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellows_George_Dempsey_and_Firpo_1924.jpg",
+    "licence": "Public domain",
+    "date": "June 1924 date QS:P571,+1924-06-00T00:00:00Z/10",
+    "by": "George Bellows",
+    "what": ""
   }
 }

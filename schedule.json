@@ -89,7 +89,7 @@
       "title": "Same time in history: Silent Night and Frankenstein",
       "when": "2026-12-24T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Same time in history",
         "source": "trend",
         "hook": "contrast",
@@ -108,7 +108,7 @@
         "artist": "Mariah Carey"
       },
       "story": "media/2026-12-24-same-time/reel.mp4",
-      "caption": "Silent Night and Frankenstein are the same age. 🎄\n\nMary Shelley's novel was published in London on 1 January 1818, without her name on it. That Christmas Eve, Joseph Mohr and Franz Xaver Gruber sang Silent Night for the first time, in Oberndorf, near Salzburg. Mohr played the guitar.\n\nYou may have heard it was because mice had eaten the organ. It's a good story, but there's no evidence for it.\n\nSend this to whoever's in charge of the carols tonight. 👇\n\nSources: History Today; History Hit; University of Sydney Library.\n\n#history #historyfacts #christmas #silentnight #frankenstein"
+      "caption": "Silent Night and Frankenstein are the same age. 🎄\n\nMary Shelley's novel was published in London on 1 January 1818, without her name on it. That Christmas Eve, Joseph Mohr and Franz Xaver Gruber sang Silent Night for the first time, in Oberndorf, near Salzburg. Mohr played the guitar.\n\nYou may have heard it was because mice had eaten the organ. It's a good story, but there's no evidence for it.\n\nSend this to whoever's in charge of the carols tonight. 👇\n\nPicture: Victor Frankenstein runs from his creature. Drawn by Theodor von Holst for the 1831 edition of the book.\n\nSources: History Today; History Hit; University of Sydney Library.\n\n#history #historyfacts #christmas #silentnight #frankenstein"
     },
     {
       "id": "2026-12-24-columbus-moon",
@@ -200,7 +200,7 @@
       "title": "Did you know? The Christmas truce of 1914",
       "when": "2026-12-25T23:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Did you know?",
         "source": "trend",
         "hook": "contrast",
@@ -220,7 +220,7 @@
         "media/2026-12-25-christmas-truce/07.jpg"
       ],
       "alt": [
-        "Did you know? On Christmas Eve 1914, enemies sang to each other.",
+        "Did you know? On Christmas Eve 1914, enemies sang to each other. Picture: a German soldier with a Christmas tree, drawn by Frederic Villiers and printed in the Illustrated London News in January 1915.",
         "It began with carols. Along parts of the Western Front, German and British soldiers sang to each other in the dark.",
         "In the morning, they climbed out. Men who had been shooting at each other met in no man's land. They shook hands, swapped small gifts and took photographs.",
         "They also buried their dead. For many, it was the first chance to bring in friends who had been killed between the lines.",
@@ -229,14 +229,14 @@
         "Nobody ordered it. Send this to someone who'd like to know that tonight. Follow @thenandwowhistory"
       ],
       "story": "media/2026-12-25-christmas-truce/story.jpg",
-      "caption": "Christmas 1914. Nobody ordered it, and the generals were furious.\n\nAlong parts of the Western Front, soldiers on both sides stopped fighting, sang, met in the middle and buried their dead. In other places the war went on as usual, and men died that day.\n\nDid anyone in your family ever talk about it? 👇\n\nSources: Imperial War Museums; National Geographic; Smithsonian Magazine.\n\n#history #christmastruce #ww1 #firstworldwar #christmas"
+      "caption": "Christmas 1914. Nobody ordered it, and the generals were furious.\n\nAlong parts of the Western Front, soldiers on both sides stopped fighting, sang, met in the middle and buried their dead. In other places the war went on as usual, and men died that day.\n\nDid anyone in your family ever talk about it? 👇\n\nPicture: a German soldier with a Christmas tree, drawn by Frederic Villiers and printed in the Illustrated London News in January 1915.\n\nSources: Imperial War Museums; National Geographic; Smithsonian Magazine.\n\n#history #christmastruce #ww1 #firstworldwar #christmas"
     },
     {
       "id": "2026-12-26-boxing-day",
       "title": "Guess first: why it's called Boxing Day",
       "when": "2026-12-26T12:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Guess first",
         "source": "trend",
         "hook": "question",
@@ -250,7 +250,7 @@
       "video": "media/2026-12-26-boxing-day/reel.mp4",
       "cover": "media/2026-12-26-boxing-day/cover.jpg",
       "story": "media/2026-12-26-boxing-day/reel.mp4",
-      "caption": "No gloves involved. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
+      "caption": "No gloves involved. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nPicture: \"Dempsey and Firpo\", a painting by George Bellows of a real 1923 fight. Nothing to do with Boxing Day!\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
     },
     {
       "id": "2026-12-26-myth-vs-fact",
@@ -299,7 +299,7 @@
       "title": "True story: the marathon winner who took a car",
       "when": "2026-12-27T12:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "True story",
         "source": "new",
         "hook": "surprise",
@@ -318,7 +318,7 @@
         "artist": "AC/DC"
       },
       "story": "media/2026-12-27-marathon-by-car/reel.mp4",
-      "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
+      "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nPicture: the start of the race in St Louis, 30 August 1904. Photographer unknown.\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
     },
     {
       "id": "2026-12-27-emu-war",
@@ -371,7 +371,7 @@
       "title": "Did you know? Cinema began in a basement",
       "when": "2026-12-28T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Did you know?",
         "source": "trend",
         "hook": "surprise",
@@ -392,7 +392,7 @@
         "media/2026-12-28-did-you-know/08.jpg"
       ],
       "alt": [
-        "Did you know? The night cinema began, about 35 people turned up. 131 years ago today, in a Paris basement.",
+        "Did you know? The night cinema began, about 35 people turned up. 131 years ago today, in a Paris basement. Picture: a Lumière cinema poster by Marcellin Auzolle, 1896. It shows people laughing at one of that night's films.",
         "Paris, 28 December 1895. The Lumière brothers showed moving pictures in a room under the Grand Café. It had been used for billiards. A ticket cost one franc.",
         "10 films. None of them lasted a full minute. The first showed workers leaving a factory. Another showed a baby being fed.",
         "One was a joke with a garden hose. A boy stands on the hose. The gardener peers into the nozzle to see what's wrong. The boy steps off. It's often called the first film comedy.",
@@ -402,7 +402,7 @@
         "What was the last film you saw at the cinema? Tell us below, then send this to whoever you went with. Follow @thenandwowhistory"
       ],
       "story": "media/2026-12-28-did-you-know/story.jpg",
-      "caption": "131 years ago today, cinema began in a basement in Paris. 🎬\n\nAbout 35 people paid one franc each to watch ten films, none of them a full minute long. No, they didn't run from a train. Swipe to see what was really on.\n\nWhat was the last film you saw at the cinema? 👇\n\nSources: Google Arts & Culture with La Cinémathèque française; Sotheby's; Hérodote; Martin Loiperdinger, \"Lumière's Arrival of the Train: Cinema's Founding Myth\" (2004); Visit Berlin.\n\n#history #historyfacts #didyouknow #cinema #filmhistory"
+      "caption": "131 years ago today, cinema began in a basement in Paris. 🎬\n\nAbout 35 people paid one franc each to watch ten films, none of them a full minute long. No, they didn't run from a train. Swipe to see what was really on.\n\nWhat was the last film you saw at the cinema? 👇\n\nPicture: a Lumière cinema poster by Marcellin Auzolle, 1896. It shows people laughing at one of that night's films.\n\nSources: Google Arts & Culture with La Cinémathèque française; Sotheby's; Hérodote; Martin Loiperdinger, \"Lumière's Arrival of the Train: Cinema's Founding Myth\" (2004); Visit Berlin.\n\n#history #historyfacts #didyouknow #cinema #filmhistory"
     },
     {
       "id": "2026-12-28-newton-forger",
@@ -429,7 +429,7 @@
       "title": "Guess first: the October Revolution",
       "when": "2026-12-29T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Guess first",
         "source": "plan",
         "hook": "question",
@@ -447,7 +447,7 @@
         "artist": "KATO, Jon"
       },
       "story": "media/2026-12-29-guess-first/reel.mp4",
-      "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
+      "caption": "Russia's October Revolution happened in November. 🤯\n\nRussia was still on the old Julian calendar, 13 days behind most of the world. So 25 October 1917 in Petrograd was 7 November almost everywhere else. Russia switched calendars in 1918, and the Soviet Union marked the revolution every 7 November.\n\nDid you get it before the answer? Be honest 👇\n\nPicture: \"The Bolshevik\", painted by Boris Kustodiev in 1920.\n\nSources: Presidential Library of Russia; EBSCO Research Starters, \"Bolsheviks Mount the October Revolution\".\n\n#history #historyfacts #didyouknow #russianhistory #historytrivia"
     },
     {
       "id": "2026-12-30-true-or-false",
@@ -489,7 +489,7 @@
       "title": "Same time in history: Shakespeare and Cervantes",
       "when": "2026-12-31T12:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Same time in history",
         "source": "plan",
         "hook": "contrast",
@@ -502,7 +502,7 @@
       "video": "media/2026-12-31-same-time/reel.mp4",
       "cover": "media/2026-12-31-same-time/cover.jpg",
       "story": "media/2026-12-31-same-time/reel.mp4",
-      "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books"
+      "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nPicture: the portrait most people know as Shakespeare, from about 1610. It was probably painted by John Taylor.\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books"
     },
     {
       "id": "2027-01-01-dark-side",

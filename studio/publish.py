@@ -219,6 +219,13 @@ def main():
             entry['auto'] = False
         by_id[pid] = entry
         done.append(pid)
+    for day in sorted({pid[:10] for pid in done}):
+        if PAGE.get('pictures_from') and day >= PAGE['pictures_from']:
+            pics = [pid for pid, p in by_id.items() if pid.startswith(day) and p['labels'].get('picture') == 'picture']
+            if len(pics) > 1:
+                sys.exit(f"{day} has {len(pics)} posts with a picture on the front ({', '.join(pics)}). One a day, or the comparison means nothing")
+            if not pics:
+                print(f'CHECK: no post on {day} has a picture on the front yet')
     sched['posts'] = sorted(by_id.values(), key=lambda p: datetime.fromisoformat(p['when']))
     with open(sched_path, 'w') as f:
         json.dump(sched, f, indent=2, ensure_ascii=False)

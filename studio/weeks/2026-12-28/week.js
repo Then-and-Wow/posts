@@ -43,6 +43,7 @@ module.exports = {
   },
   {
    "slug": "did-you-know",
+   "picture": { file: 'did-you-know-cinema.jpg', at: '42% 0%', dark: 29, shows: "a Lumière cinema poster by Marcellin Auzolle, 1896. It shows people laughing at one of that night's films." },
    "story": "origins",
    "source": "trend",
    "why": "films and actors lead this week's searches, and the first Lumière show was 131 years ago today",
@@ -113,6 +114,7 @@ module.exports = {
   },
   {
    "slug": "guess-first",
+   "picture": { file: 'guess-first-october.jpg', at: '0% 0%', down: 215, shows: '"The Bolshevik", painted by Boris Kustodiev in 1920.' },
    "story": "rebels",
    "source": "plan",
    "hook": "question",
@@ -186,6 +188,7 @@ module.exports = {
   },
   {
    "slug": "same-time",
+   "picture": { file: 'same-time-shakespeare.jpg', at: '50% 0%', shows: 'the portrait most people know as Shakespeare, from about 1610. It was probably painted by John Taylor.' },
    "story": "origins",
    "source": "plan",
    "hook": "contrast",
