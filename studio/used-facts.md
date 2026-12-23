@@ -15,3 +15,16 @@ One line per fact. Check here before using any fact, and never repeat one.
 - The 1752 "give us our eleven days" riots are probably a myth; Hogarth's c.1755 painting.
 - September means "seventh month" (early Roman calendar).
 - Leap year rule: not if divisible by 100 unless divisible by 400 (1900 no, 2000 yes).
+
+## Week of 4 Jan 2027: Everyday things, surprising origins
+- The sandwich and the 4th Earl of Sandwich: the gambling story comes from Pierre-Jean Grosley (visited London 1765); biographer N.A.M. Rodger thinks he ate at his desk; Gibbon's journal mentions "a Sandwich" in 1762.
+- Alexander Bain patented an early fax (image down a telegraph wire) in 1843, 33 years before Bell's telephone patent (1876).
+- Tomato pills: John Cook Bennett promoted tomatoes as medicine from 1834; "tomato pills" on sale by 1837; some contained no tomato.
+- Bubble wrap was invented in 1957 in New Jersey as textured wallpaper, then tried as greenhouse insulation, before packaging.
+- The £ sign is an L for "libra"; the line marks an abbreviation.
+- First transatlantic phone service opened 7 January 1927 (AT&T's Walter Gifford to the GPO's Sir Evelyn Murray), by radio; $75 (£15) for three minutes.
+- Machine-sliced bread first went on sale in July 1928 (Chillicothe, Missouri).
+- Mummy brown paint, made from ground-up Egyptian mummies; Burne-Jones reportedly buried his tube; C. Roberson ran out in 1964 ("a few odd limbs").
+- Sir John Harington described a flushing toilet in 1596; Thomas Crapper didn't invent it.
+- "Ring a Ring o' Roses" has no proven link to the plague; it first appears in print in the 1800s.
+- Fortune cookies probably began in Japan (1878 book Moshiogusa Kinsei Kidan shows them being made).
