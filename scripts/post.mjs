@@ -46,14 +46,21 @@ async function makeContainer(p, uid, token, urls) {
   const url = (f) => urls[f];
   if (p.type === 'carousel') {
     const kids = [];
-    for (const f of p.media) kids.push((await ig('POST', `/${uid}/media`, { image_url: url(f), is_carousel_item: 'true' }, token)).id);
+    for (const [k, f] of p.media.entries()) {
+      const params = { image_url: url(f), is_carousel_item: 'true' };
+      if (p.alt?.[k]) params.alt_text = p.alt[k];
+      kids.push((await ig('POST', `/${uid}/media`, params, token)).id);
+    }
     for (const k of kids) await waitReady(k, token, 3);
     const c = await ig('POST', `/${uid}/media`, { media_type: 'CAROUSEL', children: kids.join(','), caption: p.caption }, token);
     await waitReady(c.id, token, 5);
     return c.id;
   }
   if (p.type === 'reel') {
-    const params = { media_type: 'REELS', video_url: url(p.video), caption: p.caption, share_to_feed: 'true' };
+    const params = { media_type: 'REELS', video_url: url(p.video), caption: p.caption };
+    // A trial is shown to people who don't follow us, and joins the page only if it does well.
+    if (p.trial) params.trial_params = JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' });
+    else params.share_to_feed = 'true';
     if (p.cover) params.cover_url = url(p.cover);
     const c = await ig('POST', `/${uid}/media`, params, token);
     await waitReady(c.id, token, 15);
@@ -70,6 +77,26 @@ async function makeContainer(p, uid, token, urls) {
     return c.id;
   }
   throw new Error('unknown post type ' + p.type);
+}
+
+async function storyContainer(p, uid, token) {
+  const video = /\.mp4$/i.test(p.story);
+  const c = await ig('POST', `/${uid}/media`, { media_type: 'STORIES', [video ? 'video_url' : 'image_url']: await urlFor(p.story) }, token);
+  await waitReady(c.id, token, video ? 10 : 3);
+  return c.id;
+}
+
+// Shares the post as a story too. A story is a bonus: if it fails, the post
+// itself is safely up, so this is only noted and never tried twice.
+async function shareStory(p, uid, token) {
+  try {
+    const s = await ig('POST', `/${uid}/media_publish`, { creation_id: await storyContainer(p, uid, token) }, token, { retry: false });
+    log('Shared it as a story too.');
+    return { status: 'posted', at: iso(), media_id: s.id };
+  } catch (e) {
+    log(`::warning::The post is up, but its story didn't go out: ${e.message}`);
+    return { status: 'failed', at: iso(), error: e.message };
+  }
 }
 
 async function main() {
@@ -132,7 +159,8 @@ async function main() {
           try {
             for (const f of filesOf(p)) urls[f] = await urlFor(f);
             await makeContainer(p, uid, token, urls);
-            log(`Rehearsal: Instagram accepted the ${p.type} ${label(p)}. Nothing was published.`);
+            if (p.story) await storyContainer(p, uid, token);
+            log(`Rehearsal: Instagram accepted the ${p.type} ${label(p)}${p.story ? ' and its story' : ''}. Nothing was published.`);
           } catch (e) { problem(`Rehearsal: Instagram refused the ${p.type} ${label(p)}: ${e.message}`); }
         }));
       }
@@ -176,7 +204,15 @@ async function main() {
   };
 
   let creation;
-  try { creation = await makeContainer(p, uid, token, urls); } catch (e) { return failed(e); }
+  try { creation = await makeContainer(p, uid, token, urls); } catch (e) {
+    if (p.trial && !e.network) {
+      // Extra posts for eligible pages only, so a refusal isn't a problem to report.
+      posted[p.id] = { status: 'skipped', at: iso(), attempts, error: e.message };
+      save(`${p.id}: Instagram refused the trial`);
+      return log(`Instagram refused the trial Reel, so it was skipped: ${e.message}`);
+    }
+    return failed(e);
+  }
 
   let media;
   try {
@@ -194,6 +230,10 @@ async function main() {
   const info = await ig('GET', `/${media.id}`, { fields: 'permalink' }, token).catch(() => ({}));
   posted[p.id] = { status: 'posted', at: iso(), media_id: media.id, permalink: info.permalink || null };
   save(`Posted ${p.id}`);
+  if (p.story && !p.trial) {
+    posted[p.id].story = await shareStory(p, uid, token);
+    save(`Story for ${p.id}`);
+  }
   log(`Posted: ${info.permalink || media.id}`);
   if (p.note) log('Reminder: ' + p.note);
   if (due.length > 1) log(`${due.length - 1} more due; the next run will post the next one.`);

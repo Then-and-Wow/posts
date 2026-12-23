@@ -64,7 +64,7 @@ export async function ig(method, path, params, token, { retry = true } = {}) {
 }
 
 // True when Instagram refuses because the key wasn't given that permission.
-export const noPermission = (e) => e.code === 10 || (e.code >= 200 && e.code < 300) || /permission/i.test(e.message || '');
+export const noPermission = (e) => !/not enough viewers/i.test(e.message || '') && (e.code === 10 || (e.code >= 200 && e.code < 300) || /permission/i.test(e.message || ''));
 
 // ---------- The Instagram key, stored encrypted after each renewal ----------
 const KDF = { N: 1 << 15, r: 8, p: 1, maxmem: 128 * 1024 * 1024 };
@@ -211,12 +211,18 @@ export function validateSchedule(sched) {
       files.push(p.image);
       if (!IMG.test(p.image || '')) errs.push(`${where}: the picture must be a JPEG`);
     } else errs.push(`${where} has an unknown type: ${p.type}`);
+    if (p.story) {
+      files.push(p.story);
+      if (!/\.(jpe?g|mp4)$/i.test(p.story)) errs.push(`${where}: the story must be a JPEG or an MP4`);
+    }
+    if (p.alt && p.alt.length !== p.media?.length) errs.push(`${where}: needs one description per slide`);
+    if (p.trial && p.type !== 'reel') errs.push(`${where}: only a Reel can be a trial`);
     for (const f of files) if (!f || !exists(f)) errs.push(`${where}: missing file ${f}`);
     if (p.type !== 'story') {
       const cap = p.caption || '';
       if (!cap.trim()) errs.push(`${where} has no caption`);
       if ([...cap].length > 2200) errs.push(`${where}: caption is over 2,200 characters`);
-      if ((cap.match(/#[\p{L}\p{N}_]+/gu) || []).length > 30) errs.push(`${where}: more than 30 hashtags`);
+      if ((cap.match(/#[\p{L}\p{N}_]+/gu) || []).length > 5) errs.push(`${where}: more than 5 hashtags, which is Instagram's limit`);
     }
   }
   return errs;

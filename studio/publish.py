@@ -13,7 +13,7 @@ compared later. The limits come from studio/page.json, and every full week needs
 one post with source 'new' and several kinds of story. --labels updates only those labels, and
 leaves pictures, captions and times alone.
 """
-import json, os, re, shutil, subprocess, sys
+import html, json, os, re, shutil, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from PIL import Image
@@ -46,6 +46,20 @@ def labels(post, tags):
     else:
         out['slides'] = len(post['slides'])
     return out
+
+
+def describe(slide):
+    """The words on a slide, for screen readers and Instagram's search."""
+    text = re.sub(r'<(br|/h\d|/p|/div|/li|/span)[^>]*>', ' ', slide)
+    text = html.unescape(re.sub(r'<[^>]+>', '', text)).replace('\u00a0', ' ')
+    return re.sub(r'\s+', ' ', text).strip()[:1000]
+
+
+def followers():
+    try:
+        return list(sorted(json.load(open(os.path.join(ROOT, 'stats.json')))['followers'].items()))[-1][1]
+    except (OSError, KeyError, IndexError):
+        return 0
 
 
 def check_week(week, by_id, only):
@@ -116,7 +130,19 @@ def main():
             for k in range(1, len(post['slides']) + 1):
                 Image.open(os.path.join(src, f'slide-{k}.png')).convert('RGB').save(os.path.join(dst, f'{k:02d}.jpg'), 'JPEG', quality=92, subsampling=0, optimize=True)
                 files.append(f'{rel}/{k:02d}.jpg')
-            entry.update(type='carousel', media=files)
+            entry.update(type='carousel', media=files, alt=[describe(s) for s in post['slides']])
+        if post.get('trial'):
+            if post['kind'] != 'reel':
+                sys.exit(f'{pid}: only a Reel can be a trial')
+            if followers() < PAGE['trial_from_followers']:
+                sys.exit(f"{pid}: trial Reels are for {PAGE['trial_from_followers']} followers or more; the page has {followers()}. Below that, every Reel mostly reaches strangers anyway")
+            entry['trial'] = True
+        elif post['kind'] == 'reel':
+            if post.get('storyPic') is not False:
+                entry['story'] = f'{rel}/reel.mp4'
+        elif os.path.exists(os.path.join(src, 'story.png')):
+            Image.open(os.path.join(src, 'story.png')).convert('RGB').save(os.path.join(dst, 'story.jpg'), 'JPEG', quality=92, subsampling=0, optimize=True)
+            entry['story'] = f'{rel}/story.jpg'
         entry['caption'] = post['caption']
         if post.get('note'):
             entry['note'] = post['note']

@@ -15,6 +15,8 @@ const METRICS = {
   carousel: [...BOTH, 'follows', 'profile_visits'],
 };
 
+const STORY = ['reach', 'views', 'replies', 'shares', 'follows', 'profile_visits'];
+
 const parse = (r) => {
   const out = {};
   for (const m of r.data || []) {
@@ -59,6 +61,15 @@ async function main() {
   const acc = await ig('GET', self, { fields: 'followers_count' }, token).catch(() => ({}));
   if (typeof acc.followers_count === 'number') stats.followers[iso().slice(0, 10)] = acc.followers_count;
 
+  // When followers are online, so posts can go out then. Instagram only says once there are 100.
+  if (acc.followers_count >= 100) {
+    try {
+      const o = await ig('GET', `${self === '/me' ? `/${me.user_id || me.id}` : self}/insights`, { metric: 'online_followers', period: 'lifetime' }, token);
+      const days = (o.data?.[0]?.values || []).filter((v) => v.value && Object.keys(v.value).length);
+      if (days.length) stats.online = { _about: 'Followers online by hour, as Instagram gives it (its hours are believed to be US Pacific time: check before relying on it).', days: days.slice(-14) };
+    } catch (e) { log(`Couldn't read when followers are online: ${e.message}`); }
+  }
+
   let blocked = null, failed = 0;
   for (const [id, r] of live) {
     const age = (now - Date.parse(r.at)) / DAY;
@@ -72,6 +83,10 @@ async function main() {
     } catch (e) {
       if (noPermission(e)) blocked = e.message;
       else { failed++; log(`Couldn't read "${id}": ${e.message}`); }
+    }
+    // A story's numbers vanish after a day, so take them while they're there.
+    if (r.story?.media_id && now - Date.parse(r.story.at) < DAY) {
+      try { s.story = await insights(r.story.media_id, STORY, token); } catch (e) { log(`No story numbers for "${id}": ${e.message}`); }
     }
     if (!Object.keys(n).length) continue;
     const reading = { age_days: +age.toFixed(1), ...n };

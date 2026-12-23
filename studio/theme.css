@@ -12,6 +12,10 @@ body.reel{height:1920px}
 body.paper{--c:#F3F0E8;--i:#111111}
 .frame{position:absolute;inset:0;padding:72px 96px 66px;display:flex;flex-direction:column}
 .reel .frame{padding:150px 150px 430px 96px}
+.story-pic .frame{padding:270px 110px 360px 96px}
+.story-pic .bottom{justify-content:flex-start}
+.story-pic .bottom .pill{font-size:38px;padding:24px 38px}
+.story-pic h1{font-size:128px}
 .top{display:flex;justify-content:space-between;align-items:center;min-height:84px;gap:30px}
 .logo{flex:none;width:84px;height:84px;border-radius:50%;background:#F3F0E8;display:grid;place-items:center;font:800 33px/1 Archivo;letter-spacing:-1px;color:#111}
 .paper .logo{box-shadow:0 0 0 3px #111 inset}

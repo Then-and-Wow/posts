@@ -16,10 +16,10 @@ const PAGE = require('./page.json');
 const only = process.argv.slice(3);
 const CSS = 'file://' + path.join(STUDIO, 'theme.css');
 
-function page(body, { reel, paper, story, theme, week, n, total, first }) {
-  const bottom = reel ? '' : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
+function page(body, { reel, tall, paper, story, theme, week, n, total, first }) {
+  const bottom = reel ? '' : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
-<body class="${reel ? 'reel' : ''} ${story || ''} ${paper ? 'paper' : ''}"><div class="frame">
+<body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''}"><div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
 <div class="main">${body}</div>${bottom}</div><script>
 const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;while((t=tw.nextNode())){t.nodeValue=t.nodeValue.replace(/(^|[\\s(\u2014])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/(\\d) (?=(January|February|March|April|May|June|July|August|September|October|November|December|days|minutes|seconds|years)\\b)/g,'$1\u00A0');}
@@ -68,6 +68,18 @@ function cues(post) {
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;
       await p.screenshot({ path: path.join(out, name) });
+    }
+    // The same opening as a tall picture, which the robot shares as a story.
+    // (A Reel is already the right shape, so its story is the Reel itself.)
+    if (!reel && post.storyPic !== false) {
+      const f = path.join(htmlDir, `${post.slug}-story.html`);
+      fs.writeFileSync(f, page(post.storyPic || items[0], { tall: true, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '' }));
+      await p.setViewportSize({ width: 1080, height: 1920 });
+      await p.goto('file://' + f);
+      await p.evaluate(() => document.fonts.ready);
+      const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
+      if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} story picture overflows (${o.sh}>${o.ch}, w ${o.sw})`);
+      await p.screenshot({ path: path.join(out, 'story.png') });
     }
     await p.close();
     if (reel) {
