@@ -22,7 +22,7 @@ The topic is a loose fence, not a script. `bank.json` is a pile of ready ideas t
 2. **Sources in every caption**, in a final line: "Sources: ...".
 3. **Respect.** No jokes or quiz formats about atrocities, disasters with living survivors, recent deaths or ongoing tragedies. When a well-known person dies, one plain post about their place in our topic is fine once several major outlets have confirmed it: no quiz, no joke, nothing private, nothing about how they died. Memorial days get one plain, respectful post. No party politics, no attacks on private individuals, nothing about living people beyond solid reporting.
 4. **Borrow the pattern, never the post.** Copy why something worked (the kind of opening, the question it answers, the length). Never copy its words, pictures, sound, or its own particular list or order of facts, and never remake one post from one source. Since April 2026 Instagram has stopped recommending accounts that mostly recycle other people's work, carousels included, so copying would cost the page its reach as well as being wrong.
-5. **No fake images.** Designed graphics only (the components in `theme.css`), no AI "photos", no copyrighted pictures, and no music except our own or a song from `audio.json`.
+5. **No fake images.** Designed graphics (the components in `theme.css`), or genuine out-of-copyright pictures (see "Pictures on the front"). No AI "photos", no copyrighted pictures, and no music except our own or a song from `audio.json`.
 6. **Don't touch:** `posted.json`, `stats.json`, `trends.json`, `audio.json`, `token.enc`, `.github/`, `scripts/`, or anything already posted. Don't put secrets anywhere. If something there looks broken, say so in your final message instead.
 7. **Nothing goes up within two hours of being made.** The owner can stop a post by asking for it to be pulled.
 8. **Numbers never outrank rules 1 to 5.** If shocking posts do well, that isn't a reason to exaggerate, to pick fights, or to be careless with someone's suffering. The limits in `page.json` hold whatever the numbers say.
@@ -119,6 +119,31 @@ Shapes that work: something impossible that happened ("Columbus threatened to ta
 
 The caption's first line is the second hook. It adds something new instead of repeating the headline.
 
+### Easy to read
+
+People read these half-distracted, on a phone, often in their second language. If they have to read a line twice, they're gone.
+
+- **Write it the way you'd tell a friend.** Short words, one idea per sentence, 18 words at most. "Bought", not "purchased". "Stuck", not "stranded".
+- **Say who did what.** "The army pulled out", not "they were withdrawn".
+- **Leave things out.** The slide has what makes the story good. Names, dates and side details go in the caption unless the story needs them.
+- **Reels: a person has to finish reading before the frame changes,** so 4 words a second at most. That's about 22 words on the last frame. Cut words before adding seconds.
+- **Slides: 45 words at most,** fewer is better.
+- **Then read the whole post aloud,** from the first slide to the last. If you stumble, or it sounds like a textbook, rewrite that line.
+
+`python3 studio/readable.py studio/weeks/<monday-date>` checks lengths and long words, and `publish.py` refuses a post that fails. It can't hear clumsy writing, so passing it isn't enough.
+
+### Pictures on the front
+
+**Only from the date in `pictures_from` in `page.json`; if that's `null`, don't use any yet.** One of each day's three posts has a genuine old picture filling its front slide, with the story's colour in the corner. The other two stay plain, so we can see which does better.
+
+- **Which post.** On even dates, the one about what's in the news. On odd dates, one that isn't. If pictures only went on news posts, we'd never know whether the picture or the news did it. Move it between noon, 19:00 and 23:00, and between Reels and carousels.
+- **Finding one:** `python3 studio/pictures.py find "..."`, then `look` to see the candidates, then `get`. It's slow on purpose. In week.js: `picture: { file: '<slug>.jpg', at: '50% 30%' }`, where `at` says which part to keep in view.
+- **It must be real and free.** Only photographs, prints and paintings from the time of the story, or a well-known later painting if the caption says so. Never AI, never a film still, never a modern photo. Britain protects a picture until 70 years after its maker's death, so check the maker died before 1956, or is unknown and it was made before 1931. The "public domain" label on the site is often only about America.
+- **It must show what the headline says.** Never let someone think the person in the picture did it if they didn't.
+- **It should stop someone by itself:** a face, an action, or something odd. A dull picture is worse than none. No bodies, no suffering.
+- **Say what it is in the caption,** before the sources: "Picture: the start of the race, 1904."
+- If nothing good turns up in ten minutes, put the picture on another of that day's posts.
+
 ### Built in: the things Instagram rewards
 
 `build.js`, `publish.py` and the robot do most of this. Know what they do, and check it worked.
@@ -199,7 +224,7 @@ Looks at what people care about today, and makes the next two extra posts: **ton
 ## Files
 
 The same for every page (the engine):
-- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `repeats.py`, `preview.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
+- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `repeats.py`, `readable.py`, `pictures.py`, `preview.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
 
 Different for every page:
 - `studio/PAGE.md` and `studio/page.json`: the brief, in words and as settings (kinds of story, limits, and what `watch.mjs` looks at).

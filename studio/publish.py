@@ -17,7 +17,7 @@ import html, json, os, re, shutil, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from PIL import Image
-import repeats
+import readable, repeats
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UK = ZoneInfo('Europe/London')
@@ -34,7 +34,7 @@ def labels(post, tags):
     for k in ('source', 'hook', 'topic'):
         if post.get(k) not in tags[k]:
             sys.exit(f"{post['slug']}: {k} is {post.get(k)!r}; pick one from studio/tags.json: {', '.join(tags[k])}")
-    out = {'format': post['format'], 'source': post['source'], 'hook': post['hook'], 'story': post.get('story', 'page'), 'topic': post['topic']}
+    out = {'picture': 'picture' if post.get('picture') else 'plain', 'format': post['format'], 'source': post['source'], 'hook': post['hook'], 'story': post.get('story', 'page'), 'topic': post['topic']}
     if post.get('test'):
         if not re.fullmatch(r'[a-z0-9-]+:[AB]', post['test']):
             sys.exit(f"{post['slug']}: test should look like 'length:A' or 'length:B', not {post['test']!r}")
@@ -134,6 +134,9 @@ def main():
             pid = f"{p['date']}-{p['slug']}"
             if (not only or p['slug'] in only) and pid not in posted:
                 check_opening(p, by_id.get(pid))
+                hard = readable.check(p)
+                if hard:
+                    sys.exit(f"{p['slug']} isn't easy enough to read. Fix these (see \"Easy to read\" in PLAYBOOK.md):\n  " + '\n  '.join(hard))
     now = datetime.now(timezone.utc)
     done = []
     for post in week['posts']:

@@ -68,6 +68,7 @@
       "title": "Guess first: why the military tracks Santa",
       "when": "2026-12-24T12:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Guess first",
         "source": "trend",
         "hook": "question",
@@ -88,6 +89,7 @@
       "title": "Same time in history: Silent Night and Frankenstein",
       "when": "2026-12-24T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Same time in history",
         "source": "trend",
         "hook": "contrast",
@@ -113,6 +115,7 @@
       "title": "True story: Columbus and the Moon",
       "when": "2026-12-24T23:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "True story",
         "source": "trend",
         "hook": "surprise",
@@ -133,6 +136,7 @@
       "title": "True story: the Christmas UFO",
       "when": "2026-12-25T12:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "True story",
         "source": "new",
         "hook": "surprise",
@@ -158,6 +162,7 @@
       "title": "The dark side: when Christmas was against the law",
       "when": "2026-12-25T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "The dark side",
         "source": "trend",
         "hook": "surprise",
@@ -179,7 +184,7 @@
       ],
       "alt": [
         "The dark side Christmas was once against the law. And people rioted to get it back.",
-        "In 1647, England's Parliament abolished it. The Puritans in charge said the Bible never told anyone to celebrate it, and that people used it as an excuse to get drunk. Easter was abolished too.",
+        "In 1647, England's Parliament abolished it. The Puritans were in charge. They said the Bible never told anyone to celebrate it, and people just used it to get drunk. Easter went too.",
         "Shops had to open on 25 December. It was meant to be a normal working day. Decorating with holly and ivy was banned as well.",
         "Canterbury fought back. On Christmas Day 1647, the mayor tried to punish a shopkeeper for closing. A crowd gathered, and it turned into a riot. It's remembered as the Plum Pudding Riots.",
         "5 shillings: the fine for celebrating in Massachusetts. Puritans ran this American colony too. From 1659, anyone caught feasting or taking the day off could be fined. No record has been found of anyone being prosecuted.",
@@ -195,6 +200,7 @@
       "title": "Did you know? The Christmas truce of 1914",
       "when": "2026-12-25T23:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Did you know?",
         "source": "trend",
         "hook": "contrast",
@@ -230,6 +236,7 @@
       "title": "Guess first: why it's called Boxing Day",
       "when": "2026-12-26T12:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Guess first",
         "source": "trend",
         "hook": "question",
@@ -250,6 +257,7 @@
       "title": "Myth vs fact: Christmas myths",
       "when": "2026-12-26T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Myth vs fact",
         "source": "trend",
         "hook": "myth",
@@ -270,6 +278,7 @@
       "title": "True story: 66 goals in one day",
       "when": "2026-12-26T23:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "True story",
         "source": "trend",
         "hook": "surprise",
@@ -290,6 +299,7 @@
       "title": "True story: the marathon winner who took a car",
       "when": "2026-12-27T12:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "True story",
         "source": "new",
         "hook": "surprise",
@@ -315,6 +325,7 @@
       "title": "Guess first: the war Australia lost",
       "when": "2026-12-27T23:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Guess first",
         "source": "plan",
         "hook": "question",
@@ -339,6 +350,7 @@
       "title": "True story: life on the Moon",
       "when": "2026-12-28T12:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "True story",
         "source": "trend",
         "hook": "surprise",
@@ -359,6 +371,7 @@
       "title": "Did you know? Cinema began in a basement",
       "when": "2026-12-28T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Did you know?",
         "source": "trend",
         "hook": "surprise",
@@ -383,7 +396,7 @@
         "Paris, 28 December 1895. The Lumière brothers showed moving pictures in a room under the Grand Café. It had been used for billiards. A ticket cost one franc.",
         "10 films. None of them lasted a full minute. The first showed workers leaving a factory. Another showed a baby being fed.",
         "One was a joke with a garden hose. A boy stands on the hose. The gardener peers into the nozzle to see what's wrong. The boy steps off. It's often called the first film comedy.",
-        "Did people run from a film of a train? It's a famous story: a train came towards them on screen, and the audience fled. But that film wasn't shown that night, and nobody at the time seems to have written about a crowd running away. Historians now treat it as a legend.",
+        "Did people run from a film of a train? That's the famous story: a train came at them on screen, and they fled. But that film wasn't shown that night, and no report from the time seems to mention it. It's probably a legend.",
         "A magician tried to buy the machine. Georges Méliès saw an early show and offered 10,000 francs. They turned him down, so he got a projector elsewhere. In 1902 he made A Trip to the Moon.",
         "Were they really first? Not quite. In Berlin, the Skladanowsky brothers had charged an audience to see moving pictures eight weeks earlier. But it was the Lumières' machine that caught on.",
         "What was the last film you saw at the cinema? Tell us below, then send this to whoever you went with. Follow @thenandwowhistory"
@@ -396,6 +409,7 @@
       "title": "Guess first: the scientist who hunted forgers",
       "when": "2026-12-28T23:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Guess first",
         "source": "plan",
         "hook": "question",
@@ -415,6 +429,7 @@
       "title": "Guess first: the October Revolution",
       "when": "2026-12-29T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Guess first",
         "source": "plan",
         "hook": "question",
@@ -439,6 +454,7 @@
       "title": "True or false? Calendar claims",
       "when": "2026-12-30T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "True or false?",
         "source": "plan",
         "hook": "challenge",
@@ -460,7 +476,7 @@
         "True or false? 30 February was once a real date. Claim 1 of 3. Only one is false, so keep score.",
         "Claim 1 of 3 True In 1700 Sweden tried to switch calendars slowly, by skipping leap days. It got muddled, gave up, and added an extra day in 1712 to get back in line. That day was 30 February.",
         "Claim 2 of 3 The UK tax year starts on 6 April because of the 11 days Britain skipped in 1752. True or false? Swipe.",
-        "Claim 2 of 3 True The tax year used to start on 25 March. When 11 days were cut, the Treasury moved the start 11 days later, so it still got a full year of tax. A leap-year mismatch in 1800 added one more day: 6 April.",
+        "Claim 2 of 3 True The tax year used to start on 25 March. When Britain cut 11 days, the Treasury still wanted a full year of tax. So it moved the start to 5 April. A leap-year change in 1800 made it the 6th.",
         "Claim 3 of 3 The calendar we use today is perfectly accurate. True or false? Swipe.",
         "Claim 3 of 3 False It's about 26 seconds a year too long. That adds up to a whole extra day roughly every 3,000 years. Not our problem.",
         "How many did you get? Comment your score out of 3, then send this to someone and see if they beat it. Follow @thenandwowhistory"
@@ -473,6 +489,7 @@
       "title": "Same time in history: Shakespeare and Cervantes",
       "when": "2026-12-31T12:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Same time in history",
         "source": "plan",
         "hook": "contrast",
@@ -492,6 +509,7 @@
       "title": "The dark side: the Soviet Union abolished the weekend",
       "when": "2027-01-01T12:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "The dark side",
         "source": "plan",
         "hook": "grim",
@@ -512,9 +530,9 @@
       ],
       "alt": [
         "The dark side In 1929, the Soviet Union abolished the weekend.",
-        "The week became five days long. Four days of work, then one day off. The goal: factories that never stopped, so the country could industrialise faster.",
+        "The week became five days long. Four days of work, then one day off. The goal: factories that never stopped.",
         "Every worker was put in a group. DAY 1 DAY 2 DAY 3 DAY 4 DAY 5 Group 1 OFF Group 2 OFF Group 3 OFF Group 4 OFF Group 5 OFF Each group, marked by a colour or a symbol, had its own day off. On any day, about a fifth of workers were off.",
-        "Families lost their day off together. If you and your partner were in different groups, you might only be off together on the few national holidays. Seeing friends and family got much harder.",
+        "Families lost their day off together. If your partner was in a different group, you almost never had the same day off. Seeing friends and family got much harder.",
         "No shared Sunday. That also made going to church harder, which suited a government that was hostile to religion.",
         "It didn't last. Machines wore out without breaks for repairs, and workers complained it wrecked family life. From 1931 most switched to a six-day week with a shared day off. The seven-day week, with Sunday, came back in 1940.",
         "Sources TIME magazine, \"Staggerers Unstaggered\" (1931) International Labour Office, report on the Soviet working week (1931) Seventeen Moments in Soviet History, Michigan State University: \"Continuous Work Week\" History.com: \"Why the Soviet Union tried to abolish the weekend\"",
@@ -528,13 +546,14 @@
       "title": "Myth vs fact: calendar myths",
       "when": "2027-01-02T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Myth vs fact",
         "source": "plan",
         "hook": "myth",
         "story": "hoaxes",
         "topic": "calendar-time",
         "test": "music:A",
-        "seconds": 20.0
+        "seconds": 20.2
       },
       "type": "reel",
       "video": "media/2027-01-02-myth-vs-fact/reel.mp4",
@@ -547,6 +566,7 @@
       "title": "The week in 5 facts",
       "when": "2027-01-03T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "The week in 5 facts",
         "source": "plan",
         "hook": "list",
@@ -567,7 +587,7 @@
       "alt": [
         "The week in 5 facts The October Revolution happened in November. Here's why, plus 4 more facts that sound made up.",
         "1 Russia's October Revolution happened in November. Russia was still on the old calendar, 13 days behind.",
-        "2 Cinema began in a basement. On 28 December 1895, about 35 people in Paris paid one franc each to watch ten very short films.",
+        "2 Cinema began in a basement. In Paris in 1895, about 35 people paid one franc each to see ten very short films.",
         "3 Sweden once had a 30 February. In 1712, after a botched attempt to change calendars.",
         "4 Shakespeare and Cervantes \"died on the same date\". 23 April 1616, but England and Spain used different calendars, so they died more than a week apart.",
         "5 The Soviet Union tried a five-day week with no shared weekend. It was mostly abandoned within two years.",
@@ -581,6 +601,7 @@
       "title": "Did you know? The sandwich is named after an earl",
       "when": "2027-01-04T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Did you know?",
         "source": "plan",
         "hook": "personal",
@@ -601,10 +622,10 @@
       "alt": [
         "Did you know? Your lunch is named after an earl. And the famous story about him may be gossip.",
         "Meet John Montagu, 4th Earl of Sandwich. An 18th-century politician who ran the Royal Navy. Sandwich is a real town in Kent.",
-        "The famous story: he was gambling. He supposedly refused to leave the card table for dinner, so he asked for beef between slices of bread and played on.",
+        "The famous story: he was gambling. The story goes that he wouldn't leave the card table for dinner. So he asked for beef between slices of bread, and played on.",
         "It comes from a French travel writer. Pierre-Jean Grosley visited London in 1765 and put the tale in his book about the city. He was passing on gossip.",
         "His biographer has a duller theory. N.A.M. Rodger thinks the earl was more likely eating at his desk. He was a busy man, and not a big gambler by the standards of his day.",
-        "1762 The word was already in use. That year the historian Edward Gibbon wrote in his journal about gentlemen in a London club eating \"a Sandwich\".",
+        "1762 The word was already in use. That year, the writer Edward Gibbon saw gentlemen in a London club eating \"a Sandwich\". He noted it in his journal.",
         "So: card table or desk? People ate bread with fillings long before the earl. He just got the name. Which story do you believe? Follow @thenandwowhistory"
       ],
       "story": "media/2027-01-04-did-you-know/story.jpg",
@@ -615,6 +636,7 @@
       "title": "Guess first: fax machine or telephone?",
       "when": "2027-01-05T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Guess first",
         "source": "plan",
         "hook": "question",
@@ -634,6 +656,7 @@
       "title": "True or false? Everyday things",
       "when": "2027-01-06T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "True or false?",
         "source": "plan",
         "hook": "challenge",
@@ -653,11 +676,11 @@
       ],
       "alt": [
         "True or false? Tomato pills were once sold as medicine. Claim 1 of 3. Only one is false, so keep score.",
-        "Claim 1 of 3 True In 1834 an American doctor, John Cook Bennett, began promoting tomatoes as a cure for all sorts of illnesses. By 1837 \"tomato pills\" were on sale. Some were found to contain no tomato.",
+        "Claim 1 of 3 True In 1834, an American doctor began telling people that tomatoes could cure all sorts of illnesses. By 1837 \"tomato pills\" were on sale. Some were found to contain no tomato.",
         "Claim 2 of 3 Bubble wrap was invented to protect parcels. True or false? Swipe.",
         "Claim 2 of 3 False In 1957, two engineers in New Jersey were trying to make textured wallpaper. It didn't catch on. Neither did using it to insulate greenhouses. Packaging came later.",
         "Claim 3 of 3 The £ sign is really a letter L. True or false? Swipe.",
-        "Claim 3 of 3 True It stands for \"libra\", the Latin word for a pound in weight. The line through it marks it as an abbreviation.",
+        "Claim 3 of 3 True It stands for \"libra\", the Latin word for a pound in weight. The line through it shows that it's short for something.",
         "How many did you get? Comment your score out of 3, then send this to someone and see if they beat it. Follow @thenandwowhistory"
       ],
       "story": "media/2027-01-06-true-or-false/story.jpg",
@@ -668,13 +691,14 @@
       "title": "Same time in history: the first transatlantic phone service",
       "when": "2027-01-07T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Same time in history",
         "source": "plan",
         "hook": "contrast",
         "story": "origins",
         "topic": "technology",
         "test": "music:A",
-        "seconds": 13.0
+        "seconds": 13.4
       },
       "type": "reel",
       "video": "media/2027-01-07-same-time/reel.mp4",
@@ -687,6 +711,7 @@
       "title": "The dark side: paint made from mummies",
       "when": "2027-01-08T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "The dark side",
         "source": "plan",
         "hook": "grim",
@@ -708,9 +733,9 @@
       "alt": [
         "The dark side Artists used to paint with ground-up mummies.",
         "The colour was called mummy brown. A brown used by artists in Europe from around the 16th century. The name wasn't a joke.",
-        "It began in the medicine cabinet. Europeans had been swallowing powdered mummy as a remedy for centuries. Apothecaries who sold it often mixed paints as well.",
+        "It began in the medicine cabinet. Europeans had been swallowing powdered mummy as a cure for centuries. The chemists who sold it often mixed paints too.",
         "These were people. Bodies were taken from Egyptian tombs, shipped to Europe and ground up with pitch and myrrh.",
-        "Not every artist knew. The story goes that when the painter Edward Burne-Jones found out what was in his tube, he buried it in his garden.",
+        "Not every artist knew. The painter Edward Burne-Jones was one of them. The story goes that when he found out, he buried his tube in the garden.",
         "1964 The supply runs out. The London paint maker C. Roberson said it had only \"a few odd limbs\" left, and not enough to make any more paint.",
         "Sources Smithsonian Magazine: \"Ground Up Mummies Were Once an Ingredient in Paint\" Art UK: \"The corpse on the canvas: the story of mummy brown paint\" JSTOR Daily: \"When Artists Painted with Real Mummies\" National Geographic: \"Europe's morbid ‘mummy craze’ has been an obsession for centuries\"",
         "Should galleries tell you? Some old paintings may still contain it. Would you want to know? Tell us in the comments. Follow @thenandwowhistory"
@@ -723,6 +748,7 @@
       "title": "Myth vs fact: everyday origins",
       "when": "2027-01-09T19:00:00+00:00",
       "labels": {
+        "picture": "plain",
         "format": "Myth vs fact",
         "source": "plan",
         "hook": "myth",

@@ -86,7 +86,7 @@ module.exports = {
     ],
     [
      5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">A wrong number.</h1><p class=\"big\">In 1955, a child trying to ring Santa got a US air defence command centre instead.</p><p>The colonel who picked up played along. They've done it ever since.</p>",
+     "<div class=\"kicker\">Answer</div><h1>A wrong number.</h1><p class=\"big\">In 1955, a child tried to ring Santa and got US air defence instead. The colonel played along.</p>",
      "reveal"
     ]
    ],
@@ -174,7 +174,7 @@ module.exports = {
     ],
     [
      6.2,
-     "<div class=\"kicker\">True story</div><h2>It was an eclipse.</h2><p class=\"big\">He was stranded in Jamaica, and the Taíno people there had stopped feeding his crew. His almanac said when the Moon would go dark. The food came back.</p>",
+     "<div class=\"kicker\">True story</div><h2>It was an eclipse.</h2><p class=\"big\">He was stuck in Jamaica, and the Taíno people had stopped feeding his crew. After that, the food came back.</p>",
      "explain"
     ]
    ],
@@ -246,7 +246,7 @@ module.exports = {
    "week": "Christmas",
    "slides": [
     "<div class=\"kicker\">The dark side</div><h1>Christmas was once against the law.</h1><p class=\"big\">And people rioted to get it back.</p>",
-    "<h2>In 1647, England's Parliament abolished it.</h2><p>The Puritans in charge said the Bible never told anyone to celebrate it, and that people used it as an excuse to get drunk. Easter was abolished too.</p>",
+    "<h2>In 1647, England's Parliament abolished it.</h2><p>The Puritans were in charge. They said the Bible never told anyone to celebrate it, and people just used it to get drunk. Easter went too.</p>",
     "<h2>Shops had to open on 25&nbsp;December.</h2><p>It was meant to be a normal working day. Decorating with holly and ivy was banned as well.</p>",
     "<h2>Canterbury fought back.</h2><p>On Christmas Day 1647, the mayor tried to punish a shopkeeper for closing. A crowd gathered, and it turned into a riot. It's remembered as the Plum Pudding Riots.</p>",
     "<div class=\"num\" style=\"font-size:240px\">5</div><h2>shillings: the fine for celebrating in Massachusetts.</h2><p>Puritans ran this American colony too. From 1659, anyone caught feasting or taking the day off could be fined. No record has been found of anyone being prosecuted.</p>",
@@ -317,7 +317,7 @@ module.exports = {
     ],
     [
      5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Tips.</h1><p class=\"big\">Just after Christmas, British workers and servants used to be given a \"Christmas box\": money or gifts to thank them for the year.</p><p>That's the likeliest answer. Historians still argue about it.</p>",
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Tips.</h1><p class=\"big\">British servants got a \"Christmas box\" of money or gifts the day after Christmas.</p><p>That's the likeliest answer, anyway.</p>",
      "reveal"
     ]
    ],
@@ -368,7 +368,7 @@ module.exports = {
     ],
     [
      4.8,
-     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">The X <b>is</b> Christ. It's the Greek letter chi, the first letter of \"Christ\" in Greek. Spellings like it go back to the 1500s.</p>",
+     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">The X is Christ. In Greek, \"Christ\" starts with a letter that looks like an X.</p>",
      "fact"
     ]
    ],
@@ -410,7 +410,7 @@ module.exports = {
     ],
     [
      6.2,
-     "<div class=\"kicker\">True story</div><h2>Two days later, they lost.</h2><p class=\"big\">Fulham beat Ipswich 10&#8209;1 on Boxing Day. The same two teams met again on 28&nbsp;December, and Ipswich won 4&#8209;2.</p>",
+     "<div class=\"kicker\">True story</div><h2>Two days later, they lost.</h2><p class=\"big\">Fulham beat Ipswich 10&#8209;1 on Boxing Day. Then they met again, and Ipswich won 4&#8209;2.</p>",
      "explain"
     ]
    ],
@@ -456,7 +456,7 @@ module.exports = {
     ],
     [
      6,
-     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">They gave Thomas Hicks brandy and strychnine, the rat poison, to keep him going. He had to be helped over the line, and still got the gold.</p>",
+     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">It was meant to keep him going. Thomas Hicks was helped over the line and still won gold.</p>",
      "explain"
     ]
    ],
@@ -506,7 +506,7 @@ module.exports = {
     ],
     [
      5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Emus.</h1><p class=\"big\">Soldiers with two machine guns were sent to stop thousands of them eating the wheat.</p><p>After a week and about 2,500 bullets, they were pulled out. Most of the emus were fine.</p>",
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Emus.</h1><p class=\"big\">Soldiers came with machine guns to save the wheat. After a week, the army pulled out. Most emus were fine.</p>",
      "reveal"
     ]
    ],

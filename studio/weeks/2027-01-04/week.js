@@ -15,10 +15,10 @@ module.exports = {
    "slides": [
     "<div class=\"kicker\">Did you know?</div><h1>Your lunch is named after an earl.</h1><p class=\"big\">And the famous story about him may be gossip.</p>",
     "<h2>Meet John Montagu, 4th Earl of Sandwich.</h2><p>An 18th-century politician who ran the Royal Navy. Sandwich is a real town in Kent.</p>",
-    "<h2>The famous story: he was gambling.</h2><p>He supposedly refused to leave the card table for dinner, so he asked for beef between slices of bread and played on.</p>",
+    "<h2>The famous story: he was gambling.</h2><p>The story goes that he wouldn't leave the card table for dinner. So he asked for beef between slices of bread, and played on.</p>",
     "<h2>It comes from a French travel writer.</h2><p>Pierre-Jean Grosley visited London in 1765 and put the tale in his book about the city. He was passing on gossip.</p>",
     "<h2>His biographer has a duller theory.</h2><p>N.A.M. Rodger thinks the earl was more likely eating at his desk. He was a busy man, and not a big gambler by the standards of his day.</p>",
-    "<div class=\"num\" style=\"font-size:250px\">1762</div><h3>The word was already in use.</h3><p>That year the historian Edward Gibbon wrote in his journal about gentlemen in a London club eating \"a Sandwich\".</p>",
+    "<div class=\"num\" style=\"font-size:250px\">1762</div><h3>The word was already in use.</h3><p>That year, the writer Edward Gibbon saw gentlemen in a London club eating \"a Sandwich\". He noted it in his journal.</p>",
     "<h1>So: card table or desk?</h1><p>People ate bread with fillings long before the earl. He just got the name. Which story do you believe?</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
    "caption": "Your lunch is named after an earl. 🥪\n\nJohn Montagu, 4th Earl of Sandwich, supposedly wouldn't leave the card table to eat. But that story comes from a French travel writer repeating London gossip. His biographer thinks he was more likely working at his desk.\n\nCard table or desk: which do you believe? 👇\n\nSources: N.A.M. Rodger, The Insatiable Earl (1993); History.com; Wordorigins.org; Word Histories.\n\n#history #historyfacts #didyouknow #foodhistory #britishhistory"
@@ -81,11 +81,11 @@ module.exports = {
    "kind": "post",
    "slides": [
     "<div class=\"kicker\">True or false?</div><h1>Tomato pills were once sold as medicine.</h1><p class=\"big\">Claim 1 of 3. Only one is false, so keep score.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1834 an American doctor, John Cook Bennett, began promoting tomatoes as a cure for all sorts of illnesses. By 1837 \"tomato pills\" were on sale.</p><p class=\"big\">Some were found to contain no tomato.</p>",
+    "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1834, an American doctor began telling people that tomatoes could cure all sorts of illnesses. By 1837 \"tomato pills\" were on sale.</p><p class=\"big\">Some were found to contain no tomato.</p>",
     "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h2>Bubble wrap was invented to protect parcels.</h2></div><p class=\"big\">True or false? Swipe.</p>",
     "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp f\">False</div><p>In 1957, two engineers in New Jersey were trying to make textured wallpaper. It didn't catch on. Neither did using it to insulate greenhouses.</p><p class=\"big\">Packaging came later.</p>",
     "<div class=\"label\">Claim 3 of 3</div><div class=\"card\"><h2>The £ sign is really a letter L.</h2></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 3 of 3</div><div class=\"stamp\">True</div><p>It stands for \"libra\", the Latin word for a pound in weight. The line through it marks it as an abbreviation.</p>",
+    "<div class=\"label\">Claim 3 of 3</div><div class=\"stamp\">True</div><p>It stands for \"libra\", the Latin word for a pound in weight. The line through it shows that it's short for something.</p>",
     "<h1>How many did you get?</h1><p>Comment your score out of 3, then send this to someone and see if they beat it.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
    "caption": "True or false? Three everyday things, and only one claim is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: JSTOR Daily and Mental Floss (tomato pills); Smithsonian Magazine and Mental Floss (bubble wrap); Bank of England (the £ sign).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia"
@@ -108,7 +108,7 @@ module.exports = {
      "intro"
     ],
     [
-     1.8,
+     2.2,
      "<div class=\"kicker\">Same time in history</div><h1>The phone service opened 100 years ago today.</h1>",
      "twist1"
     ],
@@ -119,7 +119,7 @@ module.exports = {
     ],
     [
      5.6,
-     "<div class=\"kicker\">Same time in history</div><h2>It wasn't a cheap call.</h2><p class=\"big\">In January 1927, three minutes cost $75. Bread sliced by machine first went on sale in Missouri in July 1928.</p>",
+     "<div class=\"kicker\">Same time in history</div><h2>It wasn't a cheap call.</h2><p class=\"big\">Three minutes cost $75 in 1927. The first sliced loaves went on sale in Missouri in 1928.</p>",
      "explain"
     ]
    ],
@@ -144,9 +144,9 @@ module.exports = {
    "slides": [
     "<div class=\"kicker\">The dark side</div><h1>Artists used to paint with ground-up mummies.</h1>",
     "<h2>The colour was called mummy brown.</h2><p>A brown used by artists in Europe from around the 16th century. The name wasn't a joke.</p>",
-    "<h2>It began in the medicine cabinet.</h2><p>Europeans had been swallowing powdered mummy as a remedy for centuries. Apothecaries who sold it often mixed paints as well.</p>",
+    "<h2>It began in the medicine cabinet.</h2><p>Europeans had been swallowing powdered mummy as a cure for centuries. The chemists who sold it often mixed paints too.</p>",
     "<h2>These were people.</h2><p>Bodies were taken from Egyptian tombs, shipped to Europe and ground up with pitch and myrrh.</p>",
-    "<h2>Not every artist knew.</h2><p>The story goes that when the painter Edward Burne-Jones found out what was in his tube, he buried it in his garden.</p>",
+    "<h2>Not every artist knew.</h2><p>The painter Edward Burne-Jones was one of them. The story goes that when he found out, he buried his tube in the garden.</p>",
     "<div class=\"num\" style=\"font-size:250px\">1964</div><h3>The supply runs out.</h3><p>The London paint maker C. Roberson said it had only \"a few odd limbs\" left, and not enough to make any more paint.</p>",
     "<h2>Sources</h2><ul class=\"src\"><li>Smithsonian Magazine: \"Ground Up Mummies Were Once an Ingredient in Paint\"</li><li>Art UK: \"The corpse on the canvas: the story of mummy brown paint\"</li><li>JSTOR Daily: \"When Artists Painted with Real Mummies\"</li><li>National Geographic: \"Europe's morbid ‘mummy craze’ has been an obsession for centuries\"</li></ul>",
     "<h1>Should galleries tell you?</h1><p class=\"big\">Some old paintings may still contain it. Would you want to know? Tell us in the comments.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
@@ -172,7 +172,7 @@ module.exports = {
     ],
     [
      4.4,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Sir John Harington described a flushing toilet in 1596, centuries earlier. Crapper was a Victorian plumber who patented improvements.</p>",
+     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">An English writer described one in 1596. Crapper was a plumber, almost 300&nbsp;years later.</p>",
      "fact"
     ],
     [
@@ -182,7 +182,7 @@ module.exports = {
     ],
     [
      4.4,
-     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">There's no evidence for it. The rhyme doesn't show up in print until the 1800s, around 200 years after the Great Plague.</p>",
+     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">There's no proof. It was first printed about 200&nbsp;years after the Great Plague.</p>",
      "fact"
     ],
     [
@@ -192,7 +192,7 @@ module.exports = {
     ],
     [
      4.4,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">They probably began in Japan. A Japanese book from 1878 shows them being made. Immigrants took them to California.</p>",
+     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">They probably began in Japan. A Japanese book from 1878 shows them being made.</p>",
      "fact"
     ]
    ],

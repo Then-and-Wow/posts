@@ -14,6 +14,8 @@ One Reel test and one carousel test at a time. Label posts `test: '<name>:A'` or
 - **Reels, `length`** (starts when `music` has its result; not before the week of 11 January 2027). A: the usual length. B: at least a quarter shorter, with the same facts in fewer words. Question: do shorter Reels reach more people?
 - **Carousels, `slides`** (starts with the week of 11 January 2027). A: the usual 7 or 8 slides. B: 5 slides. Question: do people drop off before the end?
 
+- **Pictures on the front** (waiting for the owner to approve the look). One post in three has a genuine old picture, the rest are plain. Alternates between news posts and the others so the two effects can be told apart. The report needs 12 of each kind; the owner wants to judge it over a few months.
+
 ## Hunches to test next
 
 These come from general advice, not our numbers.
@@ -33,6 +35,7 @@ The best and worst front slides so far, word for word, with their "skipped" scor
 
 ## Log
 
+- 23 December 2026: the owner asked for posts that read really well and really easily. Most Reels ended on 25 to 35 words shown for 6 seconds. Every one was cut to about 20, long sentences in the carousels were split, and `publish.py` now refuses posts that fail `readable.py`.
 - 23 December 2026: the owner asked for every front slide to be a deliberate hook. Nine waiting openings were rewritten (mostly ones that named the format or the topic instead of the surprise), front headlines now grow to fill the slide, and `publish.py` won't take a new post without the openings that were turned down.
 - 23 December 2026: the owner was confused by the Clint Eastwood post. Slide 6 ("They built the bridge twice") cut into the cemetery story without saying which bridge or which film scene. It was a good fact in the wrong place. Six waiting posts had smaller versions of the same fault and were reworded, and the playbook now has a rule for it.
 - 23 December 2026: went live, five days early, because Clint Eastwood's death the day before made his post timely. The owner wants to aim for three posts a day. Three a day from 24 December (noon, 19:00 and 23:00), the owner's decision. There's no "before" to compare with, so judge it by whether weekly total reach keeps growing and which of the three times does best.

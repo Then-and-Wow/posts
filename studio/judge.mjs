@@ -80,6 +80,16 @@ export function judge(rows) {
       found.push({ level: 0, text: `TEST RESULT   ${kind} "${t}": ${clear ? (c.up ? 'A' : 'B') + ' wins' : 'no clear winner'}. Reach A ${show(c.ma)}x vs B ${show(c.mb)}x of the usual (${c.na} vs ${c.nb} posts)` });
     }
   }
+  // Pictures on the front: a question fixed in advance, so no allowance is needed.
+  // Trend posts and the rest are shown apart, in case it's the news and not the picture.
+  for (const kind of ['carousel', 'reel']) {
+    const set = ready.filter((r) => r.kind === kind && r.picture), pics = set.filter((r) => r.picture === 'picture');
+    if (!pics.length) continue;
+    const plain = set.filter((r) => r.picture === 'plain'), c = compare(pics, plain, 'x');
+    if (pics.length < 12 || plain.length < 12 || !c) { found.push({ level: 0, text: `TEST RUNNING  ${kind} pictures: ${pics.length} with and ${plain.length} without are a week old; needs 12 each` }); continue; }
+    const part = (name, f) => { const m = (a) => median(a.filter(f).map((r) => r.x).filter((v) => v != null)); return `${name} ${show(m(pics))}x vs ${show(m(plain))}x`; };
+    found.push({ level: 0, text: `TEST RESULT   ${kind} pictures: ${c.p < CHANCE / 2 && (c.ma / c.mb >= 1.25 || c.mb / c.ma >= 1.25) ? (c.up ? 'pictures win' : 'plain wins') : 'no clear winner'}. Reach with ${show(c.ma)}x vs without ${show(c.mb)}x of the usual (${c.na} vs ${c.nb} posts); ${part('trend posts', (r) => r.source === 'trend')}, ${part('the rest', (r) => r.source !== 'trend')}` });
+  }
   // Allow for the number of comparisons (Holm's method).
   tried.sort((a, b) => a.p - b.p);
   let passing = true;

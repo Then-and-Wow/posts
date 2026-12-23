@@ -16,10 +16,19 @@ const PAGE = require('./page.json');
 const only = process.argv.slice(3);
 const CSS = 'file://' + path.join(STUDIO, 'theme.css');
 
-function page(body, { reel, tall, paper, story, theme, week, n, total, first }) {
+// A picture on the front: `picture: { file, at }`. It fills the slide, with the
+// story's colour in the corner. The file lives in studio/pictures/.
+function backdrop(pic) {
+  if (!pic) return '';
+  const f = path.join(STUDIO, 'pictures', pic.file);
+  if (!fs.existsSync(f)) throw new Error(`picture not found: studio/pictures/${pic.file}`);
+  return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}"></div><div class="shade"></div><div class="corner"></div>`;
+}
+
+function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture }) {
   const bottom = reel ? '' : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
-<body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''}"><div class="frame">
+<body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''} ${picture ? 'pic' : ''}">${backdrop(picture)}<div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
 <div class="main">${body}</div>${bottom}</div><script>
 const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;while((t=tw.nextNode())){t.nodeValue=t.nodeValue.replace(/(^|[\\s(\u2014])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/(\\d) (?=(January|February|March|April|May|June|July|August|September|October|November|December|days|minutes|seconds|years)\\b)/g,'$1\u00A0');}
@@ -28,13 +37,15 @@ const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;whi
 
 // The front slide has to stop someone scrolling, so its headline grows until it
 // fills the space. If it's still tiny or overflows, it has too many words. (Runs inside the page.)
-function growHeadline(max) {
+function growHeadline(picture) {
+  // With a picture behind it, it leaves the top half clear.
+  const [min, max, share] = picture ? [80, 124, 0.48] : [112, 176, 0.86];
   const main = document.querySelector('.main'), h = main.querySelector('h1,h2');
   if (!h) return;
   const top = () => Math.min(...[...main.children].map((c) => c.getBoundingClientRect().top));
   const bottom = () => Math.max(...[...main.children].map((c) => c.getBoundingClientRect().bottom));
-  const fits = () => h.scrollWidth <= h.clientWidth && bottom() - top() <= main.clientHeight * 0.86;
-  let size = 112;
+  const fits = () => h.scrollWidth <= h.clientWidth && bottom() - top() <= main.clientHeight * share;
+  let size = min;
   while (size < max) {
     h.style.fontSize = size + 4 + 'px';
     if (!fits()) break;
@@ -76,12 +87,12 @@ function cues(post) {
     const p = await b.newPage({ viewport: { width: 1080, height: reel ? 1920 : 1350 }, deviceScaleFactor: 1 });
     p.on('pageerror', (e) => problems.push(post.slug + ': ' + e.message));
     for (let k = 0; k < items.length; k++) {
-      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0 });
+      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0, picture: k === 0 && post.picture });
       const f = path.join(htmlDir, `${post.slug}-${k + 1}.html`);
       fs.writeFileSync(f, html);
       await p.goto('file://' + f);
       await p.evaluate(() => document.fonts.ready);
-      if (k === 0) await p.evaluate(growHeadline, 176);
+      if (k === 0) await p.evaluate(growHeadline, !!post.picture);
       const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;
@@ -91,11 +102,11 @@ function cues(post) {
     // (A Reel is already the right shape, so its story is the Reel itself.)
     if (!reel && post.storyPic !== false) {
       const f = path.join(htmlDir, `${post.slug}-story.html`);
-      fs.writeFileSync(f, page(post.storyPic || items[0], { tall: true, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '' }));
+      fs.writeFileSync(f, page(post.storyPic || items[0], { tall: true, picture: post.picture, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '' }));
       await p.setViewportSize({ width: 1080, height: 1920 });
       await p.goto('file://' + f);
       await p.evaluate(() => document.fonts.ready);
-      await p.evaluate(growHeadline, 176);
+      await p.evaluate(growHeadline, !!post.picture);
       const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} story picture overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       await p.screenshot({ path: path.join(out, 'story.png') });

@@ -31,7 +31,7 @@ module.exports = {
     ],
     [
      6.2,
-     "<div class=\"kicker\">True story</div><h2>It was all made up.</h2><p class=\"big\">The paper, New York's Sun, ran six articles and gave the credit to a real astronomer, who had nothing to do with it.</p>",
+     "<div class=\"kicker\">True story</div><h2>It was all made up.</h2><p class=\"big\">New York's Sun ran six stories and named a real scientist. He knew nothing about it.</p>",
      "explain"
     ]
    ],
@@ -59,7 +59,7 @@ module.exports = {
     "<h2>Paris, 28&nbsp;December 1895.</h2><p>The Lumière brothers showed moving pictures in a room under the Grand Café. It had been used for billiards. A ticket cost one franc.</p>",
     "<div class=\"num\">10</div><h2>films. None of them lasted a full minute.</h2><p>The first showed workers leaving a factory. Another showed a baby being fed.</p>",
     "<h2>One was a joke with a garden hose.</h2><p>A boy stands on the hose. The gardener peers into the nozzle to see what's wrong. The boy steps off.</p><p class=\"big\">It's often called the first film comedy.</p>",
-    "<h2>Did people run from a film of a train?</h2><p>It's a famous story: a train came towards them on screen, and the audience fled. But that film wasn't shown that night, and nobody at the time seems to have written about a crowd running away. Historians now treat it as a legend.</p>",
+    "<h2>Did people run from a film of a train?</h2><p>That's the famous story: a train came at them on screen, and they fled. But that film wasn't shown that night, and no report from the time seems to mention it. It's probably a legend.</p>",
     "<h2>A magician tried to buy the machine.</h2><p>Georges Méliès saw an early show and offered 10,000 francs. They turned him down, so he got a projector elsewhere.</p><p class=\"big\">In 1902 he made A&nbsp;Trip to the Moon.</p>",
     "<h2>Were they really first?</h2><p>Not quite. In Berlin, the Skladanowsky brothers had charged an audience to see moving pictures eight weeks earlier.</p><p class=\"big\">But it was the Lumières' machine that caught on.</p>",
     "<h1>What was the last film you saw at the cinema?</h1><p>Tell us below, then send this to whoever you went with.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
@@ -101,7 +101,7 @@ module.exports = {
     ],
     [
      5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Isaac Newton.</h1><p class=\"big\">He took a job at the Royal Mint, then hunted down people who made fake coins.</p><p>He questioned witnesses and suspects himself. His biggest catch was hanged in 1699.</p>",
+     "<div class=\"kicker\">Answer</div><h1>Isaac Newton.</h1><p class=\"big\">He worked where England's coins were made, and hunted down forgers. His biggest catch was hanged in 1699.</p>",
      "reveal"
     ]
    ],
@@ -145,7 +145,7 @@ module.exports = {
     ],
     [
      5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">November.</h1><p class=\"big\">Russia still used the old calendar, 13&nbsp;days behind. 25 October there was 7 November almost everywhere else.</p><p>Russia switched in 1918.</p>",
+     "<div class=\"kicker\">Answer</div><h1>November.</h1><p class=\"big\">Russia's calendar was 13&nbsp;days behind. Its 25&nbsp;October was 7&nbsp;November for almost everyone else.</p>",
      "reveal"
     ]
    ],
@@ -176,7 +176,7 @@ module.exports = {
     "<div class=\"kicker\">True or false?</div><h1>30&nbsp;February was once a real date.</h1><p class=\"big\">Claim 1 of 3. Only one is false, so keep score.</p>",
     "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1700 Sweden tried to switch calendars slowly, by skipping leap days. It got muddled, gave up, and added an extra day in 1712 to get back in line.</p><p class=\"big\">That day was 30 February.</p>",
     "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h3>The UK tax year starts on 6 April because of the 11 days Britain skipped in 1752.</h3></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp\">True</div><p>The tax year used to start on 25 March. When 11 days were cut, the Treasury moved the start 11 days later, so it still got a full year of tax. A leap-year mismatch in 1800 added one more day: 6 April.</p>",
+    "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp\">True</div><p>The tax year used to start on 25 March. When Britain cut 11 days, the Treasury still wanted a full year of tax. So it moved the start to 5 April. A leap-year change in 1800 made it the 6th.</p>",
     "<div class=\"label\">Claim 3 of 3</div><div class=\"card\"><h2>The calendar we use today is perfectly accurate.</h2></div><p class=\"big\">True or false? Swipe.</p>",
     "<div class=\"label\">Claim 3 of 3</div><div class=\"stamp f\">False</div><p>It's about 26 seconds a year too long. That adds up to a whole extra day roughly every 3,000 years.</p><p class=\"big\">Not our problem.</p>",
     "<h1>How many did you get?</h1><p>Comment your score out of 3, then send this to someone and see if they beat it.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
@@ -213,7 +213,7 @@ module.exports = {
     ],
     [
      5.6,
-     "<div class=\"kicker\">Same time in history</div><h2>England and Spain used different calendars.</h2><p class=\"big\">In today's dates, Shakespeare died on 3&nbsp;May. Cervantes, who wrote Don Quixote, had been dead for more than a week.</p>",
+     "<div class=\"kicker\">Same time in history</div><h2>They used different calendars.</h2><p class=\"big\">On today's calendar, Shakespeare died on 3&nbsp;May. Cervantes, who wrote Don Quixote, died in April.</p>",
      "explain"
     ]
    ],
@@ -237,9 +237,9 @@ module.exports = {
    "kind": "post",
    "slides": [
     "<div class=\"kicker\">The dark side</div><h1>In 1929, the Soviet Union abolished the weekend.</h1>",
-    "<h2>The week became five days long.</h2><p>Four days of work, then one day off. The goal: factories that never stopped, so the country could industrialise faster.</p>",
+    "<h2>The week became five days long.</h2><p>Four days of work, then one day off. The goal: factories that never stopped.</p>",
     "<h2>Every worker was put in a group.</h2><div class=\"card\"><div class=\"sg\">\n  <div></div><div class=\"hd\">DAY 1</div><div class=\"hd\">DAY 2</div><div class=\"hd\">DAY 3</div><div class=\"hd\">DAY 4</div><div class=\"hd\">DAY 5</div>\n  <div>Group 1</div><div class=\"off\">OFF</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div>Group 2</div><div class=\"w1\"></div><div class=\"off\">OFF</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div>Group 3</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"off\">OFF</div><div class=\"w1\"></div><div class=\"w1\"></div><div>Group 4</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"off\">OFF</div><div class=\"w1\"></div><div>Group 5</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"off\">OFF</div>\n</div></div><p class=\"sm\">Each group, marked by a colour or a symbol, had its own day off. On any day, about a fifth of workers were off.</p>",
-    "<h2>Families lost their day off together.</h2><p>If you and your partner were in different groups, you might only be off together on the few national holidays. Seeing friends and family got much harder.</p>",
+    "<h2>Families lost their day off together.</h2><p>If your partner was in a different group, you almost never had the same day off. Seeing friends and family got much harder.</p>",
     "<h2>No shared Sunday.</h2><p>That also made going to church harder, which suited a government that was hostile to religion.</p>",
     "<h2>It didn't last.</h2><p>Machines wore out without breaks for repairs, and workers complained it wrecked family life. From 1931 most switched to a six-day week with a shared day off. The seven-day week, with Sunday, came back in 1940.</p>",
     "<h2>Sources</h2><ul class=\"src\"><li>TIME magazine, \"Staggerers Unstaggered\" (1931)</li><li>International Labour Office, report on the Soviet working week (1931)</li><li>Seventeen Moments in Soviet History, Michigan State University: \"Continuous Work Week\"</li><li>History.com: \"Why the Soviet Union tried to abolish the weekend\"</li></ul>",
@@ -266,7 +266,7 @@ module.exports = {
     ],
     [
      4.2,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Not if it divides by 100, unless it also divides by 400.</p><h2>1900 wasn't a leap year. 2000 was.</h2>",
+     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Not the ones ending in 00, unless they divide by 400.</p><h2>1900 wasn't. 2000 was.</h2>",
      "fact"
     ],
     [
@@ -275,18 +275,18 @@ module.exports = {
      "myth"
     ],
     [
-     3.6,
-     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">\"Septem\" is Latin for seven. Rome's early calendar started in March, which made September the 7th month.</p>",
+     4,
+     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">\"Septem\" means seven in Latin. Rome's year once began in March, so September came 7th.</p>",
      "fact"
     ],
     [
-     2.4,
+     2.6,
      "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag\">Myth</div><h2>Crowds rioted in 1752, chanting \"Give us our 11 days!\"</h2>",
      "myth"
     ],
     [
-     5.4,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Britain did skip 11&nbsp;days that year, to fix its calendar. But there's little evidence anyone rioted. A Hogarth painting from about 1755 made the slogan famous.</p>",
+     5,
+     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Britain did skip 11&nbsp;days that year, to fix its calendar. But there's little proof that anyone rioted.</p>",
      "fact"
     ]
    ],
@@ -312,7 +312,7 @@ module.exports = {
    "slides": [
     "<div class=\"kicker\">The week in 5 facts</div><h1>The October Revolution happened in November.</h1><p class=\"big\">Here's why, plus 4 more facts that sound made up.</p>",
     "<div class=\"num\">1</div><h3>Russia's October Revolution happened in November.</h3><p>Russia was still on the old calendar, 13&nbsp;days behind.</p>",
-    "<div class=\"num\">2</div><h3>Cinema began in a basement.</h3><p>On 28 December 1895, about 35 people in Paris paid one franc each to watch ten very short films.</p>",
+    "<div class=\"num\">2</div><h3>Cinema began in a basement.</h3><p>In Paris in 1895, about 35 people paid one franc each to see ten very short films.</p>",
     "<div class=\"num\">3</div><h3>Sweden once had a 30&nbsp;February.</h3><p>In 1712, after a botched attempt to change calendars.</p>",
     "<div class=\"num\">4</div><h3>Shakespeare and Cervantes \"died on the same date\".</h3><p>23 April 1616, but England and Spain used different calendars, so they died more than a week apart.</p>",
     "<div class=\"num\">5</div><h3>The Soviet Union tried a five-day week with no shared weekend.</h3><p>It was mostly abandoned within two years.</p>",
