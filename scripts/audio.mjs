@@ -13,7 +13,8 @@ async function main() {
   };
   for (const type of ['music', 'original_sound']) {
     const r = await ig('GET', '/ig_audio', { audio_type: type, user_id: uid }, token);
-    const list = r.data || [];
+    const list = r.data || r.audio || Object.values(r).find(Array.isArray) || [];
+    if (process.env.SHOW && !list.length) log(`${type}: nothing came back. The answer was: ${JSON.stringify(r).slice(0, 600)}`);
     if (process.env.SHOW && list[0]) log(`${type}: ${list.length} found. Each has: ${Object.keys(list[0]).join(', ')}`);
     // Links run out within two days, so only the plain facts are kept.
     out[type] = list.slice(0, 40).map((a) => Object.fromEntries(Object.entries(a).filter(([, v]) => ['string', 'number', 'boolean'].includes(typeof v) && !/^https?:/.test(v))));
