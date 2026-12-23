@@ -18,16 +18,30 @@ permissions:
   contents: write
   issues: write
 
-concurrency:
-  group: instagram
-  cancel-in-progress: false
-
 jobs:
-  post:
+  # Waits for the exact time when a post is due soon. It never posts, so two of
+  # these can overlap safely.
+  wait:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
+      - run: node scripts/wait.mjs
+
+  post:
+    needs: wait
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    # One at a time, so nothing can be posted twice.
+    concurrency:
+      group: instagram
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest schedule, not the one from before the wait
       - name: Post anything that's due
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

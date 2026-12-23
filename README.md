@@ -6,7 +6,7 @@ This folder posts to Instagram ([@thenandwowhistory](https://www.instagram.com/t
 
 - `schedule.json` lists every post: when it goes out, its slides or video, and its caption.
 - `media/` holds the pictures and videos. They're public because Instagram collects them from a web address.
-- Every 15 minutes, GitHub runs the robot (`.github/workflows/post.yml`). If a post is due, it posts it and records it in `posted.json`, so nothing is ever posted twice.
+- About once an hour, GitHub wakes the robot (`.github/workflows/post.yml`). If a post is due within 100 minutes, it waits for the exact time (`scripts/wait.mjs`), so posts go out on time. Then it posts it and records it in `posted.json`, so nothing is ever posted twice.
 - Every Monday, a second job looks after the Instagram key. A key from Meta's "Unified login" normally never runs out, so it only checks. One from "Instagram login" expires after 60 days, so it's renewed, and the new one is saved in `token.enc`, encrypted with the `TOKEN_PASSWORD` secret, so it's useless to anyone who copies it.
 
 - Every morning, a third job saves how each post is doing (views, reach, shares, saves, watch time) to `stats.json`. Claude reads it every Thursday when choosing what to make next, and keeps notes in `studio/learnings.md`. This folder is public, so those numbers are too.

@@ -160,7 +160,7 @@ async function main() {
 
   const urls = {};
   try { for (const f of filesOf(p)) urls[f] = await urlFor(f); } catch (e) {
-    return problem(`${label(p)} wasn't posted yet: ${e.message}. The robot will try again in 15 minutes.`);
+    return problem(`${label(p)} wasn't posted yet: ${e.message}. The robot will try again within about an hour.`);
   }
 
   // Claim it first. If this can't be saved, stop before posting anything.
@@ -172,7 +172,7 @@ async function main() {
   const failed = (e) => {
     posted[p.id] = { status: attempts >= 3 ? 'gave-up' : 'retry', at: iso(), attempts, error: e.message };
     save(`${p.id}: attempt ${attempts} failed`);
-    problem(`${label(p)} didn't post: ${e.message}. ${attempts >= 3 ? 'It has failed 3 times, so the robot has stopped trying. Send this to Claude.' : 'The robot will try again in 15 minutes.'}`);
+    problem(`${label(p)} didn't post: ${e.message}. ${attempts >= 3 ? 'It has failed 3 times, so the robot has stopped trying. Send this to Claude.' : 'The robot will try again within about an hour.'}`);
   };
 
   let creation;
