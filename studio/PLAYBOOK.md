@@ -30,31 +30,32 @@ Instructions for the scheduled Claude runs that make Then & Wow's posts. Read th
 | Sat | Myth vs fact (three myths, three corrections) | Reel, about 19 s, music `myth` |
 | Sun | **In the news**: the history behind something happening this week | carousel, 5 to 7 slides |
 
-From 10 January 2027, Sunday is the topical slot, made fresh on Saturday. (Week 1's Sunday is a recap, already made.)
+From 10 January 2027, Sunday is the topical slot, made fresh on Sunday morning. (Week 1's Sunday is a recap, already made.)
 
 ## Job A: the weekly run (Thursdays)
 
-Makes next week's Monday to Saturday posts.
+Posts are made about a week and a half ahead, so a failed run never leaves a gap. They are checked against the news again the week before they go out.
 
-1. **Look first.** Read `schedule.json`, `posted.json`, `studio/used-facts.md`, and next week's plan in `studio/bank.json`.
-2. **Check what's happening.** Search for: UK news this week; events, sport, releases, anniversaries and awareness days in the next 10 days; what's trending in the UK. Look for anything that would make a piece of history newly relevant.
-3. **Review the plan; don't just follow it.** For each planned post, ask whether it's still the best use of that slot. Swap a post when something clearly better and more timely exists, or when a planned fact fails checking. Say why in your final message. Keep the month's theme and colour, and the day's format.
-4. **Write the week** as `studio/weeks/<monday-date>/week.js`, following `studio/weeks/2026-12-28/week.js` (the worked example): slides as HTML strings using the theme's components; Reel frames as `[seconds, html, tag]`, with tags `q`, `count`, `reveal` (guess), `intro`, `twist1`, `twist2`, `explain` (same time) or `myth`/`fact` (myth vs fact). Give each Reel a new `music.seed` (for example the date as a number). Use the month's theme name as `theme`, and the week's topic as `week`.
-5. **Build and look:** `cd studio && npm install && node build.js weeks/<monday-date>`. Fix anything listed as overflowing. Then actually view every slide and the first frame of each Reel, and fix typos, cramped text and weak hooks.
-6. **Schedule:** from the repo root, `python3 studio/publish.py studio/weeks/<monday-date>`. It must finish with "OK".
-7. **Record facts used:** add each post's main facts to `studio/used-facts.md`. Never reuse one.
-8. **Save:** commit with a clear message and `git push origin main`. If the push is refused, `git pull --rebase origin main` and push again. Never force-push.
-9. **Preview for the owner:** update the "Then & Wow: coming up" artifact, whose slug is in `studio/state.json`. If there isn't one yet, create it and save its slug there. Show each scheduled post with its day, time, slides or Reel cover, and caption, newest week first. Say clearly that it posts automatically unless the owner objects.
-10. **Final message**, in plain English for a non-developer: what's scheduled, what you swapped and why, anything that needs the owner, and the preview link.
+1. **Look first.** Read `schedule.json`, `posted.json`, `studio/used-facts.md` and `studio/bank.json`. Work out which week to make: the first Monday-to-Saturday week with no posts in `schedule.json`, as long as it starts within the next 12 days. If there isn't one, skip to step 3.
+2. **Check what's happening.** Search for: UK news this week; events, sport, releases, anniversaries and awareness days in the next 14 days; what's trending in the UK. Look for anything that would make a piece of history newly relevant.
+3. **Review what's already made.** For every scheduled post in the next 10 days that hasn't gone out, ask whether it's still the right thing to post: has the news made it awkward or insensitive, or is there something clearly more timely for that slot? Remake and reschedule (same id, so `publish.py` replaces it) when it's clearly better, and say why in your final message. Don't change anything due within the next 24 hours unless it would be insensitive to post it.
+4. **Review the plan for the week you're making; don't just follow it.** For each planned post, ask whether it's still the best use of that slot. Swap a post when something clearly better and more timely exists, or when a planned fact fails checking. Keep the month's theme and colour, and the day's format.
+5. **Write the week** as `studio/weeks/<monday-date>/week.js`, following `studio/weeks/2026-12-28/week.js` (the worked example): slides as HTML strings using the theme's components; Reel frames as `[seconds, html, tag]`, with tags `q`, `count`, `reveal` (guess), `intro`, `twist1`, `twist2`, `explain` (same time) or `myth`/`fact` (myth vs fact). Give each Reel a new `music.seed` (for example the date as a number). Use the month's theme name as `theme`, and the week's topic as `week`.
+6. **Build and look:** `cd studio && npm install && node build.js weeks/<monday-date>`. Fix anything listed as overflowing. Then actually view every slide and the first frame of each Reel, and fix typos, cramped text and weak hooks.
+7. **Schedule:** from the repo root, `python3 studio/publish.py studio/weeks/<monday-date>`. It must finish with "OK".
+8. **Record facts used:** add each post's main facts to `studio/used-facts.md`. Never reuse one.
+9. **Save:** commit with a clear message and `git push origin main`. If the push is refused, `git pull --rebase origin main` and push again. Never force-push.
+10. **Preview for the owner:** update the "Then & Wow: coming up" artifact, whose slug is in `studio/state.json`. If there isn't one yet, create it and save its slug there. Show each scheduled post with its day, time, slides or Reel cover, and caption, newest week first. Say clearly that it posts automatically unless the owner objects.
+11. **Final message**, in plain English for a non-developer: what's scheduled, what you reviewed or swapped and why, anything that needs the owner, and the preview link. Also check `posted.json` and the open GitHub issues for robot problems, and mention any.
 
-## Job B: the topical run (Saturdays)
+## Job B: the topical run (Sunday mornings)
 
-Makes tomorrow's (Sunday's) "In the news" post.
+Makes today's "In the news" post, which goes out at 19:00.
 
-1. If `schedule.json` already has a post for tomorrow, check it's still fine and stop.
+1. If `schedule.json` already has a post for today, check it's still fine and stop.
 2. Search this week's UK and world news, sport and culture for one story with a strong, surprising, well-sourced history angle. Good: a sports final with a strange origin, a royal or political ritual's roots, a place in the news with an extraordinary past, a new discovery. Avoid: disasters, wars and crimes still unfolding, deaths in the last month, and anything divisive along party lines.
 3. Make one carousel: slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the history; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Use the current month's colour; set the post's `week` to "In the news".
-4. Build, look, schedule for Sunday 19:00, record the facts, save and preview, as in Job A steps 5 to 9. If nothing is good enough, use a strong evergreen fact from the current theme and say so.
+4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 6 to 10. Its id is `<date>-in-the-news`. If nothing is good enough, use a strong evergreen fact from the current theme and say so.
 
 ## Design notes
 
