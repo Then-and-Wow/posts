@@ -32,6 +32,8 @@ One line per fact. Check here before using any fact, and never repeat one.
 - Red-suited Santas came decades before Coca-Cola's 1931 adverts. Matthew never says how many wise men, or calls them kings. The X in Xmas is the Greek letter chi; spellings like it go back to the 1500s.
 - NORAD's Santa tracking began in 1955, when a child's wrong number reached Colonel Harry Shoup at CONAD.
 - Gemini 6, 16 December 1965: Schirra and Stafford reported an object "going from north to south", then played Jingle Bells; first instruments played in space.
+- Christmas tinsel ("icicles") was made of lead; US makers agreed to stop from January 1972 after the FDA called it an unnecessary risk to children; never formally banned, and kept quiet in case people stockpiled it.
+- The first royal Christmas speech (George V, 25 December 1932, Sandringham, about 20 million listeners) was written by Rudyard Kipling.
 - Boxing Day is probably named after "Christmas boxes" for servants and tradespeople.
 - 1904 Olympic marathon: Fred Lorz rode about 11 miles in a car; Thomas Hicks won after strychnine and brandy.
 - Columbus used the lunar eclipse of 29 February 1504 (from an almanac) to get the Taíno of Jamaica to feed his crew.

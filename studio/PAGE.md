@@ -42,7 +42,7 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-**Times, five a day from 26 December 2026 (UK time):** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles). It was three a day (12:00, 19:00, 23:00) on 24 and 25 December.
+**Times, five a day from 25 December 2026 (UK time):** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles). It was three a day (12:00, 19:00, 23:00) on 24 December.
 
 ## Kinds of story, and their colours
 

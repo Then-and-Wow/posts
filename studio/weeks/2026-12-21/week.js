@@ -186,6 +186,119 @@ module.exports = {
    "caption": "Look up tonight: it's the biggest full Moon of the year. 🌕\n\nIn 1504, Christopher Columbus used one to get out of trouble. Stranded in Jamaica, with the local Taíno people no longer willing to feed his crew, he told them his god was angry and would darken the Moon. He knew from an almanac that an eclipse was due on 29 February. It worked, and his crew was fed until rescue came that June.\n\nClever, or cruel? 👇\n\nSources: European Space Agency; Space.com; Euronews.\n\n#history #supermoon #fullmoon #historyfacts #columbus"
   },
   {
+   "slug": "lead-tinsel",
+   "story": "origins",
+   "source": "trend",
+   "why": "Millions of people are sitting next to a decorated tree this morning",
+   "hook": "question",
+   "topic": "everyday-life",
+   "date": "2026-12-25",
+   "time": "08:00",
+   "format": "Guess first",
+   "title": "Guess first: the poison on the Christmas tree",
+   "kind": "reel",
+   "week": "Christmas",
+   "test": "music:B",
+   "audio": {
+    "id": "1117783991074524",
+    "title": "All Dressed Up for Christmas",
+    "artist": "Wendy Vale"
+   },
+   "openings": [
+    "Tinsel used to be made of lead.",
+    "What was tinsel made of in 1960?",
+    "Your grandparents' tree may have been toxic.",
+    "The Christmas decoration that vanished in 1972.",
+    "Why old tinsel hung so perfectly."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Families once hung poison on the Christmas tree. What was it?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Families once hung poison on the Christmas tree. What was it?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Families once hung poison on the Christmas tree. What was it?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Families once hung poison on the Christmas tree. What was it?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.8,
+     "<div class=\"kicker\">Answer</div><h1>The tinsel.</h1><p class=\"big\">The shiny strands were made of lead. US makers agreed to stop in 1972, in case children swallowed it.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 122508
+   },
+   "caption": "People loved lead tinsel so much that officials were afraid to say it was going. 🎄\n\nIt hung straight, it never tarnished, and it was sold as \"icicles\". But lead is poisonous if you swallow it. In 1971 US officials decided it was an unnecessary risk to children, and makers agreed to stop from January 1972.\n\nIt was never actually banned. And they kept quiet at first, in case fans of the stuff stockpiled it.\n\n(Today's tinsel is plastic. Very old tinsel is best left in the box.)\n\nSend this to whoever decorated your tree. 👇\n\nSources: Mental Floss; Popular Science; MeTV.\n\n#history #christmas #christmastree #historyfacts #didyouknow"
+  },
+  {
+   "slug": "kipling-speech",
+   "story": "fame",
+   "source": "trend",
+   "why": "The King's Christmas speech airs at 3pm, an hour before this goes out",
+   "hook": "question",
+   "topic": "royals-power",
+   "date": "2026-12-25",
+   "time": "16:00",
+   "format": "Guess first",
+   "title": "Guess first: who wrote the first royal Christmas speech",
+   "kind": "reel",
+   "week": "Christmas",
+   "test": "music:A",
+   "openings": [
+    "The first royal Christmas speech had a ghostwriter.",
+    "Who really wrote the King's first Christmas speech?",
+    "A king read out a novelist's words on Christmas Day.",
+    "The Jungle Book and the King's speech share an author.",
+    "In 1932, a king spoke to 20 million people."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>A famous children's author wrote the first royal Christmas speech. Who?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>A famous children's author wrote the first royal Christmas speech. Who?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>A famous children's author wrote the first royal Christmas speech. Who?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>A famous children's author wrote the first royal Christmas speech. Who?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>Rudyard Kipling.</h1><p class=\"big\">He wrote The Jungle Book. In 1932 King George V read his words live on the radio, to about 20 million people.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 122516
+   },
+   "caption": "The first royal Christmas speech was written by the man who gave us Mowgli and Baloo. 📻\n\nKing George V wasn't sure about radio, which was still quite new. But on Christmas Day 1932 he sat down in a small office at Sandringham and read out a message by Rudyard Kipling. Around 20 million people were listening, across the world.\n\nThere's been a royal message almost every Christmas since.\n\nDid you get it, or did you say someone else? 👇\n\nSources: The Royal Family (royal.uk); National Science and Media Museum; History of Government blog.\n\n#history #christmas #royalfamily #thejunglebook #kingsspeech"
+  },
+  {
    "slug": "christmas-ufo",
    "story": "hoaxes",
    "source": "new",
