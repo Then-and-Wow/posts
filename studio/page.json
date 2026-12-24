@@ -22,6 +22,7 @@
   },
   "limits": { "grim": 2 },
   "stories_a_week": 4,
+  "carousels_a_day": 1,
   "trial_from_followers": 200,
   "pictures_from": "2026-12-24",
   "posts_a_day": [

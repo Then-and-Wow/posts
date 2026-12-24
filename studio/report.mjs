@@ -55,10 +55,20 @@ for (const r of rows) {
 const fol = Object.entries(stats.followers || {}).sort();
 const last = fol.at(-1);
 const back = (d) => { const t = Date.parse(last[0]) - d * 864e5; const e = fol.filter(([k]) => Date.parse(k) <= t).at(-1); return e ? `${last[1] - e[1] >= 0 ? '+' : ''}${last[1] - e[1]}` : 'not known yet'; };
+const page = JSON.parse(fs.readFileSync(new URL('./page.json', import.meta.url)));
+if (last && last[1] >= page.trial_from_followers && !Object.values(byId).some((p) => p.trial)) console.log(`TRIAL REELS UNLOCKED: ${last[1]} followers. Tell the owner and make the first one (see PLAYBOOK.md).`);
+const mix = ['reel', 'carousel'].map((kind) => {
+  const mine = rows.filter((r) => r.kind === kind && r.ready && r.reach != null);
+  return { kind, n: mine.length, reach: median(mine.map((r) => r.reach)), shares: mine.reduce((t, r) => t + (stats.posts[r.id].d7.shares || 0), 0) / mine.length };
+});
+const mixLine = mix.every((m) => m.n >= 6)
+  ? `THE MIX (a typical post): ${mix.map((m) => `${m.kind} ${Math.round(m.reach)} reached, ${m.shares.toFixed(1)} shares (${m.n} posts)`).join('; ')}. See "One swipe post a day" in PLAYBOOK.md.`
+  : `THE MIX: too early to compare Reels and carousels (${mix.map((m) => `${m.n} ${m.kind}`).join(', ')} a week old; needs 6 of each).`;
 console.log(`Numbers as of ${stats.updated?.slice(0, 16).replace('T', ' ')} UTC.`);
 if (Date.now() - Date.parse(stats.updated) > 3 * 864e5) console.log('WARNING: these are more than 3 days old. The daily job may be failing; check the GitHub issues.');
 if (stats.permission_warned) console.log('WARNING: the Instagram key isn\'t allowed to read the numbers. Only likes and comments are coming in. Tell the owner.');
 if (last) console.log(`Followers: ${last[1]} (7 days: ${back(7)}, 28 days: ${back(28)})`);
+console.log(mixLine);
 
 // A young post that has already passed what's usual for a week-old one.
 const hot = rows.filter((r) => !r.ready && r.reach != null).map((r) => {
