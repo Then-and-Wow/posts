@@ -8,14 +8,14 @@
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 0.7,
-        "likes": 1,
+        "age_days": 1,
+        "likes": 2,
         "comments": 0,
-        "views": 1,
-        "reach": 1,
+        "views": 7,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 1,
+        "total_interactions": 2,
         "follows": 0,
         "profile_visits": 0
       }
@@ -24,18 +24,34 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 0.7,
-        "likes": 0,
+        "age_days": 1,
+        "likes": 1,
         "comments": 0,
-        "views": 0,
-        "reach": 0,
+        "views": 3,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
+        "total_interactions": 1,
         "follows": 0,
         "profile_visits": 0
       }
+    },
+    "2026-12-24-santa-tracker": {
+      "posted": "2026-12-24T12:01:01.109Z",
+      "story": {},
+      "latest": {
+        "age_days": 0.3,
+        "likes": 2,
+        "comments": 0,
+        "views": 8,
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5631,
+        "reels_skip_rate": 50
+      }
     }
   },
-  "updated": "2026-12-24T10:47:14.816Z"
+  "updated": "2026-12-24T18:33:12.462Z"
 }
