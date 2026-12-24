@@ -76,10 +76,11 @@ More posts means more chances to be shown to strangers, and faster answers from 
 
 - `posts_a_day` in `page.json` gives the times. **The owner has asked for every slot to be filled, every day.** The **main post** (19:00 for this page) follows the weekly formats and is made about 10 days ahead, by Job A. The **extra posts** are made by Job C the same morning or the day before, half from what people are talking about now and half from great stories that need no news.
 - **At least half the extras are Reels.** Reels are what Instagram shows to people who don't follow us.
-- **Two posts on the same day never share a format, a subject or a colour**, unless a holiday makes the subject unavoidable.
+- **Two posts on the same day never share a subject**, unless a holiday makes it unavoidable, and two posts in a row never share a colour. With three a day, none share a format or a colour either. With five a day, a format or a colour can come up twice, at least six hours apart (`publish.py` checks the format).
+- **Five is a target, never an excuse.** If the bar can't be met for a slot, use the reserve. If the reserve is empty, leave the slot empty and say so: a wrong or dull post costs more than a missing one.
 - **Keep a reserve, so the bar never drops.** Always have at least 6 finished posts that suit any date, in `studio/weeks/reserve/week.js` with `date: 'reserve'`. To use one, move it to the right week's `week.js`, give it a date and time, and build it again. When no trend scores 4, use one of those, and make another. Never skip a fact check, reuse a fact or force a trend to fill a slot. If a slot really can't be filled honestly, leave it and tell the owner why.
 - **Spread them out.** Each post then gets its own time zone and its own chance, and the robot posts one thing at a time.
-- **Check it every month:** is the *total* number of people reached per week growing, and has every post gone out without a correction? If the total is flat, we may only be splitting the same audience. Show the owner the numbers and recommend a change; the number of posts is the owner's decision.
+- **Check it every month** (and on the dates in `learnings.md`): is the *total* number of people reached per week growing, and has every post gone out without a correction? If the total is flat, we may only be splitting the same audience. Show the owner the numbers and recommend a change; the number of posts is the owner's decision.
 
 ### Never the same post twice
 
@@ -134,9 +135,9 @@ People read these half-distracted, on a phone, often in their second language. I
 
 ### Pictures on the front
 
-**Only from the date in `pictures_from` in `page.json`; if that's `null`, don't use any yet.** One of each day's three posts has a genuine old picture filling its front slide, with the story's colour in the corner. The other two stay plain, so we can see which does better.
+**Only from the date in `pictures_from` in `page.json`; if that's `null`, don't use any yet.** One of each day's posts has a genuine old picture filling its front slide, with the story's colour in the corner. The others stay plain, so we can see which does better.
 
-- **Which post.** On even dates, the one about what's in the news. On odd dates, one that isn't. If pictures only went on news posts, we'd never know whether the picture or the news did it. Move it between noon, 19:00 and 23:00, and between Reels and carousels.
+- **Which post.** On even dates, the one about what's in the news. On odd dates, one that isn't. If pictures only went on news posts, we'd never know whether the picture or the news did it. Move it between the day's times, and between Reels and carousels.
 - **One a day, exactly.** `publish.py` refuses two and points out a day with none. Job C makes sure today and tomorrow each have one, even if that means rebuilding a post that's already waiting (keep its words, date and time).
 - **Finding one:** `python3 studio/pictures.py find "..."`, then `look` to see the candidates, then `get`. The site's own search is often too busy. If so, search the web for "Wikimedia Commons File" plus the subject, and give `look` every likely file name in one go: names that don't exist are skipped.
 - **Check it's what it seems.** The famous "red Santa" of 1881 was printed in black and white and coloured in later, so it proves nothing about red suits. Read the picture's description and look at its date and maker before using it as evidence.
@@ -196,35 +197,36 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 
 ### If the daily run has stopped
 
-`daily_last_run` in `studio/state.json` is the date Job C last finished. If that isn't today or yesterday, tell the owner, and Jobs A and B make the extra posts too: fill the empty times in `posts_a_day`, starting with the first day that has one, up to 8 posts a run, trend-led ones first. (On holidays the main post sometimes goes out at noon; then it's 19:00 that's empty.)
+`daily_last_run` in `studio/state.json` is the date Job C last finished. If that isn't today or yesterday, tell the owner, and Jobs A and B make the extra posts too: fill the empty times in `posts_a_day`, starting with the first day that has one, up to 10 posts a run, trend-led ones first. (On holidays the main post sometimes goes out at noon; then it's 19:00 that's empty.)
 
 ## Job B: the topical run (Sunday mornings)
 
 Makes today's post from something happening this week. It goes out at 19:00, so it's the page's fastest lane.
 
 1. Run `node studio/report.mjs`. If a post is `TAKING OFF`, make its follow-up for Monday, Tuesday or Wednesday, whichever day's format suits it, as well as today's post.
-   Posts at noon and 23:00 today are expected. If `schedule.json` already has a post for **19:00** today, check it's still fine and go straight to the extra posts ("If the daily run has stopped").
+   Posts at today's other times are expected. If `schedule.json` already has a post for **19:00** today, check it's still fine and go straight to the extra posts ("If the daily run has stopped").
 2. Scout, put the biggest things of the week through the lens, then pick the one story with the highest score. Good: something people are already talking about, with a side to it they haven't heard. Avoid: disasters, wars and crimes still unfolding, the deaths of private people, and anything divisive along party lines.
 3. Make one carousel: slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the story; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Its `source` is `trend` and its `hook` is `news`. Set its `week` to the subject in a few words.
 4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 7 to 11. Add it to that week's `week.js` (the folder for the Monday before) with today's date and the Sunday slug from PAGE.md, then publish just that post: `python3 studio/publish.py studio/weeks/<monday-date> <slug>`. If nothing scores 4, use a strong evergreen idea from `bank.json`, label it `plan`, and say so.
 
 ## Job C: the daily run (every morning)
 
-Looks at what people care about today, and makes the next two extra posts: **tonight's 23:00** and **tomorrow's noon**. The 19:00 slot belongs to Jobs A and B, but if tonight's is empty, fill that first.
+Looks at what people care about today, and fills **every empty time from tonight's 23:00 up to and including tomorrow's 16:00** (the times are in `posts_a_day`; with five a day that's four posts: 23:00, 08:00, 12:00 and 16:00). The 19:00 slot belongs to Jobs A and B, but if tonight's is empty, fill that first.
 
-1. **Look first.** Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Did yesterday's three posts and their stories go out? Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is today's first post.
+1. **Look first.** Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Did all of yesterday's posts and their stories go out? List the empty times you have to fill. Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is today's first post.
 2. **Research today and yesterday.** `node studio/scout.mjs`, `node studio/watch.mjs`, and web searches for the biggest stories, sport, releases, birthdays and anniversaries of today and tomorrow, anywhere in the world. Put them through the lens.
-3. **Pick two:**
-   - **One from today's interest**, if it scores 4 or 5 (`source` `trend`).
-   - **One that's simply a great story**, whatever the news is doing (`source` `plan`, `new` or `proven`). Most big history posts have no news hook at all, so give this one as much care.
-   - If nothing in the news scores 4, make both great stories. If two trends score 5, use both.
+3. **Pick one for each empty time:**
+   - **About half from today's interest**, if they score 4 or 5 (`source` `trend`).
+   - **The rest are simply great stories**, whatever the news is doing (`source` `plan`, `new` or `proven`). Most big history posts have no news hook at all, so give these as much care.
+   - If nothing in the news scores 4, make them all great stories. If more trends score 5, use them.
+   - At least three of every four are Reels. Finish one post completely before starting the next, so a run that stops early still leaves good posts.
 4. **Check it's new.** Before writing, run `python3 studio/repeats.py "the idea in one line"` and read `used-facts.md`. See "Never the same post twice".
 5. **Make them.** Every fact checked with two sources. Prefer very short Reels: three or four frames, under 15 seconds. Name each `slug` after its subject (`santa-tracker`, not `guess-first`), and add it to `week.js` for the Monday of that week.
    **Then the picture:** today and tomorrow each need exactly one post with a picture on the front (see "Pictures on the front" for which one).
 6. **Build, look at every frame, read it as a newcomer, schedule** just those posts, record the facts, save and update the preview, as in Job A steps 7 to 11. In the same commit, set `daily_last_run` in `studio/state.json` to today's date.
 7. **If those times are already filled** (posts made earlier), swap one only for a trend that scores 5, and move the old post to the reserve. Otherwise use the time to make one post for the reserve, up to 10.
 8. **If something huge happens** (a famous person dies, a record falls, a story the whole world is on), it can take tonight's 19:00 too. The post it replaces moves to the reserve or a later week.
-9. **Final message,** three or four lines: what's going out tonight and tomorrow and why, how yesterday did, and anything that needs the owner.
+9. **Final message,** a few lines: what's going out tonight and tomorrow and why, any time left empty and why, how yesterday did, and anything that needs the owner.
 
 ## Files
 

@@ -122,6 +122,11 @@ def with_credit(post):
     return f"{text}\n\nPicture: {post['picture']['shows']}{mark}{rest}"
 
 
+def hours(post):
+    h, m = post['time'].split(':')
+    return int(h) + int(m) / 60
+
+
 def check_repeats(posts):
     """No post may tell the same story as another, or share a day with its twin."""
     everything = repeats.everything()
@@ -133,9 +138,14 @@ def check_repeats(posts):
             sys.exit(problem)
         for n in notes:
             print('CHECK:', n)
-        for other in everything:
-            if other['date'] == post['date'] and other['slug'] != post['slug'] and other.get('format') == post.get('format'):
-                sys.exit(f"{post['date']} would have two \"{post['format']}\" posts ({post['slug']} and {other['slug']}). Give one of them another format")
+        slots = [d['times'] for d in PAGE['posts_a_day'] if d['from'] <= post['date']]
+        most = 2 if slots and len(slots[-1]) >= 5 else 1
+        twins = [o for o in everything if o['date'] == post['date'] and o['slug'] != post['slug'] and o.get('format') == post.get('format')]
+        if len(twins) >= most:
+            sys.exit(f"{post['date']} would have {len(twins) + 1} \"{post['format']}\" posts ({', '.join([post['slug']] + [o['slug'] for o in twins])}). Give one of them another format")
+        for o in twins:
+            if abs(hours(o) - hours(post)) < 6:
+                sys.exit(f"{post['date']}: {post['slug']} and {o['slug']} are both \"{post['format']}\" and less than 6 hours apart. Move one, or give it another format")
 
 
 def main():
