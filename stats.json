@@ -8,7 +8,7 @@
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 0.5,
+        "age_days": 0.7,
         "likes": 1,
         "comments": 0,
         "views": 1,
@@ -24,7 +24,7 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 0.5,
+        "age_days": 0.7,
         "likes": 0,
         "comments": 0,
         "views": 0,
@@ -37,5 +37,5 @@
       }
     }
   },
-  "updated": "2026-12-24T06:30:23.326Z"
+  "updated": "2026-12-24T10:47:14.816Z"
 }
