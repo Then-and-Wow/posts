@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-24T10:47:17.062Z",
+  "updated": "2026-12-24T18:33:14.966Z",
   "music": [
     {
       "audio_id": "4222440554715903",
@@ -227,7 +227,7 @@
     {
       "audio_id": "40816408554671034",
       "duration_in_ms": 8000,
-      "title": "Original audio",
+      "title": "2027 we chasing cock",
       "audio_type": "original_sound",
       "ig_username": "adamco1e"
     },
@@ -344,13 +344,6 @@
       "ig_username": "gravagerz"
     },
     {
-      "audio_id": "1107660630498769",
-      "duration_in_ms": 29465,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "erewhon"
-    },
-    {
       "audio_id": "285192784590236",
       "duration_in_ms": 39101,
       "title": "Gifts to your future self",
@@ -358,11 +351,18 @@
       "ig_username": "adam.dodson"
     },
     {
-      "audio_id": "3629624960687524",
-      "duration_in_ms": 58699,
-      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+      "audio_id": "1107660630498769",
+      "duration_in_ms": 29465,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "andreavanzo_composer"
+      "ig_username": "erewhon"
+    },
+    {
+      "audio_id": "835938957875597",
+      "duration_in_ms": 54287,
+      "title": "STILL DRE (SHILOHS VERSION)",
+      "audio_type": "original_sound",
+      "ig_username": "shilohrodriguez"
     },
     {
       "audio_id": "832131135761254",
@@ -372,18 +372,18 @@
       "ig_username": "rlobringitback"
     },
     {
+      "audio_id": "3629624960687524",
+      "duration_in_ms": 58699,
+      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+      "audio_type": "original_sound",
+      "ig_username": "andreavanzo_composer"
+    },
+    {
       "audio_id": "26268368322859166",
       "duration_in_ms": 9000,
       "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "i.art.it_"
-    },
-    {
-      "audio_id": "835938957875597",
-      "duration_in_ms": 54287,
-      "title": "STILL DRE (SHILOHS VERSION)",
-      "audio_type": "original_sound",
-      "ig_username": "shilohrodriguez"
     },
     {
       "audio_id": "796523205870974",
