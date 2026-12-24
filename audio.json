@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-24T06:30:26.189Z",
+  "updated": "2026-12-24T10:47:17.062Z",
   "music": [
     {
       "audio_id": "4222440554715903",
@@ -20,30 +20,21 @@
       "is_ads_eligible": false
     },
     {
+      "audio_id": "1185413090653646",
+      "duration_in_ms": 533360,
+      "title": "Yenabi (Radio Edit)",
+      "display_artist": "Masud Khan",
+      "audio_type": "music",
+      "ig_username": "ramasudkhan",
+      "is_ads_eligible": false
+    },
+    {
       "audio_id": "1157167213366996",
       "duration_in_ms": 136940,
       "title": "December Lights",
       "display_artist": "Peaceful Reveries",
       "audio_type": "music",
       "ig_username": "peaceful.reveries",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1665860378613327",
-      "duration_in_ms": 257896,
-      "title": "Calico Christmas",
-      "display_artist": "Lana Del Rey",
-      "audio_type": "music",
-      "ig_username": "honeymoon",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2103329370496195",
-      "duration_in_ms": 195956,
-      "title": "XMAS",
-      "display_artist": "Kylie Minogue",
-      "audio_type": "music",
-      "ig_username": "kylieminogue",
       "is_ads_eligible": false
     },
     {
@@ -56,38 +47,12 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "9232213250155726",
-      "duration_in_ms": 177386,
-      "title": "Turn The Lights Off (Album Version)",
-      "display_artist": "KATO, Jon",
+      "audio_id": "1665860378613327",
+      "duration_in_ms": 257896,
+      "title": "Calico Christmas",
+      "display_artist": "Lana Del Rey",
       "audio_type": "music",
-      "ig_username": "kato_music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "779220141805623",
-      "duration_in_ms": 241562,
-      "title": "All I Want for Christmas Is You",
-      "display_artist": "Mariah Carey",
-      "audio_type": "music",
-      "ig_username": "mariahcarey",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1938805010831316",
-      "duration_in_ms": 239960,
-      "title": "December Girl",
-      "display_artist": "Phkay",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1185413090653646",
-      "duration_in_ms": 533360,
-      "title": "Yenabi (Radio Edit)",
-      "display_artist": "Masud Khan",
-      "audio_type": "music",
-      "ig_username": "ramasudkhan",
+      "ig_username": "honeymoon",
       "is_ads_eligible": false
     },
     {
@@ -95,6 +60,31 @@
       "duration_in_ms": 60000,
       "title": "Funny Screaming Santa Is Coming shorts",
       "display_artist": "Con Ech Xanh",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1166855126277057",
+      "duration_in_ms": 196133,
+      "title": "Christmassy",
+      "display_artist": "Staying Relevant, Florrie Bark",
+      "audio_type": "music",
+      "ig_username": "stayingrelevantpodcast",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "963038759730365",
+      "duration_in_ms": 231685,
+      "title": "Eyes Without a Face (Instrumental)",
+      "display_artist": "Comme Un Coeur",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1178245651403917",
+      "duration_in_ms": 174259,
+      "title": "Awe Yeah Yeah Yeah",
+      "display_artist": "Lexx Nova",
       "audio_type": "music",
       "is_ads_eligible": false
     },
@@ -108,12 +98,38 @@
       "is_ads_eligible": false
     },
     {
+      "audio_id": "1748565125568306",
+      "duration_in_ms": 194000,
+      "title": "Winter Solstice",
+      "display_artist": "Molly-Anne Chinner",
+      "audio_type": "music",
+      "ig_username": "mollyannemusic",
+      "is_ads_eligible": false
+    },
+    {
       "audio_id": "2058998797514397",
       "duration_in_ms": 262960,
       "title": "Last Christmas",
       "display_artist": "Wham!",
       "audio_type": "music",
       "ig_username": "whamofficial",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "2103329370496195",
+      "duration_in_ms": 195956,
+      "title": "XMAS",
+      "display_artist": "Kylie Minogue",
+      "audio_type": "music",
+      "ig_username": "kylieminogue",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1117783991074524",
+      "duration_in_ms": 212440,
+      "title": "All Dressed Up for Christmas",
+      "display_artist": "Wendy Vale",
+      "audio_type": "music",
       "is_ads_eligible": false
     },
     {
@@ -126,81 +142,21 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1117783991074524",
-      "duration_in_ms": 212440,
-      "title": "All Dressed Up for Christmas",
-      "display_artist": "Wendy Vale",
+      "audio_id": "1604318581477357",
+      "duration_in_ms": 218003,
+      "title": "Sand Drawing (Ambient Version)",
+      "display_artist": "Judah Earl",
       "audio_type": "music",
+      "ig_username": "thejudahearl",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "963038759730365",
-      "duration_in_ms": 231685,
-      "title": "Eyes Without a Face (Instrumental)",
-      "display_artist": "Comme Un Coeur",
+      "audio_id": "9232213250155726",
+      "duration_in_ms": 177386,
+      "title": "Turn The Lights Off (Album Version)",
+      "display_artist": "KATO, Jon",
       "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1646008616992122",
-      "duration_in_ms": 155067,
-      "title": "Best Mistake X tell me what you want",
-      "display_artist": "NovaX, Sevven",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1095986655798333",
-      "duration_in_ms": 258813,
-      "title": "Merry Christmas Everyone (Extended)",
-      "display_artist": "Shakin' Stevens",
-      "audio_type": "music",
-      "ig_username": "shakinstevensofficial",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "203008650538399",
-      "duration_in_ms": 203226,
-      "title": "The Polar Express",
-      "display_artist": "Tom Hanks",
-      "audio_type": "music",
-      "ig_username": "tomhanks",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2383926925733368",
-      "duration_in_ms": 299887,
-      "title": "My Only Vice (feat. The Weeknd)",
-      "display_artist": "Justice, The Weeknd",
-      "audio_type": "music",
-      "ig_username": "etjusticepourtous",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "4251212081689400",
-      "duration_in_ms": 223720,
-      "title": "Merry Xmas Everybody",
-      "display_artist": "Slade",
-      "audio_type": "music",
-      "ig_username": "sladeband",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "4147080385551793",
-      "duration_in_ms": 154133,
-      "title": "Merry Christmas Everyone",
-      "display_artist": "Olivia Dean",
-      "audio_type": "music",
-      "ig_username": "oliviadeano",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1724757909231222",
-      "duration_in_ms": 88739,
-      "title": "Avengers: Doomsday Theme",
-      "display_artist": "Vagda Music",
-      "audio_type": "music",
-      "ig_username": "alex_vagda",
+      "ig_username": "kato_music",
       "is_ads_eligible": false
     },
     {
@@ -213,12 +169,57 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "2933307176942890",
-      "duration_in_ms": 272706,
-      "title": "Fairytale of New York (Instrumental)",
-      "display_artist": "The Pogues, Kirsty MacColl",
+      "audio_id": "236247110451646",
+      "duration_in_ms": 184360,
+      "title": "Feliz Navidad",
+      "display_artist": "José Feliciano",
       "audio_type": "music",
-      "ig_username": "thepoguesofficial",
+      "ig_username": "josefeliciano",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1787397785802548",
+      "duration_in_ms": 63502,
+      "title": "Countdown to Christmas",
+      "display_artist": "Peanuts, Jeff Morrow",
+      "audio_type": "music",
+      "ig_username": "_jeffmorrow_",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "413303869244014",
+      "duration_in_ms": 189794,
+      "title": "Christmas (Baby Please Come Home)",
+      "display_artist": "Michael Bublé",
+      "audio_type": "music",
+      "ig_username": "michaelbuble",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "669432275558255",
+      "duration_in_ms": 241192,
+      "title": "Winter Solstice (feat. Long Tall Jefferson, Fai Baba, Paul Märki)",
+      "display_artist": "Löwenzahnhonig",
+      "audio_type": "music",
+      "ig_username": "lowenzahnhonig",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "851457331709201",
+      "duration_in_ms": 239946,
+      "title": "Driving Home for Christmas",
+      "display_artist": "Chris Rea",
+      "audio_type": "music",
+      "ig_username": "chrisreamusic",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "203008650538399",
+      "duration_in_ms": 203226,
+      "title": "The Polar Express",
+      "display_artist": "Tom Hanks",
+      "audio_type": "music",
+      "ig_username": "tomhanks",
       "is_ads_eligible": false
     }
   ],
@@ -231,18 +232,46 @@
       "ig_username": "adamco1e"
     },
     {
-      "audio_id": "28850272014645868",
-      "duration_in_ms": 15216,
-      "title": "Original audio",
+      "audio_id": "41850333471224079",
+      "duration_in_ms": 10000,
+      "title": "This year i'm gonna be a slut",
       "audio_type": "original_sound",
-      "ig_username": "thatonehyunjinwannabe"
+      "ig_username": "fonky_nguyen"
     },
     {
-      "audio_id": "40911359571843437",
-      "duration_in_ms": 11333,
+      "audio_id": "29913892411557258",
+      "duration_in_ms": 8543,
+      "title": "Im OOO (djron24)",
+      "audio_type": "original_sound",
+      "ig_username": "djron24"
+    },
+    {
+      "audio_id": "40589492573999788",
+      "duration_in_ms": 12233,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "mrtllch"
+      "ig_username": "heyitsme__kb"
+    },
+    {
+      "audio_id": "28349458214732586",
+      "duration_in_ms": 27600,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "unfiltered_reenu"
+    },
+    {
+      "audio_id": "29537828712523599",
+      "duration_in_ms": 18400,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "imsadalex"
+    },
+    {
+      "audio_id": "28361776990110527",
+      "duration_in_ms": 27380,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "jon_vlogger"
     },
     {
       "audio_id": "29879808661636636",
@@ -259,32 +288,25 @@
       "ig_username": "shabazsays"
     },
     {
-      "audio_id": "40589492573999788",
-      "duration_in_ms": 12233,
+      "audio_id": "30048011998125648",
+      "duration_in_ms": 15021,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "heyitsme__kb"
+      "ig_username": "thejessicapignano"
     },
     {
-      "audio_id": "29537828712523599",
-      "duration_in_ms": 18400,
+      "audio_id": "40911359571843437",
+      "duration_in_ms": 11333,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "imsadalex"
+      "ig_username": "mrtllch"
     },
     {
-      "audio_id": "25175479022062719",
-      "duration_in_ms": 15015,
+      "audio_id": "31225034970419598",
+      "duration_in_ms": 10041,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "jalenrporter"
-    },
-    {
-      "audio_id": "29899400236363075",
-      "duration_in_ms": 12033,
-      "title": "Mix",
-      "audio_type": "original_sound",
-      "ig_username": "dork_of_kensington"
+      "ig_username": "unsuperviseddolls"
     },
     {
       "audio_id": "3132622323696161",
@@ -308,13 +330,6 @@
       "ig_username": "ayaibrahimx"
     },
     {
-      "audio_id": "8026510554048989",
-      "duration_in_ms": 20431,
-      "title": "billie eilish - chihiro (gravagerz remix)",
-      "audio_type": "original_sound",
-      "ig_username": "gravagerz"
-    },
-    {
       "audio_id": "1048526387234935",
       "duration_in_ms": 36074,
       "title": "Original audio",
@@ -322,11 +337,11 @@
       "ig_username": "justtrip.it"
     },
     {
-      "audio_id": "285192784590236",
-      "duration_in_ms": 39101,
-      "title": "Gifts to your future self",
+      "audio_id": "8026510554048989",
+      "duration_in_ms": 20431,
+      "title": "billie eilish - chihiro (gravagerz remix)",
       "audio_type": "original_sound",
-      "ig_username": "adam.dodson"
+      "ig_username": "gravagerz"
     },
     {
       "audio_id": "1107660630498769",
@@ -334,6 +349,13 @@
       "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "erewhon"
+    },
+    {
+      "audio_id": "285192784590236",
+      "duration_in_ms": 39101,
+      "title": "Gifts to your future self",
+      "audio_type": "original_sound",
+      "ig_username": "adam.dodson"
     },
     {
       "audio_id": "3629624960687524",
@@ -357,25 +379,11 @@
       "ig_username": "i.art.it_"
     },
     {
-      "audio_id": "4824273211035600",
-      "duration_in_ms": 8707,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "zedsly"
-    },
-    {
       "audio_id": "835938957875597",
       "duration_in_ms": 54287,
       "title": "STILL DRE (SHILOHS VERSION)",
       "audio_type": "original_sound",
       "ig_username": "shilohrodriguez"
-    },
-    {
-      "audio_id": "420743174048876",
-      "duration_in_ms": 37569,
-      "title": "TOO SWEET X RIVERS - ALTEGO MIX",
-      "audio_type": "original_sound",
-      "ig_username": "altego_music"
     },
     {
       "audio_id": "796523205870974",
@@ -385,18 +393,11 @@
       "ig_username": "sierramarie.1"
     },
     {
-      "audio_id": "1200062797291380",
-      "duration_in_ms": 22591,
-      "title": "DJ R-LO • Te Amo vs Ku Lo Sa Mashup",
-      "audio_type": "original_sound",
-      "ig_username": "rlobringitback"
-    },
-    {
-      "audio_id": "36193092990336153",
-      "duration_in_ms": 20966,
+      "audio_id": "4824273211035600",
+      "duration_in_ms": 8707,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "hellolebon"
+      "ig_username": "zedsly"
     }
   ]
 }
