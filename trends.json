@@ -1108,135 +1108,500 @@
     "2026-12-24": {
       "searches": [
         {
-          "q": "beşiktaş vs eskişehirspor",
-          "traffic": 2300,
+          "q": "weather tomorrow",
+          "traffic": 127000,
           "in": [
-            "US",
-            "IN",
-            "CA",
+            "IE",
             "ZA",
-            "NG"
+            "NG",
+            "ES"
           ],
           "news": [
-            "CANLI ANLATIM: Beşiktaş - Eskişehirspor | Ziraat Türkiye Kupası 5. eleme turu mücadelesi",
-            "CANLI | Beşiktaş - Eskişehirspor maçı Canlı Anlatım - BJK ESK maçı kadroları skoru ve istatistikleri"
+            "Pittsburgh airport travelers prepare for Christmas trips as storms threaten delays",
+            "Rainy and windy on Wednesday with seasonably warm temperatures"
           ]
         },
         {
-          "q": "skye nicolson",
-          "traffic": 500,
-          "in": [
-            "US",
-            "GB",
-            "FR"
-          ],
-          "news": [
-            "Skye Nicolson extends deal with Jake Paul's Most Valuable Promotions as she looks to chase undisputed championship glory",
-            "December 24, 2026: Albina Moldazhanova vs Helene Connart Boxing Prediction Market"
-          ]
-        },
-        {
-          "q": "india vs sri lanka",
-          "traffic": 6000,
+          "q": "sydney weather",
+          "traffic": 2100,
           "in": [
             "AU",
             "NZ"
           ],
           "news": [
-            "Sri Lanka bowl, make three changes against unchanged India",
-            "India v Sri Lanka - Sri Lanka in India 2026, 1st T20I - Cricket Score Centre - Live Cricket Scores"
+            "Rare white Christmas for Thredbo after wild storm knocks out power in Sydney",
+            "Severe weather update: Dangerous storms and surf for the east"
           ]
         },
         {
-          "q": "trabzonspor vs sebat gençlikspor",
-          "traffic": 4000,
+          "q": "al ahly",
+          "traffic": 700,
           "in": [
-            "ZA",
-            "NG"
+            "NG",
+            "MX"
           ],
           "news": [
-            "Trabzonspor-Richarlison hamlesi ve Sebatspor maçı: Türkiye Kupası’nda gözler yeni güçte",
-            "Sebat Gençlikspor hangi ligde, nerenin takımı? Trabzonspor'un rakibi Sebatspor Süper Lig'de oynadı mı?"
+            "Video: Al Ahly turn down Pyramids' gift as winning run ends with incomplete 'remontada'",
+            "Al Ahly’s Expected Lineup Against Ceramica Cleopatra in the Egyptian Premier League"
+          ]
+        },
+        {
+          "q": "jake paul",
+          "traffic": 300,
+          "in": [
+            "IT",
+            "BR"
+          ],
+          "news": [
+            "Jake Paul vs. Cedric Doumbe live updates, results and analysis",
+            "Jake Paul vs Cédric Doumbé: Watch fight highlights of the former kickboxing world champion"
+          ]
+        },
+        {
+          "q": "christmas songs",
+          "traffic": 200,
+          "in": [
+            "CA",
+            "NZ"
+          ],
+          "news": [
+            "From hippos to 'Star Wars', we have the 10 weirdest Christmas songs of all time",
+            "68 Years Ago Today, The Chipmunks Scored a No. 1 Christmas Hit; It Took Mariah Carey 61 Years to Match Their Feat"
+          ]
+        },
+        {
+          "q": "natale vietato alle maldive",
+          "traffic": 10000,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”",
+            "Maldive, Natale vietato anche nei resort. Stop agli alberi e a Babbo Natale"
+          ]
+        },
+        {
+          "q": "ホンダ",
+          "traffic": 10000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "ホンダが日産に資本提携含めた関係強化を打診 再び協議本格化も",
+            "トヨタ､日産提携交渉の温故知新 再編促す3度目の外圧"
+          ]
+        },
+        {
+          "q": "netflix r-rated thriller views",
+          "traffic": 5000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Netflix's (Very) R-Rated 8-Part Thriller Adds Another 2.2 Million Views After 6 Weeks in the Top 10",
+            "Netflix’s 8-Part Yellowjackets Rival Officially Crosses 1 Billion Minutes Views"
           ]
         },
         {
           "q": "ceramica cleopatra vs al ahly",
-          "traffic": 1200,
+          "traffic": 5000,
           "in": [
-            "US",
             "ZA"
           ],
           "news": [
-            "Ceramica Cleopatra vs Al Ahly SC prediction and betting tips 24 December 2026",
-            "Al Ahly can cut Pyramids’ lead to five points without Emam Ashour"
+            "Video: Al Ahly turn down Pyramids' gift as winning run ends with incomplete 'remontada'",
+            "Al Ahly’s Expected Lineup Against Ceramica Cleopatra in the Egyptian Premier League"
           ]
         },
         {
-          "q": "cac 40",
-          "traffic": 1100,
+          "q": "jean luc reichmann",
+          "traffic": 5000,
           "in": [
-            "FR",
-            "ES"
+            "FR"
           ],
           "news": [
-            "Le Cac 40 s'offre une sixième hausse avant Noël, la détente commerciale l'emporte sur les tensions autour des puces",
-            "La Bourse de Paris termine en hausse avant de prendre congé pour Noël"
+            "Les 12 coups de Noël (Partie 1) du 24 décembre 2026",
+            "Les 12 Coups de Noël : pourquoi Bruno Hourcade, deuxième plus grand champion de l’histoire, est-il absent du prime de TF1 ?"
           ]
         },
         {
-          "q": "chelsea transfer news 2027",
-          "traffic": 300,
+          "q": "防衛省",
+          "traffic": 5000,
           "in": [
-            "GB",
-            "NG"
-          ],
-          "news": [
-            "Premier League transfer news: What every club plans to do in 2027 January window",
-            "Unai Emery makes January transfer admission as two players set to stay"
-          ]
-        },
-        {
-          "q": "roblox",
-          "traffic": 300,
-          "in": [
-            "AU",
-            "NZ"
-          ],
-          "news": [
-            "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-            "Federal government joins states for first time in lawsuit against Roblox"
-          ]
-        },
-        {
-          "q": "sharjah vs al ain",
-          "traffic": 300,
-          "in": [
-            "ZA",
-            "NG"
-          ],
-          "news": [
-            "Sharjah FC vs Al Ain Prediction, Odds & Betting Tips — 24 December 2026",
-            "Al Ain defeats Sharjah 2-1 in the UAE League (video)"
-          ]
-        },
-        {
-          "q": "nike",
-          "traffic": 200,
-          "in": [
-            "AU",
             "JP"
           ],
           "news": [
-            "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
-            "LeBron says nothing is changing in Nike relationship after Durant split"
+            "陸尉死亡の私的訓練を「イベント」と報告、「異常性・犯罪性を矮小化」…特別監察・初期報告案の概要判明",
+            "押収スマホに暴行動画、死亡の陸自3尉にスタンガンか 私的訓練事件（朝日新聞）"
+          ]
+        },
+        {
+          "q": "delta plane off runway",
+          "traffic": 2000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Delta plane slides off runway in snowy Minneapolis-St Paul",
+            "Delta plane goes off runway at MSP amid snowy conditions, FAA notes ground delay"
+          ]
+        },
+        {
+          "q": "stuff news",
+          "traffic": 2000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "This city is set to sizzle on Christmas Eve, but temperatures plunge tomorrow",
+            "Crowds flock to southern beaches as east coast heads for 35C"
+          ]
+        },
+        {
+          "q": "tree",
+          "traffic": 2000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "A tree crushed her sons’ moving car. Now she fears for Rhythm and Vines festival-goers",
+            "Louisville, southern Indiana offering Christmas tree recycling programs"
+          ]
+        },
+        {
+          "q": "overloaded bus n2",
+          "traffic": 2000,
+          "in": [
+            "ZA"
+          ],
+          "news": [
+            "A bus resembling a moving coffin and overloaded by 29 passengers has been removed from the N2",
+            "Overloaded, unroadworthy bus intercepted on N2 in KZN"
+          ]
+        },
+        {
+          "q": "bus",
+          "traffic": 2000,
+          "in": [
+            "ZA"
+          ],
+          "news": [
+            "Mamdani rejects claims that NYC bus lanes drive gentrification",
+            "Are Bus Riders Gentrifiers? Data Says No"
+          ]
+        },
+        {
+          "q": "daniel silveira",
+          "traffic": 2000,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Defesa pede perdão de pena restante de Daniel Silveira",
+            "Indulto de 2026: o decreto que se repete e o que a repetição diz"
+          ]
+        },
+        {
+          "q": "armando gonzález alba",
+          "traffic": 2000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Fuerte crítica del DT de Olympiakos tras empate contra el AEK",
+            "\"La Hormiga\" González no encuentra la titularidad, ni el gol"
+          ]
+        },
+        {
+          "q": "本田真凜",
+          "traffic": 2000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "【フィギュア】宇野昌磨のメイク姿に反響「一段とイケメンで」「真凜ちゃんがしてくれた！？」 - フィギュア写真ニュース",
+            "【全日本フィギュア】しょまりん イタリア仕込み演技で3年ぶり日本一へ 「2人で出ることに特別な思い」（スポニチアネックス）"
+          ]
+        },
+        {
+          "q": "calima lanzarote airport",
+          "traffic": 1000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Christmas Eve travel chaos as flights diverted from Lanzarote due to calima and strong winds",
+            "Calima in the Canary Islands: pre-alert from Thursday for all islands"
+          ]
+        },
+        {
+          "q": "set for life results",
+          "traffic": 1000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "National Lottery Set For Life results: Winning numbers for draw on Monday 21 December",
+            "Christmas comes early for Essex player 'set for life' after National Lottery win"
+          ]
+        },
+        {
+          "q": "bank of india",
+          "traffic": 1000,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Bank of India temporarily suspends digital banking services amid cyberattack threats",
+            "BOI temporarily halts digital fund transfers after cyber incident; SBI Life reports security event"
+          ]
+        },
+        {
+          "q": "latest news",
+          "traffic": 1000,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Trump will sign sweeping export controls bill despite reservations",
+            "Trump Says He Plans to Sign Chip Control Legislation"
+          ]
+        },
+        {
+          "q": "rain data breach south africa",
+          "traffic": 1000,
+          "in": [
+            "ZA"
+          ],
+          "news": [
+            "Rain hacked in South Africa, and first private individual gets a cybercab",
+            "Pepkor security breach exposes data of 1.57 million customers"
+          ]
+        },
+        {
+          "q": "beşiktaş vs eskişehirspor",
+          "traffic": 1000,
+          "in": [
+            "ZA"
+          ],
+          "news": [
+            "Beşiktaş Spor Kulübü, Eskişehirspor Karşısındaki İlk 11’ini Açıkladı",
+            "\"Oyuncuları psikolojik olarak nasıl hazırlıyorsunuz, özel görüşme mi yapıyorsunuz?\" - Vincenzo Italiano: \"Bu bir hoca için büyük bir mutluluktur. Herkes işin içine ve projeye dahil. Ben de her zaman herkesle fikirlerimi paylaşırım. Modern futbolda 5 değişiklik ha"
+          ]
+        },
+        {
+          "q": "natasha akpoti-uduaghan interrogated efcc",
+          "traffic": 1000,
+          "in": [
+            "NG"
+          ],
+          "news": [
+            "EFCC quizzes Senator Natasha Akpoti-Uduaghan for alleged money laundering",
+            "‘EFCC is my favourite agency,’ Natasha says after cash display grilling"
+          ]
+        },
+        {
+          "q": "overeem",
+          "traffic": 1000,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "LIVE boksen | Alistair Overeem wint bij rentree, Jake Paul steelt de show met spectaculaire entree in Batmobile",
+            "Na 29 jaar vechten maakt Alistair Overeem zijn boksdebuut en hij waarschuwt alvast: ‘Nu gaan we slopen’"
+          ]
+        },
+        {
+          "q": "paula vazquez",
+          "traffic": 1000,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Paula Vázquez, de nuevo enamorada: se llama Alberto y es uno de los productores de Top Chef",
+            "Paula Vázquez vuelve a encontrar el amor tras su ruptura con Ignacio Sagnier"
+          ]
+        },
+        {
+          "q": "andrea kimi antonelli",
+          "traffic": 1000,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "F1 divulga números dos pilotos para 2027; Antonelli abdica do #1 e Câmara pode usar seu ‘original’",
+            "Alpine anuncia nome e data de lançamento do carro para a F1 2027"
+          ]
+        },
+        {
+          "q": "trem",
+          "traffic": 1000,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Adolescente viaja 150 km agarrado a trem-bala na Alemanha",
+            "Adolescente 'surfa' 150 km em trem-bala na Alemanha"
+          ]
+        },
+        {
+          "q": "coronavirus mers cov sintomas",
+          "traffic": 1000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Explicador: ¿Qué es el coronavirus MERS que reapareció en China y qué tan peligroso es?",
+            "Virus MERS en China: tres contagios y un origen desconocido"
+          ]
+        },
+        {
+          "q": "mazda 3 spirit racing",
+          "traffic": 1000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Mazda presenta el prototipo de un Mazda 3 deportivo y revive la idea de una variante de alto desempeño",
+            "Mazda3 deportivo pasa de Super Taikyu a la calle con caja manual en Tokio: ¿llegará a México?"
+          ]
+        },
+        {
+          "q": "caitlin clark",
+          "traffic": 500,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Caitlin Clark Dealt Unfortunate News Ahead of Career Decision",
+            "Potential trade scenarios for Indiana Fever to bolster frontcourt depth"
+          ]
+        },
+        {
+          "q": "dijon lee jr",
+          "traffic": 500,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Alabama's Dijon Lee Jr. Enters Transfer Portal, Projecting Landing Spots for Starting CB",
+            "Alabama CB Dijon Lee plans to enter transfer portal"
+          ]
+        },
+        {
+          "q": "keira knightley",
+          "traffic": 500,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Waitrose Brings Keira Knightley Back to Richmond for Christmas Sequel",
+            "Where Is ‘Love Actually’ Streaming? How to Watch the Holiday Favorite This Christmas"
+          ]
+        },
+        {
+          "q": "claudia schiffer",
+          "traffic": 500,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Zur Galerie Harald Glööckler: Er macht das Stadion des FC Bayern München zum Laufsteg"
+          ]
+        },
+        {
+          "q": "william, prince of wales",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Kate Middleton’s New Family Christmas Photos Include a Sweet Moment With Princess Charlotte",
+            "Princess Charlotte, 11, Shows Off Elegant Manicure in Family Christmas Card"
+          ]
+        },
+        {
+          "q": "windows smb flaw",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+            "Apply mitigations now for this unpatched Windows SMB bug"
+          ]
+        },
+        {
+          "q": "날씨",
+          "traffic": 500,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "[내일날씨] 전국 곳곳 화이트 크리스마스…전라·제주 20㎝ 이상",
+            "성탄절 올겨울 최강 한파…충남·호남 곳곳 폭설"
+          ]
+        },
+        {
+          "q": "christmas messages",
+          "traffic": 500,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "PM and Opposition leader wish Australians a Merry Christmas",
+            "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages"
+          ]
+        },
+        {
+          "q": "die hard",
+          "traffic": 500,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Bruce Willis ‘Can No Longer Say’ Iconic Die Hard Line, Wife Emma Shares as She Advocates for Dementia Awareness",
+            "Bruce Willis Can No Longer Say His Famous ‘Die Hard’ Line, Wife Emma Heming Willis Reveals"
+          ]
+        },
+        {
+          "q": "macaulay culkin",
+          "traffic": 500,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Joe Pesci and the New Home Alone Film: Harry's Return",
+            "Macaulay Culkin Home Alone Sequel Confirmed Without Catherine O’Hara"
+          ]
+        },
+        {
+          "q": "christmas movies",
+          "traffic": 500,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Sick of Home Alone and Mariah Carey? Guardian writers share their alternative Christmas favourites",
+            "Greatest and worst Christmas films of all time – let data help you pick a festive movie"
+          ]
+        },
+        {
+          "q": "truck driver",
+          "traffic": 500,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
+            "Feds continue crackdown on non-domiciled CDL holders, exacerbate driver shortage"
           ]
         },
         {
           "q": "jake paul vs cedric doumbe",
-          "traffic": 200,
+          "traffic": 500,
           "in": [
-            "NZ",
-            "ZA"
+            "NZ"
           ],
           "news": [
             "Doumbe charges Paul at chaotic weigh-in",
@@ -1244,366 +1609,25 @@
           ]
         },
         {
-          "q": "india national cricket team vs sri lanka national cricket team",
-          "traffic": 500000,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "India look for more of the same in Cuttack, Sri Lanka need much more",
-            "India vs Sri Lanka, 3rd T20I: Preview"
-          ]
-        },
-        {
-          "q": "emma heming willis",
-          "traffic": 20000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Bruce Willis ‘Can No Longer Say’ Iconic Die Hard Line, Wife Emma Shares as She Advocates for Dementia Awareness",
-            "Ailing Bruce Willis can no longer say iconic 'Die Hard' line"
-          ]
-        },
-        {
-          "q": "programmazione tv stasera",
-          "traffic": 20000,
-          "in": [
-            "IT"
-          ],
-          "news": [
-            "Stasera in TV: film, programmi e serie di oggi giovedì 24 dicembre",
-            "Natale e Santo Stefano in tv: da Alberto Angela a Harry Potter, la guida completa"
-          ]
-        },
-        {
-          "q": "estrazione lotto oggi",
-          "traffic": 10000,
-          "in": [
-            "IT"
-          ],
-          "news": [
-            "Estrazioni Lotto, Superenalotto e 10eLotto di oggi giovedì 24 dicembre 2026: i numeri vincenti e le quote",
-            "Estrazione Superenalotto, Lotto e 10eLotto oggi: i numeri vincenti di giovedì 24 dicembre"
-          ]
-        },
-        {
-          "q": "west melton fire",
-          "traffic": 5000,
-          "in": [
-            "NZ"
-          ],
-          "news": [
-            "Selwyn declares local emergency as wildfires prompt evacuations",
-            "Firefighters spend Christmas battling out-of-control Canterbury blaze"
-          ]
-        },
-        {
-          "q": "full moon supermoon",
-          "traffic": 5000,
-          "in": [
-            "NZ"
-          ],
-          "news": [
-            "Christmas Eve sky spectacle: Biggest supermoon in eight years rises tonight",
-            "Final and biggest supermoon of 2026 brightens night sky around the world"
-          ]
-        },
-        {
-          "q": "waffenruhe",
-          "traffic": 5000,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
-            "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig"
-          ]
-        },
-        {
-          "q": "socavon zaragoza",
-          "traffic": 5000,
-          "in": [
-            "ES"
-          ],
-          "news": [
-            "La tierra se traga un coche en Zaragoza... pero sale casi como si nada",
-            "Los vecinos de la calle de Zaragoza donde una sima ha engullido un coche compran agua y el dueño del vehículo consigue arrancarlo: \"Justo en Nochebuena\""
-          ]
-        },
-        {
-          "q": "27 year old quarterback retiring",
-          "traffic": 2000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Ex-college football star, NFL quarterback signals retirement at 27 | OutKick",
-            "Ole Miss Responds After Quarterback’s Retirement News"
-          ]
-        },
-        {
-          "q": "qazi touqeer bigg boss",
-          "traffic": 2000,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show",
-            "Qazi Touqeer on Salman Khan’s 30-minute call and Bigg Boss 20 loss: ‘Bigger than the trophy’"
-          ]
-        },
-        {
-          "q": "countdown to christmas",
-          "traffic": 2000,
-          "in": [
-            "PH"
-          ],
-          "news": [
-            "Twelve Days of Christmas: Nathan Levy",
-            "UFC’s future champions: Predicting every titleholder by end of 2027"
-          ]
-        },
-        {
-          "q": "norad santa tracker",
-          "traffic": 2000,
-          "in": [
-            "PH"
-          ],
-          "news": [
-            "Google Santa Tracker 2026: How To Track Santa Live Worldwide",
-            "NORAD tracks Santa Claus on his Christmas Eve flight around the globe"
-          ]
-        },
-        {
-          "q": "le pere noel est une ordure",
-          "traffic": 2000,
-          "in": [
-            "FR"
-          ],
-          "news": [
-            "« Le père Noël est une ordure » fait-il toujours marrer les ados en 2026 ?",
-            "Mâcon. Le café-théâtre Kezaco régale petits et grands entre Noël et le jour de l’An"
-          ]
-        },
-        {
-          "q": "bally bagayoko",
-          "traffic": 2000,
-          "in": [
-            "FR"
-          ],
-          "news": [
-            "«Je ne suis pas votre élève» : à Saint-Denis, Bally Bagayoko chahuté par Révolution Permanente et le PS en conseil municipal",
-            "La gauche au pouvoir à Saint-Denis et l'enjeu d'une politique indépendante : billet d'Anasse Kazib"
-          ]
-        },
-        {
-          "q": "montagna",
-          "traffic": 2000,
-          "in": [
-            "IT"
-          ],
-          "news": [
-            "Trentino-Alto Adige, base jumper muore dopo un lancio dal Monte Brento",
-            "Trento, un base jumper inglese precipita dal Monte Brento e muore"
-          ]
-        },
-        {
-          "q": "previsioni meteo per capodanno",
-          "traffic": 2000,
-          "in": [
-            "IT"
-          ],
-          "news": [
-            "Meteo, Natale con il caldo: instabilità residua ma in arrivo l'Anticiclone delle Azzorre",
-            "Previsioni meteo, Natale stabile e mite per foehn al Nord-Ovest, poi bassa pressione per Capodanno"
-          ]
-        },
-        {
-          "q": "jogador amuzu",
-          "traffic": 2000,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Como está a negociação do Grêmio para renovar com Amuzu",
-            "Atacante do Grêmio pede um dos maiores salários do elenco e fica mais longe de renovar"
-          ]
-        },
-        {
-          "q": "四千頭身",
-          "traffic": 2000,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "女性トラブル》囁かれる「示談」の行方、元『四千頭身』都築は不起訴で元ジャンポケ斉藤は“実刑判決”の違い（週刊女性PRIME",
-            "【速報】お笑いトリオ「四千頭身」都築拓紀・元メンバーを不起訴 東京地検 都迷惑防止条例違反などの疑いで警視庁が書類送検"
-          ]
-        },
-        {
-          "q": "八木亜希子",
-          "traffic": 2000,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "【明石家サンタ】芸能人枠で“まさかの告白”「レギュラー全部終わりました」（オリコン）",
-            "『明石家サンタ』2年ぶり復活！さんまが“違い”を早速指摘「松尾伴内と村上ショージだったんですよ」"
-          ]
-        },
-        {
-          "q": "davidson shooting",
-          "traffic": 1000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Some Davidson residents asked to stay indoors amid ‘active situation’",
-            "Shooting investigation underway in Davidson"
-          ]
-        },
-        {
-          "q": "nta",
-          "traffic": 1000,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "NTA Records All-Time High JEE Mains 2027 Total Registrations: 14.80 Lakh Apply for Session 1",
-            "JEE Main 2027: NTA Reopens Session 1 Correction Window After HC Ruling; Issues Special Category Notice"
-          ]
-        },
-        {
-          "q": "justin timberlake jessica biel",
-          "traffic": 1000,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "Jessica Biel Breaks Silence on Justin Timberlake’s 2019 Alleged Cheating Scandal, Reveals Part That ‘Broke My Heart’",
-            "Justin Timberlake says he’s had a ‘breakup’ with alcohol"
-          ]
-        },
-        {
-          "q": "mason mctavish",
-          "traffic": 1000,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "Elliotte Friedman Suggests Blues Trade Rumors Could Be a Motivational Tactic",
-            "Will Leon Draisaitl Or Cutter Gauthier Finish With More Goals This Season?: The Hockey News Wraparound"
-          ]
-        },
-        {
-          "q": "bus",
-          "traffic": 1000,
-          "in": [
-            "ZA"
-          ],
-          "news": [
-            "Singapore bus driver shot dead by police after dramatic expressway chase",
-            "Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
-          ]
-        },
-        {
-          "q": "tormenta",
-          "traffic": 1000,
-          "in": [
-            "ES"
-          ],
-          "news": [
-            "Una tormenta con fuertes lluvias empapa la costa este de Estados Unidos en Nochebuena y Navidad",
-            "Una tormenta invernal deja miles de vuelos afectados y cortes de luz en Estados Unidos en vísperas de Navidad"
-          ]
-        },
-        {
-          "q": "supermercati aperti natale santo stefano",
-          "traffic": 1000,
-          "in": [
-            "IT"
-          ],
-          "news": [
-            "Supermercati aperti il 25 e 26 dicembre 2026: dove fare la spesa a Natale e Santo Stefano",
-            "Supermercati aperti a Natale e Santo Stefano: l'elenco dei negozi dove fare la spesa e gli orari del 25-26 dicembre"
-          ]
-        },
-        {
-          "q": "beşiktaş - eskişehirspor",
-          "traffic": 1000,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "Beşiktaş ile Eskişehirspor, 10 sezon sonra ilk kez karşılaştı",
-            "Beşiktaş, Kartal Kayra Yılmaz ile 1-0 öne geçti!"
-          ]
-        },
-        {
-          "q": "meteorología",
-          "traffic": 1000,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "¿Una Navidad en manga corta? Sol y hasta 25 grados en el Mediterráneo",
-            "La Aemet alerta de la llegada de nuevos frentes esta semana: este será el tiempo que hará en Nochebuena y Navidad"
-          ]
-        },
-        {
-          "q": "trabzonspor - sebat gençlikspor",
-          "traffic": 1000,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "Son Dakika Spor Haberi | Trabzonspor, Kupa’da son 16’ya yükseldi",
-            "Sebat Gençlikspor hangi ligde, nerenin takımı? Trabzonspor'un rakibi Sebatspor Süper Lig'de oynadı mı?"
-          ]
-        },
-        {
-          "q": "coach",
-          "traffic": 500,
-          "in": [
-            "AU"
-          ],
-          "news": [
-            "What awaits Nick Sirianni after most tumultuous season under his watch?",
-            "NFL rumors: Nick Sirianni on the hot seat, Jim Schwartz could return to Philly"
-          ]
-        },
-        {
-          "q": "ind vs sl",
+          "q": "roblox",
           "traffic": 500,
           "in": [
             "NZ"
           ],
           "news": [
-            "Ball by Ball Commentary & Live Score - IND vs SL, 2nd T20I",
-            "India beat Sri Lanka by 30 runs LIVE: Second T20 cricket international"
+            "FTC sues Roblox, alleging it misled parents on child safety",
+            "Attorney General seeks to route millions in new settlement money to scrutinized nonprofit"
           ]
         },
         {
-          "q": "tree",
-          "traffic": 500,
-          "in": [
-            "NZ"
-          ],
-          "news": [
-            "Spearfish offers free Christmas tree drop-off locations starting Dec. 26",
-            "Rating the Most Diabolical Tree-Less Christmas Trees"
-          ]
-        },
-        {
-          "q": "royale union saint-gilloise",
+          "q": "raja ca vs wydad ac",
           "traffic": 500,
           "in": [
             "ZA"
           ],
           "news": [
-            "Mofokeng's Union SG Hit By Behind-Closed-Doors 'Fears'",
-            "Union Saint-Gilloise Stadium and UEFA Standards"
+            "Late penalty sees Raja overcome Wydad in the Casablanca derby",
+            "Raja Casablanca vs Wydad Casablanca Bet Builder"
           ]
         },
         {
@@ -1613,390 +1637,359 @@
             "PH"
           ],
           "news": [
-            "UFC’s future champions: Predicting every titleholder by end of 2027",
-            "Countdown to Christmas: 24 Days of MMA Moments from 2026 - Day 24: Questions to be Answered in 2027"
+            "LNP | LancasterOnline Events - New Year's Eve: COUNTDOWN AND PARTY FAVORS",
+            "Downtown Countdown to ring in 2027 at Bo Diddley Plaza"
           ]
         },
         {
-          "q": "christmas message",
+          "q": "clock",
+          "traffic": 500,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "Austrian man fined 150 euros over loud alarm clock",
+            "Man Faces 2 Days Behind Bars After Neighbors Complain About His Loud 5 A.M. Alarm Clock"
+          ]
+        },
+        {
+          "q": "lamine yamal",
           "traffic": 500,
           "in": [
             "NG"
           ],
           "news": [
-            "Christmas: Tinubu Urges Nigerians To Remember Displaced Families, Poor, Soldiers Fighting Terrorism",
-            "Nigeria at threshold of golden era, Tinubu says in Christmas message"
+            "Lamine Yamal drops shock Arsenal hint as Barcelona star urged to make transfer",
+            "Lamine Yamal trains in Dubai ahead of expected Barcelona return against Espanyol"
           ]
         },
         {
-          "q": "apple",
+          "q": "nelfund",
           "traffic": 500,
           "in": [
-            "DE"
+            "NG"
           ],
           "news": [
-            "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
-            "Apple’s Next Big Move Could Catch Wall Street Off Guard"
+            "From NELFUND to National Assembly Library",
+            "FG Continues ₦20,000 December Upkeep Payments to Nigerian Students Today"
           ]
         },
         {
-          "q": "euskirchen",
+          "q": "marvel avengers doomsday",
           "traffic": 500,
           "in": [
-            "DE"
+            "NG"
           ],
           "news": [
-            "Großeinsatz auf A1: Polizei sucht flüchtigen Fahrer – der saß betrunken auf dem Beifahrersitz",
-            "POL-K: 261223-1-K/EU/BAB Zwei Schwerverletzte nach Auffahrunfall auf der A1 - Audi-Fahrer mit mutmaßlich rund 2,2 Promille unterwegs"
+            "The Russo Brothers on ‘Avengers: Doomsday’",
+            "Marvel fans hit out at Russos saying the MCU is for kids: \"This quote will haunt them\""
           ]
         },
         {
-          "q": "tom hanks",
-          "traffic": 500,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "All 7 Movie Remakes Tom Hanks Starred In, Ranked",
-            "Tom Hanks' critically reviled conspiracy thriller predicted an inescapable sci-fi trend"
-          ]
-        },
-        {
-          "q": "anglet",
+          "q": "overeem vs zimmerman",
           "traffic": 500,
           "in": [
             "FR"
           ],
           "news": [
-            "Une vague fauche de nombreux passants sur le front de mer à Anglet, 15 personnes ont été légèrement blessées",
-            "Pays basque : une grosse vague fauche des passants et blesse légèrement 17 personnes sur le littoral d’Anglet"
+            "Alistair Overeem's new challenge after 27 years in MMA and kickboxing",
+            "Ex-UFC Title Challenger Reveals Reality of His Physical Condition at 46 Ahead of Boxing Debut"
           ]
         },
         {
-          "q": "olise",
+          "q": "bruce willis maladie",
           "traffic": 500,
           "in": [
             "FR"
           ],
           "news": [
-            "« Soit l’été prochain, soit à l’été 2028 » : la prédiction redoutable sur l’avenir de Michael Olise",
-            "Mercato : «Ce sera en 2027 ou en 2028», le Real Madrid prêt à foncer sur Michael Olise"
+            "Bruce Willis ne peut plus prononcer sa phrase culte de « Piège de cristal »",
+            "”Il ne peut plus prononcer la phrase qui l’a rendu célèbre” : l’épouse de Bruce Willis fait de terribles confidences sur son état de santé"
           ]
         },
         {
-          "q": "sensación térmica",
+          "q": "anne igartiburu",
           "traffic": 500,
           "in": [
             "ES"
           ],
           "news": [
-            "Alerta naranja por calor extremo: víspera de Navidad con hasta 39°C",
-            "Arde Resistencia: la temperatura superó los 38°C y la sensación térmica rozó los 47°C antes de Nochebuena"
+            "Jacob Petrus recuerda la polémica que enturbió sus Campanadas en RTVE: \"Tengo muy buen recuerdo, excepto por una cosa\"",
+            "Jacob Petrus: \"Tengo muy buen recuerdo de dar las Campanadas con Anne Igartiburu, excepto por una cosa que ocurrió... Fue tan decepcionante\""
           ]
         },
         {
-          "q": "pilar garcía de la granja",
+          "q": "wetter morgen",
           "traffic": 500,
           "in": [
             "ES"
           ],
-          "news": []
+          "news": [
+            "Kurz vor Weihnachten ändert sich das Wetter: Das erwartet Hamburg an Heiligabend"
+          ]
         },
         {
-          "q": "سيراميكا كليوباترا ضد الأهلي",
+          "q": "papa leone",
           "traffic": 500,
           "in": [
             "IT"
           ],
           "news": [
-            "مصدر يوضح ليلا كورة.. سبب غياب إمام عاشور عن مواجهة الأهلي وسيراميكا كليوباترا",
-            "الأهلى يناقش مع مجلس الإدارة دعوة مشاركته فى السوبر المصرى"
+            "Il Natale di Papa Leone XIV e l’annuncio di pace di Cristo",
+            "Il Papa a San Pietro per la Messa della Notte di Natale, domani benedizione Urbi et Orbi - Gli auguri di Natale del Papa: \"Pace a tutti, vicini e lontani\""
           ]
         },
         {
-          "q": "pesci 2027",
+          "q": "gerry scotti",
           "traffic": 500,
           "in": [
             "IT"
           ],
           "news": [
-            "Oroscopo 2027 di Simon & the Stars: cosa aspettarsi segno per segno",
-            "L'oroscopo della prossima settimana dal 21 al 27 dicembre 2026: la classifica per tutti i segni"
+            "Edoardo Scotti, figlio unico di Gerry: «Oggettivamente è bravo. In camerino vuole riso in bianco, io con i suoi meme ho fondato un'azienda di intelligenza artificiale»",
+            "Edoardo Scotti sul successo di papà Gerry: \"Quando ero piccolo avrebbe voluto esserci di più\""
           ]
         },
         {
-          "q": "samuele esposito",
+          "q": "vivienda",
           "traffic": 500,
           "in": [
-            "IT"
+            "MX"
           ],
           "news": [
-            "Lutto nel mondo del calcio, muore a soli 19 anni Samuele Esposito: \"Ci ha lasciati nella notte\"",
-            "Morto improvvisamente Samuele Esposito, calciatore del Portici: il messaggio di addio sui social"
+            "Impulsa alto costo de vivienda mercado de rentas en NL",
+            "Vivienda social y media, el nicho de oportunidad en Monterrey"
           ]
         },
         {
-          "q": "ceramica cleopatra x al ahly",
-          "traffic": 500,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Jogos de hoje: Al Ahly joga na véspera de Natal; veja onde assistir",
-            "Al Ahly convoca 23 jogadores para o duelo com o Ceramica Cleopatra"
-          ]
-        },
-        {
-          "q": "clima curitiba",
-          "traffic": 500,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Saúde alerta para excesso de calor nesta quinta e sexta-feira",
-            "Litoral do Paraná registra temperaturas acima dos 40 graus"
-          ]
-        },
-        {
-          "q": "sl vs ind",
-          "traffic": 500,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "Ball by Ball Commentary & Live Score - IND vs SL, 2nd T20I",
-            "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0"
-          ]
-        },
-        {
-          "q": "時計",
-          "traffic": 500,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか",
-            "名古屋1億2000万円強盗 逃走車を運転したとみられる男を逮捕 連日のスプレー強盗への関与は… 手口も明らかに【news23】"
-          ]
-        },
-        {
-          "q": "xo kitty season 4",
+          "q": "modern warfare 4 sales",
           "traffic": 200,
           "in": [
             "US"
           ],
           "news": [
-            "‘XO, Kitty’ Canceled at Netflix After Three Seasons; Won’t Return for Season 4 or Movie",
-            "Netflix Officially Cancels XO, Kitty After 3 Seasons — Which Other Series Isn't Returning?"
+            "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+            "Is Call of Duty finally losing its dominance? Ocarina of Time reportedly sold better."
           ]
         },
         {
-          "q": "norad response to peta",
+          "q": "nick saban",
           "traffic": 200,
           "in": [
             "US"
           ],
           "news": [
-            "PETA Asked NORAD to Retire Santa's Reindeer. Its One-Line Response Is a Marketing Masterclass in Protecting Your Founding Story",
-            "PETA asks NORAD to give Santa's sleigh an electric upgrade and retire Rudolph"
+            "‘Nick Saban Would Be a Horrible Hire’ — Super Bowl Champion Pushes Back on Robert Griffin III’s Suggestion for Cowboys To Get Ex-Alabama HC",
+            "Nick Saban Touted as Next Head Coach of Historic Football Franchise"
           ]
         },
         {
-          "q": "alex singleton",
+          "q": "hegseth pentagon immigration enforcement support",
           "traffic": 200,
           "in": [
             "US"
           ],
           "news": [
-            "Five Broncos hit with illness ahead of Christmas Day game against Bills",
-            "Broncos linebacker Singleton undergoes ankle clean-up procedure, likely out until the playoffs"
+            "Hegseth approves Pentagon assistance to ICE for deportation flights",
+            "US military will support immigration enforcement with planes and National Guard troops, memos say"
           ]
         },
         {
-          "q": "mizuki hiruta",
+          "q": "stop and shop hours christmas eve",
           "traffic": 200,
           "in": [
             "US"
           ],
           "news": [
-            "【@~DAZN Broadcast+++】 Mizuki Hiruta vs Stephanie Silva Live Boxing Fight",
-            "Mizuki Hiruta vs Stephanie Silva: Ring walk & fight times, how to watch, venue, full undercard & tale of the tape"
+            "What time do RI grocery stores close today on Christmas Eve?",
+            "Is Trader Joe’s open on Christmas Eve? Store confirms holiday hours"
           ]
         },
         {
-          "q": "helen mirren",
+          "q": "brent moss",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Tulsa's Brent Moss released after ICE detention for overstaying visa",
+            "TU basketball player Brent Moss detained by ICE while traveling home for Christmas"
+          ]
+        },
+        {
+          "q": "packers injury report",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Packers rule out three, list one questionable vs. Bears | Week 16 Injury Report",
+            "Packers' Brandon Cisse: Sidelined for Christmas Day"
+          ]
+        },
+        {
+          "q": "nocturne season 2",
           "traffic": 200,
           "in": [
             "GB"
           ],
           "news": [
-            "On Netflix, this 2019 crime thriller starring Helen Mirren and Ian McKellen climbed the US Top 10 this month",
-            "Helen Mirren, 81: ‘It’s Not Particularly Different From Being 61, Honestly’"
+            "Nocturne’s fascination with its villain shoots the season finale in the foot",
+            "Stephen Graham breaks down ‘Nocturne’ finale, shares if he’d return for Season 2"
           ]
         },
         {
-          "q": "crime",
+          "q": "bbc christmas eve",
           "traffic": 200,
           "in": [
             "GB"
           ],
           "news": [
-            "Partner of woman shot in bed arrested in connection with organised crime",
-            "Man arrested for organised crime offences while visiting shooting victim in hospital"
+            "Smithfield Market holds Christmas Eve meat auction",
+            "APTOPIX Britain Christmas"
           ]
         },
         {
-          "q": "violent night 2",
+          "q": "errol zimmerman",
           "traffic": 200,
           "in": [
             "GB"
           ],
           "news": [
-            "David Harbour hails 'weirdo' Kristen Bell as perfect Mrs Claus",
-            "David Harbour Praises 'Weirdo' Kristen Bell As Perfect Mrs Claus"
+            "Alistair Overeem's new challenge after 27 years in MMA and kickboxing",
+            "Alistair Overeem: Fight vs. Rico Verhoeven is the 'main target' for 2027"
           ]
         },
         {
-          "q": "olivia colman",
+          "q": "dazn",
           "traffic": 200,
           "in": [
             "GB"
           ],
           "news": [
-            "Olivia Colman's Twisted HBO True Crime Series Takes Less Than 5 Hours to Binge",
-            "Ian Charleson biopic Elsinore starring Andrew Scott and Olivia Colman pulled from almost 800 US cinemas"
+            "Billionaire eyes sale of sports streamer DAZN",
+            "DAZN, amid big financial losses, explores possibility of sale"
           ]
         },
         {
-          "q": "tv schedule tonight",
-          "traffic": 200,
-          "in": [
-            "GB"
-          ],
-          "news": [
-            "Are there college football games on Christmas Eve?",
-            "Sports on TV for Thursday, Dec. 24"
-          ]
-        },
-        {
-          "q": "white christmas",
-          "traffic": 200,
-          "in": [
-            "GB"
-          ],
-          "news": [
-            "UK weather: Exceptionally mild Christmas could break temperature records",
-            "Christmas weather forecast 2026 | Just how warm will it be?"
-          ]
-        },
-        {
-          "q": "ozempic",
+          "q": "gavaskar",
           "traffic": 200,
           "in": [
             "IN"
           ],
           "news": [
-            "Tamannaah Bhatia Breaks Silence On Ozempic Rumours, \"A Woman's Body Is Constantly Changing\"",
-            "Clearing the air on rumours"
+            "‘When Sunny bhai was there, he was the dictator’: Gavaskar’s former teammate defends Gambhir’s Christchurch remarks",
+            "'Gavaskar was a dictator, Gambhir can't please 1.4 billion people': Ashok Malhotra defends India's coach"
           ]
         },
         {
-          "q": "turkish cup",
+          "q": "karan johar",
           "traffic": 200,
           "in": [
             "IN"
           ],
           "news": [
-            "TV'de bugünkü maç programı ve saatleri 24 Aralık Perşembe || Bu akşam maç var mı? Bugün hangi maçlar var, kimin maçı var, saat kaçta?",
-            "GÜNÜN MAÇLARI 24 ARALIK 2026: Bugünkü Maçlar Neler? Beşiktaş ve Trabzonspor ZTK Maçları Hangi Kanalda, Saat Kaçta? 24 Aralık Perşembe Günün Maçları"
+            "\"Felt like a proud parent\": Karan Johar is all praise for Suhana Khan's performance in 'King'",
+            "Karan Johar praises King; calls Suhana Khan a worthy successor to Shah Rukh Khan"
           ]
         },
         {
-          "q": "hanuman ansh",
-          "traffic": 200,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "Opinion | 'Ramayana' To 'Hanuman Ansh', Why India's Box Office Is Suddenly Full Of Gods And Gurus",
-            "Devotion was 2026's biggest special effect: The rise of faith at the box office"
-          ]
-        },
-        {
-          "q": "शाओमी",
-          "traffic": 200,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "Smart TV 55 Inch: सबसे सस्ते स्मार्ट TV, मिलेगा 55 इंच का साइज, 4K और Wifi का सपोर्ट",
-            "Xiaomi 55-Inch TV With Dolby Vision | डॉल्बी विज़न वाले शाओमी 55-इंच टीवी"
-          ]
-        },
-        {
-          "q": "neige etats unis",
+          "q": "gta vi",
           "traffic": 200,
           "in": [
             "CA"
           ],
           "news": [
-            "Fortes pluies, accumulations de neige, vents violents: des centaines de vols déjà annulés et retardés aux États-Unis",
-            "Aéroports américains et compagnies aériennes se préparent à un Noël très tempétueux"
+            "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
+            "VODKA's unofficial GTA VI PC port disappears from GitHub after Take-Two DMCA notice"
           ]
         },
         {
-          "q": "microsoft smb",
+          "q": "alistair overeem",
           "traffic": 200,
           "in": [
             "CA"
           ],
           "news": [
-            "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-            "Microsoft shares mitigations for unpatched Windows SMB flaw"
+            "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
+            "Alistair Overeem: Fight vs. Rico Verhoeven is the 'main target' for 2027"
           ]
         },
         {
-          "q": "mosaic",
+          "q": "tulane football",
           "traffic": 200,
           "in": [
             "CA"
           ],
           "news": [
-            "Licensable video: Historic church mosaic unearthed during rubble clearance in Syria's Idlib",
-            "SYRIA: Byzantine-era church mosaic bearing clergy’s names discovered in Hemto (Hama) countryside"
+            "Dagan Bruno bursts for 33-yard TD as Tulane ties Wyoming",
+            "Wyoming vs Tulane Prediction, Odds, Time: 2026 New Mexico Bowl Picks"
           ]
         },
         {
-          "q": "sydney weather forecast christmas day",
+          "q": "impôt",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Impôts : votre compte sera débité lundi 28 décembre si vous êtes dans l'un de ces deux cas, vérifiez votre solde",
+            "Prélèvement fiscal effectué mais impôt toujours réclamé : contester l'affectation du paiement et la majoration de 10 %"
+          ]
+        },
+        {
+          "q": "matt corral",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Ex-college football star, NFL quarterback signals retirement at 27 | OutKick",
+            "Who is the 27-year-old quarterback retiring? Former Ole Miss star Matt Corral is stepping away"
+          ]
+        },
+        {
+          "q": "liquidation",
           "traffic": 200,
           "in": [
             "AU"
           ],
           "news": [
-            "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
-            "Messages of hope abound amid Christmas unease"
+            "Caravan collapse carnage: 13th van maker goes under in a year",
+            "Caravan manufacturers count the cost as liquidations mount"
           ]
         },
         {
-          "q": "christmas tree",
+          "q": "s-400 systems ownership transfer turkiye",
           "traffic": 200,
           "in": [
             "AU"
           ],
           "news": [
-            "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
-            "Burned Christmas tree replaced in downtown Beirut"
+            "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+            "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?"
           ]
         },
         {
-          "q": "victoria secret",
+          "q": "newcastle weather",
           "traffic": 200,
           "in": [
             "AU"
           ],
           "news": [
-            "UPDATE: Women involved in large fight at Hamilton Place Mall banned from property",
-            "Viral mall brawl in Chattanooga results in lifetime bans from property"
+            "Weather report for Newcastle",
+            "Newcastle weather today: 90% chance of rain and winds up to 69.2 kph"
+          ]
+        },
+        {
+          "q": "cliff booth",
+          "traffic": 200,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+            "Cliff Booth is still the coolest guy in Hollywood movie review : Cliff Booth is still the coolest guy in Hollywood"
           ]
         }
       ],
