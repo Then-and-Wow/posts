@@ -53,3 +53,6 @@ One line per fact. Check here before using any fact, and never repeat one.
 - Sir John Harington described a flushing toilet in 1596; Thomas Crapper didn't invent it.
 - "Ring a Ring o' Roses" has no proven link to the plague; it first appears in print in the 1800s.
 - Fortune cookies probably began in Japan (1878 book Moshiogusa Kinsei Kidan shows them being made).
+
+## Reserve posts (any date)
+- Old Thiess of Livonia (now part of Latvia and Estonia) told a court in April 1691 that he was a werewolf who fought the Devil in hell for the harvest; in October 1692 he was sentenced to flogging and banishment. (Sources disagree on the number of lashes, so don't give one.)
