@@ -8,7 +8,7 @@
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 1,
+        "age_days": 1.1,
         "likes": 2,
         "comments": 0,
         "views": 7,
@@ -24,7 +24,7 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 1,
+        "age_days": 1.1,
         "likes": 1,
         "comments": 0,
         "views": 3,
@@ -40,7 +40,7 @@
       "posted": "2026-12-24T12:01:01.109Z",
       "story": {},
       "latest": {
-        "age_days": 0.3,
+        "age_days": 0.4,
         "likes": 2,
         "comments": 0,
         "views": 8,
@@ -48,10 +48,26 @@
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5631,
+        "ig_reels_avg_watch_time": 5146,
         "reels_skip_rate": 50
+      }
+    },
+    "2026-12-24-same-time": {
+      "posted": "2026-12-24T19:01:16.215Z",
+      "story": {},
+      "latest": {
+        "age_days": 0.1,
+        "likes": 0,
+        "comments": 0,
+        "views": 2,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "reels_skip_rate": 0
       }
     }
   },
-  "updated": "2026-12-24T18:33:12.462Z"
+  "updated": "2026-12-24T21:00:30.323Z"
 }
