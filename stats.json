@@ -1,13 +1,30 @@
 {
   "_about": "How each post is doing, collected daily by scripts/stats.mjs. d3, d7 and d28 are readings at 3, 7 and 28 days old, so posts can be compared fairly.",
   "followers": {
-    "2026-12-23": 0
+    "2026-12-23": 0,
+    "2026-12-24": 0
   },
   "posts": {
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 0,
+        "age_days": 0.5,
+        "likes": 1,
+        "comments": 0,
+        "views": 1,
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "follows": 0,
+        "profile_visits": 0
+      }
+    },
+    "2026-12-23-clint-eastwood": {
+      "posted": "2026-12-23T19:01:12.264Z",
+      "story": {},
+      "latest": {
+        "age_days": 0.5,
         "likes": 0,
         "comments": 0,
         "views": 0,
@@ -20,5 +37,5 @@
       }
     }
   },
-  "updated": "2026-12-23T18:08:34.737Z"
+  "updated": "2026-12-24T06:30:23.326Z"
 }
