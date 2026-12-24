@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-23T18:08:36.902Z",
+  "updated": "2026-12-24T06:30:26.189Z",
   "music": [
     {
       "audio_id": "4222440554715903",
@@ -294,46 +294,11 @@
       "ig_username": "madisoncalley"
     },
     {
-      "audio_id": "8026510554048989",
-      "duration_in_ms": 20431,
-      "title": "billie eilish - chihiro (gravagerz remix)",
-      "audio_type": "original_sound",
-      "ig_username": "gravagerz"
-    },
-    {
-      "audio_id": "3927839087485325",
-      "duration_in_ms": 31167,
-      "title": "We Are The People (me n ü remix)",
-      "audio_type": "original_sound",
-      "ig_username": "heyyyitsmenu"
-    },
-    {
-      "audio_id": "835938957875597",
-      "duration_in_ms": 54287,
-      "title": "STILL DRE (SHILOHS VERSION)",
-      "audio_type": "original_sound",
-      "ig_username": "shilohrodriguez"
-    },
-    {
-      "audio_id": "1048526387234935",
-      "duration_in_ms": 36074,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "justtrip.it"
-    },
-    {
       "audio_id": "1016142193420494",
       "duration_in_ms": 28815,
       "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "f1rstmotors"
-    },
-    {
-      "audio_id": "1107660630498769",
-      "duration_in_ms": 29465,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "erewhon"
     },
     {
       "audio_id": "1071729404559721",
@@ -343,6 +308,20 @@
       "ig_username": "ayaibrahimx"
     },
     {
+      "audio_id": "8026510554048989",
+      "duration_in_ms": 20431,
+      "title": "billie eilish - chihiro (gravagerz remix)",
+      "audio_type": "original_sound",
+      "ig_username": "gravagerz"
+    },
+    {
+      "audio_id": "1048526387234935",
+      "duration_in_ms": 36074,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "justtrip.it"
+    },
+    {
       "audio_id": "285192784590236",
       "duration_in_ms": 39101,
       "title": "Gifts to your future self",
@@ -350,25 +329,11 @@
       "ig_username": "adam.dodson"
     },
     {
-      "audio_id": "4824273211035600",
-      "duration_in_ms": 8707,
+      "audio_id": "1107660630498769",
+      "duration_in_ms": 29465,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "zedsly"
-    },
-    {
-      "audio_id": "26268368322859166",
-      "duration_in_ms": 9000,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "i.art.it_"
-    },
-    {
-      "audio_id": "1695904877896386",
-      "duration_in_ms": 40239,
-      "title": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
-      "audio_type": "original_sound",
-      "ig_username": "altego_music"
+      "ig_username": "erewhon"
     },
     {
       "audio_id": "3629624960687524",
@@ -378,11 +343,32 @@
       "ig_username": "andreavanzo_composer"
     },
     {
-      "audio_id": "1200062797291380",
-      "duration_in_ms": 22591,
-      "title": "DJ R-LO • Te Amo vs Ku Lo Sa Mashup",
+      "audio_id": "832131135761254",
+      "duration_in_ms": 28582,
+      "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "rlobringitback"
+    },
+    {
+      "audio_id": "26268368322859166",
+      "duration_in_ms": 9000,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "i.art.it_"
+    },
+    {
+      "audio_id": "4824273211035600",
+      "duration_in_ms": 8707,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "zedsly"
+    },
+    {
+      "audio_id": "835938957875597",
+      "duration_in_ms": 54287,
+      "title": "STILL DRE (SHILOHS VERSION)",
+      "audio_type": "original_sound",
+      "ig_username": "shilohrodriguez"
     },
     {
       "audio_id": "420743174048876",
@@ -397,6 +383,20 @@
       "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "sierramarie.1"
+    },
+    {
+      "audio_id": "1200062797291380",
+      "duration_in_ms": 22591,
+      "title": "DJ R-LO • Te Amo vs Ku Lo Sa Mashup",
+      "audio_type": "original_sound",
+      "ig_username": "rlobringitback"
+    },
+    {
+      "audio_id": "36193092990336153",
+      "duration_in_ms": 20966,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "hellolebon"
     }
   ]
 }
