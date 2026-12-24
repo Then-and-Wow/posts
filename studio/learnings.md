@@ -37,6 +37,7 @@ The best and worst front slides so far, word for word, with their "skipped" scor
 
 ## Log
 
+- 24 December 2026 (weekly run): no numbers yet (0 followers, nothing a week old), so nothing was changed for them. Every post due up to 3 January was checked against the news and looked at again; all stay. The Christmas truce post (25 December) goes out during a real 48-hour truce in Ukraine: it's told straight, so it stays, but Job C should look again on the 25th. No week needed making: the next empty one starts on 11 January, and is made on 31 December. On that day also swap up to three of the blue posts in the week of 4 January. Trends worth a look for Sunday 27 December (ideas only, no facts checked): Frankie Valli, who died on 20 December (one plain post at most, and Clint Eastwood was only days ago); the new Harry Potter series; the World Darts Championship.
 - 23 December 2026: the owner wants to know how film and TV does, so it has its own label and a comparison in the report. The Clint Eastwood post and the birth of cinema (28 December) were relabelled from `art-culture`.
 - 23 December 2026: the owner approved picture fronts, one a day from 24 December. Chosen for 24 to 29 and 31 December; from 30 December Job C picks them as it goes.
 - 23 December 2026: the owner asked for posts that read really well and really easily. Most Reels ended on 25 to 35 words shown for 6 seconds. Every one was cut to about 20, long sentences in the carousels were split, and `publish.py` now refuses posts that fail `readable.py`.
