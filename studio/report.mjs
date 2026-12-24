@@ -27,7 +27,7 @@ const pad = (v, n) => String(v).slice(0, n).padEnd(n);
 const posted = read(ROOT + 'posted.json', {});
 const byId = Object.fromEntries(sched.posts.map((p) => [p.id, p]));
 
-const rows = Object.entries(stats.posts).filter(([id]) => byId[id]?.labels && byId[id].labels.hook !== 'welcome' && !byId[id].trial).map(([id, s]) => {
+const rows = Object.entries(stats.posts).filter(([id]) => byId[id]?.labels && byId[id].labels.hook !== 'welcome' && !byId[id].trial && !byId[id].labels.uncounted).map(([id, s]) => {
   const p = byId[id], n = s.d7 || s.d3 || s.latest || {}, L = p.labels;
   const per = (v) => (n.reach >= MIN_REACH && v != null ? (v / n.reach) * 1000 : null);
   // Instagram gives watch time in milliseconds.

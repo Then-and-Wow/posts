@@ -36,6 +36,7 @@
         "hook": "news",
         "story": "fame",
         "topic": "film-tv",
+        "uncounted": true,
         "why": "Clint Eastwood died on 22 December; told straight, about his place in film history",
         "slides": 8
       },
