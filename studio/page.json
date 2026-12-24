@@ -12,6 +12,7 @@
     "power": "Sport, power &amp; politics"
   },
   "watch": {
+    "keys_not_made_yet": ["YouTube", "Instagram"],
     "youtube": {
       "searches": ["history facts", "history documentary", "history explained", "ancient history", "world war history", "the history of"],
       "language": "en",
