@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-25T06:34:23.043Z",
+  "updated": "2026-12-25T14:08:23.008Z",
   "music": [
     {
       "audio_id": "4222440554715903",
@@ -8,15 +8,6 @@
       "title": "Christmas Cheer",
       "display_artist": "Mandy Madison",
       "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "675991622951253",
-      "duration_in_ms": 256000,
-      "title": "Back In Black",
-      "display_artist": "AC/DC",
-      "audio_type": "music",
-      "ig_username": "acdc",
       "is_ads_eligible": false
     },
     {
@@ -29,12 +20,12 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1157167213366996",
-      "duration_in_ms": 136940,
-      "title": "December Lights",
-      "display_artist": "Peaceful Reveries",
+      "audio_id": "675991622951253",
+      "duration_in_ms": 256000,
+      "title": "Back In Black",
+      "display_artist": "AC/DC",
       "audio_type": "music",
-      "ig_username": "peaceful.reveries",
+      "ig_username": "acdc",
       "is_ads_eligible": false
     },
     {
@@ -44,40 +35,6 @@
       "display_artist": "T. Kyle",
       "audio_type": "music",
       "ig_username": "t.kyle",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1665860378613327",
-      "duration_in_ms": 257896,
-      "title": "Calico Christmas",
-      "display_artist": "Lana Del Rey",
-      "audio_type": "music",
-      "ig_username": "honeymoon",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2260124787862624",
-      "duration_in_ms": 60000,
-      "title": "Funny Screaming Santa Is Coming shorts",
-      "display_artist": "Con Ech Xanh",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1166855126277057",
-      "duration_in_ms": 196133,
-      "title": "Christmassy",
-      "display_artist": "Staying Relevant, Florrie Bark",
-      "audio_type": "music",
-      "ig_username": "stayingrelevantpodcast",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "963038759730365",
-      "duration_in_ms": 231685,
-      "title": "Eyes Without a Face (Instrumental)",
-      "display_artist": "Comme Un Coeur",
-      "audio_type": "music",
       "is_ads_eligible": false
     },
     {
@@ -98,65 +55,21 @@
       "is_ads_eligible": false
     },
     {
+      "audio_id": "1166855126277057",
+      "duration_in_ms": 196133,
+      "title": "Christmassy",
+      "display_artist": "Staying Relevant, Florrie Bark",
+      "audio_type": "music",
+      "ig_username": "stayingrelevantpodcast",
+      "is_ads_eligible": false
+    },
+    {
       "audio_id": "1748565125568306",
       "duration_in_ms": 194000,
       "title": "Winter Solstice",
       "display_artist": "Molly-Anne Chinner",
       "audio_type": "music",
       "ig_username": "mollyannemusic",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2058998797514397",
-      "duration_in_ms": 262960,
-      "title": "Last Christmas",
-      "display_artist": "Wham!",
-      "audio_type": "music",
-      "ig_username": "whamofficial",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2103329370496195",
-      "duration_in_ms": 195956,
-      "title": "XMAS",
-      "display_artist": "Kylie Minogue",
-      "audio_type": "music",
-      "ig_username": "kylieminogue",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1117783991074524",
-      "duration_in_ms": 212440,
-      "title": "All Dressed Up for Christmas",
-      "display_artist": "Wendy Vale",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1583297841767233",
-      "duration_in_ms": 251186,
-      "title": "Overboard (feat. Jessica Jarrell)",
-      "display_artist": "Justin Bieber",
-      "audio_type": "music",
-      "ig_username": "lilbieber",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1604318581477357",
-      "duration_in_ms": 218003,
-      "title": "Sand Drawing (Ambient Version)",
-      "display_artist": "Judah Earl",
-      "audio_type": "music",
-      "ig_username": "thejudahearl",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "9232213250155726",
-      "duration_in_ms": 177386,
-      "title": "Turn The Lights Off (Album Version)",
-      "display_artist": "KATO, Jon",
-      "audio_type": "music",
-      "ig_username": "kato_music",
       "is_ads_eligible": false
     },
     {
@@ -169,12 +82,29 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "236247110451646",
-      "duration_in_ms": 184360,
-      "title": "Feliz Navidad",
-      "display_artist": "José Feliciano",
+      "audio_id": "218186538911105",
+      "duration_in_ms": 203066,
+      "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
+      "display_artist": "Ennio Morricone",
       "audio_type": "music",
-      "ig_username": "josefeliciano",
+      "ig_username": "maestro_ennio_morricone",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1604318581477357",
+      "duration_in_ms": 218003,
+      "title": "Sand Drawing (Ambient Version)",
+      "display_artist": "Judah Earl",
+      "audio_type": "music",
+      "ig_username": "thejudahearl",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "963038759730365",
+      "duration_in_ms": 231685,
+      "title": "Eyes Without a Face (Instrumental)",
+      "display_artist": "Comme Un Coeur",
+      "audio_type": "music",
       "is_ads_eligible": false
     },
     {
@@ -187,12 +117,20 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "413303869244014",
-      "duration_in_ms": 189794,
-      "title": "Christmas (Baby Please Come Home)",
-      "display_artist": "Michael Bublé",
+      "audio_id": "1754789477931252",
+      "duration_in_ms": 239266,
+      "title": "Driving Home for Christmas",
+      "display_artist": "Chris Rea",
       "audio_type": "music",
-      "ig_username": "michaelbuble",
+      "ig_username": "chrisreamusic",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "2260124787862624",
+      "duration_in_ms": 60000,
+      "title": "Funny Screaming Santa Is Coming shorts",
+      "display_artist": "Con Ech Xanh",
+      "audio_type": "music",
       "is_ads_eligible": false
     },
     {
@@ -205,31 +143,93 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "851457331709201",
-      "duration_in_ms": 239946,
-      "title": "Driving Home for Christmas",
-      "display_artist": "Chris Rea",
+      "audio_id": "1665860378613327",
+      "duration_in_ms": 257896,
+      "title": "Calico Christmas",
+      "display_artist": "Lana Del Rey",
       "audio_type": "music",
-      "ig_username": "chrisreamusic",
+      "ig_username": "honeymoon",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "203008650538399",
-      "duration_in_ms": 203226,
-      "title": "The Polar Express",
-      "display_artist": "Tom Hanks",
+      "audio_id": "617837080675976",
+      "duration_in_ms": 145400,
+      "title": "Santa Claus Is Coming To Town",
+      "display_artist": "Jackson 5",
       "audio_type": "music",
-      "ig_username": "tomhanks",
+      "ig_username": "thejacksons",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "411529579281920",
+      "duration_in_ms": 236733,
+      "title": "Have Yourself A Merry Little Christmas",
+      "display_artist": "Frank Sinatra",
+      "audio_type": "music",
+      "ig_username": "sinatra",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1063362048042399",
+      "duration_in_ms": 111711,
+      "title": "Ready For Christmas",
+      "display_artist": "Tabitha Meeks, Ryan Corn",
+      "audio_type": "music",
+      "ig_username": "piano_tabs",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1157167213366996",
+      "duration_in_ms": 136940,
+      "title": "December Lights",
+      "display_artist": "Peaceful Reveries",
+      "audio_type": "music",
+      "ig_username": "peaceful.reveries",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "2058998797514397",
+      "duration_in_ms": 262960,
+      "title": "Last Christmas",
+      "display_artist": "Wham!",
+      "audio_type": "music",
+      "ig_username": "whamofficial",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1095986655798333",
+      "duration_in_ms": 258813,
+      "title": "Merry Christmas Everyone (Extended)",
+      "display_artist": "Shakin' Stevens",
+      "audio_type": "music",
+      "ig_username": "shakinstevensofficial",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "597499699877602",
+      "duration_in_ms": 58706,
+      "title": "Holiday Flight (From \"Home Alone\" Soundtrack)",
+      "display_artist": "John Williams",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1425589546287095",
+      "duration_in_ms": 143422,
+      "title": "Futile Devices (Slowed Instrumental)",
+      "display_artist": "Valenca, Tonyrz",
+      "audio_type": "music",
+      "ig_username": "deanieeel",
       "is_ads_eligible": false
     }
   ],
   "original_sound": [
     {
-      "audio_id": "40816408554671034",
-      "duration_in_ms": 8000,
-      "title": "2027 we chasing cock",
+      "audio_id": "29417835694577550",
+      "duration_in_ms": 11516,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "adamco1e"
+      "ig_username": "rileyjaystanley"
     },
     {
       "audio_id": "41850333471224079",
@@ -246,20 +246,6 @@
       "ig_username": "djron24"
     },
     {
-      "audio_id": "40589492573999788",
-      "duration_in_ms": 12233,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "heyitsme__kb"
-    },
-    {
-      "audio_id": "28349458214732586",
-      "duration_in_ms": 27600,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "unfiltered_reenu"
-    },
-    {
       "audio_id": "29537828712523599",
       "duration_in_ms": 18400,
       "title": "Original audio",
@@ -274,39 +260,46 @@
       "ig_username": "jon_vlogger"
     },
     {
-      "audio_id": "29879808661636636",
-      "duration_in_ms": 10300,
+      "audio_id": "40589492573999788",
+      "duration_in_ms": 12233,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "flockofshibas"
+      "ig_username": "heyitsme__kb"
     },
     {
-      "audio_id": "30618523974404406",
-      "duration_in_ms": 11500,
+      "audio_id": "24884411177927673",
+      "duration_in_ms": 62770,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "shabazsays"
+      "ig_username": "davi87dp"
     },
     {
-      "audio_id": "30048011998125648",
-      "duration_in_ms": 15021,
+      "audio_id": "25175479022062719",
+      "duration_in_ms": 15015,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "thejessicapignano"
+      "ig_username": "jalenrporter"
     },
     {
-      "audio_id": "40911359571843437",
-      "duration_in_ms": 11333,
+      "audio_id": "30058822583727619",
+      "duration_in_ms": 16500,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "mrtllch"
+      "ig_username": "monish_mobile_786"
     },
     {
-      "audio_id": "31225034970419598",
-      "duration_in_ms": 10041,
+      "audio_id": "29587618767558541",
+      "duration_in_ms": 11300,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "unsuperviseddolls"
+      "ig_username": "k9friendsdubai"
+    },
+    {
+      "audio_id": "26555519590715215",
+      "duration_in_ms": 14243,
+      "title": "Dear Santa by Fox",
+      "audio_type": "original_sound",
+      "ig_username": "lana.and.kiki"
     },
     {
       "audio_id": "3132622323696161",
@@ -323,18 +316,18 @@
       "ig_username": "justtrip.it"
     },
     {
-      "audio_id": "1016142193420494",
-      "duration_in_ms": 28815,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "f1rstmotors"
-    },
-    {
       "audio_id": "8026510554048989",
       "duration_in_ms": 20431,
       "title": "billie eilish - chihiro (gravagerz remix)",
       "audio_type": "original_sound",
       "ig_username": "gravagerz"
+    },
+    {
+      "audio_id": "1016142193420494",
+      "duration_in_ms": 28815,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "f1rstmotors"
     },
     {
       "audio_id": "1071729404559721",
@@ -351,11 +344,11 @@
       "ig_username": "erewhon"
     },
     {
-      "audio_id": "835938957875597",
-      "duration_in_ms": 54287,
-      "title": "STILL DRE (SHILOHS VERSION)",
+      "audio_id": "1200062797291380",
+      "duration_in_ms": 22591,
+      "title": "DJ R-LO • Te Amo vs Ku Lo Sa Mashup",
       "audio_type": "original_sound",
-      "ig_username": "shilohrodriguez"
+      "ig_username": "rlobringitback"
     },
     {
       "audio_id": "832131135761254",
@@ -363,6 +356,27 @@
       "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "rlobringitback"
+    },
+    {
+      "audio_id": "796523205870974",
+      "duration_in_ms": 55518,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "sierramarie.1"
+    },
+    {
+      "audio_id": "4824273211035600",
+      "duration_in_ms": 8707,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "zedsly"
+    },
+    {
+      "audio_id": "3629624960687524",
+      "duration_in_ms": 58699,
+      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+      "audio_type": "original_sound",
+      "ig_username": "andreavanzo_composer"
     },
     {
       "audio_id": "285192784590236",
@@ -379,25 +393,11 @@
       "ig_username": "i.art.it_"
     },
     {
-      "audio_id": "3629624960687524",
-      "duration_in_ms": 58699,
-      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+      "audio_id": "835938957875597",
+      "duration_in_ms": 54287,
+      "title": "STILL DRE (SHILOHS VERSION)",
       "audio_type": "original_sound",
-      "ig_username": "andreavanzo_composer"
-    },
-    {
-      "audio_id": "4824273211035600",
-      "duration_in_ms": 8707,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "zedsly"
-    },
-    {
-      "audio_id": "796523205870974",
-      "duration_in_ms": 55518,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "sierramarie.1"
+      "ig_username": "shilohrodriguez"
     }
   ]
 }
