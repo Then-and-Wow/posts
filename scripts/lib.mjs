@@ -30,6 +30,9 @@ export function problem(msg) {
 const HOSTS = { instagram: 'https://graph.instagram.com', facebook: 'https://graph.facebook.com/v27.0' };
 const hostOf = new Map(); // which service each key turned out to belong to
 
+// How much of Meta's hourly allowance is used, from the last reply that said so.
+export const usage = {};
+
 // retry: false for calls that must never run twice (publishing).
 export async function ig(method, path, params, token, { retry = true } = {}) {
   const url = new URL(HOSTS[hostOf.get(token) || 'instagram'] + path);
@@ -52,12 +55,20 @@ export async function ig(method, path, params, token, { retry = true } = {}) {
       err.network = true;
       throw err;
     }
+    for (const h of ['x-app-usage', 'x-business-use-case-usage']) if (res.headers.get(h)) usage[h] = res.headers.get(h);
     if (res.status >= 500 && attempt < tries) { await sleep(5000 * attempt); continue; }
     break;
   }
   if (!res.ok || data.error) {
-    const err = new Error('Instagram said: ' + (data.error?.message || 'HTTP ' + res.status));
-    err.code = data.error?.code;
+    const x = data.error || {}, said = [x.message || 'HTTP ' + res.status, x.error_user_msg].filter(Boolean).join(' / ');
+    const err = new Error(`Instagram said: ${said}${x.code ? ` (code ${x.code}${x.error_subcode ? '/' + x.error_subcode : ''})` : ''}`);
+    err.code = x.code;
+    err.subcode = x.error_subcode;
+    // Meta's error table: 2207051 means it suspects spam, whatever the words say
+    // ("Application request limit reached"). Trying again makes that worse.
+    err.blocked = x.error_subcode === 2207051;
+    // A real "too many requests": it clears by itself, usually within the hour.
+    err.busy = !err.blocked && [4, 17, 32, 613].includes(x.code);
     throw err;
   }
   return data;
@@ -169,6 +180,21 @@ export async function keyDetails(token) {
   }
   return { expires: d.expires_at === 0 ? null : d.expires_at ? new Date(d.expires_at * 1000) : undefined, scopes: d.scopes || [] };
 }
+
+// ---------- Backing off when Instagram blocks posting ----------
+// pause.json: { until, at, times, why }. Written by the robot when Instagram
+// says no; longer each time it happens again within two weeks.
+const PAUSE_HOURS = [24, 48, 96];
+export const readPause = () => (exists('pause.json') ? readJSON('pause.json') : {});
+export const pausedNow = (p = readPause()) => !!p.until && Date.parse(p.until) > Date.now();
+export function nextPause(prev, why, now = Date.now()) {
+  const times = prev.at && now - Date.parse(prev.at) < 14 * 864e5 ? (prev.times || 0) + 1 : 1;
+  const hours = PAUSE_HOURS[Math.min(times, PAUSE_HOURS.length) - 1];
+  // A few minutes short of the full day, so a post at the same time tomorrow can go.
+  return { until: new Date(now + hours * 36e5 - 45 * 60e3).toISOString(), at: new Date(now).toISOString(), times, why };
+}
+// For a week after a block, only the posts themselves go out, not their stories.
+export const easingBack = (p = readPause()) => !!p.at && Date.now() - Date.parse(p.at) < 7 * 864e5;
 
 // ---------- Saving progress back to GitHub ----------
 export function commitPush(files, message) {

@@ -1,7 +1,7 @@
 // Posts whatever in schedule.json is due, one post per run, and records it in
 // posted.json so nothing is ever posted twice.
 // DRY_RUN=1 checks the key, the account and the next week's files without posting.
-import { readJSON, writeJSON, ig, getToken, keyDetails, commitPush, problem, log, sleep, iso, ukTime, validateSchedule, noPermission } from './lib.mjs';
+import { readJSON, writeJSON, ig, getToken, keyDetails, commitPush, problem, log, sleep, iso, ukTime, validateSchedule, noPermission, usage, readPause, pausedNow, nextPause, easingBack } from './lib.mjs';
 
 const DRY = !!process.env.DRY_RUN;
 const LATE_HOURS = 12; // later than this, skip and flag rather than post out of order
@@ -13,7 +13,8 @@ const base = sched.media_base.replace(/\/?$/, '/');
 const RAW = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY || 'Then-and-Wow/posts'}/main/`;
 const byWhen = (a, b) => Date.parse(a.when) - Date.parse(b.when);
 const label = (p) => `"${p.title}" (${ukTime(p.when)})`;
-const save = (msg) => { writeJSON('posted.json', posted); if (!DRY) commitPush(['posted.json'], msg); };
+const save = (msg, ...also) => { writeJSON('posted.json', posted); if (!DRY) commitPush(['posted.json', ...also], msg); };
+const pause = (why) => { const p = nextPause(readPause(), why); writeJSON('pause.json', p); return p; };
 
 // Finds a web address for a file that Instagram will accept. New files take a
 // minute or two to appear, so a check gives them time before calling it a problem.
@@ -76,7 +77,7 @@ async function makeContainer(p, uid, token, urls) {
         p.music = 'trending';
         return c.id;
       } catch (e) {
-        if (e.network) throw e;
+        if (e.network || e.blocked || e.busy) throw e;
         log(`::warning::Instagram wouldn't use "${p.audio.title}", so this Reel has our own music instead: ${e.message}`);
       }
     }
@@ -114,6 +115,10 @@ async function shareStory(p, uid, token) {
     return { status: 'posted', at: iso(), media_id: s.id };
   } catch (e) {
     log(`::warning::The post is up, but its story didn't go out: ${e.message}`);
+    if (e.blocked) {
+      problem(`${label(p)} is up, but Instagram blocked its story because it suspects spam. The robot won't post again until ${ukTime(pause(e.message).until)}. Send this to Claude, and check Account Status in the Instagram app.`);
+      return { status: 'failed', at: iso(), error: e.message, paused: true };
+    }
     return { status: 'failed', at: iso(), error: e.message };
   }
 }
@@ -157,6 +162,14 @@ async function main() {
           ? 'The key can\'t read the numbers (how posts are doing). Posting still works. To fix it, make the key again in the Meta app with "insights" ticked.'
           : `Couldn't check whether the key can read the numbers: ${e.message}`));
       }
+      try {
+        const q = (await ig('GET', `/${uid}/content_publishing_limit`, { fields: 'quota_usage,config' }, token)).data?.[0] || {};
+        log(`Posts and stories published in the last 24 hours, by Instagram's count: ${q.quota_usage} of ${q.config?.quota_total ?? '?'} allowed.`);
+      } catch (e) { log(`Instagram wouldn't say how much of the daily allowance is used: ${e.message}`); }
+      // Percentages only: the full header includes account numbers.
+      const used = Object.values(usage).flatMap((h) => h.match(/"(?:call_count|total_cputime|total_time|estimated_time_to_regain_access)":\d+/g) || []);
+      log(`Meta's hourly allowance for apps: ${used.length ? used.join(', ').replace(/"/g, '') + ' (percent used, and minutes to wait)' : 'not reported'}.`);
+      if (pausedNow()) log(`Posting is paused until ${ukTime(readPause().until)}: ${readPause().why}`);
       if (service === 'facebook') {
         const d = await keyDetails(token).catch((e) => log(`Meta wouldn't say when the key runs out or what it may do: ${e.message}`));
         if (d) {
@@ -195,6 +208,14 @@ async function main() {
     return;
   }
 
+  // Instagram has blocked posting. Leave it alone until the pause is over, and
+  // set aside what falls due meanwhile rather than flood the page afterwards.
+  if (pausedNow()) {
+    for (const p of due) posted[p.id] = { ...posted[p.id], status: 'held', at: iso() };
+    save(`Paused: set aside ${due.map((p) => p.id).join(', ')}`);
+    return log(`Posting is paused until ${ukTime(readPause().until)}, so ${due.map(label).join(' and ')} ${due.length > 1 ? 'were' : 'was'} set aside.`);
+  }
+
   const p = due[0];
   if ((now - Date.parse(p.when)) / 36e5 > LATE_HOURS) {
     posted[p.id] = { status: 'missed', at: iso() };
@@ -217,6 +238,18 @@ async function main() {
   log(`Posting ${label(p)}...`);
 
   const failed = (e) => {
+    if (e.blocked) {
+      const { until, times } = pause(e.message);
+      posted[p.id] = { status: 'held', at: iso(), attempts, error: e.message };
+      save(`${p.id}: Instagram blocked it, pausing`, 'pause.json');
+      return problem(`Instagram blocked ${label(p)} because it suspects spam${times > 1 ? ` (block number ${times} in two weeks)` : ''}. The robot won't try again until ${ukTime(until)}, because trying again makes it worse. Send this to Claude, and check Account Status in the Instagram app.`);
+    }
+    if (e.busy) {
+      // Not this post's fault, so it doesn't count as one of its three tries.
+      posted[p.id] = { status: 'retry', at: iso(), attempts: attempts - 1, error: e.message };
+      save(`${p.id}: Instagram is busy, trying later`);
+      return problem(`${label(p)} didn't post: ${e.message}. The robot will try again within about an hour.`);
+    }
     posted[p.id] = { status: attempts >= 3 ? 'gave-up' : 'retry', at: iso(), attempts, error: e.message };
     save(`${p.id}: attempt ${attempts} failed`);
     problem(`${label(p)} didn't post: ${e.message}. ${attempts >= 3 ? 'It has failed 3 times, so the robot has stopped trying. Send this to Claude.' : 'The robot will try again within about an hour.'}`);
@@ -249,9 +282,10 @@ async function main() {
   const info = await ig('GET', `/${media.id}`, { fields: 'permalink' }, token).catch(() => ({}));
   posted[p.id] = { status: 'posted', at: iso(), media_id: media.id, permalink: info.permalink || null, ...(p.music && { music: p.music }) };
   save(`Posted ${p.id}`);
-  if (p.story && !p.trial) {
+  if (p.story && !p.trial && easingBack()) log('No story this time: going gently for a week after a block.');
+  else if (p.story && !p.trial) {
     posted[p.id].story = await shareStory(p, uid, token);
-    save(`Story for ${p.id}`);
+    save(`Story for ${p.id}`, ...(posted[p.id].story.paused ? ['pause.json'] : []));
   }
   log(`Posted: ${info.permalink || media.id}`);
   if (p.note) log('Reminder: ' + p.note);
