@@ -66,6 +66,13 @@ Charcoal disappears in Instagram's dark mode, so those posts need a big white he
 - Posts are 1080×1350; Reels 1080×1920 with text kept out of the bottom 430 px (Instagram's buttons cover it). The build checks for overflow.
 - Components in `theme.css`: `.kicker` (pill label), `.label`, `h1`/`h1.xl`/`h2`/`h3`, `p.big`/`p`/`p.sm`, `.card` (paper panel), `.num` (giant number), `.stamp`/`.stamp.f` (TRUE/FALSE), `.tag`/`.tag.f` (Myth/Fact), `.cd` (countdown digit), `.rows` and `.chip` (lists), `.src` (sources list), `.pill`, `.bar`. Copy patterns from the worked example.
 
+## Who decides
+
+On 25 December 2026 the owner said: "you make the decision as to when to start adapting our posts/the hooks in the posts/ our mix of reels etc. leaving it to you".
+
+- **Claude decides, and tells the owner afterwards:** topics, hooks and wording, formats, the mix of Reels and carousels, moving or still openings, picture fronts, music, length, posting times, and when each of these changes. The playbook's "Who decides, and when" says how much evidence it takes.
+- **The owner decides:** anything that costs money or can't be undone, how many posts go out a day, the page's topic (the fence), its name and look, new pages, and anything about accounts, keys or selling.
+
 ## Limits
 
 - At most 2 `grim` posts a week.

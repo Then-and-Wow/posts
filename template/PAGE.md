@@ -51,6 +51,13 @@ Start with 3 Reels and 4 carousels. Give each day its own format, with one thing
 
 [Colours, fonts, layout. It must not look like another of our pages.]
 
+## Who decides
+
+[Ask the owner. The usual split:]
+
+- **Claude decides, and tells the owner afterwards:** topics, hooks and wording, formats, the mix of Reels and carousels, openings, pictures, music, length, posting times, and when each of these changes.
+- **The owner decides:** anything that costs money or can't be undone, how many posts go out a day, the page's topic, name and look, new pages, and anything about accounts, keys or selling.
+
 ## Limits
 
 - [Labels capped per week; also set them in `page.json`.]
