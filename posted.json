@@ -89,8 +89,9 @@
     }
   },
   "2026-12-25-dark-side": {
-    "status": "publishing",
-    "at": "2026-12-25T19:01:24.138Z",
-    "attempts": 2
+    "status": "retry",
+    "at": "2026-12-25T19:02:18.052Z",
+    "attempts": 2,
+    "error": "Instagram said: Application request limit reached"
   }
 }
