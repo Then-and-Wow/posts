@@ -632,6 +632,90 @@ module.exports = {
     "seed": 12272
    },
    "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow"
+  },
+  {
+   "slug": "good-werewolf",
+   "story": "rebels",
+   "source": "trend",
+   "why": "Werwulf, a film about a medieval werewolf, opened on Christmas Day and is being searched for in several countries",
+   "hook": "surprise",
+   "topic": "religion-ritual",
+   "date": "2026-12-26",
+   "time": "08:00",
+   "format": "True story",
+   "title": "True story: the werewolf who said he was one of the good ones",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "963038759730365",
+    "title": "Eyes Without a Face (Instrumental)",
+    "artist": "Comme Un Coeur"
+   },
+   "openings": [
+    "This man said he was a good werewolf. A court had to decide.",
+    "A court once had to decide if a man was a werewolf.",
+    "He told the judges he'd been to hell. As a wolf.",
+    "In 1691, a werewolf gave evidence in court.",
+    "Would you believe a werewolf in court?"
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>In 1691, a man told a court he was a&nbsp;werewolf.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>One of the good ones, he&nbsp;said.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>He fought the Devil in&nbsp;hell.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">True story</div><h2>To save the harvest.</h2><p class=\"big\">Old Thiess was in his eighties and lived in what's now Latvia. His sentence: a whipping and exile.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 16911
+   },
+   "caption": "He was only supposed to be a witness. 🐺\n\nThe new film Werwulf has everyone talking about werewolves, so here's one from the court records. In April 1691, a court in Livonia (now part of Latvia and Estonia) was looking into a theft from a church. One witness, an old man called Thiess, told the judges he was a werewolf. Werewolves like him, he said, went down to hell to fight the Devil and his sorcerers, so that the crops would grow.\n\nThe case ended in October 1692. The judges decided the Devil had fooled him, and he was sentenced to be flogged and banished.\n\nWho do you know who'd have tried this in court? Send it to them. 👇\n\nSources: Carlo Ginzburg and Bruce Lincoln, \"Old Thiess, a Livonian Werewolf\" (University of Chicago Press, 2020); Mental Floss; Amusing Planet.\n\n#history #werewolf #folklore #historyfacts #latvia"
+  },
+  {
+   "slug": "wonderful-life",
+   "story": "fame",
+   "source": "trend",
+   "why": "It's a Wonderful Life is 80 years old this week, and far more people than usual are reading about it",
+   "hook": "surprise",
+   "topic": "film-tv",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "week": "Christmas",
+   "format": "Did you know?",
+   "title": "Did you know? The FBI and It's a Wonderful Life",
+   "kind": "post",
+   "openings": [
+    "An FBI memo accused a Christmas classic of a communist trick.",
+    "This Christmas film once worried the FBI.",
+    "The FBI had a file on a film about an angel.",
+    "Your favourite Christmas film was a flop.",
+    "A paperwork mistake gave us a Christmas classic."
+   ],
+   "slides": [
+    "<div class=\"kicker\">Did you know?</div><h1>The FBI once checked a Christmas film for communism.</h1><p class=\"big\">You may have watched it this week.</p>",
+    "<h2>It was It's a Wonderful&nbsp;Life.</h2><p class=\"big\">In the 1946 film, James Stewart plays a kind man who loses all hope. An angel shows him how much he matters.</p>",
+    "<h2>The trouble was the banker.</h2><p>The villain is Mr Potter, a rich and heartless old man. In 1947, an FBI memo said making a banker so hateful was a \"common trick used by Communists\".</p>",
+    "<h2>America was hunting for communists.</h2><p>The Cold War was starting, and the FBI was combing Hollywood films for hidden messages.</p><p class=\"big\">But nobody stopped this one being shown.</p>",
+    "<h2>The film had already lost money.</h2><p class=\"big\">It was up for five Oscars, including Best Picture. But it didn't earn back what it cost to make.</p>",
+    "<h2>Then somebody forgot the paperwork.</h2><p>In 1974, nobody renewed the film's copyright. American TV stations found they could show it for free.</p><p class=\"big\">So they did, every Christmas, for years.</p>",
+    "<h1>A mistake made it a classic.</h1><p class=\"big\">Which film do you watch every Christmas? Send this to whoever watches it with you.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+   ],
+   "caption": "It's a Wonderful Life is 80 years old this week. The FBI wasn't a fan. 🎄\n\nIn 1947, an agent in Los Angeles reported that the film tried to make bankers look bad. The FBI never officially called it propaganda, and it stayed in cinemas. What really hurt it was the box office.\n\nIts second life came from a slip in 1974, when the copyright wasn't renewed and TV stations began showing it again and again. In the 1990s its old owners used their rights to the story and the music to take back control.\n\nWhat's the one film you have to watch every Christmas? 👇\n\nSources: Snopes; History.com; Library of Congress; Mental Floss; AFI Catalog.\n\n#history #itsawonderfullife #filmhistory #christmasmovies #historyfacts"
   }
  ]
 };

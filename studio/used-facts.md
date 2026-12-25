@@ -56,5 +56,12 @@ One line per fact. Check here before using any fact, and never repeat one.
 - "Ring a Ring o' Roses" has no proven link to the plague; it first appears in print in the 1800s.
 - Fortune cookies probably began in Japan (1878 book Moshiogusa Kinsei Kidan shows them being made).
 
-## Reserve posts (any date)
+## 26 December 2026
 - Old Thiess of Livonia (now part of Latvia and Estonia) told a court in April 1691 that he was a werewolf who fought the Devil in hell for the harvest; in October 1692 he was sentenced to flogging and banishment. (Sources disagree on the number of lashes, so don't give one.)
+- It's a Wonderful Life (1946): an FBI Los Angeles memo of May 1947 called its hateful banker a "common trick used by Communists" (the FBI never formally branded it propaganda); five Oscar nominations, didn't earn back its cost; copyright not renewed in 1974, so TV showed it free until its owners took back control in the 1990s. (Don't give a figure for the loss: sources disagree.)
+
+## Reserve posts (any date)
+- George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.
+- The Cadaver Synod, January 897: Pope Stephen VI put the dead Pope Formosus on trial, with a deacon answering; Stephen was deposed, jailed and strangled within months; verdict cancelled later that year.
+- Ferdinand Demara posed as Dr Joseph Cyr, surgeon on HMCS Cayuga, 1951; reportedly exposed when the real Cyr's mother read about him; no charges. (Sources disagree on how many men he operated on, so don't give a number.)
+- The Olympics gave medals for art, 1912 to 1948; John Copley, 73, won silver in 1948 for the engraving Polo Players.
