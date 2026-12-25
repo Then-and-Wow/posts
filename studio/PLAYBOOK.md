@@ -90,7 +90,7 @@ On 25 December 2026 Instagram refused to publish, with the words "Application re
 - **The robot handles it.** It stops for 24 hours, then 48, then 96 if it happens again within two weeks, and writes that in `pause.json`. Trying again sooner makes it worse. Posts that fall due in a pause are marked `held` in `posted.json`, not posted late. For a week after a block, no stories go out.
 - **Every run checks `pause.json` first.** If `until` is still to come, don't make posts for the times before it. Say in the final message that posting is paused, until when, and that the owner should look at Account Status in the Instagram app.
 - **Put `held` posts back to use.** Take them out of `schedule.json` and `media/`, and move them to the reserve (`studio/weeks/christmas-2027/week.js` holds the Christmas ones).
-- **If it's blocked a second time,** drop `posts_a_day` one step for at least two weeks (never below one a day), move the later steps back to match, and tell the owner. You may always slow down for this reason without asking. Speeding up again is the owner's decision.
+- **If it's blocked a second time, slow down without asking** (the owner's instruction on 25 December: "If we get spam filter then we'll slow it down"). The next run to see it does this: from the day the pause ends, `posts_a_day` is one a day (19:00) for a week, then two (12:00 and 19:00) for a week, then three (12:00, 19:00 and 23:00). Move the extra posts already scheduled into the reserve, so none go over that. Then tell the owner. Speeding up again is the owner's decision.
 
 ### Never the same post twice
 
@@ -235,7 +235,7 @@ Makes today's post from something happening this week. It goes out at 19:00, so 
 
 ## Job C: the daily run (every morning)
 
-Looks at what people care about today, and fills **every empty time from tonight's 23:00 up to and including tomorrow's 16:00** (the times are in `posts_a_day`, and change with the date: at one a day there are none, at two it's tomorrow's 12:00, at three it's tonight's 23:00 and tomorrow's 12:00). The 19:00 slot belongs to Jobs A and B, but if tonight's is empty, fill that first.
+Looks at what people care about today, and fills **every empty time from tonight's 23:00 up to and including tomorrow's 16:00** (the times are in `posts_a_day`, and change with the date: at five a day that's four posts: 23:00, 08:00, 12:00 and 16:00; at three it's 23:00 and 12:00; at one a day there are none). The 19:00 slot belongs to Jobs A and B, but if tonight's is empty, fill that first.
 
 1. **Look first.** Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Did all of yesterday's posts and their stories go out? Is posting paused (`pause.json`)? List the empty times you have to fill. Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is today's first post.
 2. **Research today and yesterday.** `node studio/scout.mjs`, `node studio/watch.mjs`, and web searches for the biggest stories, sport, releases, birthdays and anniversaries of today and tomorrow, anywhere in the world. Put them through the lens.

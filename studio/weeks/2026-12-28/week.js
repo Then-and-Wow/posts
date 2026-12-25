@@ -1,13 +1,49 @@
 module.exports = {
  "posts": [
   {
-   "slug": "did-you-know",
-   "picture": {
-    "file": "did-you-know-cinema.jpg",
-    "at": "42% 0%",
-    "dark": 29,
-    "shows": "a Lumière cinema poster by Marcellin Auzolle, 1896. It shows people laughing at one of that night's films."
+   "slug": "moon-hoax",
+   "story": "hoaxes",
+   "source": "trend",
+   "why": "Follows the Christmas supermoon, and made-up news is always in the news",
+   "hook": "surprise",
+   "topic": "hoaxes",
+   "date": "2026-12-28",
+   "time": "12:00",
+   "format": "True story",
+   "title": "True story: life on the Moon",
+   "kind": "reel",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>A New York newspaper once reported life on the&nbsp;Moon.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>Beavers that walked on two&nbsp;legs.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>And people with bat&nbsp;wings.</h1>",
+     "twist2"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">True story</div><h2>It was all made up.</h2><p class=\"big\">In 1835, the Sun ran six stories and named a real scientist. He knew nothing about it.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12281
    },
+   "caption": "Fake news is older than your great-great-grandparents. 🌕🦇\n\nIn August 1835, The Sun in New York reported that the astronomer Sir John Herschel had seen beavers walking upright and bat-winged people on the Moon. Six articles in all, every word invented. The writer is thought to have been a reporter called Richard Adams Locke.\n\nWho do you know who'd have believed it? Send it to them. 👇\n\nSources: Library of Congress; History.com; Linda Hall Library.\n\n#history #fakenews #moon #hoax #historyfacts"
+  },
+  {
+   "slug": "did-you-know",
+   "picture": { file: 'did-you-know-cinema.jpg', at: '42% 0%', dark: 29, shows: "a Lumière cinema poster by Marcellin Auzolle, 1896. It shows people laughing at one of that night's films." },
    "story": "origins",
    "source": "trend",
    "why": "films and actors lead this week's searches, and the first Lumière show was 131 years ago today",
@@ -32,14 +68,55 @@ module.exports = {
    "caption": "131 years ago today, cinema began in a basement in Paris. 🎬\n\nAbout 35 people paid one franc each to watch ten films, none of them a full minute long. No, they didn't run from a train. Swipe to see what was really on.\n\nWhat was the last film you saw at the cinema? 👇\n\nSources: Google Arts & Culture with La Cinémathèque française; Sotheby's; Hérodote; Martin Loiperdinger, \"Lumière's Arrival of the Train: Cinema's Founding Myth\" (2004); Visit Berlin.\n\n#history #historyfacts #didyouknow #cinema #filmhistory"
   },
   {
+   "slug": "newton-forger",
+   "opening": "moving",
+   "story": "rebels",
+   "source": "plan",
+   "hook": "question",
+   "topic": "crime-scandal",
+   "date": "2026-12-28",
+   "time": "23:00",
+   "format": "Guess first",
+   "title": "Guess first: the scientist who hunted forgers",
+   "kind": "reel",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Which famous scientist got a forger hanged?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.5,
+     "<div class=\"kicker\">Answer</div><h1>Isaac Newton.</h1><p class=\"big\">He worked where England's coins were made, and hunted down forgers. His biggest catch was hanged in 1699.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 12282
+   },
+   "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nDid you guess it? Be honest 👇\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow"
+  },
+  {
    "slug": "guess-first",
    "opening": "moving",
-   "picture": {
-    "file": "guess-first-october.jpg",
-    "at": "0% 0%",
-    "down": 215,
-    "shows": "\"The Bolshevik\", painted by Boris Kustodiev in 1920."
-   },
+   "picture": { file: 'guess-first-october.jpg', at: '0% 0%', down: 215, shows: '"The Bolshevik", painted by Boris Kustodiev in 1920.' },
    "story": "rebels",
    "source": "plan",
    "hook": "question",
@@ -113,11 +190,7 @@ module.exports = {
   },
   {
    "slug": "same-time",
-   "picture": {
-    "file": "same-time-shakespeare.jpg",
-    "at": "50% 0%",
-    "shows": "the portrait most people know as Shakespeare, from about 1610. It was probably painted by John Taylor."
-   },
+   "picture": { file: 'same-time-shakespeare.jpg', at: '50% 0%', shows: 'the portrait most people know as Shakespeare, from about 1610. It was probably painted by John Taylor.' },
    "story": "origins",
    "source": "plan",
    "hook": "contrast",
