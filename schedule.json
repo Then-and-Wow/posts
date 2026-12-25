@@ -124,7 +124,7 @@
         "topic": "science-nature",
         "test": "music:A",
         "why": "The biggest full Moon of the year is up tonight, and people all over the world are searching for it",
-        "seconds": 14.0
+        "seconds": 14
       },
       "type": "reel",
       "video": "media/2026-12-24-columbus-moon/reel.mp4",
@@ -171,7 +171,7 @@
         "topic": "technology",
         "test": "music:B",
         "why": "A new, very short story format; and everyone is hearing Jingle Bells today",
-        "seconds": 14.0
+        "seconds": 14
       },
       "type": "reel",
       "video": "media/2026-12-25-christmas-ufo/reel.mp4",
@@ -206,110 +206,9 @@
       "caption": "The first royal Christmas speech was written by the man who gave us Mowgli and Baloo. 📻\n\nKing George V wasn't sure about radio, which was still quite new. But on Christmas Day 1932 he sat down in a small office at Sandringham and read out a message by Rudyard Kipling. Around 20 million people were listening, across the world.\n\nThere's been a royal message almost every Christmas since.\n\nDid you get it, or did you say someone else? 👇\n\nSources: The Royal Family (royal.uk); National Science and Media Museum; History of Government blog.\n\n#history #christmas #royalfamily #thejunglebook #kingsspeech"
     },
     {
-      "id": "2026-12-25-dark-side",
-      "title": "The dark side: when Christmas was against the law",
-      "when": "2026-12-25T19:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "The dark side",
-        "source": "trend",
-        "hook": "surprise",
-        "story": "rebels",
-        "topic": "religion-ritual",
-        "why": "Christmas Day: the year it was against the law",
-        "slides": 8
-      },
-      "type": "carousel",
-      "media": [
-        "media/2026-12-25-dark-side/01.jpg",
-        "media/2026-12-25-dark-side/02.jpg",
-        "media/2026-12-25-dark-side/03.jpg",
-        "media/2026-12-25-dark-side/04.jpg",
-        "media/2026-12-25-dark-side/05.jpg",
-        "media/2026-12-25-dark-side/06.jpg",
-        "media/2026-12-25-dark-side/07.jpg",
-        "media/2026-12-25-dark-side/08.jpg"
-      ],
-      "alt": [
-        "The dark side Christmas was once against the law. And people rioted to get it back.",
-        "In 1647, England's Parliament abolished it. The Puritans were in charge. They said the Bible never told anyone to celebrate it, and people just used it to get drunk. Easter went too.",
-        "Shops had to open on 25 December. It was meant to be a normal working day. Decorating with holly and ivy was banned as well.",
-        "Canterbury fought back. On Christmas Day 1647, the mayor tried to punish a shopkeeper for closing. A crowd gathered, and it turned into a riot. It's remembered as the Plum Pudding Riots.",
-        "5 shillings: the fine for celebrating in Massachusetts. Puritans ran this American colony too. From 1659, anyone caught feasting or taking the day off could be fined. No record has been found of anyone being prosecuted.",
-        "The party came back. England's ban ended when the monarchy returned in 1660. Massachusetts held out until 1681.",
-        "Sources National Geographic: \"In 1647, Christmas was canceled, by Christians\" Nottingham Trent University: \"The time Christmas was cancelled\" RTÉ Brainstorm: \"The year Christmas was banned in Ireland and Britain\" History.com: \"When Massachusetts Banned Christmas\"",
-        "Would you have risked it? Send this to the person who loves Christmas the most. Follow @thenandwowhistory"
-      ],
-      "story": "media/2026-12-25-dark-side/story.jpg",
-      "caption": "Merry Christmas! In 1647, this was against the law. 🎄\n\nEngland's Parliament abolished Christmas, ordered the shops to open, and got a riot in Canterbury for its trouble. Twelve years later, Massachusetts brought in a fine for celebrating.\n\nWould you have kept Christmas in secret? 👇\n\nSources: National Geographic; Nottingham Trent University; RTÉ Brainstorm; History.com.\n\n#history #historyfacts #didyouknow #christmas #christmashistory"
-    },
-    {
-      "id": "2026-12-25-christmas-truce",
-      "title": "Did you know? The Christmas truce of 1914",
-      "when": "2026-12-25T23:00:00+00:00",
-      "labels": {
-        "picture": "picture",
-        "format": "Did you know?",
-        "source": "trend",
-        "hook": "contrast",
-        "story": "war",
-        "topic": "war-spies",
-        "why": "Christmas night: the best-known Christmas story of the First World War, told accurately",
-        "slides": 7
-      },
-      "type": "carousel",
-      "media": [
-        "media/2026-12-25-christmas-truce/01.jpg",
-        "media/2026-12-25-christmas-truce/02.jpg",
-        "media/2026-12-25-christmas-truce/03.jpg",
-        "media/2026-12-25-christmas-truce/04.jpg",
-        "media/2026-12-25-christmas-truce/05.jpg",
-        "media/2026-12-25-christmas-truce/06.jpg",
-        "media/2026-12-25-christmas-truce/07.jpg"
-      ],
-      "alt": [
-        "Did you know? On Christmas Eve 1914, enemies sang to each other. Picture: a German soldier with a Christmas tree, drawn by Frederic Villiers and printed in the Illustrated London News in January 1915.",
-        "It began with carols. Along parts of the Western Front, German and British soldiers sang to each other in the dark.",
-        "In the morning, they climbed out. Men who had been shooting at each other met in no man's land. They shook hands, swapped small gifts and took photographs.",
-        "They also buried their dead. For many, it was the first chance to bring in friends who had been killed between the lines.",
-        "Was there a football match? There were kickabouts in a few places. The story of a proper match, won 3‑2 by the Germans, is much harder to prove.",
-        "It wasn't everywhere. In other places the fighting went on, and men were killed on Christmas Day. Commanders were furious, and it never happened on that scale again.",
-        "Nobody ordered it. Send this to someone who'd like to know that tonight. Follow @thenandwowhistory"
-      ],
-      "story": "media/2026-12-25-christmas-truce/story.jpg",
-      "caption": "Christmas 1914. Nobody ordered it, and the generals were furious.\n\nAlong parts of the Western Front, soldiers on both sides stopped fighting, sang, met in the middle and buried their dead. In other places the war went on as usual, and men died that day.\n\nDid anyone in your family ever talk about it? 👇\n\nPicture: a German soldier with a Christmas tree, drawn by Frederic Villiers and printed in the Illustrated London News in January 1915.\n\nSources: Imperial War Museums; National Geographic; Smithsonian Magazine.\n\n#history #christmastruce #ww1 #firstworldwar #christmas"
-    },
-    {
-      "id": "2026-12-26-good-werewolf",
-      "title": "True story: the werewolf who said he was one of the good ones",
-      "when": "2026-12-26T08:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "True story",
-        "source": "trend",
-        "hook": "surprise",
-        "story": "rebels",
-        "topic": "religion-ritual",
-        "test": "music:B",
-        "why": "Werwulf, a film about a medieval werewolf, opened on Christmas Day and is being searched for in several countries",
-        "opening": "moving",
-        "seconds": 14.2
-      },
-      "type": "reel",
-      "video": "media/2026-12-26-good-werewolf/reel.mp4",
-      "cover": "media/2026-12-26-good-werewolf/cover.jpg",
-      "audio": {
-        "id": "963038759730365",
-        "title": "Eyes Without a Face (Instrumental)",
-        "artist": "Comme Un Coeur"
-      },
-      "story": "media/2026-12-26-good-werewolf/reel.mp4",
-      "caption": "He was only supposed to be a witness. 🐺\n\nThe new film Werwulf has everyone talking about werewolves, so here's one from the court records. In April 1691, a court in Livonia (now part of Latvia and Estonia) was looking into a theft from a church. One witness, an old man called Thiess, told the judges he was a werewolf. Werewolves like him, he said, went down to hell to fight the Devil and his sorcerers, so that the crops would grow.\n\nThe case ended in October 1692. The judges decided the Devil had fooled him, and he was sentenced to be flogged and banished.\n\nWho do you know who'd have tried this in court? Send it to them. 👇\n\nSources: Carlo Ginzburg and Bruce Lincoln, \"Old Thiess, a Livonian Werewolf\" (University of Chicago Press, 2020); Mental Floss; Amusing Planet.\n\n#history #werewolf #folklore #historyfacts #latvia"
-    },
-    {
       "id": "2026-12-26-boxing-day",
       "title": "Guess first: why it's called Boxing Day",
-      "when": "2026-12-26T12:00:00+00:00",
+      "when": "2026-12-26T19:00:00+00:00",
       "labels": {
         "picture": "picture",
         "format": "Guess first",
@@ -326,159 +225,6 @@
       "cover": "media/2026-12-26-boxing-day/cover.jpg",
       "story": "media/2026-12-26-boxing-day/reel.mp4",
       "caption": "No gloves involved. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nPicture: \"Dempsey and Firpo\", a painting by George Bellows of a real 1923 fight. Nothing to do with Boxing Day!\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
-    },
-    {
-      "id": "2026-12-26-wonderful-life",
-      "title": "Did you know? The FBI and It's a Wonderful Life",
-      "when": "2026-12-26T16:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "Did you know?",
-        "source": "trend",
-        "hook": "surprise",
-        "story": "fame",
-        "topic": "film-tv",
-        "why": "It's a Wonderful Life is 80 years old this week, and far more people than usual are reading about it",
-        "slides": 7
-      },
-      "type": "carousel",
-      "media": [
-        "media/2026-12-26-wonderful-life/01.jpg",
-        "media/2026-12-26-wonderful-life/02.jpg",
-        "media/2026-12-26-wonderful-life/03.jpg",
-        "media/2026-12-26-wonderful-life/04.jpg",
-        "media/2026-12-26-wonderful-life/05.jpg",
-        "media/2026-12-26-wonderful-life/06.jpg",
-        "media/2026-12-26-wonderful-life/07.jpg"
-      ],
-      "alt": [
-        "Did you know? The FBI once checked a Christmas film for communism. You may have watched it this week.",
-        "It was It's a Wonderful Life. In the 1946 film, James Stewart plays a kind man who loses all hope. An angel shows him how much he matters.",
-        "The trouble was the banker. The villain is Mr Potter, a rich and heartless old man. In 1947, an FBI memo said making a banker so hateful was a \"common trick used by Communists\".",
-        "America was hunting for communists. The Cold War was starting, and the FBI was combing Hollywood films for hidden messages. But nobody stopped this one being shown.",
-        "The film had already lost money. It was up for five Oscars, including Best Picture. But too few people went to see it.",
-        "Then somebody forgot the paperwork. In 1974, nobody renewed the film's copyright. American TV stations found they could show it for free. So they did, every Christmas, for years.",
-        "A mistake made it a classic. Which film do you watch every Christmas? Send this to whoever watches it with you. Follow @thenandwowhistory"
-      ],
-      "story": "media/2026-12-26-wonderful-life/story.jpg",
-      "caption": "It's a Wonderful Life is 80 years old this week. The FBI wasn't a fan. 🎄\n\nIn 1947, an agent in Los Angeles reported that the film tried to make bankers look bad. The FBI never officially called it propaganda, and it stayed in cinemas. What really hurt it was the box office.\n\nIts second life came from a slip in 1974, when the copyright wasn't renewed and TV stations began showing it again and again. In the 1990s its old owners used their rights to the story and the music to take back control.\n\nWhat's the one film you have to watch every Christmas? 👇\n\nSources: Snopes; History.com; Library of Congress; Mental Floss; AFI Catalog.\n\n#history #itsawonderfullife #filmhistory #christmasmovies #historyfacts"
-    },
-    {
-      "id": "2026-12-26-myth-vs-fact",
-      "title": "Myth vs fact: Christmas myths",
-      "when": "2026-12-26T19:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "Myth vs fact",
-        "source": "trend",
-        "hook": "myth",
-        "story": "hoaxes",
-        "topic": "religion-ritual",
-        "test": "music:A",
-        "why": "Three things people will have repeated over Christmas dinner",
-        "seconds": 20.2
-      },
-      "type": "reel",
-      "video": "media/2026-12-26-myth-vs-fact/reel.mp4",
-      "cover": "media/2026-12-26-myth-vs-fact/cover.jpg",
-      "story": "media/2026-12-26-myth-vs-fact/reel.mp4",
-      "caption": "Three Christmas myths, busted in 20 seconds. ⏱️\n\n1. Coca-Cola didn't put Santa in red. He was already wearing it.\n2. The Bible never says how many wise men there were.\n3. The X in Xmas is the Greek letter chi, for Christ.\n\nWhich one did someone tell you over Christmas dinner? Send it to them. 👇\n\nSources: Snopes; The Ferret; National Gallery of Art; Online Etymology Dictionary.\n\n#history #historyfacts #didyouknow #christmas #mythbusting"
-    },
-    {
-      "id": "2026-12-26-boxing-day-1963",
-      "title": "True story: 66 goals in one day",
-      "when": "2026-12-26T23:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "True story",
-        "source": "trend",
-        "hook": "surprise",
-        "story": "power",
-        "topic": "sport",
-        "test": "music:A",
-        "why": "Football fans everywhere are watching the Boxing Day games",
-        "opening": "moving",
-        "seconds": 14.0
-      },
-      "type": "reel",
-      "video": "media/2026-12-26-boxing-day-1963/reel.mp4",
-      "cover": "media/2026-12-26-boxing-day-1963/cover.jpg",
-      "story": "media/2026-12-26-boxing-day-1963/reel.mp4",
-      "caption": "10 matches, 66 goals, one afternoon. ⚽\n\nOn Boxing Day 1963, England's top division averaged more than six goals a game. Fulham beat Ipswich 10-1, which is still Fulham's biggest league win. Two days later the same teams played again, and Ipswich won 4-2.\n\nWhat's the maddest score you've ever seen? 👇\n\nSources: ESPN; National Football Museum; FourFourTwo.\n\n#history #football #boxingday #footballhistory #soccer"
-    },
-    {
-      "id": "2026-12-27-marathon-by-car",
-      "title": "True story: the marathon winner who took a car",
-      "when": "2026-12-27T12:00:00+00:00",
-      "labels": {
-        "picture": "picture",
-        "format": "True story",
-        "source": "new",
-        "hook": "surprise",
-        "story": "power",
-        "topic": "sport",
-        "test": "music:B",
-        "why": "A new, very short story format, tried on something with no link to Christmas",
-        "seconds": 13.6
-      },
-      "type": "reel",
-      "video": "media/2026-12-27-marathon-by-car/reel.mp4",
-      "cover": "media/2026-12-27-marathon-by-car/cover.jpg",
-      "audio": {
-        "id": "675991622951253",
-        "title": "Back In Black",
-        "artist": "AC/DC"
-      },
-      "story": "media/2026-12-27-marathon-by-car/reel.mp4",
-      "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nPicture: the start of the race in St Louis, 30 August 1904. Photographer unknown.\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
-    },
-    {
-      "id": "2026-12-27-emu-war",
-      "title": "Guess first: the war Australia lost",
-      "when": "2026-12-27T23:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "Guess first",
-        "source": "plan",
-        "hook": "question",
-        "story": "war",
-        "topic": "war-spies",
-        "test": "music:B",
-        "opening": "moving",
-        "seconds": 10.9
-      },
-      "type": "reel",
-      "video": "media/2026-12-27-emu-war/reel.mp4",
-      "cover": "media/2026-12-27-emu-war/cover.jpg",
-      "audio": {
-        "id": "1724757909231222",
-        "title": "Avengers: Doomsday Theme",
-        "artist": "Vagda Music"
-      },
-      "story": "media/2026-12-27-emu-war/reel.mp4",
-      "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow"
-    },
-    {
-      "id": "2026-12-28-moon-hoax",
-      "title": "True story: life on the Moon",
-      "when": "2026-12-28T12:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "True story",
-        "source": "trend",
-        "hook": "surprise",
-        "story": "hoaxes",
-        "topic": "hoaxes",
-        "test": "music:A",
-        "why": "Follows the Christmas supermoon, and made-up news is always in the news",
-        "opening": "still",
-        "seconds": 14.0
-      },
-      "type": "reel",
-      "video": "media/2026-12-28-moon-hoax/reel.mp4",
-      "cover": "media/2026-12-28-moon-hoax/cover.jpg",
-      "story": "media/2026-12-28-moon-hoax/reel.mp4",
-      "caption": "Fake news is older than your great-great-grandparents. 🌕🦇\n\nIn August 1835, The Sun in New York reported that the astronomer Sir John Herschel had seen beavers walking upright and bat-winged people on the Moon. Six articles in all, every word invented. The writer is thought to have been a reporter called Richard Adams Locke.\n\nWho do you know who'd have believed it? Send it to them. 👇\n\nSources: Library of Congress; History.com; Linda Hall Library.\n\n#history #fakenews #moon #hoax #historyfacts"
     },
     {
       "id": "2026-12-28-did-you-know",
@@ -517,27 +263,6 @@
       ],
       "story": "media/2026-12-28-did-you-know/story.jpg",
       "caption": "131 years ago today, cinema began in a basement in Paris. 🎬\n\nAbout 35 people paid one franc each to watch ten films, none of them a full minute long. No, they didn't run from a train. Swipe to see what was really on.\n\nWhat was the last film you saw at the cinema? 👇\n\nPicture: a Lumière cinema poster by Marcellin Auzolle, 1896. It shows people laughing at one of that night's films.\n\nSources: Google Arts & Culture with La Cinémathèque française; Sotheby's; Hérodote; Martin Loiperdinger, \"Lumière's Arrival of the Train: Cinema's Founding Myth\" (2004); Visit Berlin.\n\n#history #historyfacts #didyouknow #cinema #filmhistory"
-    },
-    {
-      "id": "2026-12-28-newton-forger",
-      "title": "Guess first: the scientist who hunted forgers",
-      "when": "2026-12-28T23:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "Guess first",
-        "source": "plan",
-        "hook": "question",
-        "story": "rebels",
-        "topic": "crime-scandal",
-        "test": "music:A",
-        "opening": "moving",
-        "seconds": 10.9
-      },
-      "type": "reel",
-      "video": "media/2026-12-28-newton-forger/reel.mp4",
-      "cover": "media/2026-12-28-newton-forger/cover.jpg",
-      "story": "media/2026-12-28-newton-forger/reel.mp4",
-      "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nDid you guess it? Be honest 👇\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow"
     },
     {
       "id": "2026-12-29-guess-first",
@@ -873,7 +598,7 @@
         "topic": "everyday-life",
         "test": "music:A",
         "opening": "moving",
-        "seconds": 21.0
+        "seconds": 21
       },
       "type": "reel",
       "video": "media/2027-01-09-myth-vs-fact/reel.mp4",

@@ -98,7 +98,11 @@ module.exports = {
   },
   {
    "slug": "same-time",
-   "picture": { file: 'same-time-frankenstein.jpg', at: '50% 0%', shows: 'Victor Frankenstein runs from his creature. Drawn by Theodor von Holst for the 1831 edition of the book.' },
+   "picture": {
+    "file": "same-time-frankenstein.jpg",
+    "at": "50% 0%",
+    "shows": "Victor Frankenstein runs from his creature. Drawn by Theodor von Holst for the 1831 edition of the book."
+   },
    "story": "fame",
    "source": "trend",
    "why": "Christmas Eve, when everyone is singing it",
@@ -346,65 +350,20 @@ module.exports = {
    "caption": "The first instruments ever played in space were part of a Christmas prank. 🔔\n\nOn 16 December 1965, Tom Stafford told Mission Control that he could see an object \"going from north to south, probably in a polar orbit\". Then he and Wally Schirra played Jingle Bells, on a tiny harmonica and a set of bells they had taken aboard Gemini 6.\n\nBoth instruments are now in the Smithsonian.\n\nMerry Christmas! Who do you know who'd have done this? 👇\n\nSources: NASA; Smithsonian National Air and Space Museum; Guinness World Records.\n\n#history #spacehistory #nasa #christmas #jinglebells"
   },
   {
-   "slug": "dark-side",
-   "story": "rebels",
-   "source": "trend",
-   "why": "Christmas Day: the year it was against the law",
-   "hook": "surprise",
-   "topic": "religion-ritual",
-   "date": "2026-12-25",
-   "time": "19:00",
-   "format": "The dark side",
-   "title": "The dark side: when Christmas was against the law",
-   "kind": "post",
-   "week": "Christmas",
-   "slides": [
-    "<div class=\"kicker\">The dark side</div><h1>Christmas was once against the law.</h1><p class=\"big\">And people rioted to get it back.</p>",
-    "<h2>In 1647, England's Parliament abolished it.</h2><p>The Puritans were in charge. They said the Bible never told anyone to celebrate it, and people just used it to get drunk. Easter went too.</p>",
-    "<h2>Shops had to open on 25&nbsp;December.</h2><p>It was meant to be a normal working day. Decorating with holly and ivy was banned as well.</p>",
-    "<h2>Canterbury fought back.</h2><p>On Christmas Day 1647, the mayor tried to punish a shopkeeper for closing. A crowd gathered, and it turned into a riot. It's remembered as the Plum Pudding Riots.</p>",
-    "<div class=\"num\" style=\"font-size:240px\">5</div><h2>shillings: the fine for celebrating in Massachusetts.</h2><p>Puritans ran this American colony too. From 1659, anyone caught feasting or taking the day off could be fined. No record has been found of anyone being prosecuted.</p>",
-    "<h2>The party came back.</h2><p>England's ban ended when the monarchy returned in 1660. Massachusetts held out until 1681.</p>",
-    "<h2>Sources</h2><ul class=\"src\"><li>National Geographic: \"In 1647, Christmas was canceled, by Christians\"</li><li>Nottingham Trent University: \"The time Christmas was cancelled\"</li><li>RTÉ Brainstorm: \"The year Christmas was banned in Ireland and Britain\"</li><li>History.com: \"When Massachusetts Banned Christmas\"</li></ul>",
-    "<h1>Would you have risked it?</h1><p class=\"big\">Send this to the person who loves Christmas the most.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
-   ],
-   "caption": "Merry Christmas! In 1647, this was against the law. 🎄\n\nEngland's Parliament abolished Christmas, ordered the shops to open, and got a riot in Canterbury for its trouble. Twelve years later, Massachusetts brought in a fine for celebrating.\n\nWould you have kept Christmas in secret? 👇\n\nSources: National Geographic; Nottingham Trent University; RTÉ Brainstorm; History.com.\n\n#history #historyfacts #didyouknow #christmas #christmashistory"
-  },
-  {
-   "slug": "christmas-truce",
-   "picture": { file: 'christmas-truce.jpg', at: '50% 20%', shows: 'a German soldier with a Christmas tree, drawn by Frederic Villiers and printed in the Illustrated London News in January 1915.' },
-   "story": "war",
-   "source": "trend",
-   "why": "Christmas night: the best-known Christmas story of the First World War, told accurately",
-   "hook": "contrast",
-   "topic": "war-spies",
-   "date": "2026-12-25",
-   "time": "23:00",
-   "format": "Did you know?",
-   "title": "Did you know? The Christmas truce of 1914",
-   "kind": "post",
-   "week": "Christmas",
-   "slides": [
-    "<div class=\"kicker\">Did you know?</div><h1>On Christmas Eve 1914, enemies sang to each other.</h1>",
-    "<h2>It began with carols.</h2><p class=\"big\">Along parts of the Western Front, German and British soldiers sang to each other in the dark.</p>",
-    "<h2>In the morning, they climbed&nbsp;out.</h2><p class=\"big\">Men who had been shooting at each other met in no man's land. They shook hands, swapped small gifts and took photographs.</p>",
-    "<h2>They also buried their dead.</h2><p class=\"big\">For many, it was the first chance to bring in friends who had been killed between the lines.</p>",
-    "<h2>Was there a football match?</h2><p class=\"big\">There were kickabouts in a few places. The story of a proper match, won 3&#8209;2 by the Germans, is much harder to prove.</p>",
-    "<h2>It wasn't everywhere.</h2><p class=\"big\">In other places the fighting went on, and men were killed on Christmas Day. Commanders were furious, and it never happened on that scale again.</p>",
-    "<h1>Nobody ordered it.</h1><p class=\"big\">Send this to someone who'd like to know that tonight.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
-   ],
-   "caption": "Christmas 1914. Nobody ordered it, and the generals were furious.\n\nAlong parts of the Western Front, soldiers on both sides stopped fighting, sang, met in the middle and buried their dead. In other places the war went on as usual, and men died that day.\n\nDid anyone in your family ever talk about it? 👇\n\nSources: Imperial War Museums; National Geographic; Smithsonian Magazine.\n\n#history #christmastruce #ww1 #firstworldwar #christmas"
-  },
-  {
    "slug": "boxing-day",
-   "picture": { file: 'boxing-day.jpg', at: '10% 0%', down: 215, shows: '"Dempsey and Firpo", a painting by George Bellows of a real 1923 fight. Nothing to do with Boxing Day!' },
+   "picture": {
+    "file": "boxing-day.jpg",
+    "at": "10% 0%",
+    "down": 215,
+    "shows": "\"Dempsey and Firpo\", a painting by George Bellows of a real 1923 fight. Nothing to do with Boxing Day!"
+   },
    "story": "origins",
    "source": "trend",
    "why": "It's Boxing Day, and most of the world has no idea what that means",
    "hook": "question",
    "topic": "language",
    "date": "2026-12-26",
-   "time": "12:00",
+   "time": "19:00",
    "format": "Guess first",
    "title": "Guess first: why it's called Boxing Day",
    "kind": "reel",
@@ -442,283 +401,6 @@ module.exports = {
     "seed": 12261
    },
    "caption": "No gloves involved. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
-  },
-  {
-   "slug": "myth-vs-fact",
-   "story": "hoaxes",
-   "source": "trend",
-   "why": "Three things people will have repeated over Christmas dinner",
-   "hook": "myth",
-   "topic": "religion-ritual",
-   "date": "2026-12-26",
-   "time": "19:00",
-   "format": "Myth vs fact",
-   "title": "Myth vs fact: Christmas myths",
-   "kind": "reel",
-   "week": "Christmas",
-   "frames": [
-    [
-     2.4,
-     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag\">Myth</div><h2>Coca&#8209;Cola made Santa wear red.</h2>",
-     "myth"
-    ],
-    [
-     4.2,
-     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Santas in red suits were around for decades before Coke's famous 1931 adverts.</p>",
-     "fact"
-    ],
-    [
-     2.4,
-     "<div class=\"label\">Christmas myths · 2 of 3</div><div class=\"tag\">Myth</div><h2>The Bible says there were three wise men.</h2>",
-     "myth"
-    ],
-    [
-     4,
-     "<div class=\"label\">Christmas myths · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">It never gives a number. It mentions three gifts. It doesn't call them kings, either.</p>",
-     "fact"
-    ],
-    [
-     2.4,
-     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag\">Myth</div><h2>\"Xmas\" takes the Christ out of Christmas.</h2>",
-     "myth"
-    ],
-    [
-     4.8,
-     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">The X is Christ. In Greek, \"Christ\" starts with a letter that looks like an X.</p>",
-     "fact"
-    ]
-   ],
-   "music": {
-    "kind": "myth",
-    "seed": 1226
-   },
-   "caption": "Three Christmas myths, busted in 20 seconds. ⏱️\n\n1. Coca-Cola didn't put Santa in red. He was already wearing it.\n2. The Bible never says how many wise men there were.\n3. The X in Xmas is the Greek letter chi, for Christ.\n\nWhich one did someone tell you over Christmas dinner? Send it to them. 👇\n\nSources: Snopes; The Ferret; National Gallery of Art; Online Etymology Dictionary.\n\n#history #historyfacts #didyouknow #christmas #mythbusting",
-   "test": "music:A"
-  },
-  {
-   "slug": "boxing-day-1963",
-   "opening": "moving",
-   "story": "power",
-   "source": "trend",
-   "why": "Football fans everywhere are watching the Boxing Day games",
-   "hook": "surprise",
-   "topic": "sport",
-   "date": "2026-12-26",
-   "time": "23:00",
-   "format": "True story",
-   "title": "True story: 66 goals in one day",
-   "kind": "reel",
-   "test": "music:A",
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">True story</div><h1>One day of English football in 1963 had 66&nbsp;goals.</h1>",
-     "intro"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>In just 10&nbsp;matches.</h1>",
-     "twist1"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>One team won 10&#8209;1.</h1>",
-     "twist2"
-    ],
-    [
-     6.2,
-     "<div class=\"kicker\">True story</div><h2>Two days later, they lost.</h2><p class=\"big\">Fulham beat Ipswich 10&#8209;1 on Boxing Day. Then they met again, and Ipswich won 4&#8209;2.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 12262
-   },
-   "caption": "10 matches, 66 goals, one afternoon. ⚽\n\nOn Boxing Day 1963, England's top division averaged more than six goals a game. Fulham beat Ipswich 10-1, which is still Fulham's biggest league win. Two days later the same teams played again, and Ipswich won 4-2.\n\nWhat's the maddest score you've ever seen? 👇\n\nSources: ESPN; National Football Museum; FourFourTwo.\n\n#history #football #boxingday #footballhistory #soccer"
-  },
-  {
-   "slug": "marathon-by-car",
-   "picture": { file: 'marathon-by-car.jpg', at: '40% 60%', shows: 'the start of the race in St Louis, 30 August 1904. Photographer unknown.' },
-   "story": "power",
-   "source": "new",
-   "why": "A new, very short story format, tried on something with no link to Christmas",
-   "hook": "surprise",
-   "topic": "sport",
-   "date": "2026-12-27",
-   "time": "12:00",
-   "format": "True story",
-   "title": "True story: the marathon winner who took a car",
-   "kind": "reel",
-   "test": "music:B",
-   "audio": {
-    "id": "675991622951253",
-    "title": "Back In Black",
-    "artist": "AC/DC"
-   },
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">True story</div><h1>The first man to finish the 1904 Olympic marathon took a&nbsp;car.</h1>",
-     "intro"
-    ],
-    [
-     2,
-     "<div class=\"kicker\">True story</div><h1>For about 11&nbsp;miles.</h1>",
-     "twist1"
-    ],
-    [
-     2.6,
-     "<div class=\"kicker\">True story</div><h1>The real winner had been given rat&nbsp;poison.</h1>",
-     "twist2"
-    ],
-    [
-     6,
-     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">It was meant to keep him going. Thomas Hicks was helped over the line and still won gold.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 12271
-   },
-   "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
-  },
-  {
-   "slug": "emu-war",
-   "opening": "moving",
-   "story": "war",
-   "source": "plan",
-   "hook": "question",
-   "topic": "war-spies",
-   "date": "2026-12-27",
-   "time": "23:00",
-   "format": "Guess first",
-   "title": "Guess first: the war Australia lost",
-   "kind": "reel",
-   "test": "music:B",
-   "audio": {
-    "id": "1724757909231222",
-    "title": "Avengers: Doomsday Theme",
-    "artist": "Vagda Music"
-   },
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">Guess first</div><h1>Australia's army once lost a \"war\" to which animal?</h1><p class=\"big\">Answer in 3 seconds.</p>",
-     "q"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">3</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">2</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">1</div>",
-     "count"
-    ],
-    [
-     5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Emus.</h1><p class=\"big\">Soldiers came with machine guns to save the wheat. After a week, the army pulled out. Most emus were fine.</p>",
-     "reveal"
-    ]
-   ],
-   "music": {
-    "kind": "guess",
-    "seed": 12272
-   },
-   "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow"
-  },
-  {
-   "slug": "good-werewolf",
-   "opening": "moving",
-   "story": "rebels",
-   "source": "trend",
-   "why": "Werwulf, a film about a medieval werewolf, opened on Christmas Day and is being searched for in several countries",
-   "hook": "surprise",
-   "topic": "religion-ritual",
-   "date": "2026-12-26",
-   "time": "08:00",
-   "format": "True story",
-   "title": "True story: the werewolf who said he was one of the good ones",
-   "kind": "reel",
-   "test": "music:B",
-   "audio": {
-    "id": "963038759730365",
-    "title": "Eyes Without a Face (Instrumental)",
-    "artist": "Comme Un Coeur"
-   },
-   "openings": [
-    "This man said he was a good werewolf. A court had to decide.",
-    "A court once had to decide if a man was a werewolf.",
-    "He told the judges he'd been to hell. As a wolf.",
-    "In 1691, a werewolf gave evidence in court.",
-    "Would you believe a werewolf in court?"
-   ],
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">True story</div><h1>A man told a court he was a&nbsp;werewolf.</h1>",
-     "intro"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>One of the good ones, he&nbsp;said.</h1>",
-     "twist1"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>He fought the Devil in&nbsp;hell.</h1>",
-     "twist2"
-    ],
-    [
-     6.4,
-     "<div class=\"kicker\">True story</div><h2>To save the harvest.</h2><p class=\"big\">It was 1691, in what's now Latvia. Old Thiess was in his eighties. His sentence: a whipping and exile.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 16911
-   },
-   "caption": "He was only supposed to be a witness. 🐺\n\nThe new film Werwulf has everyone talking about werewolves, so here's one from the court records. In April 1691, a court in Livonia (now part of Latvia and Estonia) was looking into a theft from a church. One witness, an old man called Thiess, told the judges he was a werewolf. Werewolves like him, he said, went down to hell to fight the Devil and his sorcerers, so that the crops would grow.\n\nThe case ended in October 1692. The judges decided the Devil had fooled him, and he was sentenced to be flogged and banished.\n\nWho do you know who'd have tried this in court? Send it to them. 👇\n\nSources: Carlo Ginzburg and Bruce Lincoln, \"Old Thiess, a Livonian Werewolf\" (University of Chicago Press, 2020); Mental Floss; Amusing Planet.\n\n#history #werewolf #folklore #historyfacts #latvia"
-  },
-  {
-   "slug": "wonderful-life",
-   "story": "fame",
-   "source": "trend",
-   "why": "It's a Wonderful Life is 80 years old this week, and far more people than usual are reading about it",
-   "hook": "surprise",
-   "topic": "film-tv",
-   "date": "2026-12-26",
-   "time": "16:00",
-   "week": "Christmas",
-   "format": "Did you know?",
-   "title": "Did you know? The FBI and It's a Wonderful Life",
-   "kind": "post",
-   "openings": [
-    "An FBI memo accused a Christmas classic of a communist trick.",
-    "This Christmas film once worried the FBI.",
-    "The FBI had a file on a film about an angel.",
-    "Your favourite Christmas film was a flop.",
-    "A paperwork mistake gave us a Christmas classic."
-   ],
-   "slides": [
-    "<div class=\"kicker\">Did you know?</div><h1>The FBI once checked a Christmas film for communism.</h1><p class=\"big\">You may have watched it this week.</p>",
-    "<h2>It was It's a Wonderful&nbsp;Life.</h2><p class=\"big\">In the 1946 film, James Stewart plays a kind man who loses all hope. An angel shows him how much he matters.</p>",
-    "<h2>The trouble was the banker.</h2><p>The villain is Mr Potter, a rich and heartless old man. In 1947, an FBI memo said making a banker so hateful was a \"common trick used by Communists\".</p>",
-    "<h2>America was hunting for communists.</h2><p>The Cold War was starting, and the FBI was combing Hollywood films for hidden messages.</p><p class=\"big\">But nobody stopped this one being shown.</p>",
-    "<h2>The film had already lost money.</h2><p class=\"big\">It was up for five Oscars, including Best Picture. But too few people went to see it.</p>",
-    "<h2>Then somebody forgot the paperwork.</h2><p>In 1974, nobody renewed the film's copyright. American TV stations found they could show it for free.</p><p class=\"big\">So they did, every Christmas, for years.</p>",
-    "<h1>A mistake made it a classic.</h1><p class=\"big\">Which film do you watch every Christmas? Send this to whoever watches it with you.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
-   ],
-   "caption": "It's a Wonderful Life is 80 years old this week. The FBI wasn't a fan. 🎄\n\nIn 1947, an agent in Los Angeles reported that the film tried to make bankers look bad. The FBI never officially called it propaganda, and it stayed in cinemas. What really hurt it was the box office.\n\nIts second life came from a slip in 1974, when the copyright wasn't renewed and TV stations began showing it again and again. In the 1990s its old owners used their rights to the story and the music to take back control.\n\nWhat's the one film you have to watch every Christmas? 👇\n\nSources: Snopes; History.com; Library of Congress; Mental Floss; AFI Catalog.\n\n#history #itsawonderfullife #filmhistory #christmasmovies #historyfacts"
   }
  ]
 };

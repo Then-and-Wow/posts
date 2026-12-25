@@ -42,7 +42,9 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-**Times, five a day from 25 December 2026 (UK time):** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles). It was three a day (12:00, 19:00, 23:00) on 24 December.
+**How many a day (UK times):** five on 25 December 2026, which Instagram blocked as suspected spam. One a day from 26 December (19:00), two from 2 January 2027 (12:00 and 19:00), three from 9 January (12:00, 19:00 and 23:00). Three is the most until the page has a history. When New Year's Eve or New Year's Day has its main post at noon, that's the only one.
+
+**What each time catches:** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles).
 
 ## Kinds of story, and their colours
 
