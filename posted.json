@@ -81,6 +81,11 @@
     "at": "2026-12-25T16:01:03.008Z",
     "media_id": "18228417742345801",
     "permalink": "https://www.instagram.com/reel/DhYKDz_BqJS/",
-    "music": "ours"
+    "music": "ours",
+    "story": {
+      "status": "posted",
+      "at": "2026-12-25T16:01:40.162Z",
+      "media_id": "18116233874244211"
+    }
   }
 }
