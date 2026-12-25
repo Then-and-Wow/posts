@@ -9,7 +9,7 @@
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 1.5,
+        "age_days": 1.8,
         "likes": 2,
         "comments": 0,
         "views": 7,
@@ -25,7 +25,7 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 1.5,
+        "age_days": 1.8,
         "likes": 1,
         "comments": 0,
         "views": 3,
@@ -41,7 +41,7 @@
       "posted": "2026-12-24T12:01:01.109Z",
       "story": {},
       "latest": {
-        "age_days": 0.8,
+        "age_days": 1.1,
         "likes": 2,
         "comments": 0,
         "views": 14,
@@ -57,7 +57,7 @@
       "posted": "2026-12-24T19:01:16.215Z",
       "story": {},
       "latest": {
-        "age_days": 0.5,
+        "age_days": 0.8,
         "likes": 0,
         "comments": 0,
         "views": 5,
@@ -73,7 +73,7 @@
       "posted": "2026-12-24T23:01:27.994Z",
       "story": {},
       "latest": {
-        "age_days": 0.3,
+        "age_days": 0.6,
         "likes": 0,
         "comments": 0,
         "views": 23,
@@ -81,10 +81,42 @@
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 2765,
+        "ig_reels_avg_watch_time": 2880,
         "reels_skip_rate": 85
+      }
+    },
+    "2026-12-25-lead-tinsel": {
+      "posted": "2026-12-25T08:01:20.266Z",
+      "story": {},
+      "latest": {
+        "age_days": 0.3,
+        "likes": 0,
+        "comments": 0,
+        "views": 13,
+        "reach": 12,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 3302,
+        "reels_skip_rate": 75
+      }
+    },
+    "2026-12-25-christmas-ufo": {
+      "posted": "2026-12-25T12:01:04.708Z",
+      "story": {},
+      "latest": {
+        "age_days": 0.1,
+        "likes": 0,
+        "comments": 0,
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 0,
+        "reels_skip_rate": 0
       }
     }
   },
-  "updated": "2026-12-25T06:34:20.542Z"
+  "updated": "2026-12-25T14:08:20.756Z"
 }
