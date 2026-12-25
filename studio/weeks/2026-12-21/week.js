@@ -711,7 +711,7 @@ module.exports = {
     "<h2>It was It's a Wonderful&nbsp;Life.</h2><p class=\"big\">In the 1946 film, James Stewart plays a kind man who loses all hope. An angel shows him how much he matters.</p>",
     "<h2>The trouble was the banker.</h2><p>The villain is Mr Potter, a rich and heartless old man. In 1947, an FBI memo said making a banker so hateful was a \"common trick used by Communists\".</p>",
     "<h2>America was hunting for communists.</h2><p>The Cold War was starting, and the FBI was combing Hollywood films for hidden messages.</p><p class=\"big\">But nobody stopped this one being shown.</p>",
-    "<h2>The film had already lost money.</h2><p class=\"big\">It was up for five Oscars, including Best Picture. But it didn't earn back what it cost to make.</p>",
+    "<h2>The film had already lost money.</h2><p class=\"big\">It was up for five Oscars, including Best Picture. But too few people went to see it.</p>",
     "<h2>Then somebody forgot the paperwork.</h2><p>In 1974, nobody renewed the film's copyright. American TV stations found they could show it for free.</p><p class=\"big\">So they did, every Christmas, for years.</p>",
     "<h1>A mistake made it a classic.</h1><p class=\"big\">Which film do you watch every Christmas? Send this to whoever watches it with you.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
