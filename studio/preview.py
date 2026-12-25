@@ -18,6 +18,9 @@ posts, posted, page, e = load('schedule.json')['posts'], load('posted.json'), lo
 note = open(sys.argv[1]).read() if len(sys.argv) > 1 else '<p>Too early to say anything yet.</p>'
 now = datetime.now(timezone.utc)
 name = page.get('name', '@' + page['account'])
+pause = load('pause.json') if os.path.exists(os.path.join(ROOT, 'pause.json')) else {}
+back = datetime.fromisoformat(pause['at'].replace('Z', '+00:00')) + timedelta(days=7) if pause.get('at') else now
+stories = 'Every post is also shared as a story.' if back <= now else f'Stories are off until {back.day} {back:%B}, while we go gently after Instagram blocked a post.'
 
 CSS = """
 @import url("https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&display=swap");
@@ -70,5 +73,5 @@ open(f'{OUT}/index.html', 'w').write(f"""<!DOCTYPE html><html lang="en-GB"><head
 <meta name="claude:search" content="A preview of Instagram posts for {e(name)}, with the day, time, slides or video, and caption for each. Every post shown is scheduled and goes out automatically unless the owner objects.">
 <meta name="viewport" content="width=device-width"><style>{CSS}</style></head><body><header><div><h1>{e(name)}: coming up</h1>
 <p>The {len(waiting)} posts from {span} are scheduled and <b>go out automatically</b> unless you object. To stop one, ask Claude to pull it, at least two hours before it's due.</p>
-<p>Checked {now.day} {now:%B %Y}. Times are UK time. Every post is also shared as a story.</p></div></header><main>{out}</main></body></html>""")
+<p>Checked {now.day} {now:%B %Y}. Times are UK time. {stories}</p></div></header><main>{out}</main></body></html>""")
 print(f'{len(waiting)} waiting, {len(recent)} live. {len(os.listdir(OUT))} files in studio/preview/')
