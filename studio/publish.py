@@ -44,6 +44,9 @@ def labels(post, tags):
             sys.exit(f"{post['slug']}: say why in one line (the trend, the proof, or what's new about it), so we can check later whether that reason was any good")
         out['why'] = post['why']
     if post['kind'] == 'reel':
+        if post.get('opening', 'still') not in ('still', 'moving'):
+            sys.exit(f"{post['slug']}: opening should be 'moving' or left out, not {post['opening']!r}")
+        out['opening'] = post.get('opening', 'still')
         out['seconds'] = round(sum(f[0] for f in post['frames']), 1)
     else:
         out['slides'] = len(post['slides'])
@@ -93,6 +96,8 @@ def check_opening(post, scheduled):
     words = describe(head.group(1)).split() if head else []
     if len(words) > MAX_HEADLINE:
         sys.exit(f"{post['slug']}: the front slide's headline has {len(words)} words ({' '.join(words)}). Get it down to {MAX_HEADLINE} or fewer")
+    if re.match(r'(In|On)$', words[0] if words else '') and any(re.fullmatch(r'\d{3,4},?', w) for w in words[1:5]):
+        print(f"CHECK: {post['slug']} opens with a date ({' '.join(words[:4])}...). Start with the strange part and put the year later, unless the date is the surprise")
     if post.get('hook') == 'welcome' or (scheduled and scheduled['title'] == post['title']):
         return
     if len(set(post.get('openings') or [])) < 4:

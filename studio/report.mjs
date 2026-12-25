@@ -35,6 +35,7 @@ const rows = Object.entries(stats.posts).filter(([id]) => byId[id]?.labels && by
   return {
     id, at: Date.parse(s.posted), kind: p.type === 'reel' ? 'reel' : 'carousel', ...L, ready: !!s.d7, age: n.age_days,
     // Songs get withdrawn, so go by the music it really had.
+    ...(p.type === 'reel' && { opening: L.opening || 'still' }),
     ...(L.test?.startsWith('music:') && { test: posted[id]?.music === 'trending' ? 'music:B' : 'music:A' }),
     time: ((h) => (h < 10 ? 'morning' : h < 15 ? 'midday' : h < 18 ? 'afternoon' : h < 21 ? 'evening' : 'late'))(+new Date(s.posted).toLocaleString('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Europe/London' })),
     day: new Date(s.posted).toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'Europe/London' }),

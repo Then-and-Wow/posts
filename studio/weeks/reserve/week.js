@@ -3,6 +3,7 @@ module.exports = {
  "posts": [
   {
    "slug": "nobel-medals",
+   "opening": "moving",
    "story": "war",
    "source": "plan",
    "hook": "question",
@@ -75,7 +76,7 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">True story</div><h1>In 897, a dead pope was put on&nbsp;trial.</h1>",
+     "<div class=\"kicker\">True story</div><h1>A dead pope was once put on&nbsp;trial.</h1>",
      "intro"
     ],
     [
@@ -102,6 +103,7 @@ module.exports = {
   },
   {
    "slug": "fake-surgeon",
+   "opening": "moving",
    "story": "hoaxes",
    "source": "plan",
    "hook": "surprise",
@@ -122,7 +124,7 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">True story</div><h1>In 1951, a navy surgeon was caught by somebody's mother.</h1>",
+     "<div class=\"kicker\">True story</div><h1>A navy surgeon was caught by somebody's mother.</h1>",
      "intro"
     ],
     [
@@ -169,22 +171,22 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">Guess first</div><h1>In 1948, a 73&#8209;year&#8209;old won an Olympic medal. What for?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "<div class=\"kicker\">Guess first</div><h1>A 73&#8209;year&#8209;old once won an Olympic medal. What for?</h1><p class=\"big\">Answer in 3 seconds.</p>",
      "q"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In 1948, a 73&#8209;year&#8209;old won an Olympic medal. What for?</h3><div class=\"cd\">3</div>",
+     "<div class=\"kicker\">Guess first</div><h3>A 73&#8209;year&#8209;old once won an Olympic medal. What for?</h3><div class=\"cd\">3</div>",
      "count"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In 1948, a 73&#8209;year&#8209;old won an Olympic medal. What for?</h3><div class=\"cd\">2</div>",
+     "<div class=\"kicker\">Guess first</div><h3>A 73&#8209;year&#8209;old once won an Olympic medal. What for?</h3><div class=\"cd\">2</div>",
      "count"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In 1948, a 73&#8209;year&#8209;old won an Olympic medal. What for?</h3><div class=\"cd\">1</div>",
+     "<div class=\"kicker\">Guess first</div><h3>A 73&#8209;year&#8209;old once won an Olympic medal. What for?</h3><div class=\"cd\">1</div>",
      "count"
     ],
     [

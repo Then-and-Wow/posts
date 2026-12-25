@@ -56,6 +56,40 @@ function growHeadline(picture) {
   h.style.fontSize = size + 'px';
 }
 
+// `opening: 'moving'` on a Reel: the headline's words land one after another instead
+// of the first frame sitting still. The first two are there from the start, so it's
+// never blank, and it ends exactly like the still version. (These run inside the page.)
+const FPS = 30;
+function splitHeadline() {
+  const h = document.querySelector('.main h1,.main h2');
+  const walk = document.createTreeWalker(h, NodeFilter.SHOW_TEXT), nodes = [];
+  while (walk.nextNode()) nodes.push(walk.currentNode);
+  for (const n of nodes) {
+    const bits = document.createDocumentFragment();
+    for (const part of n.nodeValue.split(/([ \n]+)/)) {
+      if (!part) continue;
+      if (/^[ \n]+$/.test(part)) { bits.append(part); continue; }
+      const s = document.createElement('span');
+      s.className = 'word';
+      s.style.display = 'inline-block';
+      s.textContent = part;
+      bits.append(s);
+    }
+    n.replaceWith(bits);
+  }
+  return document.querySelectorAll('.word').length;
+}
+function moveTo(t) {
+  const words = [...document.querySelectorAll('.word')], gap = Math.min(0.11, 1 / words.length);
+  const show = (el, start) => {
+    const p = Math.max(0, Math.min(1, (t - start) / 0.16)), e = 1 - (1 - p) ** 3;
+    el.style.opacity = e;
+    el.style.transform = p === 1 ? '' : `translateY(${(1 - e) * 46}px) scale(${0.8 + 0.2 * e})`;
+  };
+  words.forEach((w, k) => show(w, k < 2 ? -1 : (k - 1) * gap));
+  document.querySelectorAll('.main > p').forEach((p) => show(p, words.length * gap));
+}
+
 // Music cue points come from the frame tags, so the sound follows the screen.
 function cues(post) {
   let t = 0;
@@ -88,6 +122,7 @@ function cues(post) {
     const items = reel ? post.frames.map((f) => f[1]) : post.slides;
     // With a picture, a countdown keeps the front exactly as it is and only the number changes.
     const front = new Set([0]);
+    let moves = 0;
     if (post.picture && reel) items.forEach((it, k) => {
       const n = it.match(/class="cd">(\d)</);
       if (!n) return;
@@ -107,6 +142,14 @@ function cues(post) {
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;
       await p.screenshot({ path: path.join(out, name) });
+      if (reel && k === 0 && post.opening === 'moving') {
+        const n = await p.evaluate(splitHeadline);
+        moves = Math.ceil((n * Math.min(0.11, 1 / n) + 0.16) * FPS);
+        for (let m = 0; m < moves; m++) {
+          await p.evaluate(moveTo, m / FPS);
+          await p.screenshot({ path: path.join(out, `move-${String(m).padStart(2, '0')}.png`) });
+        }
+      }
     }
     // The same opening as a tall picture, which the robot shares as a story.
     // (A Reel is already the right shape, so its story is the Reel itself.)
@@ -123,13 +166,15 @@ function cues(post) {
     }
     await p.close();
     if (reel) {
-      const list = post.frames.map((f, k) => `file 'frame-${String(k + 1).padStart(2, '0')}.png'\nduration ${f[0]}`).join('\n') + `\nfile 'frame-${String(post.frames.length).padStart(2, '0')}.png'\n`;
+      const opening = Array.from({ length: moves }, (_, m) => `file 'move-${String(m).padStart(2, '0')}.png'\nduration ${1 / FPS}\n`).join('');
+      const list = opening + post.frames.map((f, k) => `file 'frame-${String(k + 1).padStart(2, '0')}.png'\nduration ${k ? f[0] : f[0] - moves / FPS}`).join('\n') + `\nfile 'frame-${String(post.frames.length).padStart(2, '0')}.png'\n`;
       fs.writeFileSync(path.join(out, 'frames.txt'), list);
       const total = post.frames.reduce((s, f) => s + f[0], 0);
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'frames.txt',
         '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-profile:v', 'high',
         '-t', String(total), '-movflags', '+faststart', 'silent.mp4'], { cwd: out });
       fs.unlinkSync(path.join(out, 'frames.txt'));
+      for (let m = 0; m < moves; m++) fs.unlinkSync(path.join(out, `move-${String(m).padStart(2, '0')}.png`));
       fs.copyFileSync(path.join(out, 'frame-01.png'), path.join(out, 'cover.png'));
       const c = cues(post);
       if (c.some((x) => x === undefined)) problems.push(`${post.slug}: frames are missing the tags its music needs`);

@@ -90,6 +90,14 @@ export function judge(rows, topic) {
     const part = (name, f) => { const m = (a) => median(a.filter(f).map((r) => r.x).filter((v) => v != null)); return `${name} ${show(m(pics))}x vs ${show(m(plain))}x`; };
     found.push({ level: 0, text: `TEST RESULT   ${kind} pictures: ${c.p < CHANCE / 2 && (c.ma / c.mb >= 1.25 || c.mb / c.ma >= 1.25) ? (c.up ? 'pictures win' : 'plain wins') : 'no clear winner'}. Reach with ${show(c.ma)}x vs without ${show(c.mb)}x of the usual (${c.na} vs ${c.nb} posts); ${part('trend posts', (r) => r.source === 'trend')}, ${part('the rest', (r) => r.source !== 'trend')}` });
   }
+  // Moving or still first frame on Reels: judged on how many swipe away in the first 3 seconds.
+  {
+    const set = ready.filter((r) => r.opening && r.reach >= 10 && r.skipped != null);
+    const move = set.filter((r) => r.opening === 'moving'), still = set.filter((r) => r.opening === 'still');
+    const c = compare(move, still, 'skipped');
+    if (move.length < 10 || still.length < 10 || !c) { if (ready.some((r) => r.opening === 'moving')) found.push({ level: 0, text: `TEST RUNNING  reel openings: ${move.length} moving and ${still.length} still are a week old and reached 10 or more; needs 10 each` }); }
+    else found.push({ level: 0, text: `TEST RESULT   reel openings: ${c.p < CHANCE && Math.abs(c.ma - c.mb) >= 5 ? (c.up ? 'still wins' : 'moving wins') : 'no clear winner'}. Skipped in the first 3 seconds: moving ${show(c.ma)}% vs still ${show(c.mb)}% (${c.na} vs ${c.nb} posts)` });
+  }
   // One topic the owner wants an answer on (topic_test in page.json): also fixed in advance.
   for (const kind of topic ? ['carousel', 'reel'] : []) {
     const set = ready.filter((r) => r.kind === kind), mine = set.filter((r) => r.topic === topic), rest = set.filter((r) => r.topic !== topic);

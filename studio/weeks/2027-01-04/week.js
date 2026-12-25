@@ -155,6 +155,7 @@ module.exports = {
   },
   {
    "slug": "myth-vs-fact",
+   "opening": "moving",
    "story": "hoaxes",
    "source": "plan",
    "hook": "myth",

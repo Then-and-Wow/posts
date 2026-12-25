@@ -16,7 +16,7 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">True story</div><h1>In 1835, a New York newspaper reported life on the&nbsp;Moon.</h1>",
+     "<div class=\"kicker\">True story</div><h1>A New York newspaper once reported life on the&nbsp;Moon.</h1>",
      "intro"
     ],
     [
@@ -31,7 +31,7 @@ module.exports = {
     ],
     [
      6.2,
-     "<div class=\"kicker\">True story</div><h2>It was all made up.</h2><p class=\"big\">New York's Sun ran six stories and named a real scientist. He knew nothing about it.</p>",
+     "<div class=\"kicker\">True story</div><h2>It was all made up.</h2><p class=\"big\">In 1835, the Sun ran six stories and named a real scientist. He knew nothing about it.</p>",
      "explain"
     ]
    ],
@@ -69,6 +69,7 @@ module.exports = {
   },
   {
    "slug": "newton-forger",
+   "opening": "moving",
    "story": "rebels",
    "source": "plan",
    "hook": "question",
@@ -114,6 +115,7 @@ module.exports = {
   },
   {
    "slug": "guess-first",
+   "opening": "moving",
    "picture": { file: 'guess-first-october.jpg', at: '0% 0%', down: 215, shows: '"The Bolshevik", painted by Boris Kustodiev in 1920.' },
    "story": "rebels",
    "source": "plan",
@@ -239,8 +241,8 @@ module.exports = {
    "title": "The dark side: the Soviet Union abolished the weekend",
    "kind": "post",
    "slides": [
-    "<div class=\"kicker\">The dark side</div><h1>In 1929, the Soviet Union abolished the weekend.</h1>",
-    "<h2>The week became five days long.</h2><p>Four days of work, then one day off. The goal: factories that never stopped.</p>",
+    "<div class=\"kicker\">The dark side</div><h1>The Soviet Union once abolished the weekend.</h1>",
+    "<h2>In 1929, the week became five days long.</h2><p>Four days of work, then one day off. The goal: factories that never stopped.</p>",
     "<h2>Every worker was put in a group.</h2><div class=\"card\"><div class=\"sg\">\n  <div></div><div class=\"hd\">DAY 1</div><div class=\"hd\">DAY 2</div><div class=\"hd\">DAY 3</div><div class=\"hd\">DAY 4</div><div class=\"hd\">DAY 5</div>\n  <div>Group 1</div><div class=\"off\">OFF</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div>Group 2</div><div class=\"w1\"></div><div class=\"off\">OFF</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div>Group 3</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"off\">OFF</div><div class=\"w1\"></div><div class=\"w1\"></div><div>Group 4</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"off\">OFF</div><div class=\"w1\"></div><div>Group 5</div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"w1\"></div><div class=\"off\">OFF</div>\n</div></div><p class=\"sm\">Each group, marked by a colour or a symbol, had its own day off. On any day, about a fifth of workers were off.</p>",
     "<h2>Families lost their day off together.</h2><p>If your partner was in a different group, you almost never had the same day off. Seeing friends and family got much harder.</p>",
     "<h2>No shared Sunday.</h2><p>That also made going to church harder, which suited a government that was hostile to religion.</p>",
@@ -252,6 +254,7 @@ module.exports = {
   },
   {
    "slug": "myth-vs-fact",
+   "opening": "moving",
    "story": "hoaxes",
    "source": "plan",
    "hook": "myth",

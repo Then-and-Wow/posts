@@ -497,6 +497,7 @@ module.exports = {
   },
   {
    "slug": "boxing-day-1963",
+   "opening": "moving",
    "story": "power",
    "source": "trend",
    "why": "Football fans everywhere are watching the Boxing Day games",
@@ -585,6 +586,7 @@ module.exports = {
   },
   {
    "slug": "emu-war",
+   "opening": "moving",
    "story": "war",
    "source": "plan",
    "hook": "question",
@@ -603,22 +605,22 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">Guess first</div><h1>In 1932, Australia's army lost a \"war\" to which animal?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "<div class=\"kicker\">Guess first</div><h1>Australia's army once lost a \"war\" to which animal?</h1><p class=\"big\">Answer in 3 seconds.</p>",
      "q"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In 1932, Australia's army lost a \"war\" to which animal?</h3><div class=\"cd\">3</div>",
+     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">3</div>",
      "count"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In 1932, Australia's army lost a \"war\" to which animal?</h3><div class=\"cd\">2</div>",
+     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">2</div>",
      "count"
     ],
     [
      0.8,
-     "<div class=\"kicker\">Guess first</div><h3>In 1932, Australia's army lost a \"war\" to which animal?</h3><div class=\"cd\">1</div>",
+     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">1</div>",
      "count"
     ],
     [
@@ -635,6 +637,7 @@ module.exports = {
   },
   {
    "slug": "good-werewolf",
+   "opening": "moving",
    "story": "rebels",
    "source": "trend",
    "why": "Werwulf, a film about a medieval werewolf, opened on Christmas Day and is being searched for in several countries",
@@ -661,7 +664,7 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">True story</div><h1>In 1691, a man told a court he was a&nbsp;werewolf.</h1>",
+     "<div class=\"kicker\">True story</div><h1>A man told a court he was a&nbsp;werewolf.</h1>",
      "intro"
     ],
     [
@@ -676,7 +679,7 @@ module.exports = {
     ],
     [
      6.4,
-     "<div class=\"kicker\">True story</div><h2>To save the harvest.</h2><p class=\"big\">Old Thiess was in his eighties and lived in what's now Latvia. His sentence: a whipping and exile.</p>",
+     "<div class=\"kicker\">True story</div><h2>To save the harvest.</h2><p class=\"big\">It was 1691, in what's now Latvia. Old Thiess was in his eighties. His sentence: a whipping and exile.</p>",
      "explain"
     ]
    ],

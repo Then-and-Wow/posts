@@ -292,6 +292,7 @@
         "topic": "religion-ritual",
         "test": "music:B",
         "why": "Werwulf, a film about a medieval werewolf, opened on Christmas Day and is being searched for in several countries",
+        "opening": "moving",
         "seconds": 14.2
       },
       "type": "reel",
@@ -396,6 +397,7 @@
         "topic": "sport",
         "test": "music:A",
         "why": "Football fans everywhere are watching the Boxing Day games",
+        "opening": "moving",
         "seconds": 14.0
       },
       "type": "reel",
@@ -442,6 +444,7 @@
         "story": "war",
         "topic": "war-spies",
         "test": "music:B",
+        "opening": "moving",
         "seconds": 10.9
       },
       "type": "reel",
@@ -468,6 +471,7 @@
         "topic": "hoaxes",
         "test": "music:A",
         "why": "Follows the Christmas supermoon, and made-up news is always in the news",
+        "opening": "still",
         "seconds": 14.0
       },
       "type": "reel",
@@ -526,6 +530,7 @@
         "story": "rebels",
         "topic": "crime-scandal",
         "test": "music:A",
+        "opening": "moving",
         "seconds": 10.9
       },
       "type": "reel",
@@ -546,6 +551,7 @@
         "story": "rebels",
         "topic": "calendar-time",
         "test": "music:B",
+        "opening": "moving",
         "seconds": 10.9
       },
       "type": "reel",
@@ -639,8 +645,8 @@
         "media/2027-01-01-dark-side/08.jpg"
       ],
       "alt": [
-        "The dark side In 1929, the Soviet Union abolished the weekend.",
-        "The week became five days long. Four days of work, then one day off. The goal: factories that never stopped.",
+        "The dark side The Soviet Union once abolished the weekend.",
+        "In 1929, the week became five days long. Four days of work, then one day off. The goal: factories that never stopped.",
         "Every worker was put in a group. DAY 1 DAY 2 DAY 3 DAY 4 DAY 5 Group 1 OFF Group 2 OFF Group 3 OFF Group 4 OFF Group 5 OFF Each group, marked by a colour or a symbol, had its own day off. On any day, about a fifth of workers were off.",
         "Families lost their day off together. If your partner was in a different group, you almost never had the same day off. Seeing friends and family got much harder.",
         "No shared Sunday. That also made going to church harder, which suited a government that was hostile to religion.",
@@ -663,6 +669,7 @@
         "story": "hoaxes",
         "topic": "calendar-time",
         "test": "music:A",
+        "opening": "moving",
         "seconds": 20.2
       },
       "type": "reel",
@@ -865,6 +872,7 @@
         "story": "hoaxes",
         "topic": "everyday-life",
         "test": "music:A",
+        "opening": "moving",
         "seconds": 21.0
       },
       "type": "reel",
