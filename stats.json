@@ -2,13 +2,14 @@
   "_about": "How each post is doing, collected daily by scripts/stats.mjs. d3, d7 and d28 are readings at 3, 7 and 28 days old, so posts can be compared fairly.",
   "followers": {
     "2026-12-23": 0,
-    "2026-12-24": 0
+    "2026-12-24": 0,
+    "2026-12-25": 0
   },
   "posts": {
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 1.1,
+        "age_days": 1.5,
         "likes": 2,
         "comments": 0,
         "views": 7,
@@ -24,7 +25,7 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 1.1,
+        "age_days": 1.5,
         "likes": 1,
         "comments": 0,
         "views": 3,
@@ -40,34 +41,50 @@
       "posted": "2026-12-24T12:01:01.109Z",
       "story": {},
       "latest": {
-        "age_days": 0.4,
+        "age_days": 0.8,
         "likes": 2,
         "comments": 0,
-        "views": 8,
-        "reach": 6,
+        "views": 14,
+        "reach": 12,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5146,
-        "reels_skip_rate": 50
+        "ig_reels_avg_watch_time": 3619,
+        "reels_skip_rate": 66.7
       }
     },
     "2026-12-24-same-time": {
       "posted": "2026-12-24T19:01:16.215Z",
       "story": {},
       "latest": {
-        "age_days": 0.1,
+        "age_days": 0.5,
         "likes": 0,
         "comments": 0,
-        "views": 2,
-        "reach": 0,
+        "views": 5,
+        "reach": 4,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 0,
-        "reels_skip_rate": 0
+        "ig_reels_avg_watch_time": 4307,
+        "reels_skip_rate": 75
+      }
+    },
+    "2026-12-24-columbus-moon": {
+      "posted": "2026-12-24T23:01:27.994Z",
+      "story": {},
+      "latest": {
+        "age_days": 0.3,
+        "likes": 0,
+        "comments": 0,
+        "views": 23,
+        "reach": 19,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 2765,
+        "reels_skip_rate": 85
       }
     }
   },
-  "updated": "2026-12-24T21:00:30.323Z"
+  "updated": "2026-12-25T06:34:20.542Z"
 }
