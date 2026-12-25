@@ -77,8 +77,10 @@
     }
   },
   "2026-12-25-kipling-speech": {
-    "status": "publishing",
-    "at": "2026-12-25T16:00:15.905Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2026-12-25T16:01:03.008Z",
+    "media_id": "18228417742345801",
+    "permalink": "https://www.instagram.com/reel/DhYKDz_BqJS/",
+    "music": "ours"
   }
 }
