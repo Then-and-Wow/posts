@@ -3,16 +3,17 @@
   "followers": {
     "2026-12-23": 0,
     "2026-12-24": 0,
-    "2026-12-25": 0
+    "2026-12-25": 0,
+    "2026-12-26": 0
   },
   "posts": {
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 1.8,
+        "age_days": 2.5,
         "likes": 2,
         "comments": 0,
-        "views": 7,
+        "views": 9,
         "reach": 2,
         "saved": 0,
         "shares": 0,
@@ -25,10 +26,10 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 1.8,
+        "age_days": 2.5,
         "likes": 1,
         "comments": 0,
-        "views": 3,
+        "views": 5,
         "reach": 2,
         "saved": 0,
         "shares": 0,
@@ -41,82 +42,98 @@
       "posted": "2026-12-24T12:01:01.109Z",
       "story": {},
       "latest": {
-        "age_days": 1.1,
+        "age_days": 1.8,
         "likes": 2,
         "comments": 0,
-        "views": 14,
+        "views": 16,
         "reach": 12,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3619,
-        "reels_skip_rate": 66.7
+        "ig_reels_avg_watch_time": 3366,
+        "reels_skip_rate": 71.4
       }
     },
     "2026-12-24-same-time": {
       "posted": "2026-12-24T19:01:16.215Z",
       "story": {},
       "latest": {
-        "age_days": 0.8,
-        "likes": 0,
+        "age_days": 1.5,
+        "likes": 2,
         "comments": 0,
-        "views": 5,
-        "reach": 4,
+        "views": 7,
+        "reach": 6,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4307,
-        "reels_skip_rate": 75
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 3478,
+        "reels_skip_rate": 83.3
       }
     },
     "2026-12-24-columbus-moon": {
       "posted": "2026-12-24T23:01:27.994Z",
       "story": {},
       "latest": {
-        "age_days": 0.6,
-        "likes": 0,
+        "age_days": 1.3,
+        "likes": 2,
         "comments": 0,
-        "views": 23,
-        "reach": 19,
+        "views": 33,
+        "reach": 26,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 2880,
-        "reels_skip_rate": 85
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 2976,
+        "reels_skip_rate": 85.2
       }
     },
     "2026-12-25-lead-tinsel": {
       "posted": "2026-12-25T08:01:20.266Z",
       "story": {},
       "latest": {
-        "age_days": 0.3,
-        "likes": 0,
+        "age_days": 0.9,
+        "likes": 2,
         "comments": 0,
-        "views": 13,
-        "reach": 12,
+        "views": 15,
+        "reach": 14,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3302,
-        "reels_skip_rate": 75
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 3028,
+        "reels_skip_rate": 78.6
       }
     },
     "2026-12-25-christmas-ufo": {
       "posted": "2026-12-25T12:01:04.708Z",
       "story": {},
       "latest": {
-        "age_days": 0.1,
-        "likes": 0,
+        "age_days": 0.8,
+        "likes": 2,
         "comments": 0,
-        "views": 0,
-        "reach": 0,
+        "views": 10,
+        "reach": 10,
         "saved": 0,
         "shares": 0,
-        "total_interactions": 0,
-        "ig_reels_avg_watch_time": 0,
-        "reels_skip_rate": 0
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 1265,
+        "reels_skip_rate": 100
+      }
+    },
+    "2026-12-25-kipling-speech": {
+      "posted": "2026-12-25T16:01:03.008Z",
+      "story": {},
+      "latest": {
+        "age_days": 0.6,
+        "likes": 2,
+        "comments": 0,
+        "views": 2,
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 1571,
+        "reels_skip_rate": 100
       }
     }
   },
-  "updated": "2026-12-25T14:08:20.756Z"
+  "updated": "2026-12-26T06:18:13.901Z"
 }
