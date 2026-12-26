@@ -71,6 +71,7 @@ if (stats.permission_warned) console.log('WARNING: the Instagram key isn\'t allo
 if (last) console.log(`Followers: ${last[1]} (7 days: ${back(7)}, 28 days: ${back(28)})`);
 // The followers that open each way of being paid (see "The goal" in PLAYBOOK.md).
 const DOORS = [[500, 'Instagram Gifts'], [1000, 'something in the bio that earns'], [10000, "Instagram Subscriptions and TikTok's rewards"], [20000, "Facebook's Creator Fast Track"]];
+if (last && last[1] >= 18000) console.log('TELL THE OWNER: Facebook is about to open. They are waiting for us to say when (see "The goal" in PLAYBOOK.md).');
 if (last) {
   const next = DOORS.find(([n]) => n > last[1]);
   console.log(next ? `NEXT MONEY DOOR: ${next[1]}, at about ${next[0].toLocaleString('en-GB')} followers (${(next[0] - last[1]).toLocaleString('en-GB')} to go)` : 'Every follower door is open. Check which ones we use.');

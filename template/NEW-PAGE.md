@@ -9,8 +9,8 @@ For Claude, when the owner asks for a new page. Each page is its own folder on G
 3. **Make it this page's own:** `PAGE.md`, `page.json` (including the YouTube searches and Instagram pages to watch; the keys are shared, so there's nothing new to set up), `theme.css` and the logo in `build.js`, the topics in `tags.json`, `README.md`, `index.html`, and the account and `media_base` in `schedule.json`. Reset `posted.json` to `{}`; empty `used-facts.md`; delete `stats.json`, `trends.json`, `audio.json`, `token.enc` and `state.json`.
 4. **Carry over what we've learned.** Copy other pages' "proven" items into the new `learnings.md` as *hunches*. A different audience may not agree, so they're tests, not rules.
 5. **Fill `bank.json`** with 4 weeks of checked ideas, not 6 months. The scout and the numbers will do the rest.
-6. **Make the first week** and a "Start here" post to pin. Show the owner before it goes live.
-7. **Owner's part, about 20 minutes:** create the Instagram professional account; add it to the same Meta app and generate its key; add the two secrets; switch on GitHub Pages.
+6. **Make the first week,** with the told-story format from day one if it's working on another page, and a "Start here" post to pin. Show the owner before it goes live.
+7. **Owner's part, about 20 minutes:** create the Instagram professional account (one new account at a time, a week or more apart, because a burst of new accounts from one phone can look like spam); make an empty Facebook page and connect it, posting nothing there (see "The goal" in the playbook for why); add the account to the same Meta app and generate its key; add the two secrets; switch on GitHub Pages.
 8. **Scheduled runs:** copy the tasks from the first page (weekly, Sunday and, if it posts more than once a day, daily), at a different hour, with the new folder attached. Stories, descriptions, trending music, trial Reels and on-time posting come with the engine: there's nothing to set up.
 9. **Check** with a dry run before the first post.
 
