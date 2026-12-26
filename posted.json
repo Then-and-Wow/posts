@@ -117,8 +117,10 @@
     "warned": "Instagram said: Application request limit reached / We restrict certain activity to protect our community. Tell us if you think that we've made a mistake. (code 4/2207051)"
   },
   "2026-12-26-myth-vs-fact": {
-    "status": "publishing",
-    "at": "2026-12-26T19:00:15.654Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2026-12-26T19:00:53.659Z",
+    "media_id": "17902006728616646",
+    "permalink": "https://www.instagram.com/reel/DhbDczPRCXt/",
+    "music": "ours"
   }
 }
