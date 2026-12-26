@@ -189,7 +189,11 @@ async function main() {
       log(`Meta's hourly allowance for apps: ${used.length ? used.join(', ').replace(/"/g, '') + ' (percent used, and minutes to wait)' : 'not reported'}.`);
       try {
         const on = await live(uid, token, 30);
-        log(`On the page now (${on.length} newest):\n` + on.map((m) => `  ${ukTime(m.timestamp)}  ${m.media_type}  ${m.permalink}  ${(m.caption || '').split('\n')[0].slice(0, 70)}`).join('\n'));
+        const rows = await Promise.all(on.slice(0, 12).map(async (m) => {
+          const n = await ig('GET', `/${m.id}/insights`, { metric: 'reach,views,likes' }, token).then((r) => r.data.map((x) => `${x.name} ${x.values?.[0]?.value ?? x.total_value?.value}`).join(', '), (e) => e.message.slice(0, 80));
+          return `  ${ukTime(m.timestamp)}  ${m.media_type}  ${m.id}  ${m.permalink}  ${n}  ${(m.caption || '').split('\n')[0].slice(0, 50)}`;
+        }));
+        log(`On the page now (the newest ${rows.length}):\n` + rows.join('\n'));
         const twice = on.filter((m, k) => m.caption && on.findIndex((o) => same(o.caption, m.caption)) < k);
         if (twice.length) problem(`These are on the page more than once: ${twice.map((m) => m.permalink).join(', ')}`);
       } catch (e) { log(`Couldn't list what's on the page: ${e.message}`); }
