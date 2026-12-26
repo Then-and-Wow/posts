@@ -95,8 +95,10 @@
     "error": "Instagram said: Application request limit reached"
   },
   "2026-12-26-good-werewolf": {
-    "status": "publishing",
-    "at": "2026-12-26T08:00:17.822Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2026-12-26T08:01:48.375Z",
+    "media_id": "18112690132967899",
+    "permalink": "https://www.instagram.com/reel/DhZ4BbKiajE/",
+    "music": "trending"
   }
 }
