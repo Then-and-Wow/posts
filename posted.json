@@ -109,8 +109,9 @@
     "music": "ours"
   },
   "2026-12-26-wonderful-life": {
-    "status": "publishing",
-    "at": "2026-12-26T16:00:14.786Z",
-    "attempts": 1
+    "status": "held",
+    "at": "2026-12-26T16:00:58.962Z",
+    "attempts": 1,
+    "error": "Instagram said: Application request limit reached / We restrict certain activity to protect our community. Tell us if you think that we've made a mistake. (code 4/2207051)"
   }
 }
