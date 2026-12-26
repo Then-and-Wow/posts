@@ -243,11 +243,11 @@ def main():
                 sys.exit(f"{day} has {len(pics)} posts with a picture on the front ({', '.join(pics)}). One a day, or the comparison means nothing")
             if not pics:
                 print(f'CHECK: no post on {day} has a picture on the front yet')
-        want, times = PAGE.get('carousels_a_day'), [d['times'] for d in PAGE['posts_a_day'] if d['from'] <= day]
-        that_day = [p for pid, p in by_id.items() if pid.startswith(day)]
-        swipes = sum(p['type'] == 'carousel' for p in that_day)
-        if want is not None and times and len(times[-1]) > 1 and day >= PAGE.get('no_carousels_until', '') and (swipes > want or (len(that_day) >= len(times[-1]) and swipes < want)):
-            print(f'CHECK: {day} has {swipes} swipe post(s) out of {len(that_day)}; aim for {want}, the rest Reels')
+        monday = datetime.fromisoformat(day) - timedelta(days=datetime.fromisoformat(day).weekday())
+        week = {f'{monday + timedelta(days=k):%Y-%m-%d}' for k in range(7)}
+        want, swipes = PAGE.get('carousels_a_week'), sum(p['type'] == 'carousel' and pid[:10] in week for pid, p in by_id.items())
+        if want is not None and swipes > want:
+            print(f'CHECK: {swipes} swipe posts in the week of {day}; {want} at most, the rest Reels')
     sched['posts'] = sorted(by_id.values(), key=lambda p: datetime.fromisoformat(p['when']))
     with open(sched_path, 'w') as f:
         json.dump(sched, f, indent=2, ensure_ascii=False)

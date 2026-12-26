@@ -22,16 +22,13 @@
   },
   "limits": { "grim": 2 },
   "stories_a_week": 4,
-  "carousels_a_day": 1,
+  "carousels_a_week": 2,
   "no_carousels_until": "2027-01-12",
   "trial_from_followers": 200,
   "pictures_from": "2026-12-24",
   "posts_a_day": [
     { "from": "2026-12-24", "times": ["12:00", "19:00", "23:00"] },
-    { "from": "2026-12-25", "times": ["08:00", "12:00", "16:00", "19:00", "23:00"] },
-    { "from": "2026-12-28", "times": ["19:00"] },
-    { "from": "2027-01-04", "times": ["12:00", "19:00"] },
-    { "from": "2027-01-11", "times": ["12:00", "19:00", "23:00"] }
+    { "from": "2026-12-25", "times": ["08:00", "12:00", "16:00", "19:00", "23:00"] }
   ],
   "new_slot_from": "2027-01-11",
   "topic_test": "film-tv"

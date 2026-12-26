@@ -15,6 +15,8 @@ const byWhen = (a, b) => Date.parse(a.when) - Date.parse(b.when);
 const label = (p) => `"${p.title}" (${ukTime(p.when)})`;
 const save = (msg, ...also) => { writeJSON('posted.json', posted); if (!DRY) commitPush(['posted.json', ...also], msg); };
 const pause = (why) => { const p = nextPause(readPause(), why); writeJSON('pause.json', p); return p; };
+// Instagram called it spam but put it up all the same: note it, and carry on.
+const flag = (why) => writeJSON('pause.json', { ...readPause(), flagged: iso(), why });
 
 // Finds a web address for a file that Instagram will accept. New files take a
 // minute or two to appear, so a check gives them time before calling it a problem.
@@ -116,8 +118,9 @@ async function shareStory(p, uid, token) {
   } catch (e) {
     log(`::warning::The post is up, but its story didn't go out: ${e.message}`);
     if (e.blocked) {
-      problem(`${label(p)} is up, but Instagram blocked its story because it suspects spam. The robot won't post again until ${ukTime(pause(e.message).until)}. Send this to Claude, and check Account Status in the Instagram app.`);
-      return { status: 'failed', at: iso(), error: e.message, paused: true };
+      flag(e.message);
+      log('No more stories for a week. Posts carry on.');
+      return { status: 'failed', at: iso(), error: e.message, flagged: true };
     }
     return { status: 'failed', at: iso(), error: e.message };
   }
@@ -141,6 +144,27 @@ async function wentUpAnyway(p, uid, token) {
   return null;
 }
 
+// A post that was refused may still turn up a little later. Keep looking for six
+// hours, and if it's there, put the record straight and end the pause it caused.
+async function lookAgain() {
+  const missing = sched.posts.filter((p) => posted[p.id]?.error && ['held', 'needs-check'].includes(posted[p.id].status) && Date.now() - Date.parse(posted[p.id].at) < 6 * 36e5);
+  if (!missing.length) return;
+  try {
+    const { token, uid } = await getToken();
+    const on = await live(uid, token, 30);
+    for (const p of missing) {
+      const m = on.find((x) => same(x.caption, p.caption) && Date.parse(x.timestamp) > Date.parse(p.when) - 36e5);
+      if (!m) continue;
+      const was = posted[p.id];
+      posted[p.id] = { status: 'posted', at: iso(Date.parse(m.timestamp)), media_id: m.id, permalink: m.permalink, warned: was.error };
+      const z = readPause();
+      if (was.status === 'held' && z.until) writeJSON('pause.json', { ...z, until: iso(), flagged: z.at, times: Math.max(0, (z.times || 1) - 1) });
+      save(`${p.id} did go up after all`, ...(z.until ? ['pause.json'] : []));
+      log(`${label(p)} did go up after all, so posting carries on: ${m.permalink}`);
+    }
+  } catch (e) { log(`Couldn't look again for ${missing.map((p) => p.id).join(', ')}: ${e.message}`); }
+}
+
 async function main() {
   const errs = validateSchedule(sched);
   if (errs.length) { errs.forEach((e) => problem('Schedule problem: ' + e)); return; }
@@ -158,6 +182,7 @@ async function main() {
     }
   }
 
+  if (!DRY) await lookAgain();
   const waiting = sched.posts.filter((p) => p.auto !== false && (!status(p) || status(p) === 'retry')).sort(byWhen);
   const due = waiting.filter((p) => Date.parse(p.when) <= now);
 
@@ -283,7 +308,7 @@ async function main() {
       const { until, times } = pause(e.message);
       posted[p.id] = { status: 'held', at: iso(), attempts, error: e.message };
       save(`${p.id}: Instagram blocked it, pausing`, 'pause.json');
-      return problem(`Instagram blocked ${label(p)} because it suspects spam${times > 1 ? ` (block number ${times} in two weeks)` : ''}. The robot won't try again until ${ukTime(until)}, because trying again makes it worse. Send this to Claude, and check Account Status in the Instagram app.`);
+      return problem(`${label(p)} really didn't go up: it isn't on the page, and Instagram says it suspects spam${times > 1 ? ` (block number ${times} in two weeks)` : ''}. The robot won't try again until ${ukTime(until)}, because trying again makes it worse. Send this to Claude, and check Account Status in the Instagram app.`);
     }
     if (e.busy) {
       // Not this post's fault, so it doesn't count as one of its three tries.
@@ -315,10 +340,9 @@ async function main() {
     const up = await wentUpAnyway(p, uid, token);
     if (up) {
       posted[p.id] = { status: 'posted', at: iso(), media_id: up.id, permalink: up.permalink, ...(p.music && { music: p.music }), warned: e.message };
-      const until = e.blocked && pause(e.message).until;
-      save(`Posted ${p.id}, with a warning`, ...(until ? ['pause.json'] : []));
-      if (!until) return log(`It went up all the same: ${up.permalink}`);
-      return problem(`${label(p)} is on the page, but Instagram warned that it looks like spam. Nothing more goes out until ${ukTime(until)}. Send this to Claude, and check Account Status in the Instagram app.`);
+      if (e.blocked) flag(e.message);
+      save(`Posted ${p.id}, with a warning`, ...(e.blocked ? ['pause.json'] : []));
+      return log(`${e.blocked ? '::warning::Instagram called it spam, but it' : 'It'} went up all the same: ${up.permalink}`);
     }
     if (e.network) {
       // We don't know whether Instagram got it, so don't risk a double post.
@@ -335,7 +359,7 @@ async function main() {
   if (p.story && !p.trial && easingBack()) log('No story this time: going gently for a week after a block.');
   else if (p.story && !p.trial) {
     posted[p.id].story = await shareStory(p, uid, token);
-    save(`Story for ${p.id}`, ...(posted[p.id].story.paused ? ['pause.json'] : []));
+    save(`Story for ${p.id}`, ...(posted[p.id].story.flagged ? ['pause.json'] : []));
   }
   log(`Posted: ${info.permalink || media.id}`);
   if (p.note) log('Reminder: ' + p.note);

@@ -511,6 +511,311 @@ module.exports = {
     "<h1>A mistake made it a classic.</h1><p class=\"big\">Which film do you watch every Christmas? Send this to whoever watches it with you.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
    "caption": "It's a Wonderful Life is 80 years old this week. The FBI wasn't a fan. 🎄\n\nIn 1947, an agent in Los Angeles reported that the film tried to make bankers look bad. The FBI never officially called it propaganda, and it stayed in cinemas. What really hurt it was the box office.\n\nIts second life came from a slip in 1974, when the copyright wasn't renewed and TV stations began showing it again and again. In the 1990s its old owners used their rights to the story and the music to take back control.\n\nWhat's the one film you have to watch every Christmas? 👇\n\nSources: Snopes; History.com; Library of Congress; Mental Floss; AFI Catalog.\n\n#history #itsawonderfullife #filmhistory #christmasmovies #historyfacts"
+  },
+  {
+   "slug": "myth-vs-fact",
+   "story": "hoaxes",
+   "source": "trend",
+   "why": "Three things people will have repeated over Christmas dinner",
+   "hook": "myth",
+   "topic": "religion-ritual",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "format": "Myth vs fact",
+   "title": "Myth vs fact: Christmas myths",
+   "kind": "reel",
+   "week": "Christmas",
+   "frames": [
+    [
+     2.4,
+     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag\">Myth</div><h2>Coca&#8209;Cola made Santa wear red.</h2>",
+     "myth"
+    ],
+    [
+     4.2,
+     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Santas in red suits were around for decades before Coke's famous 1931 adverts.</p>",
+     "fact"
+    ],
+    [
+     2.4,
+     "<div class=\"label\">Christmas myths · 2 of 3</div><div class=\"tag\">Myth</div><h2>The Bible says there were three wise men.</h2>",
+     "myth"
+    ],
+    [
+     4,
+     "<div class=\"label\">Christmas myths · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">It never gives a number. It mentions three gifts. It doesn't call them kings, either.</p>",
+     "fact"
+    ],
+    [
+     2.4,
+     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag\">Myth</div><h2>\"Xmas\" takes the Christ out of Christmas.</h2>",
+     "myth"
+    ],
+    [
+     4.8,
+     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">The X is Christ. In Greek, \"Christ\" starts with a letter that looks like an X.</p>",
+     "fact"
+    ]
+   ],
+   "music": {
+    "kind": "myth",
+    "seed": 1226
+   },
+   "caption": "Three Christmas myths, busted in 20 seconds. ⏱️\n\n1. Coca-Cola didn't put Santa in red. He was already wearing it.\n2. The Bible never says how many wise men there were.\n3. The X in Xmas is the Greek letter chi, for Christ.\n\nWhich one did someone tell you over Christmas dinner? Send it to them. 👇\n\nSources: Snopes; The Ferret; National Gallery of Art; Online Etymology Dictionary.\n\n#history #historyfacts #didyouknow #christmas #mythbusting",
+   "test": "music:A"
+  },
+  {
+   "slug": "boxing-day-1963",
+   "opening": "moving",
+   "story": "power",
+   "source": "trend",
+   "why": "Football fans everywhere are watching the Boxing Day games",
+   "hook": "surprise",
+   "topic": "sport",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "format": "True story",
+   "title": "True story: 66 goals in one day",
+   "kind": "reel",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>One day of English football in 1963 had 66&nbsp;goals.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>In just 10&nbsp;matches.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>One team won 10&#8209;1.</h1>",
+     "twist2"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">True story</div><h2>Two days later, they lost.</h2><p class=\"big\">Fulham beat Ipswich 10&#8209;1 on Boxing Day. Then they met again, and Ipswich won 4&#8209;2.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12262
+   },
+   "caption": "10 matches, 66 goals, one afternoon. ⚽\n\nOn Boxing Day 1963, England's top division averaged more than six goals a game. Fulham beat Ipswich 10-1, which is still Fulham's biggest league win. Two days later the same teams played again, and Ipswich won 4-2.\n\nWhat's the maddest score you've ever seen? 👇\n\nSources: ESPN; National Football Museum; FourFourTwo.\n\n#history #football #boxingday #footballhistory #soccer"
+  },
+  {
+   "slug": "peter-pan-dust",
+   "opening": "moving",
+   "story": "origins",
+   "source": "plan",
+   "why": "Peter Pan first opened 122 years ago that day, and it's still a favourite Christmas show",
+   "hook": "question",
+   "topic": "art-culture",
+   "date": "2026-12-27",
+   "time": "08:00",
+   "format": "Guess first",
+   "title": "Guess first: why Peter Pan needs fairy dust",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Fairy dust was invented to stop children getting hurt.",
+    "Peter Pan didn't always need fairy dust.",
+    "The first Peter Pan had a dangerous mistake in it.",
+    "Why can't children in Peter Pan just fly?",
+    "This play sent children home with a terrible idea."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">Answer</div><h1>Children were trying to fly.</h1><p class=\"big\">They'd seen the play, then jumped off their beds. Its author said he added the dust after parents asked.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 122708
+   },
+   "caption": "No dust, no flying. Parents everywhere could relax. ✨\n\nPeter Pan opened in London on 27 December 1904. The author, J.M. Barrie, later wrote that children were going home, trying to fly from their beds and getting hurt. So, he said, parents asked him to add a rule: nobody can fly until fairy dust has been blown on them.\n\nWe only have his word for it. He told the story more than 20 years later, and he did love a good story.\n\nWhat did a film or a play make you try at home? 👇\n\nSources: J.M. Barrie, dedication to Peter Pan (1928); The Story Museum; History.com.\n\n#history #peterpan #theatre #historyfacts #didyouknow"
+  },
+  {
+   "slug": "marathon-by-car",
+   "picture": {
+    "file": "marathon-by-car.jpg",
+    "at": "40% 60%",
+    "shows": "the start of the race in St Louis, 30 August 1904. Photographer unknown."
+   },
+   "story": "power",
+   "source": "new",
+   "why": "A new, very short story format, tried on something with no link to Christmas",
+   "hook": "surprise",
+   "topic": "sport",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "format": "True story",
+   "title": "True story: the marathon winner who took a car",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "675991622951253",
+    "title": "Back In Black",
+    "artist": "AC/DC"
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>The first man to finish the 1904 Olympic marathon took a&nbsp;car.</h1>",
+     "intro"
+    ],
+    [
+     2,
+     "<div class=\"kicker\">True story</div><h1>For about 11&nbsp;miles.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>The real winner had been given rat&nbsp;poison.</h1>",
+     "twist2"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">It was meant to keep him going. Thomas Hicks was helped over the line and still won gold.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12271
+   },
+   "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
+  },
+  {
+   "slug": "swiss-vote",
+   "story": "rebels",
+   "source": "plan",
+   "why": "A great story that needs no news: two dates nobody puts together",
+   "hook": "contrast",
+   "topic": "protest-rights",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "format": "Same time in history",
+   "title": "Same time in history: the Moon landing and votes for Swiss women",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "1604318581477357",
+    "title": "Sand Drawing (Ambient Version)",
+    "artist": "Judah Earl"
+   },
+   "openings": [
+    "Swiss women got the vote after the Moon landing.",
+    "Which came first: the Moon landing or votes for Swiss women?",
+    "Your mum may be older than votes for Swiss women.",
+    "Swiss men voted on whether women could vote. They said no.",
+    "One corner of Switzerland kept women from voting until 1990."
+   ],
+   "frames": [
+    [
+     3.2,
+     "<div class=\"kicker\">Same time in history</div><h1>Men walked on the Moon before Swiss women got the&nbsp;vote.</h1>",
+     "intro"
+    ],
+    [
+     2.2,
+     "<div class=\"kicker\">Same time in history</div><h1>That took until&nbsp;1971.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">Same time in history</div><h1>And only men were asked.</h1>",
+     "twist2"
+    ],
+    [
+     6.6,
+     "<div class=\"kicker\">Same time in history</div><h2>One region held out until&nbsp;1990.</h2><p class=\"big\">The men there kept voting no. In the end, Switzerland's top court overruled them.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19711
+   },
+   "caption": "Neil Armstrong stepped onto the Moon in July 1969. Swiss women were still waiting. 🗳️\n\nIn 1959, Swiss men voted on whether women should have a say in national elections. About two in three said no. They were asked again on 7 February 1971, and this time about two in three said yes.\n\nA few regions had already let women vote on local matters. But in Appenzell Innerrhoden, a small region in the mountains, the men kept refusing. In November 1990 the Federal Court ruled that they had to let women in.\n\nWas your mum or your gran alive in 1971? Send her this. 👇\n\nSources: Library of Congress; Swiss Parliament; Swissinfo; NASA.\n\n#history #womenshistory #switzerland #moonlanding #historyfacts"
+  },
+  {
+   "slug": "nobel-medals",
+   "opening": "moving",
+   "story": "war",
+   "source": "plan",
+   "hook": "question",
+   "topic": "war-spies",
+   "date": "2026-12-27",
+   "time": "23:00",
+   "format": "Guess first",
+   "title": "Guess first: how a scientist hid two gold medals from the Nazis",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Two Nobel medals spent the war in a jar.",
+    "The Nazis walked past two gold medals and never knew.",
+    "How do you hide gold from the Nazis?",
+    "He destroyed two Nobel medals to save them.",
+    "This jar of liquid was hiding two Nobel medals."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>How did a scientist hide two gold medals from the Nazis?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>How did a scientist hide two gold medals from the Nazis?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>How did a scientist hide two gold medals from the Nazis?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>How did a scientist hide two gold medals from the Nazis?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>He dissolved them.</h1><p class=\"big\">In acid. The jar sat on a shelf until the war ended. Then the gold was made into new medals.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 19401
+   },
+   "caption": "The safest place for two Nobel Prize medals was a jar of acid. 🧪\n\nThe German scientists Max von Laue and James Franck had sent their gold medals to Niels Bohr's institute in Copenhagen for safety. Taking gold out of Germany was forbidden, and their names were engraved on the medals. When German troops marched in, in April 1940, the chemist George de Hevesy dissolved both in aqua regia, a mix of acids strong enough to eat gold.\n\nThe jar was left on a shelf, and nobody guessed. After the war he got the gold back out, and it went to Sweden to be made into medals again.\n\nWhere would you have hidden them? 👇\n\nSources: The Nobel Foundation (nobelprize.org); American Institute of Physics; NPR.\n\n#history #ww2 #nobelprize #chemistry #historyfacts"
   }
  ]
 };

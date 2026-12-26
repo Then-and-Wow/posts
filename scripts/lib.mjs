@@ -182,8 +182,10 @@ export async function keyDetails(token) {
 }
 
 // ---------- Backing off when Instagram blocks posting ----------
-// pause.json: { until, at, times, why }. Written by the robot when Instagram
-// says no; longer each time it happens again within two weeks.
+// pause.json: { until, at, times, why, flagged }. until, at and times are only
+// written when a post was refused and really isn't on the page; the pause gets
+// longer each time that happens within two weeks. flagged is the last time
+// Instagram called something spam, whether or not it went up.
 const PAUSE_HOURS = [24, 48, 96];
 export const readPause = () => (exists('pause.json') ? readJSON('pause.json') : {});
 export const pausedNow = (p = readPause()) => !!p.until && Date.parse(p.until) > Date.now();
@@ -191,10 +193,10 @@ export function nextPause(prev, why, now = Date.now()) {
   const times = prev.at && now - Date.parse(prev.at) < 14 * 864e5 ? (prev.times || 0) + 1 : 1;
   const hours = PAUSE_HOURS[Math.min(times, PAUSE_HOURS.length) - 1];
   // A few minutes short of the full day, so a post at the same time tomorrow can go.
-  return { until: new Date(now + hours * 36e5 - 45 * 60e3).toISOString(), at: new Date(now).toISOString(), times, why };
+  return { ...(prev.flagged && { flagged: prev.flagged }), until: new Date(now + hours * 36e5 - 45 * 60e3).toISOString(), at: new Date(now).toISOString(), times, why };
 }
-// For a week after a block, only the posts themselves go out, not their stories.
-export const easingBack = (p = readPause()) => !!p.at && Date.now() - Date.parse(p.at) < 7 * 864e5;
+// For a week after a block or a spam warning, only the posts themselves go out, not their stories.
+export const easingBack = (p = readPause()) => [p.at, p.flagged].some((t) => t && Date.now() - Date.parse(t) < 7 * 864e5);
 
 // ---------- Saving progress back to GitHub ----------
 export function commitPush(files, message) {
