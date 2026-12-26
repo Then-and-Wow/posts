@@ -254,6 +254,19 @@ async function main() {
   const { token, me, uid } = await getToken();
   if (me.username !== sched.account) return problem(`The key belongs to @${me.username}, not @${sched.account}. Nothing was posted.`);
 
+  // Never post what's already there, whatever our own records say.
+  let on;
+  try { on = await live(uid, token, 30); } catch (e) {
+    if (status(p) === 'retry') return problem(`${label(p)} wasn't tried again, because Instagram wouldn't say whether it's already up: ${e.message}. The robot will look again within about an hour.`);
+    on = [];
+  }
+  const already = p.type !== 'story' && on.find((m) => same(m.caption, p.caption));
+  if (already) {
+    posted[p.id] = { ...posted[p.id], status: 'posted', at: iso(Date.parse(already.timestamp)), media_id: already.id, permalink: already.permalink };
+    save(`${p.id} was already up`);
+    return log(`${label(p)} is already on the page, so it wasn't posted again: ${already.permalink}`);
+  }
+
   const urls = {};
   try { for (const f of filesOf(p)) urls[f] = await urlFor(f); } catch (e) {
     return problem(`${label(p)} wasn't posted yet: ${e.message}. The robot will try again within about an hour.`);
@@ -298,6 +311,15 @@ async function main() {
   try {
     media = await ig('POST', `/${uid}/media_publish`, { creation_id: creation }, token, { retry: false });
   } catch (e) {
+    log(`Instagram answered with an error, so checking whether it went up anyway: ${e.message}`);
+    const up = await wentUpAnyway(p, uid, token);
+    if (up) {
+      posted[p.id] = { status: 'posted', at: iso(), media_id: up.id, permalink: up.permalink, ...(p.music && { music: p.music }), warned: e.message };
+      const until = e.blocked && pause(e.message).until;
+      save(`Posted ${p.id}, with a warning`, ...(until ? ['pause.json'] : []));
+      if (!until) return log(`It went up all the same: ${up.permalink}`);
+      return problem(`${label(p)} is on the page, but Instagram warned that it looks like spam. Nothing more goes out until ${ukTime(until)}. Send this to Claude, and check Account Status in the Instagram app.`);
+    }
     if (e.network) {
       // We don't know whether Instagram got it, so don't risk a double post.
       posted[p.id] = { status: 'needs-check', at: iso(), attempts, error: e.message };

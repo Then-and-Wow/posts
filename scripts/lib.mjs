@@ -10,7 +10,7 @@ export const writeJSON = (f, v) => fs.writeFileSync(ROOT + f, JSON.stringify(v, 
 export const exists = (f) => fs.existsSync(ROOT + f);
 export const log = (...a) => console.log(...a);
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-export const iso = () => new Date().toISOString();
+export const iso = (t = Date.now()) => new Date(t).toISOString();
 export const ukTime = (t) =>
   new Date(t).toLocaleString('en-GB', { timeZone: 'Europe/London', weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
 
