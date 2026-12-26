@@ -200,6 +200,87 @@ module.exports = {
     "seed": 19481
    },
    "caption": "You could once win an Olympic medal without breaking a sweat. 🎨\n\nFrom 1912 to 1948 the Olympics gave medals for painting, sculpture, music, writing and architecture, as long as the work was about sport. The British artist John Copley took silver in London in 1948 with an engraving called Polo Players. He was 73.\n\nThat makes him the oldest Olympic medallist ever, except that the art medals no longer count in the official tables.\n\nWhat would you win a medal for? 👇\n\nSources: Olympedia; Smithsonian Magazine; Scientific American.\n\n#history #olympics #arthistory #historyfacts #didyouknow"
+  },
+  {
+   "slug": "posted-baby",
+   "story": "origins",
+   "source": "plan",
+   "hook": "question",
+   "topic": "everyday-life",
+   "date": "reserve",
+   "time": "16:00",
+   "format": "Guess first",
+   "title": "Guess first: the strangest thing ever sent by post",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Parents once sent their baby by post.",
+    "You could once post a baby for 15 cents.",
+    "The postman's parcel was eight months old.",
+    "What's the strangest thing you've ever posted?",
+    "This parcel cried all the way there."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>An American couple once posted something alive. What was&nbsp;it?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>An American couple once posted something alive. What was&nbsp;it?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>An American couple once posted something alive. What was&nbsp;it?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>An American couple once posted something alive. What was&nbsp;it?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">Answer</div><h1>Their baby.</h1><p class=\"big\">It cost 15 cents in 1913. The postman carried eight-month-old James to his grandmother's house.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 19131
+   },
+   "caption": "They insured him for 50 dollars. 📮\n\nParcel post began in America in January 1913, and nobody had said you couldn't send a person. That year Jesse and Mathilda Beagle, of Ohio, paid 15 cents to send their baby son James to his grandmother, who lived a few miles away.\n\nHe wasn't put in a sack. The famous photos of babies in mailbags were a joke. The local postman was someone the family trusted, and he simply took James along on his round.\n\nOnly a handful of children ever travelled this way, and the Post Office soon put a stop to it.\n\nWho would you have posted? 👇\n\nSources: Smithsonian Magazine; History.com; United States Postal Service.\n\n#history #postoffice #historyfacts #didyouknow #parenting"
+  },
+  {
+   "slug": "fake-captain",
+   "story": "rebels",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "crime-scandal",
+   "date": "reserve",
+   "time": "16:00",
+   "format": "Did you know?",
+   "title": "Did you know? The shoemaker who took over a town hall",
+   "kind": "post",
+   "openings": [
+    "He bought a uniform and stole a town's money.",
+    "A second-hand uniform fooled an entire town hall.",
+    "These soldiers were following a fake captain.",
+    "How do you rob a town hall? Dress as a captain.",
+    "The Kaiser pardoned the man who fooled his army."
+   ],
+   "slides": [
+    "<div class=\"kicker\">Did you know?</div><h1>A shoemaker once arrested a mayor.</h1><p class=\"big\">All he needed was the right clothes.</p>",
+    "<h2>His name was Wilhelm&nbsp;Voigt.</h2><p class=\"big\">He was a German shoemaker who had spent years in prison. In 1906 he got hold of a second-hand army captain's uniform.</p>",
+    "<h2>He put it on and stopped some soldiers.</h2><p class=\"big\">They were strangers to him. He told them to follow him, and they did. The uniform was enough.</p>",
+    "<h2>They took a train to Köpenick.</h2><p class=\"big\">It was a small town just outside Berlin. The soldiers guarded the doors of the town hall while Voigt walked in.</p>",
+    "<h2>He arrested the mayor.</h2><p class=\"big\">He sent him to Berlin under guard. Then he left with about 4,000&nbsp;marks of the town's money.</p>",
+    "<h2>It took the police over a week to find him.</h2><p class=\"big\">By then, much of the world was laughing. He got four years in prison, but the Kaiser, Germany's emperor, let him out early.</p>",
+    "<h1>Now he has a statue.</h1><p class=\"big\">It stands at the town hall he robbed. Who do you know who could pull this off? Send it to them.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+   ],
+   "caption": "No weapon, no plan B, just a very good coat. 🎖️\n\nOn 16 October 1906, Wilhelm Voigt dressed as a Prussian army captain, took charge of about ten soldiers he met in the street, and marched them into the town hall at Köpenick. The mayor and the treasurer were sent off to Berlin under arrest.\n\nIn Germany at the time, people were taught to obey a uniform without question. That's why the story spread so fast. After his pardon, Voigt made money signing pictures of himself as the captain.\n\nWould you have followed him? 👇\n\nSources: Borough of Treptow-Köpenick (berlin.de); HistoryNet; The Irish Times; History.com.\n\n#history #truestory #germany #berlin #historyfacts"
   }
  ]
 };

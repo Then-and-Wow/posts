@@ -38,6 +38,7 @@ The best and worst front slides so far, word for word, with their "skipped" scor
 
 ## Log
 
+- 26 December 2026 (daily run): the Harry Potter TV series is the strongest live trend, with 18 times its usual readers on Wikipedia. It was left free for Sunday 27 December's 19:00 post (idea only, no facts checked: Nicolas Flamel was a real person in Paris). Peter Pan goes out at 08:00 that day, so if Harry Potter is used, keep it well away from children's theatre.
 - 25 December 2026, 19:00: Instagram refused the 19:00 post ("Application request limit reached"), and the robot made it worse by trying three times in half an hour. It wasn't the allowance: 8 of 100 posts and stories used, and 1% of the hourly one. It matches Meta's code for suspected spam (4/2207051), though the robot wasn't recording codes then; it is now. The likely cause is our own speed: a four-day-old page with no followers doing five posts and five stories in 24 hours. We suggested one a day, then two, then three. **The owner decided:** nothing more that night, then five again on 26 December, and slow down only if it's blocked again. So the pause ends at 07:45 on 26 December, with stories off until 1 January, which halves how much we publish. The 08:00 post is the real test. Record how it went here.
 - 25 December 2026: the owner left the posts, the hooks and the mix to us, and when to change them (see "Who decides" in PAGE.md). The dates, all Thursdays:
   - **31 December:** no changes, since hardly anything is a week old. Record the best and worst openings.

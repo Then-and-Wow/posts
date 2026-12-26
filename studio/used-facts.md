@@ -69,3 +69,5 @@ One line per fact. Check here before using any fact, and never repeat one.
 - The Cadaver Synod, January 897: Pope Stephen VI put the dead Pope Formosus on trial, with a deacon answering; Stephen was deposed, jailed and strangled within months; verdict cancelled later that year.
 - Ferdinand Demara posed as Dr Joseph Cyr, surgeon on HMCS Cayuga, 1951; reportedly exposed when the real Cyr's mother read about him; no charges. (Sources disagree on how many men he operated on, so don't give a number.)
 - The Olympics gave medals for art, 1912 to 1948; John Copley, 73, won silver in 1948 for the engraving Polo Players.
+- Parcel post (America, 1913): Jesse and Mathilda Beagle of Ohio paid 15 cents to send baby James to his grandmother; insured for $50. The mailbag photos were jokes. (Sources disagree on when the ban came, so don't give a date.)
+- The Captain of Köpenick: shoemaker Wilhelm Voigt, 16 October 1906, second-hand captain's uniform, about ten soldiers, mayor arrested, about 4,000 marks; four-year sentence, pardoned early. (Sources disagree on time served and on 9 or 10 days to catch him.)
