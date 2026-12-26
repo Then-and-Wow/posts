@@ -75,6 +75,16 @@ On 25 December 2026 the owner said: "you make the decision as to when to start a
 - **Claude decides, and tells the owner afterwards:** topics, hooks and wording, formats, the mix of Reels and carousels, moving or still openings, picture fronts, music, length, posting times, and when each of these changes. The playbook's "Who decides, and when" says how much evidence it takes.
 - **The owner decides:** anything that costs money or can't be undone, how many posts go out a day, the page's topic (the fence), its name and look, new pages, and anything about accounts, keys or selling.
 
+## How this page makes money
+
+In the order the doors are likely to open (see "The goal" in the playbook):
+
+1. **Now, at any size:** nothing to sell yet. Build the habit of following: every Reel gives a reason to come back.
+2. **From about 1,000 followers:** put something in the bio that earns. First choice is the owner's idea of a daily trivia game; second, a short quiz book made from our checked facts, or links to history books that pay per sale. The owner picks.
+3. **From 10,000 and 20,000:** TikTok's and Facebook's pay per view, but only for the told-story format. That's why it's being tested now and not later.
+
+**The told-story test** comes first in the queue: one Reel a day from the week of 4 January, once the owner has chosen the look and the voice (George or Emma). Judge it on follows and on how long people watch, as well as reach.
+
 ## Limits
 
 - At most 2 `grim` posts a week.

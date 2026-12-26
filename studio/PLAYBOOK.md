@@ -16,11 +16,35 @@ A loop that gets better at finding an audience, staying loosely around one topic
 
 The topic is a loose fence, not a script. `bank.json` is a pile of ready ideas to fall back on, not a schedule to follow.
 
-## The goal: go viral, get the most views
+## The goal: make money, by growing fast
+
+The owner's instruction, 26 December 2026: the aim of every page is to make money, "even if it's only a small amount". Growth is how we get there, not the end in itself.
+
+**What actually pays** (checked 26 December 2026; the terms change, so check again each month and before telling the owner a door is open):
+
+| Door | What opens it | Notes |
+| --- | --- | --- |
+| Something of our own, or a link that pays us per sale | nothing: any size | Needs people who trust the page. A game, a quiz book, or books on the subject. Paid links must be marked as ads. |
+| Instagram Gifts | about 500 followers | Viewers choose to tip. Small. |
+| Sponsored posts | roughly 5,000 to 15,000 followers | Prices vary wildly. |
+| Instagram Subscriptions | 10,000 followers | |
+| TikTok's Creator Rewards | 10,000 followers and 100,000 views in 30 days | Only videos over a minute. |
+| Facebook's Creator Fast Track | 20,000 Instagram followers, 30,000 video views in 60 days, **and no Facebook Reel posted in the past 6 months** | $100 to $450 a month for three months at 20,000 to 99,999 followers, then straight into Facebook's normal pay per view, which is otherwise by invitation. |
+| YouTube ads on Shorts | 1,000 subscribers and 10 million Shorts views in 90 days, rising for new channels in February 2027 | |
+
+**What follows from that:**
+
+- **Instagram doesn't pay for views, and likes earn nothing anywhere.** So there are two scores: **new followers each week** first, because they open the doors, and **people reached each week** second, because that's where followers come from. Read "follows" per 1,000 people reached for every post, and make more of what turns strangers into followers.
+- **Words on a plain background can't earn.** Meta's money rules, for Facebook and Instagram, rule out "text montages" (pictures or video with mostly text laid over them), slideshows, still pictures and loops. Our usual Reel is one. It can still find followers, but every page also needs a format that can be paid: a told story, with a voice, over genuine moving film or pictures, in our own words, and over a minute for the ones meant for TikTok. Use only our own music in those.
+- **Don't post our Reels on a page's Facebook yet.** It would close the Fast Track for six months, and text Reels earn nothing there anyway. Look again when the paid format is working, or if growth is so slow that 20,000 followers is clearly more than a year away.
+- **Everything that would get a page refused payment is off the table:** bought followers or likes, other people's videos, made-up facts, dodging a restriction. The doors above all check for it.
+- **Each page's own plan is in its `PAGE.md`.** Spending, signing up for anything, and what we sell are the owner's decisions. Bring them a door when it's about to open, with what it's worth and what they'd need to do.
+
+### Keeping the volume up
 
 The owner's instruction, 26 December 2026: "your approach should be to go viral, maximise views. Therefore when we have an obstacle like this, you need to be finding a way to keep the volume up, rather than backing off."
 
-**The score is the total number of people reached each week**, added up over every post. Judge every choice by it, inside "Never break these".
+Judge every choice by the two scores above, inside "Never break these".
 
 **When something gets in the way, the question is "how do we keep the posts going out?", not "how far do we cut back?"** Work down this list, and tell the owner what you did, not just what went wrong:
 
@@ -28,7 +52,7 @@ The owner's instruction, 26 December 2026: "your approach should be to go viral,
 2. **Keep the next slot.** One failure costs one post. A different Reel goes out at the next time as planned.
 3. **Change the likeliest cause, and keep the number the same.** One thing at a time, written in `learnings.md`: the format, then the hashtags (don't use the same set every time), the caption, the song, stories, then moving the times further apart.
 4. **Use the other door.** If the robot can't post and the Instagram app can, give the owner the finished video's link (`https://then-and-wow.github.io/posts/media/<id>/...`, the same file the robot uses) and the caption to copy, one or two a day at most. The robot checks the page first, so it won't post the same one again.
-5. **Go where there's room.** The same Reels can go out in other places (Facebook, YouTube Shorts, TikTok). That adds views without asking more of Instagram. New accounts and keys are the owner's to set up, so recommend it when it would help.
+5. **Go where there's room.** The same Reels can go out on YouTube Shorts and TikTok (not Facebook yet, see above). That adds views without asking more of Instagram. New accounts and keys are the owner's to set up, so recommend it when it would help.
 6. **Only then recommend fewer posts**, for the shortest time that could work, with the date it goes back up.
 
 **Volume is half of it.** Ten times nothing is nothing: if most people leave in the first three seconds, a better opening is worth more than another post. Whenever the numbers are flat, bring one bolder idea, not only more of the same.
