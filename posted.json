@@ -93,5 +93,10 @@
     "at": "2026-12-25T19:31:08.252Z",
     "attempts": 3,
     "error": "Instagram said: Application request limit reached"
+  },
+  "2026-12-26-good-werewolf": {
+    "status": "publishing",
+    "at": "2026-12-26T08:00:17.822Z",
+    "attempts": 1
   }
 }
