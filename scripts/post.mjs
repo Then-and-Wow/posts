@@ -123,6 +123,24 @@ async function shareStory(p, uid, token) {
   }
 }
 
+// What's really on the page, newest first.
+const live = async (uid, token, limit = 20) =>
+  (await ig('GET', `/${uid}/media`, { fields: 'id,caption,media_type,media_product_type,permalink,timestamp', limit }, token)).data || [];
+const same = (a, b) => (a || '').trim().slice(0, 150) === (b || '').trim().slice(0, 150);
+
+// Instagram sometimes publishes a post and still answers with an error, so look
+// before calling it a failure. Only the last half hour counts.
+async function wentUpAnyway(p, uid, token) {
+  for (const wait of [15e3, 45e3]) {
+    await sleep(wait);
+    try {
+      const m = (await live(uid, token)).find((x) => same(x.caption, p.caption) && Date.now() - Date.parse(x.timestamp) < 30 * 60e3);
+      if (m) return m;
+    } catch (e) { log(`Couldn't check whether it went up anyway: ${e.message}`); }
+  }
+  return null;
+}
+
 async function main() {
   const errs = validateSchedule(sched);
   if (errs.length) { errs.forEach((e) => problem('Schedule problem: ' + e)); return; }
@@ -169,6 +187,12 @@ async function main() {
       // Percentages only: the full header includes account numbers.
       const used = Object.values(usage).flatMap((h) => h.match(/"(?:call_count|total_cputime|total_time|estimated_time_to_regain_access)":\d+/g) || []);
       log(`Meta's hourly allowance for apps: ${used.length ? used.join(', ').replace(/"/g, '') + ' (percent used, and minutes to wait)' : 'not reported'}.`);
+      try {
+        const on = await live(uid, token, 30);
+        log(`On the page now (${on.length} newest):\n` + on.map((m) => `  ${ukTime(m.timestamp)}  ${m.media_type}  ${m.permalink}  ${(m.caption || '').split('\n')[0].slice(0, 70)}`).join('\n'));
+        const twice = on.filter((m, k) => m.caption && on.findIndex((o) => same(o.caption, m.caption)) < k);
+        if (twice.length) problem(`These are on the page more than once: ${twice.map((m) => m.permalink).join(', ')}`);
+      } catch (e) { log(`Couldn't list what's on the page: ${e.message}`); }
       if (pausedNow()) log(`Posting is paused until ${ukTime(readPause().until)}: ${readPause().why}`);
       if (service === 'facebook') {
         const d = await keyDetails(token).catch((e) => log(`Meta wouldn't say when the key runs out or what it may do: ${e.message}`));
