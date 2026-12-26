@@ -21,7 +21,7 @@ name = page.get('name', '@' + page['account'])
 pause = load('pause.json') if os.path.exists(os.path.join(ROOT, 'pause.json')) else {}
 last = max([pause[k] for k in ('at', 'flagged') if pause.get(k)], default='')
 back = datetime.fromisoformat(last.replace('Z', '+00:00')) + timedelta(days=7) if last else now
-stories = 'Every post is also shared as a story.' if back <= now else f'Stories are off until {back.day} {back:%B}, while we go gently after Instagram's spam warning.'
+stories = 'Every post is also shared as a story.' if back <= now else f'Stories are off until {back.day} {back:%B}, while we go gently after a spam warning from Instagram.'
 
 CSS = """
 @import url("https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&display=swap");

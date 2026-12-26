@@ -28,13 +28,13 @@ Take whatever's popular and ask: **"What's the history of this?"**
 
 | Day | Format | Kind |
 | --- | --- | --- |
-| Mon | Did you know? | carousel, 6 to 8 slides |
+| Mon | Did you know? | Reel; from 18 January 2027 a carousel, 6 to 8 slides |
 | Tue | Guess first (question, 3-2-1, reveal) | Reel, about 11 s, music `guess` |
-| Wed | True or false? (three claims, one false) | carousel, about 8 slides |
+| Wed | True or false? (three claims, one false) | Reel, about 19 s, laid out like Myth vs fact |
 | Thu | Same time in history (two things you wouldn't think overlapped) | Reel, about 12 s, music `sametime` |
-| Fri | The dark side (serious story; last slide lists sources) | carousel, about 8 slides |
+| Fri | The dark side (serious story; sources in the caption, and on the last slide of a carousel) | Reel; from 15 January 2027 a carousel, about 5 to 8 slides |
 | Sat | Myth vs fact (three myths, three corrections) | Reel, about 19 s, music `myth` |
-| Sun | In the news (slug `in-the-news`): the history behind something happening this week | carousel, 5 to 7 slides |
+| Sun | In the news (slug `in-the-news`): the history behind something happening this week | Reel, 12 to 15 s |
 
 **Extra posts** (Job C) use any of these, or:
 
@@ -42,7 +42,7 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-**How many a day (UK times):** one a day from 28 December 2026 (19:00), two from 4 January 2027 (12:00 and 19:00), three from 11 January (12:00, 19:00 and 23:00). **All Reels until 12 January.** It was five a day on 25 and 26 December, when Instagram flagged both days' swipe posts as spam: see "When Instagram blocks posting" in the playbook. New Year's Eve and New Year's Day have their one post at noon.
+**How many a day (UK times):** five, at 08:00, 12:00, 16:00, 19:00 and 23:00, from 25 December 2026. The owner confirmed this on 26 December, after two spam warnings on posts that went up anyway: slow down only when a post really fails (see "When Instagram blocks posting" in the playbook). **All Reels until 12 January, then two swipe posts a week at most.** The first is a short test on Friday 15 January; if it gets no warning, Mondays join in.
 
 **What each time catches:** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles).
 
