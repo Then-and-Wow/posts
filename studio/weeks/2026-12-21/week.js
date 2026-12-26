@@ -682,6 +682,113 @@ module.exports = {
     "<h1>A mistake made it a classic.</h1><p class=\"big\">Which film do you watch every Christmas? Send this to whoever watches it with you.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
    "caption": "It's a Wonderful Life is 80 years old this week. The FBI wasn't a fan. 🎄\n\nIn 1947, an agent in Los Angeles reported that the film tried to make bankers look bad. The FBI never officially called it propaganda, and it stayed in cinemas. What really hurt it was the box office.\n\nIts second life came from a slip in 1974, when the copyright wasn't renewed and TV stations began showing it again and again. In the 1990s its old owners used their rights to the story and the music to take back control.\n\nWhat's the one film you have to watch every Christmas? 👇\n\nSources: Snopes; History.com; Library of Congress; Mental Floss; AFI Catalog.\n\n#history #itsawonderfullife #filmhistory #christmasmovies #historyfacts"
+  },
+  {
+   "slug": "peter-pan-dust",
+   "opening": "moving",
+   "story": "origins",
+   "source": "plan",
+   "why": "Peter Pan first opened 122 years ago that day, and it's still a favourite Christmas show",
+   "hook": "question",
+   "topic": "art-culture",
+   "date": "2026-12-27",
+   "time": "08:00",
+   "format": "Guess first",
+   "title": "Guess first: why Peter Pan needs fairy dust",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Fairy dust was invented to stop children getting hurt.",
+    "Peter Pan didn't always need fairy dust.",
+    "The first Peter Pan had a dangerous mistake in it.",
+    "Why can't children in Peter Pan just fly?",
+    "This play sent children home with a terrible idea."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">Answer</div><h1>Children were trying to fly.</h1><p class=\"big\">They'd seen the play, then jumped off their beds. Its author said he added the dust after parents asked.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 122708
+   },
+   "caption": "No dust, no flying. Parents everywhere could relax. ✨\n\nPeter Pan opened in London on 27 December 1904. The author, J.M. Barrie, later wrote that children were going home, trying to fly from their beds and getting hurt. So, he said, parents asked him to add a rule: nobody can fly until fairy dust has been blown on them.\n\nWe only have his word for it. He told the story more than 20 years later, and he did love a good story.\n\nWhat did a film or a play make you try at home? 👇\n\nSources: J.M. Barrie, dedication to Peter Pan (1928); The Story Museum; History.com.\n\n#history #peterpan #theatre #historyfacts #didyouknow"
+  },
+  {
+   "slug": "swiss-vote",
+   "story": "rebels",
+   "source": "plan",
+   "why": "A great story that needs no news: two dates nobody puts together",
+   "hook": "contrast",
+   "topic": "protest-rights",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "format": "Same time in history",
+   "title": "Same time in history: the Moon landing and votes for Swiss women",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "1604318581477357",
+    "title": "Sand Drawing (Ambient Version)",
+    "artist": "Judah Earl"
+   },
+   "openings": [
+    "Swiss women got the vote after the Moon landing.",
+    "Which came first: the Moon landing or votes for Swiss women?",
+    "Your mum may be older than votes for Swiss women.",
+    "Swiss men voted on whether women could vote. They said no.",
+    "One corner of Switzerland kept women from voting until 1990."
+   ],
+   "frames": [
+    [
+     3.2,
+     "<div class=\"kicker\">Same time in history</div><h1>Men walked on the Moon before Swiss women got the&nbsp;vote.</h1>",
+     "intro"
+    ],
+    [
+     2.2,
+     "<div class=\"kicker\">Same time in history</div><h1>That took until&nbsp;1971.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">Same time in history</div><h1>And only men were asked.</h1>",
+     "twist2"
+    ],
+    [
+     6.6,
+     "<div class=\"kicker\">Same time in history</div><h2>One region held out until&nbsp;1990.</h2><p class=\"big\">The men there kept voting no. In the end, Switzerland's top court overruled them.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19711
+   },
+   "caption": "Neil Armstrong stepped onto the Moon in July 1969. Swiss women were still waiting. 🗳️\n\nIn 1959, Swiss men voted on whether women should have a say in national elections. About two in three said no. They were asked again on 7 February 1971, and this time about two in three said yes.\n\nA few regions had already let women vote on local matters. But in Appenzell Innerrhoden, a small region in the mountains, the men kept refusing. In November 1990 the Federal Court ruled that they had to let women in.\n\nWas your mum or your gran alive in 1971? Send her this. 👇\n\nSources: Library of Congress; Swiss Parliament; Swissinfo; NASA.\n\n#history #womenshistory #switzerland #moonlanding #historyfacts"
   }
  ]
 };

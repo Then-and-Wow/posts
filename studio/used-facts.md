@@ -60,6 +60,10 @@ One line per fact. Check here before using any fact, and never repeat one.
 - Old Thiess of Livonia (now part of Latvia and Estonia) told a court in April 1691 that he was a werewolf who fought the Devil in hell for the harvest; in October 1692 he was sentenced to flogging and banishment. (Sources disagree on the number of lashes, so don't give one.)
 - It's a Wonderful Life (1946): an FBI Los Angeles memo of May 1947 called its hateful banker a "common trick used by Communists" (the FBI never formally branded it propaganda); five Oscar nominations; lost its studio money (don't say it earned less than it cost: sources give budgets from $3.18m to $3.78m against $3.3m taken); copyright not renewed in 1974, so TV showed it free until its owners took back control in the 1990s. (Don't give a figure for the loss: sources disagree.)
 
+## 27 December 2026
+- Peter Pan opened in London on 27 December 1904. J.M. Barrie wrote in 1928 that he added fairy dust at parents' request, because children had tried to fly from their beds and been hurt. (Only his word for it: always say "he said".)
+- Swiss women got the national vote on 7 February 1971 (about two in three men said yes), after the 1969 Moon landing; men had refused in 1959; Appenzell Innerrhoden was overruled by the Federal Court in November 1990. (Some cantons allowed local votes from 1959. Sources differ on 26 or 27 November.)
+
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.
 - The Cadaver Synod, January 897: Pope Stephen VI put the dead Pope Formosus on trial, with a deacon answering; Stephen was deposed, jailed and strangled within months; verdict cancelled later that year.
