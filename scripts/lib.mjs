@@ -183,17 +183,19 @@ export async function keyDetails(token) {
 
 // ---------- Backing off when Instagram blocks posting ----------
 // pause.json: { until, at, times, why, flagged }. until, at and times are only
-// written when a post was refused and really isn't on the page; the pause gets
-// longer each time that happens within two weeks. flagged is the last time
-// Instagram called something spam, whether or not it went up.
-const PAUSE_HOURS = [24, 48, 96];
+// written when a post was refused and really isn't on the page. times counts
+// refusals in a row: the first costs only that post, and the next one goes out
+// as planned. After that, wait a little before each new try, because hammering
+// a block can cost the account. The first post that goes up clears the count.
+// flagged is the last time Instagram called something spam, whether or not it went up.
+const PAUSE_HOURS = [0, 12, 24];
 export const readPause = () => (exists('pause.json') ? readJSON('pause.json') : {});
 export const pausedNow = (p = readPause()) => !!p.until && Date.parse(p.until) > Date.now();
 export function nextPause(prev, why, now = Date.now()) {
-  const times = prev.at && now - Date.parse(prev.at) < 14 * 864e5 ? (prev.times || 0) + 1 : 1;
+  const times = (prev.times || 0) + 1;
   const hours = PAUSE_HOURS[Math.min(times, PAUSE_HOURS.length) - 1];
-  // A few minutes short of the full day, so a post at the same time tomorrow can go.
-  return { ...(prev.flagged && { flagged: prev.flagged }), until: new Date(now + hours * 36e5 - 45 * 60e3).toISOString(), at: new Date(now).toISOString(), times, why };
+  // A few minutes short, so a post due exactly then can go.
+  return { ...(prev.flagged && { flagged: prev.flagged }), until: new Date(now + Math.max(0, hours * 36e5 - 45 * 60e3)).toISOString(), at: new Date(now).toISOString(), times, why };
 }
 // For a week after a block or a spam warning, only the posts themselves go out, not their stories.
 export const easingBack = (p = readPause()) => [p.at, p.flagged].some((t) => t && Date.now() - Date.parse(t) < 7 * 864e5);

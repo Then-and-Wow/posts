@@ -42,7 +42,7 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-**How many a day (UK times):** five, at 08:00, 12:00, 16:00, 19:00 and 23:00, from 25 December 2026. The owner confirmed this on 26 December, after two spam warnings on posts that went up anyway: slow down only when a post really fails (see "When Instagram blocks posting" in the playbook). **All Reels until 12 January, then two swipe posts a week at most.** The first is a short test on Friday 15 January; if it gets no warning, Mondays join in.
+**How many a day (UK times):** five, at 08:00, 12:00, 16:00, 19:00 and 23:00, from 25 December 2026. The owner confirmed this on 26 December, after two spam warnings on posts that went up anyway, and asked us to keep the volume up when something gets in the way (see "The goal" in the playbook). **All Reels until 12 January, then two swipe posts a week at most.** The first is a short test on Friday 15 January; if it gets no warning, Mondays join in.
 
 **What each time catches:** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles).
 

@@ -17,6 +17,8 @@ const save = (msg, ...also) => { writeJSON('posted.json', posted); if (!DRY) com
 const pause = (why) => { const p = nextPause(readPause(), why); writeJSON('pause.json', p); return p; };
 // Instagram called it spam but put it up all the same: note it, and carry on.
 const flag = (why) => writeJSON('pause.json', { ...readPause(), flagged: iso(), why });
+// A post is up, so any run of refusals is over.
+const clearCount = () => { const { times, until, ...z } = readPause(); if (!times) return []; writeJSON('pause.json', z); return ['pause.json']; };
 
 // Finds a web address for a file that Instagram will accept. New files take a
 // minute or two to appear, so a check gives them time before calling it a problem.
@@ -307,8 +309,8 @@ async function main() {
     if (e.blocked) {
       const { until, times } = pause(e.message);
       posted[p.id] = { status: 'held', at: iso(), attempts, error: e.message };
-      save(`${p.id}: Instagram blocked it, pausing`, 'pause.json');
-      return problem(`${label(p)} really didn't go up: it isn't on the page, and Instagram says it suspects spam${times > 1 ? ` (block number ${times} in two weeks)` : ''}. The robot won't try again until ${ukTime(until)}, because trying again makes it worse. Send this to Claude, and check Account Status in the Instagram app.`);
+      save(`${p.id}: refused by Instagram`, 'pause.json');
+      return problem(`${label(p)} really didn't go up: it isn't on the page, and Instagram says it suspects spam. ${times > 1 ? `That's ${times} in a row, so the robot will wait until ${ukTime(until)} and then carry on at full pace.` : 'The next post will go out as planned.'} Send this to Claude, and check Account Status in the Instagram app.`);
     }
     if (e.busy) {
       // Not this post's fault, so it doesn't count as one of its three tries.
@@ -340,8 +342,9 @@ async function main() {
     const up = await wentUpAnyway(p, uid, token);
     if (up) {
       posted[p.id] = { status: 'posted', at: iso(), media_id: up.id, permalink: up.permalink, ...(p.music && { music: p.music }), warned: e.message };
+      const also = clearCount();
       if (e.blocked) flag(e.message);
-      save(`Posted ${p.id}, with a warning`, ...(e.blocked ? ['pause.json'] : []));
+      save(`Posted ${p.id}, with a warning`, ...(e.blocked ? ['pause.json'] : also));
       return log(`${e.blocked ? '::warning::Instagram called it spam, but it' : 'It'} went up all the same: ${up.permalink}`);
     }
     if (e.network) {
@@ -355,7 +358,7 @@ async function main() {
 
   const info = await ig('GET', `/${media.id}`, { fields: 'permalink' }, token).catch(() => ({}));
   posted[p.id] = { status: 'posted', at: iso(), media_id: media.id, permalink: info.permalink || null, ...(p.music && { music: p.music }) };
-  save(`Posted ${p.id}`);
+  save(`Posted ${p.id}`, ...clearCount());
   if (p.story && !p.trial && easingBack()) log('No story this time: going gently for a week after a block.');
   else if (p.story && !p.trial) {
     posted[p.id].story = await shareStory(p, uid, token);

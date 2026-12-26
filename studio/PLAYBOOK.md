@@ -16,6 +16,25 @@ A loop that gets better at finding an audience, staying loosely around one topic
 
 The topic is a loose fence, not a script. `bank.json` is a pile of ready ideas to fall back on, not a schedule to follow.
 
+## The goal: go viral, get the most views
+
+The owner's instruction, 26 December 2026: "your approach should be to go viral, maximise views. Therefore when we have an obstacle like this, you need to be finding a way to keep the volume up, rather than backing off."
+
+**The score is the total number of people reached each week**, added up over every post. Judge every choice by it, inside "Never break these".
+
+**When something gets in the way, the question is "how do we keep the posts going out?", not "how far do we cut back?"** Work down this list, and tell the owner what you did, not just what went wrong:
+
+1. **Check it's real.** Look at the page itself. Both of our first two "failures" were posts that had gone up.
+2. **Keep the next slot.** One failure costs one post. A different Reel goes out at the next time as planned.
+3. **Change the likeliest cause, and keep the number the same.** One thing at a time, written in `learnings.md`: the format, then the hashtags (don't use the same set every time), the caption, the song, stories, then moving the times further apart.
+4. **Use the other door.** If the robot can't post and the Instagram app can, give the owner the finished video's link (`https://then-and-wow.github.io/posts/media/<id>/...`, the same file the robot uses) and the caption to copy, one or two a day at most. The robot checks the page first, so it won't post the same one again.
+5. **Go where there's room.** The same Reels can go out in other places (Facebook, YouTube Shorts, TikTok). That adds views without asking more of Instagram. New accounts and keys are the owner's to set up, so recommend it when it would help.
+6. **Only then recommend fewer posts**, for the shortest time that could work, with the date it goes back up.
+
+**Volume is half of it.** Ten times nothing is nothing: if most people leave in the first three seconds, a better opening is worth more than another post. Whenever the numbers are flat, bring one bolder idea, not only more of the same.
+
+**What we never do to keep the volume up:** a second account or another key to get round a restriction, bought or automated likes, follows or comments, trying a refused post again and again, or anything in "Never break these". Instagram removes pages for those, and a removed page gets no views at all.
+
 ## Never break these
 
 1. **Every fact is checked.** Use web search for every claim, with two independent sources for numbers and dates. If sources disagree, say "about" or "reportedly", or pick another fact. No invented quotes. Ideas marked with an extra-check flag in `bank.json` get extra care. Something being viral is not evidence that it's true; viral claims are wrong more often than most.
@@ -79,7 +98,7 @@ More posts means more chances to be shown to strangers, and faster answers from 
 - **Two posts on the same day never share a subject**, unless a holiday makes it unavoidable, and two posts in a row never share a colour. With three a day, none share a format or a colour either. With five a day, a format or a colour can come up twice, at least six hours apart (`publish.py` checks the format).
 - **The number is a target, never an excuse.** If the bar can't be met for a slot, use the reserve. If the reserve is empty, leave the slot empty and say so: a wrong or dull post costs more than a missing one.
 - **Keep a reserve, so the bar never drops.** Always have at least 6 finished posts that suit any date, in `studio/weeks/reserve/week.js` with `date: 'reserve'`. To use one, move it to the right week's `week.js`, give it a date and time, and build it again. When no trend scores 4, use one of those, and make another. Never skip a fact check, reuse a fact or force a trend to fill a slot. If a slot really can't be filled honestly, leave it and tell the owner why.
-- **Never go faster than `posts_a_day`,** and never put it up yourself. A new page that posts a lot looks like a spammer to Instagram, whatever its daily allowance says (see "When Instagram blocks posting").
+- **Never go faster than `posts_a_day`,** and never put it up yourself. If the numbers say more would reach more people in total, recommend it.
 - **Spread them out.** Each post then gets its own time zone and its own chance, and the robot posts one thing at a time.
 - **Check it every month** (and on the dates in `learnings.md`): is the *total* number of people reached per week growing, and has every post gone out without a correction? If the total is flat, we may only be splitting the same audience. Show the owner the numbers and recommend a change; the number of posts is the owner's decision.
 
@@ -88,13 +107,13 @@ More posts means more chances to be shown to strangers, and faster answers from 
 An error from Instagram doesn't mean the post failed. On 25 and 26 December 2026 it answered "Application request limit reached / We restrict certain activity to protect our community" (code 4/2207051) four times, and all four posts were on the page. Our robot didn't look, tried again, and put one post up three times. So there are now two different things:
 
 - **A warning: Instagram calls it spam, but the post is on the page.** The robot checks, records the post as `posted` with a `warned` note, and carries on at full pace. The owner decided this on 26 December. Stories stop for a week (`flagged` in `pause.json`), since they reach nobody yet and halve how much we publish.
-- **A real failure: the post isn't on the page.** The robot looks twice in the first minute, then on every run for six hours; if the post turns up, it puts the record right and ends the pause. If not, it stays paused: 24 hours, then 48, then 96 if it happens again within two weeks (`until` in `pause.json`). Posts that fall due meanwhile are marked `held`, not posted late.
+- **A real failure: the post isn't on the page.** The robot looks twice in the first minute, then on every run for six hours, and puts the record right if it turns up. The first failure costs only that post: the next one goes out at its normal time. If that fails too, the robot waits about 12 hours before the next try, then about a day between tries, because hammering a block can cost us the page. The first post that goes up ends it, and we're straight back to full pace, with no building up. (`times` in `pause.json` counts failures in a row, and `until` is the end of a wait.) Posts that fall due during a wait are marked `held`, not posted late.
 
 What to do:
 
 - **Never tell the owner a post failed without checking the page.** Start the robot by hand as a practice run (`post.yml` with `dry_run=true`, which posts nothing): it lists the newest posts, and says if any is there twice.
-- **Every daily run checks for warnings:** any `warned` in `posted.json` since the last run. Say in the final message which post, and whether it was a Reel or a swipe post. **A warning on a Reel is news:** until now only swipe posts have had one (both of the last two, against none of eight Reels; about a 1 in 45 chance if it were luck). It would mean swipe posts aren't the cause and speed might be, so recommend slowing down. The owner decides.
-- **After a real failure, slow down without asking.** The owner's instructions: "If we get spam filter then we'll slow it down" (25 December), meaning a post that truly doesn't go up (26 December). From the day the pause ends: one a day (19:00) for a week, then two (12:00 and 19:00) for a week, then three (12:00, 19:00 and 23:00). Add those to `posts_a_day`, move the extra posts into the reserve and tell the owner. Speeding up again is the owner's decision.
+- **Every daily run checks for warnings:** any `warned` in `posted.json` since the last run. Say in the final message which post, and whether it was a Reel or a swipe post. **A warning on a Reel is news:** until now only swipe posts have had one (both of the last two, against none of eight Reels; about a 1 in 45 chance if it were luck). It would mean swipe posts aren't the cause, so change the next likeliest thing on the list in "The goal", keep the pace, and say what you changed.
+- **After a real failure, keep the volume up** (the owner's instruction, 26 December, which replaces the earlier one to slow down). Work down the list in "The goal". Leave `posts_a_day` alone: fewer posts a day is the owner's decision, like more. If three in a row really fail, or Account Status says the account is restricted, tell the owner the same day, with the videos ready to post by hand and a recommendation.
 - **Every run checks `pause.json` first.** If `until` is still to come, don't make posts for the times before it. Say in the final message that posting is paused, and until when.
 - **Put `held` posts back to use.** Take them out of `schedule.json` and `media/`, and move them to the reserve (`studio/weeks/christmas-2027/week.js` holds the Christmas ones).
 - **Swipe posts come back with a test.** From `no_carousels_until`, make one short one, five slides at most. If it gets a warning, stop making them and tell the owner. If not, go up to two a week. The finished ones are in the reserve; the best can become Reels.
