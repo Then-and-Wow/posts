@@ -42,7 +42,7 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-**How many a day (UK times):** five from 25 December 2026 (08:00, 12:00, 16:00, 19:00 and 23:00). Instagram blocked the fourth post that day as suspected spam. The owner chose to try five again from 26 December. If it's blocked again, slow down as "When Instagram blocks posting" in the playbook says.
+**How many a day (UK times):** one a day from 28 December 2026 (19:00), two from 4 January 2027 (12:00 and 19:00), three from 11 January (12:00, 19:00 and 23:00). **All Reels until 12 January.** It was five a day on 25 and 26 December, when Instagram flagged both days' swipe posts as spam: see "When Instagram blocks posting" in the playbook. New Year's Eve and New Year's Day have their one post at noon.
 
 **What each time catches:** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles).
 

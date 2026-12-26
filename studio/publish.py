@@ -199,6 +199,8 @@ def main():
         dst = os.path.join(ROOT, rel)
         shutil.rmtree(dst, ignore_errors=True)
         os.makedirs(dst)
+        if post['kind'] != 'reel' and post['date'] < PAGE.get('no_carousels_until', ''):
+            sys.exit(f"{pid}: no swipe posts before {PAGE['no_carousels_until']}. Instagram flagged the last two as spam. Make it a Reel (see 'When Instagram blocks posting')")
         entry = {'id': pid, 'title': post['title'], 'when': local.isoformat(), 'labels': tagged}
         if post['kind'] == 'reel':
             shutil.copy(os.path.join(src, 'reel.mp4'), os.path.join(dst, 'reel.mp4'))
@@ -244,7 +246,7 @@ def main():
         want, times = PAGE.get('carousels_a_day'), [d['times'] for d in PAGE['posts_a_day'] if d['from'] <= day]
         that_day = [p for pid, p in by_id.items() if pid.startswith(day)]
         swipes = sum(p['type'] == 'carousel' for p in that_day)
-        if want is not None and times and len(times[-1]) > 1 and (swipes > want or (len(that_day) >= len(times[-1]) and swipes < want)):
+        if want is not None and times and len(times[-1]) > 1 and day >= PAGE.get('no_carousels_until', '') and (swipes > want or (len(that_day) >= len(times[-1]) and swipes < want)):
             print(f'CHECK: {day} has {swipes} swipe post(s) out of {len(that_day)}; aim for {want}, the rest Reels')
     sched['posts'] = sorted(by_id.values(), key=lambda p: datetime.fromisoformat(p['when']))
     with open(sched_path, 'w') as f:

@@ -249,6 +249,53 @@ module.exports = {
    "caption": "People loved lead tinsel so much that officials were afraid to say it was going. 🎄\n\nIt hung straight, it never tarnished, and it was sold as \"icicles\". But lead is poisonous if you swallow it. In 1971 US officials decided it was an unnecessary risk to children, and makers agreed to stop from January 1972.\n\nIt was never actually banned. And they kept quiet at first, in case fans of the stuff stockpiled it.\n\n(Today's tinsel is plastic. Very old tinsel is best left in the box.)\n\nSend this to whoever decorated your tree. 👇\n\nSources: Mental Floss; Popular Science; MeTV.\n\n#history #christmas #christmastree #historyfacts #didyouknow"
   },
   {
+   "slug": "christmas-ufo",
+   "story": "hoaxes",
+   "source": "new",
+   "why": "A new, very short story format; and everyone is hearing Jingle Bells today",
+   "hook": "surprise",
+   "topic": "technology",
+   "date": "2026-12-25",
+   "time": "12:00",
+   "format": "True story",
+   "title": "True story: the Christmas UFO",
+   "kind": "reel",
+   "week": "Christmas",
+   "test": "music:B",
+   "audio": {
+    "id": "2134199177972212",
+    "title": "It’s the Most Wonderful Time of the Year",
+    "artist": "Coco Jones"
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>In 1965, two astronauts reported a UFO.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>It was \"going from north to&nbsp;south\".</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>Then they started playing Jingle&nbsp;Bells.</h1>",
+     "twist2"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">True story</div><h2>It was Santa.</h2><p class=\"big\">They'd taken a harmonica and some bells aboard: the first instruments ever played in space.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12251
+   },
+   "caption": "The first instruments ever played in space were part of a Christmas prank. 🔔\n\nOn 16 December 1965, Tom Stafford told Mission Control that he could see an object \"going from north to south, probably in a polar orbit\". Then he and Wally Schirra played Jingle Bells, on a tiny harmonica and a set of bells they had taken aboard Gemini 6.\n\nBoth instruments are now in the Smithsonian.\n\nMerry Christmas! Who do you know who'd have done this? 👇\n\nSources: NASA; Smithsonian National Air and Space Museum; Guinness World Records.\n\n#history #spacehistory #nasa #christmas #jinglebells"
+  },
+  {
    "slug": "kipling-speech",
    "story": "fame",
    "source": "trend",
@@ -303,300 +350,29 @@ module.exports = {
    "caption": "The first royal Christmas speech was written by the man who gave us Mowgli and Baloo. 📻\n\nKing George V wasn't sure about radio, which was still quite new. But on Christmas Day 1932 he sat down in a small office at Sandringham and read out a message by Rudyard Kipling. Around 20 million people were listening, across the world.\n\nThere's been a royal message almost every Christmas since.\n\nDid you get it, or did you say someone else? 👇\n\nSources: The Royal Family (royal.uk); National Science and Media Museum; History of Government blog.\n\n#history #christmas #royalfamily #thejunglebook #kingsspeech"
   },
   {
-   "slug": "christmas-ufo",
-   "story": "hoaxes",
-   "source": "new",
-   "why": "A new, very short story format; and everyone is hearing Jingle Bells today",
+   "slug": "dark-side",
+   "story": "rebels",
+   "source": "trend",
+   "why": "Christmas Day: the year it was against the law",
    "hook": "surprise",
-   "topic": "technology",
-   "date": "2026-12-25",
-   "time": "12:00",
-   "format": "True story",
-   "title": "True story: the Christmas UFO",
-   "kind": "reel",
-   "week": "Christmas",
-   "test": "music:B",
-   "audio": {
-    "id": "2134199177972212",
-    "title": "It’s the Most Wonderful Time of the Year",
-    "artist": "Coco Jones"
-   },
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">True story</div><h1>In 1965, two astronauts reported a UFO.</h1>",
-     "intro"
-    ],
-    [
-     2.6,
-     "<div class=\"kicker\">True story</div><h1>It was \"going from north to&nbsp;south\".</h1>",
-     "twist1"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>Then they started playing Jingle&nbsp;Bells.</h1>",
-     "twist2"
-    ],
-    [
-     6,
-     "<div class=\"kicker\">True story</div><h2>It was Santa.</h2><p class=\"big\">They'd taken a harmonica and some bells aboard: the first instruments ever played in space.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 12251
-   },
-   "caption": "The first instruments ever played in space were part of a Christmas prank. 🔔\n\nOn 16 December 1965, Tom Stafford told Mission Control that he could see an object \"going from north to south, probably in a polar orbit\". Then he and Wally Schirra played Jingle Bells, on a tiny harmonica and a set of bells they had taken aboard Gemini 6.\n\nBoth instruments are now in the Smithsonian.\n\nMerry Christmas! Who do you know who'd have done this? 👇\n\nSources: NASA; Smithsonian National Air and Space Museum; Guinness World Records.\n\n#history #spacehistory #nasa #christmas #jinglebells"
-  },
-  {
-   "slug": "boxing-day",
-   "picture": {
-    "file": "boxing-day.jpg",
-    "at": "10% 0%",
-    "down": 215,
-    "shows": "\"Dempsey and Firpo\", a painting by George Bellows of a real 1923 fight. Nothing to do with Boxing Day!"
-   },
-   "story": "origins",
-   "source": "trend",
-   "why": "It's Boxing Day, and most of the world has no idea what that means",
-   "hook": "question",
-   "topic": "language",
-   "date": "2026-12-26",
-   "time": "12:00",
-   "format": "Guess first",
-   "title": "Guess first: why it's called Boxing Day",
-   "kind": "reel",
-   "week": "Christmas",
-   "test": "music:A",
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">Guess first</div><h1>Boxing&nbsp;Day isn't about boxing. What's it named after?</h1><p class=\"big\">Answer in 3 seconds.</p>",
-     "q"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">3</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">2</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">1</div>",
-     "count"
-    ],
-    [
-     5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Tips.</h1><p class=\"big\">British servants got a \"Christmas box\" of money or gifts the day after Christmas.</p><p>That's the likeliest answer, anyway.</p>",
-     "reveal"
-    ]
-   ],
-   "music": {
-    "kind": "guess",
-    "seed": 12261
-   },
-   "caption": "No gloves involved. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
-  },
-  {
-   "slug": "myth-vs-fact",
-   "story": "hoaxes",
-   "source": "trend",
-   "why": "Three things people will have repeated over Christmas dinner",
-   "hook": "myth",
    "topic": "religion-ritual",
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "time": "19:00",
-   "format": "Myth vs fact",
-   "title": "Myth vs fact: Christmas myths",
-   "kind": "reel",
+   "format": "The dark side",
+   "title": "The dark side: when Christmas was against the law",
+   "kind": "post",
    "week": "Christmas",
-   "frames": [
-    [
-     2.4,
-     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag\">Myth</div><h2>Coca&#8209;Cola made Santa wear red.</h2>",
-     "myth"
-    ],
-    [
-     4.2,
-     "<div class=\"label\">Christmas myths · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Santas in red suits were around for decades before Coke's famous 1931 adverts.</p>",
-     "fact"
-    ],
-    [
-     2.4,
-     "<div class=\"label\">Christmas myths · 2 of 3</div><div class=\"tag\">Myth</div><h2>The Bible says there were three wise men.</h2>",
-     "myth"
-    ],
-    [
-     4,
-     "<div class=\"label\">Christmas myths · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">It never gives a number. It mentions three gifts. It doesn't call them kings, either.</p>",
-     "fact"
-    ],
-    [
-     2.4,
-     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag\">Myth</div><h2>\"Xmas\" takes the Christ out of Christmas.</h2>",
-     "myth"
-    ],
-    [
-     4.8,
-     "<div class=\"label\">Christmas myths · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">The X is Christ. In Greek, \"Christ\" starts with a letter that looks like an X.</p>",
-     "fact"
-    ]
+   "slides": [
+    "<div class=\"kicker\">The dark side</div><h1>Christmas was once against the law.</h1><p class=\"big\">And people rioted to get it back.</p>",
+    "<h2>In 1647, England's Parliament abolished it.</h2><p>The Puritans were in charge. They said the Bible never told anyone to celebrate it, and people just used it to get drunk. Easter went too.</p>",
+    "<h2>Shops had to open on 25&nbsp;December.</h2><p>It was meant to be a normal working day. Decorating with holly and ivy was banned as well.</p>",
+    "<h2>Canterbury fought back.</h2><p>On Christmas Day 1647, the mayor tried to punish a shopkeeper for closing. A crowd gathered, and it turned into a riot. It's remembered as the Plum Pudding Riots.</p>",
+    "<div class=\"num\" style=\"font-size:240px\">5</div><h2>shillings: the fine for celebrating in Massachusetts.</h2><p>Puritans ran this American colony too. From 1659, anyone caught feasting or taking the day off could be fined. No record has been found of anyone being prosecuted.</p>",
+    "<h2>The party came back.</h2><p>England's ban ended when the monarchy returned in 1660. Massachusetts held out until 1681.</p>",
+    "<h2>Sources</h2><ul class=\"src\"><li>National Geographic: \"In 1647, Christmas was canceled, by Christians\"</li><li>Nottingham Trent University: \"The time Christmas was cancelled\"</li><li>RTÉ Brainstorm: \"The year Christmas was banned in Ireland and Britain\"</li><li>History.com: \"When Massachusetts Banned Christmas\"</li></ul>",
+    "<h1>Would you have risked it?</h1><p class=\"big\">Send this to the person who loves Christmas the most.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
-   "music": {
-    "kind": "myth",
-    "seed": 1226
-   },
-   "caption": "Three Christmas myths, busted in 20 seconds. ⏱️\n\n1. Coca-Cola didn't put Santa in red. He was already wearing it.\n2. The Bible never says how many wise men there were.\n3. The X in Xmas is the Greek letter chi, for Christ.\n\nWhich one did someone tell you over Christmas dinner? Send it to them. 👇\n\nSources: Snopes; The Ferret; National Gallery of Art; Online Etymology Dictionary.\n\n#history #historyfacts #didyouknow #christmas #mythbusting",
-   "test": "music:A"
-  },
-  {
-   "slug": "boxing-day-1963",
-   "opening": "moving",
-   "story": "power",
-   "source": "trend",
-   "why": "Football fans everywhere are watching the Boxing Day games",
-   "hook": "surprise",
-   "topic": "sport",
-   "date": "2026-12-26",
-   "time": "23:00",
-   "format": "True story",
-   "title": "True story: 66 goals in one day",
-   "kind": "reel",
-   "test": "music:A",
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">True story</div><h1>One day of English football in 1963 had 66&nbsp;goals.</h1>",
-     "intro"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>In just 10&nbsp;matches.</h1>",
-     "twist1"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>One team won 10&#8209;1.</h1>",
-     "twist2"
-    ],
-    [
-     6.2,
-     "<div class=\"kicker\">True story</div><h2>Two days later, they lost.</h2><p class=\"big\">Fulham beat Ipswich 10&#8209;1 on Boxing Day. Then they met again, and Ipswich won 4&#8209;2.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 12262
-   },
-   "caption": "10 matches, 66 goals, one afternoon. ⚽\n\nOn Boxing Day 1963, England's top division averaged more than six goals a game. Fulham beat Ipswich 10-1, which is still Fulham's biggest league win. Two days later the same teams played again, and Ipswich won 4-2.\n\nWhat's the maddest score you've ever seen? 👇\n\nSources: ESPN; National Football Museum; FourFourTwo.\n\n#history #football #boxingday #footballhistory #soccer"
-  },
-  {
-   "slug": "marathon-by-car",
-   "picture": {
-    "file": "marathon-by-car.jpg",
-    "at": "40% 60%",
-    "shows": "the start of the race in St Louis, 30 August 1904. Photographer unknown."
-   },
-   "story": "power",
-   "source": "new",
-   "why": "A new, very short story format, tried on something with no link to Christmas",
-   "hook": "surprise",
-   "topic": "sport",
-   "date": "2026-12-27",
-   "time": "12:00",
-   "format": "True story",
-   "title": "True story: the marathon winner who took a car",
-   "kind": "reel",
-   "test": "music:B",
-   "audio": {
-    "id": "675991622951253",
-    "title": "Back In Black",
-    "artist": "AC/DC"
-   },
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">True story</div><h1>The first man to finish the 1904 Olympic marathon took a&nbsp;car.</h1>",
-     "intro"
-    ],
-    [
-     2,
-     "<div class=\"kicker\">True story</div><h1>For about 11&nbsp;miles.</h1>",
-     "twist1"
-    ],
-    [
-     2.6,
-     "<div class=\"kicker\">True story</div><h1>The real winner had been given rat&nbsp;poison.</h1>",
-     "twist2"
-    ],
-    [
-     6,
-     "<div class=\"kicker\">True story</div><h2>His own team did it.</h2><p class=\"big\">It was meant to keep him going. Thomas Hicks was helped over the line and still won gold.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 12271
-   },
-   "caption": "The 1904 Olympic marathon might be the strangest race ever run. 🏃\n\nFred Lorz got cramp, took a lift in a car for about 11 miles, then jogged into the stadium in St Louis to huge cheers. He was found out, and said it was a joke.\n\nThe gold went to Thomas Hicks, whose helpers had dosed him with strychnine, a poison that was used as a stimulant in small amounts, plus egg whites and brandy.\n\nSend this to someone who runs. 👇\n\nSources: Smithsonian Magazine; History.com.\n\n#history #olympics #marathon #historyfacts #running"
-  },
-  {
-   "slug": "emu-war",
-   "opening": "moving",
-   "story": "war",
-   "source": "plan",
-   "hook": "question",
-   "topic": "war-spies",
-   "date": "2026-12-27",
-   "time": "23:00",
-   "format": "Guess first",
-   "title": "Guess first: the war Australia lost",
-   "kind": "reel",
-   "test": "music:B",
-   "audio": {
-    "id": "1724757909231222",
-    "title": "Avengers: Doomsday Theme",
-    "artist": "Vagda Music"
-   },
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">Guess first</div><h1>Australia's army once lost a \"war\" to which animal?</h1><p class=\"big\">Answer in 3 seconds.</p>",
-     "q"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">3</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">2</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">1</div>",
-     "count"
-    ],
-    [
-     5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Emus.</h1><p class=\"big\">Soldiers came with machine guns to save the wheat. After a week, the army pulled out. Most emus were fine.</p>",
-     "reveal"
-    ]
-   ],
-   "music": {
-    "kind": "guess",
-    "seed": 12272
-   },
-   "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow"
+   "caption": "Merry Christmas! In 1647, this was against the law. 🎄\n\nEngland's Parliament abolished Christmas, ordered the shops to open, and got a riot in Canterbury for its trouble. Twelve years later, Massachusetts brought in a fine for celebrating.\n\nWould you have kept Christmas in secret? 👇\n\nSources: National Geographic; Nottingham Trent University; RTÉ Brainstorm; History.com.\n\n#history #historyfacts #didyouknow #christmas #christmashistory"
   },
   {
    "slug": "good-werewolf",
@@ -653,6 +429,59 @@ module.exports = {
    "caption": "He was only supposed to be a witness. 🐺\n\nThe new film Werwulf has everyone talking about werewolves, so here's one from the court records. In April 1691, a court in Livonia (now part of Latvia and Estonia) was looking into a theft from a church. One witness, an old man called Thiess, told the judges he was a werewolf. Werewolves like him, he said, went down to hell to fight the Devil and his sorcerers, so that the crops would grow.\n\nThe case ended in October 1692. The judges decided the Devil had fooled him, and he was sentenced to be flogged and banished.\n\nWho do you know who'd have tried this in court? Send it to them. 👇\n\nSources: Carlo Ginzburg and Bruce Lincoln, \"Old Thiess, a Livonian Werewolf\" (University of Chicago Press, 2020); Mental Floss; Amusing Planet.\n\n#history #werewolf #folklore #historyfacts #latvia"
   },
   {
+   "slug": "boxing-day",
+   "picture": {
+    "file": "boxing-day.jpg",
+    "at": "10% 0%",
+    "down": 215,
+    "shows": "\"Dempsey and Firpo\", a painting by George Bellows of a real 1923 fight. Nothing to do with Boxing Day!"
+   },
+   "story": "origins",
+   "source": "trend",
+   "why": "It's Boxing Day, and most of the world has no idea what that means",
+   "hook": "question",
+   "topic": "language",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "format": "Guess first",
+   "title": "Guess first: why it's called Boxing Day",
+   "kind": "reel",
+   "week": "Christmas",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Boxing&nbsp;Day isn't about boxing. What's it named after?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Boxing&nbsp;Day isn't about boxing. What's it named after?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.5,
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Tips.</h1><p class=\"big\">British servants got a \"Christmas box\" of money or gifts the day after Christmas.</p><p>That's the likeliest answer, anyway.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 12261
+   },
+   "caption": "No gloves involved. 📦\n\nThe likeliest story: a \"Christmas box\" was the money or gifts that servants and tradespeople were given for a year's work, handed out just after Christmas. It's still a day off in Britain and much of the Commonwealth.\n\nHistorians don't agree on every detail, and there are rival theories about church collection boxes and sailing ships.\n\nWhat did you think it was? Be honest 👇\n\nSources: National Geographic; History.com; Snopes.\n\n#history #historyfacts #boxingday #didyouknow #wordorigins"
+  },
+  {
    "slug": "wonderful-life",
    "story": "fame",
    "source": "trend",
@@ -682,113 +511,6 @@ module.exports = {
     "<h1>A mistake made it a classic.</h1><p class=\"big\">Which film do you watch every Christmas? Send this to whoever watches it with you.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
    ],
    "caption": "It's a Wonderful Life is 80 years old this week. The FBI wasn't a fan. 🎄\n\nIn 1947, an agent in Los Angeles reported that the film tried to make bankers look bad. The FBI never officially called it propaganda, and it stayed in cinemas. What really hurt it was the box office.\n\nIts second life came from a slip in 1974, when the copyright wasn't renewed and TV stations began showing it again and again. In the 1990s its old owners used their rights to the story and the music to take back control.\n\nWhat's the one film you have to watch every Christmas? 👇\n\nSources: Snopes; History.com; Library of Congress; Mental Floss; AFI Catalog.\n\n#history #itsawonderfullife #filmhistory #christmasmovies #historyfacts"
-  },
-  {
-   "slug": "peter-pan-dust",
-   "opening": "moving",
-   "story": "origins",
-   "source": "plan",
-   "why": "Peter Pan first opened 122 years ago that day, and it's still a favourite Christmas show",
-   "hook": "question",
-   "topic": "art-culture",
-   "date": "2026-12-27",
-   "time": "08:00",
-   "format": "Guess first",
-   "title": "Guess first: why Peter Pan needs fairy dust",
-   "kind": "reel",
-   "test": "music:A",
-   "openings": [
-    "Fairy dust was invented to stop children getting hurt.",
-    "Peter Pan didn't always need fairy dust.",
-    "The first Peter Pan had a dangerous mistake in it.",
-    "Why can't children in Peter Pan just fly?",
-    "This play sent children home with a terrible idea."
-   ],
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">Guess first</div><h1>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h1><p class=\"big\">Answer in 3 seconds.</p>",
-     "q"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">3</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">2</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Peter Pan's fairy dust was a safety&nbsp;rule. Why?</h3><div class=\"cd\">1</div>",
-     "count"
-    ],
-    [
-     6.2,
-     "<div class=\"kicker\">Answer</div><h1>Children were trying to fly.</h1><p class=\"big\">They'd seen the play, then jumped off their beds. Its author said he added the dust after parents asked.</p>",
-     "reveal"
-    ]
-   ],
-   "music": {
-    "kind": "guess",
-    "seed": 122708
-   },
-   "caption": "No dust, no flying. Parents everywhere could relax. ✨\n\nPeter Pan opened in London on 27 December 1904. The author, J.M. Barrie, later wrote that children were going home, trying to fly from their beds and getting hurt. So, he said, parents asked him to add a rule: nobody can fly until fairy dust has been blown on them.\n\nWe only have his word for it. He told the story more than 20 years later, and he did love a good story.\n\nWhat did a film or a play make you try at home? 👇\n\nSources: J.M. Barrie, dedication to Peter Pan (1928); The Story Museum; History.com.\n\n#history #peterpan #theatre #historyfacts #didyouknow"
-  },
-  {
-   "slug": "swiss-vote",
-   "story": "rebels",
-   "source": "plan",
-   "why": "A great story that needs no news: two dates nobody puts together",
-   "hook": "contrast",
-   "topic": "protest-rights",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "format": "Same time in history",
-   "title": "Same time in history: the Moon landing and votes for Swiss women",
-   "kind": "reel",
-   "test": "music:B",
-   "audio": {
-    "id": "1604318581477357",
-    "title": "Sand Drawing (Ambient Version)",
-    "artist": "Judah Earl"
-   },
-   "openings": [
-    "Swiss women got the vote after the Moon landing.",
-    "Which came first: the Moon landing or votes for Swiss women?",
-    "Your mum may be older than votes for Swiss women.",
-    "Swiss men voted on whether women could vote. They said no.",
-    "One corner of Switzerland kept women from voting until 1990."
-   ],
-   "frames": [
-    [
-     3.2,
-     "<div class=\"kicker\">Same time in history</div><h1>Men walked on the Moon before Swiss women got the&nbsp;vote.</h1>",
-     "intro"
-    ],
-    [
-     2.2,
-     "<div class=\"kicker\">Same time in history</div><h1>That took until&nbsp;1971.</h1>",
-     "twist1"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">Same time in history</div><h1>And only men were asked.</h1>",
-     "twist2"
-    ],
-    [
-     6.6,
-     "<div class=\"kicker\">Same time in history</div><h2>One region held out until&nbsp;1990.</h2><p class=\"big\">The men there kept voting no. In the end, Switzerland's top court overruled them.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 19711
-   },
-   "caption": "Neil Armstrong stepped onto the Moon in July 1969. Swiss women were still waiting. 🗳️\n\nIn 1959, Swiss men voted on whether women should have a say in national elections. About two in three said no. They were asked again on 7 February 1971, and this time about two in three said yes.\n\nA few regions had already let women vote on local matters. But in Appenzell Innerrhoden, a small region in the mountains, the men kept refusing. In November 1990 the Federal Court ruled that they had to let women in.\n\nWas your mum or your gran alive in 1971? Send her this. 👇\n\nSources: Library of Congress; Swiss Parliament; Swissinfo; NASA.\n\n#history #womenshistory #switzerland #moonlanding #historyfacts"
   }
  ]
 };

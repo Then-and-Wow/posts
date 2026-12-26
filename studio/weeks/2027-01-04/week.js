@@ -2,26 +2,56 @@ module.exports = {
  "week": "Everyday things, surprising origins",
  "posts": [
   {
-   "slug": "did-you-know",
-   "story": "origins",
+   "slug": "newton-forger",
+   "opening": "moving",
+   "story": "rebels",
    "source": "plan",
-   "hook": "personal",
-   "topic": "food-drink",
+   "hook": "question",
+   "topic": "crime-scandal",
    "date": "2027-01-04",
    "time": "19:00",
-   "format": "Did you know?",
-   "title": "Did you know? The sandwich is named after an earl",
-   "kind": "post",
-   "slides": [
-    "<div class=\"kicker\">Did you know?</div><h1>Your lunch is named after an earl.</h1><p class=\"big\">And the famous story about him may be gossip.</p>",
-    "<h2>Meet John Montagu, 4th Earl of Sandwich.</h2><p>An 18th-century politician who ran the Royal Navy. Sandwich is a real town in Kent.</p>",
-    "<h2>The famous story: he was gambling.</h2><p>The story goes that he wouldn't leave the card table for dinner. So he asked for beef between slices of bread, and played on.</p>",
-    "<h2>It comes from a French travel writer.</h2><p>Pierre-Jean Grosley visited London in 1765 and put the tale in his book about the city. He was passing on gossip.</p>",
-    "<h2>His biographer has a duller theory.</h2><p>N.A.M. Rodger thinks the earl was more likely eating at his desk. He was a busy man, and not a big gambler by the standards of his day.</p>",
-    "<div class=\"num\" style=\"font-size:250px\">1762</div><h3>The word was already in use.</h3><p>That year, the writer Edward Gibbon saw gentlemen in a London club eating \"a Sandwich\". He noted it in his journal.</p>",
-    "<h1>So: card table or desk?</h1><p>People ate bread with fillings long before the earl. He just got the name. Which story do you believe?</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+   "format": "Guess first",
+   "title": "Guess first: the scientist who hunted forgers",
+   "kind": "reel",
+   "test": "music:A",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Which famous scientist got a forger hanged?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.5,
+     "<div class=\"kicker\">Answer</div><h1>Isaac Newton.</h1><p class=\"big\">He worked where England's coins were made, and hunted down forgers. His biggest catch was hanged in 1699.</p>",
+     "reveal"
+    ]
    ],
-   "caption": "Your lunch is named after an earl. 🥪\n\nJohn Montagu, 4th Earl of Sandwich, supposedly wouldn't leave the card table to eat. But that story comes from a French travel writer repeating London gossip. His biographer thinks he was more likely working at his desk.\n\nCard table or desk: which do you believe? 👇\n\nSources: N.A.M. Rodger, The Insatiable Earl (1993); History.com; Wordorigins.org; Word Histories.\n\n#history #historyfacts #didyouknow #foodhistory #britishhistory"
+   "music": {
+    "kind": "guess",
+    "seed": 12282
+   },
+   "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nDid you guess it? Be honest 👇\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow",
+   "openings": [
+    "Isaac Newton had a second job. What was it?",
+    "A great scientist once sent a man to the gallows.",
+    "Gravity was only his day job.",
+    "Who hunted criminals when he wasn't doing maths?"
+   ]
   },
   {
    "slug": "guess-first",
@@ -69,26 +99,56 @@ module.exports = {
    "test": "music:A"
   },
   {
-   "slug": "true-or-false",
-   "story": "origins",
+   "slug": "emu-war",
+   "opening": "moving",
+   "story": "war",
    "source": "plan",
-   "hook": "challenge",
-   "topic": "everyday-life",
+   "hook": "question",
+   "topic": "war-spies",
    "date": "2027-01-06",
    "time": "19:00",
-   "format": "True or false?",
-   "title": "True or false? Everyday things",
-   "kind": "post",
-   "slides": [
-    "<div class=\"kicker\">True or false?</div><h1>Tomato pills were once sold as medicine.</h1><p class=\"big\">Claim 1 of 3. Only one is false, so keep score.</p>",
-    "<div class=\"label\">Claim 1 of 3</div><div class=\"stamp\">True</div><p>In 1834, an American doctor began telling people that tomatoes could cure all sorts of illnesses. By 1837 \"tomato pills\" were on sale.</p><p class=\"big\">Some were found to contain no tomato.</p>",
-    "<div class=\"label\">Claim 2 of 3</div><div class=\"card\"><h2>Bubble wrap was invented to protect parcels.</h2></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 2 of 3</div><div class=\"stamp f\">False</div><p>In 1957, two engineers in New Jersey were trying to make textured wallpaper. It didn't catch on. Neither did using it to insulate greenhouses.</p><p class=\"big\">Packaging came later.</p>",
-    "<div class=\"label\">Claim 3 of 3</div><div class=\"card\"><h2>The £ sign is really a letter L.</h2></div><p class=\"big\">True or false? Swipe.</p>",
-    "<div class=\"label\">Claim 3 of 3</div><div class=\"stamp\">True</div><p>It stands for \"libra\", the Latin word for a pound in weight. The line through it shows that it's short for something.</p>",
-    "<h1>How many did you get?</h1><p>Comment your score out of 3, then send this to someone and see if they beat it.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+   "format": "Guess first",
+   "title": "Guess first: the war Australia lost",
+   "kind": "reel",
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Australia's army once lost a \"war\" to which animal?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     5.5,
+     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Emus.</h1><p class=\"big\">Soldiers came with machine guns to save the wheat. After a week, the army pulled out. Most emus were fine.</p>",
+     "reveal"
+    ]
    ],
-   "caption": "True or false? Three everyday things, and only one claim is false. 🤔\n\nKeep score as you swipe, then comment your score out of 3. No googling.\n\nSources: JSTOR Daily and Mental Floss (tomato pills); Smithsonian Magazine and Mental Floss (bubble wrap); Bank of England (the £ sign).\n\n#history #historyfacts #didyouknow #trueorfalse #historytrivia"
+   "music": {
+    "kind": "guess",
+    "seed": 12272
+   },
+   "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow",
+   "test": "music:A",
+   "openings": [
+    "In 1932, Australia's army lost a \"war\" to which animal?",
+    "Soldiers with machine guns once lost to an animal.",
+    "Which animal beat an army?",
+    "Australia declared war on an animal. It lost."
+   ]
   },
   {
    "slug": "same-time",
@@ -131,27 +191,51 @@ module.exports = {
    "test": "music:A"
   },
   {
-   "slug": "dark-side",
-   "story": "origins",
+   "slug": "dead-pope-trial",
+   "story": "power",
    "source": "plan",
-   "hook": "grim",
-   "topic": "art-culture",
+   "hook": "surprise",
+   "topic": "religion-ritual",
    "date": "2027-01-08",
    "time": "19:00",
-   "format": "The dark side",
-   "title": "The dark side: paint made from mummies",
-   "kind": "post",
-   "slides": [
-    "<div class=\"kicker\">The dark side</div><h1>Artists used to paint with ground-up mummies.</h1>",
-    "<h2>The colour was called mummy brown.</h2><p>A brown used by artists in Europe from around the 16th century. The name wasn't a joke.</p>",
-    "<h2>It began in the medicine cabinet.</h2><p>Europeans had been swallowing powdered mummy as a cure for centuries. The chemists who sold it often mixed paints too.</p>",
-    "<h2>These were people.</h2><p>Bodies were taken from Egyptian tombs, shipped to Europe and ground up with pitch and myrrh.</p>",
-    "<h2>Not every artist knew.</h2><p>The painter Edward Burne-Jones was one of them. The story goes that when he found out, he buried his tube in the garden.</p>",
-    "<div class=\"num\" style=\"font-size:250px\">1964</div><h3>The supply runs out.</h3><p>The London paint maker C. Roberson said it had only \"a few odd limbs\" left, and not enough to make any more paint.</p>",
-    "<h2>Sources</h2><ul class=\"src\"><li>Smithsonian Magazine: \"Ground Up Mummies Were Once an Ingredient in Paint\"</li><li>Art UK: \"The corpse on the canvas: the story of mummy brown paint\"</li><li>JSTOR Daily: \"When Artists Painted with Real Mummies\"</li><li>National Geographic: \"Europe's morbid ‘mummy craze’ has been an obsession for centuries\"</li></ul>",
-    "<h1>Should galleries tell you?</h1><p class=\"big\">Some old paintings may still contain it. Would you want to know? Tell us in the comments.</p><div class=\"pill\">Follow @thenandwowhistory</div>"
+   "format": "True story",
+   "title": "True story: the dead pope who was put on trial",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "The man on trial had been dead for months.",
+    "In 897, a pope was put on trial.",
+    "A pope dug up another pope to put him on trial.",
+    "How do you put a dead man on trial?",
+    "The accused said nothing. He was dead."
    ],
-   "caption": "For centuries, artists painted with a brown made from ground-up Egyptian mummies.\n\nIt was called mummy brown. In 1964 a London paint maker said it had run out of mummies to make it with. Swipe for how human remains ended up on the palette.\n\nShould galleries label paintings that may contain it? 👇\n\nSources: Smithsonian Magazine; Art UK; JSTOR Daily; National Geographic.\n\n#history #historyfacts #didyouknow #arthistory #ancientegypt"
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>A dead pope was once put on&nbsp;trial.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>They sat his body on a&nbsp;throne.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>A deacon had to answer for&nbsp;him.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">True story</div><h2>He lost.</h2><p class=\"big\">Pope Stephen VI had dug up Formosus to accuse him. Within months, Stephen was in prison himself.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 8971
+   },
+   "caption": "He had someone to speak for him. It didn't help. ⚖️\n\nIn January 897, Pope Stephen VI had the body of Pope Formosus dug up, dressed in church robes and propped on a throne in Rome. Stephen made the accusations himself. Formosus was found guilty of breaking church law, and his body ended up in the River Tiber.\n\nIt went badly for Stephen too. Within months he was thrown in prison and killed there. Later that year another pope cancelled the verdict, and Formosus was buried again in St Peter's.\n\nHistorians call it the Cadaver Synod. Send it to someone who thinks politics is strange now. 👇\n\nSources: National Geographic; JSTOR Daily; Atlas Obscura.\n\n#history #medievalhistory #popes #rome #historyfacts"
   },
   {
    "slug": "myth-vs-fact",
