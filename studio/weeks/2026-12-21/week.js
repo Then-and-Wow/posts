@@ -788,12 +788,13 @@ module.exports = {
     "You can visit the grave of a Harry Potter character.",
     "This Harry Potter character died in 1418.",
     "A real man in Harry Potter never knew he was magic.",
-    "A Paris grocer owned a Harry Potter character's gravestone."
+    "A Paris grocer owned a Harry Potter character's gravestone.",
+    "A Harry Potter character's real gravestone became a chopping board."
    ],
    "frames": [
     [
      3.4,
-     "<div class=\"kicker\">In the news</div><h1>A Harry Potter character's real gravestone became a chopping&nbsp;board.</h1>",
+     "<div class=\"kicker\">In the news</div><h1>A Harry Potter character's real gravestone turned up in a grocer's&nbsp;shop.</h1>",
      "intro"
     ],
     [
@@ -808,7 +809,7 @@ module.exports = {
     ],
     [
      6.2,
-     "<div class=\"kicker\">In the news</div><h2>A grocer ended up with his gravestone.</h2><p class=\"big\">It vanished when his church was pulled down. Today it's in a museum in Paris.</p>",
+     "<div class=\"kicker\">In the news</div><h2>The grocer reportedly used it as a chopping&nbsp;board.</h2><p class=\"big\">Flamel's church had been pulled down. Today the stone is in a Paris&nbsp;museum.</p>",
      "explain"
     ]
    ],
