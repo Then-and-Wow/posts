@@ -63,6 +63,12 @@ One line per fact. Check here before using any fact, and never repeat one.
 ## 27 December 2026
 - Peter Pan opened in London on 27 December 1904. J.M. Barrie wrote in 1928 that he added fairy dust at parents' request, because children had tried to fly from their beds and been hurt. (Only his word for it: always say "he said".)
 - Swiss women got the national vote on 7 February 1971 (about two in three men said yes), after the 1969 Moon landing; men had refused in 1959; Appenzell Innerrhoden was overruled by the Federal Court in November 1990. (Some cantons allowed local votes from 1959. Sources differ on 26 or 27 November.)
+- Nicolas Flamel (the Harry Potter character) was a real Paris scribe and bookseller who died in 1418; the alchemist legend took off with a book printed in 1612; his gravestone vanished when his church was demolished in the 1790s, turned up in a grocer's shop as a chopping board or counter (accounts differ), and is in the Musée de Cluny; his house of 1407 still stands. (Sources disagree on whether the stone came back in 1839, 1844 or 1845, so don't give a date.)
+
+## 28 December 2026
+- Franz Liszt's fans in the 1840s fought over his gloves, handkerchiefs and cigar ends; a lady at court wore his old cigar in a locket (Alan Walker's biography); first Berlin concert 27 December 1841; Heine named it "Lisztomania" in 1844. (He is said to have bought a dog to supply locks of hair: only one source, so not used.)
+- The longest gloved boxing match: Andy Bowen v Jack Burke, New Orleans, 6 April 1893, 110 rounds, 7 hours 19 minutes, no winner (no contest, some say later called a draw).
+- Nevil Maskelyne, a stage magician, hijacked a demonstration of Marconi's wireless at the Royal Institution in June 1903, sending "rats" in Morse code, six months before the Wright brothers flew (17 December 1903). (Sources disagree on 4 or 12 June.)
 
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.

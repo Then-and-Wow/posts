@@ -1,6 +1,158 @@
 module.exports = {
  "posts": [
   {
+   "slug": "lisztomania",
+   "opening": "moving",
+   "story": "fame",
+   "source": "plan",
+   "why": "A great story that needs no news: fan culture is older than anyone thinks",
+   "hook": "surprise",
+   "topic": "art-culture",
+   "date": "2026-12-28",
+   "time": "08:00",
+   "format": "True story",
+   "title": "True story: the pianist whose fans kept his cigar ends",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "The first pop star was a pianist.",
+    "Fans tore his gloves to bits.",
+    "She wore his old cigar around her neck.",
+    "Screaming fans are older than pop music.",
+    "What would you keep from your favourite star?"
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>Women fought over this man's used cigar&nbsp;ends.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>One kept his old cigar in a&nbsp;locket.</h1>",
+     "twist1"
+    ],
+    [
+     2.2,
+     "<div class=\"kicker\">True story</div><h1>He was a classical pianist.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">True story</div><h2>It was the 1840s.</h2><p class=\"big\">Fans of Franz Liszt ripped up his gloves for souvenirs. The craze even got a name: Lisztomania.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 18411
+   },
+   "caption": "Pop stars didn't invent screaming fans. 🎹\n\nFranz Liszt, from Hungary, played his first concert in Berlin on 27 December 1841, and the city went wild. Fans fought over his handkerchiefs and gloves, and saved the dregs of his coffee. One of his biographers tells of a lady at court who picked his old cigar out of the gutter and wore it in a locket, with his initials in diamonds.\n\nIn 1844 the poet Heinrich Heine gave the craze its name: Lisztomania.\n\nSend this to someone who'd do the same for their favourite singer. 👇\n\nSources: Alan Walker, \"Franz Liszt: The Virtuoso Years\"; Harry Ransom Center, University of Texas; YourClassical; Library of Congress.\n\n#history #musichistory #classicalmusic #franzliszt #historyfacts"
+  },
+  {
+   "slug": "seven-hour-fight",
+   "opening": "still",
+   "story": "power",
+   "source": "trend",
+   "why": "Jake Paul's fight with Cédric Doumbé is being searched for around the world",
+   "hook": "question",
+   "topic": "sport",
+   "date": "2026-12-28",
+   "time": "12:00",
+   "format": "Guess first",
+   "title": "Guess first: the boxing match that lasted seven hours",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Two boxers fought for 110 rounds.",
+    "This boxing match ended after 4 in the morning.",
+    "The longest boxing match ever had a strange ending.",
+    "They boxed until neither man could go on.",
+    "He broke both hands and kept boxing."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>This boxing match lasted seven hours. Who&nbsp;won?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>This boxing match lasted seven hours. Who&nbsp;won?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>This boxing match lasted seven hours. Who&nbsp;won?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>This boxing match lasted seven hours. Who&nbsp;won?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>Nobody.</h1><p class=\"big\">After 110 rounds, both men were too worn out to go on. It was past 4 in the morning.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 18931
+   },
+   "caption": "Seven hours and 19 minutes of boxing, and no winner. 🥊\n\nAndy Bowen and Jack Burke met in New Orleans on 6 April 1893. The fight had no limit on rounds, so they simply kept going, from about 9.15pm until after 4.30 the next morning. In the end the referee stopped it. It's still the longest boxing match with gloves on record.\n\nBurke is said to have broken the bones in both hands. Today, a big title fight lasts 12 rounds at most.\n\nHow many rounds would you last? 👇\n\nSources: Guinness World Records; Mental Floss; Boxing News.\n\n#history #boxing #boxinghistory #sporthistory #historyfacts"
+  },
+  {
+   "slug": "first-hacker",
+   "opening": "moving",
+   "story": "rebels",
+   "source": "trend",
+   "why": "Cyber attacks are in the news in several countries, from supermarkets in New Zealand to Spain's traffic office",
+   "hook": "contrast",
+   "topic": "technology",
+   "date": "2026-12-28",
+   "time": "16:00",
+   "format": "Same time in history",
+   "title": "Same time in history: the first hacker and the first aeroplane",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "The first hacker was a stage magician.",
+    "The first hacker sent one word: rats.",
+    "Someone was hacked in 1903.",
+    "Hacking began before computers did.",
+    "A magician ruined the launch of wireless."
+   ],
+   "frames": [
+    [
+     2.8,
+     "<div class=\"kicker\">Same time in history</div><h1>Hackers are older than aeroplanes.</h1>",
+     "intro"
+    ],
+    [
+     3,
+     "<div class=\"kicker\">Same time in history</div><h1>A wireless show was hacked in June&nbsp;1903.</h1>",
+     "twist1"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">Same time in history</div><h1>The first plane flew that December.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">Same time in history</div><h2>The hacker was a magician.</h2><p class=\"big\">A London crowd was waiting for a message in Morse code. He got in first, with \"rats, rats, rats\".</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19032
+   },
+   "caption": "Hacking is older than computers, too. 📡\n\nIn June 1903, a London audience gathered to see Guglielmo Marconi's new wireless telegraph, which was meant to be private. Just before the big message was due, the machine began tapping out \"rats\", over and over. Then came a rude poem about Marconi.\n\nIt was Nevil Maskelyne, a stage magician who also worked with wireless. He wanted to show the system wasn't secure, and a rival telegraph company is said to have paid him. It's often called the first hack. The Wright brothers' first powered flight came on 17 December that year.\n\nWho do you know who'd have done this? Send it to them. 👇\n\nSources: Royal Institution; NPR; Hackaday; Control Engineering; Smithsonian National Air and Space Museum.\n\n#history #hacking #technology #marconi #historyfacts"
+  },
+  {
    "slug": "first-cinema",
    "picture": {
     "file": "did-you-know-cinema.jpg",

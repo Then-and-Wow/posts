@@ -765,6 +765,60 @@ module.exports = {
    "caption": "Neil Armstrong stepped onto the Moon in July 1969. Swiss women were still waiting. 🗳️\n\nIn 1959, Swiss men voted on whether women should have a say in national elections. About two in three said no. They were asked again on 7 February 1971, and this time about two in three said yes.\n\nA few regions had already let women vote on local matters. But in Appenzell Innerrhoden, a small region in the mountains, the men kept refusing. In November 1990 the Federal Court ruled that they had to let women in.\n\nWas your mum or your gran alive in 1971? Send her this. 👇\n\nSources: Library of Congress; Swiss Parliament; Swissinfo; NASA.\n\n#history #womenshistory #switzerland #moonlanding #historyfacts"
   },
   {
+   "slug": "in-the-news",
+   "story": "hoaxes",
+   "source": "trend",
+   "why": "The new Harry Potter series started on Christmas Day, and Flamel is in it; a Paris museum has a Flamel exhibition on too",
+   "hook": "news",
+   "topic": "film-tv",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "format": "In the news",
+   "title": "In the news: the real man from Harry Potter",
+   "kind": "reel",
+   "week": "Harry Potter",
+   "test": "music:B",
+   "audio": {
+    "id": "218186538911105",
+    "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
+    "artist": "Ennio Morricone"
+   },
+   "openings": [
+    "One Harry Potter character was a real man.",
+    "You can visit the grave of a Harry Potter character.",
+    "This Harry Potter character died in 1418.",
+    "A real man in Harry Potter never knew he was magic.",
+    "A Paris grocer owned a Harry Potter character's gravestone."
+   ],
+   "frames": [
+    [
+     3.4,
+     "<div class=\"kicker\">In the news</div><h1>A Harry Potter character's real gravestone became a chopping&nbsp;board.</h1>",
+     "intro"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">In the news</div><h1>In the story, Nicolas Flamel lives for over 600&nbsp;years.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">In the news</div><h1>The real one copied books, and died in&nbsp;1418.</h1>",
+     "twist2"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">In the news</div><h2>A grocer ended up with his gravestone.</h2><p class=\"big\">It vanished when his church was pulled down. Today it's in a museum in Paris.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 12273
+   },
+   "caption": "Harry Potter is back, as a TV series. One of its characters really lived. 🪄\n\nNicolas Flamel was a scribe and bookseller in Paris. There's no good evidence that he ever tried to make gold. That story took off with a book printed in 1612, almost 200 years after he died.\n\nHis gravestone vanished when his church was demolished in the 1790s. It turned up in a grocer's shop. Some accounts say it was the chopping board, others that it was the counter. It's now in the Musée de Cluny, and a house he paid for in 1407 is still standing.\n\nSend this to the biggest Harry Potter fan you know. 👇\n\nSources: Musée de Cluny; Church Monuments Society; Medieval Histories; Sortir à Paris; ParisMag; Science Museum Group.\n\n#history #harrypotter #nicolasflamel #paris #historyfacts"
+  },
+  {
    "slug": "nobel-medals",
    "opening": "moving",
    "story": "war",
