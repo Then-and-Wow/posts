@@ -145,8 +145,10 @@
     "music": "trending"
   },
   "2026-12-27-swiss-vote": {
-    "status": "publishing",
-    "at": "2026-12-27T16:00:30.253Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2026-12-27T16:01:12.205Z",
+    "media_id": "18200320174395917",
+    "permalink": "https://www.instagram.com/reel/DhdTrMah7O-/",
+    "music": "trending"
   }
 }
