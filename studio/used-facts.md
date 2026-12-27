@@ -21,6 +21,7 @@ One line per fact. Check here before using any fact, and never repeat one.
 - First Lumière paying show: 28 December 1895, basement of the Grand Café, Paris; about 35 people, one franc, ten films under a minute; the hose joke is often called the first film comedy.
 - The Lumière train film wasn't shown that night, and the fleeing crowd is a legend (Loiperdinger, 2004).
 - Méliès offered 10,000 francs for the Lumières' machine; made A Trip to the Moon in 1902.
+- Méliès thought he was being shown an ordinary photo of a street ("I've been doing that for ten years") until the horses moved; refused by the Lumières, he bought a projector from Robert Paul in London and turned it into a camera (told-story mock-up, 27 December 2026).
 - The Skladanowsky brothers charged an audience for moving pictures in Berlin on 1 November 1895.
 - A Fistful of Dollars (1964) was filmed in Spain and closely followed Kurosawa's Yojimbo; settled, reportedly for 15%.
 - Spanish soldiers built the Sad Hill cemetery (about 5,000 graves, near Burgos) for The Good, the Bad and the Ugly; fans dug it out from 2015. The film's bridge was blown up by mistake and rebuilt by the army.

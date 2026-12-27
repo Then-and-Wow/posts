@@ -4,3 +4,5 @@ studio/weeks/*/html/
 __pycache__/
 studio/preview/
 studio/look/
+studio/told/voices/
+studio/told/*/out/

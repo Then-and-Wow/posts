@@ -1,0 +1,116 @@
+{
+ "title": "The night<br>cinema began",
+ "seed": 1895,
+ "beats": {
+  "stop": "photo",
+  "back": "moves",
+  "no": "offer",
+  "big": "moon"
+ },
+ "projector": [
+  [
+   "hook",
+   "hook"
+  ],
+  [
+   "moves",
+   "ten"
+  ],
+  [
+   "moon",
+   "moon"
+  ],
+  [
+   "train",
+   "train"
+  ]
+ ],
+ "strong": [
+  "a photo of a street.",
+  "the horses start to move.",
+  "They say no.",
+  "he makes this.",
+  "Georges Méliès.",
+  "It costs one franc to get in.",
+  "that night.",
+  "Follow Then & Wow."
+ ],
+ "fix": [
+  [
+   "dʒˈɔːdʒɪz mˈeɪliz",
+   "ʒˈɔːʒ mˌeɪljˈɛs"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "This is one of the first films anyone ever bought a ticket to see.",
+   "cap": "This is one of the|first films anyone|ever bought a ticket to see."
+  },
+  {
+   "id": "when",
+   "say": "It's the twenty-eighth of December, eighteen ninety-five. A basement, under a café in Paris.",
+   "cap": "It's 28 December 1895.|A basement, under|a café in Paris."
+  },
+  {
+   "id": "room",
+   "say": "Two brothers called Lumière have a new machine to show off. It costs one franc to get in. About thirty-five people turn up.",
+   "cap": "Two brothers called Lumière|have a new machine|to show off.|It costs one franc to get in.|About 35 people turn up."
+  },
+  {
+   "id": "magician",
+   "say": "One of the first to see it is a magician. Georges Méliès.",
+   "cap": "One of the first to see it|is a magician.|Georges Méliès."
+  },
+  {
+   "id": "photo",
+   "say": "The lights go down, and up comes a photo of a street. He's not impressed. He's been showing people photos for ten years.",
+   "cap": "The lights go down,|and up comes|a photo of a street.|He's not impressed.|He's been showing people|photos for ten years."
+  },
+  {
+   "id": "moves",
+   "say": "And then... the horses start to move.",
+   "cap": "And then...|the horses start to move.",
+   "after": 0.9
+  },
+  {
+   "id": "films",
+   "say": "People watch workers leaving a factory. A baby having breakfast. And a gardener, falling for the oldest trick in the book.",
+   "cap": "People watch workers|leaving a factory.|A baby having breakfast.|And a gardener,|falling for the oldest|trick in the book."
+  },
+  {
+   "id": "ten",
+   "say": "Ten films. None of them lasts a full minute.",
+   "cap": "Ten films.|None of them lasts|a full minute."
+  },
+  {
+   "id": "offer",
+   "say": "The magician has to have that machine. He offers ten thousand francs for it. They say no.",
+   "cap": "The magician has to have|that machine.|He offers 10,000 francs.|They say no.",
+   "after": 0.5
+  },
+  {
+   "id": "own",
+   "say": "So he finds another one, in London. He turns it into a camera. And in nineteen oh two, he makes this.",
+   "cap": "So he finds another one,|in London.|He turns it into a camera.|And in 1902,|he makes this.",
+   "after": 0.4
+  },
+  {
+   "id": "moon",
+   "say": "One of the most famous shots in cinema. From the man they said no to.",
+   "cap": "One of the most|famous shots in cinema.|From the man|they said no to.",
+   "after": 0.4
+  },
+  {
+   "id": "train",
+   "say": "Oh, and the crowd that ran screaming from the train? That film wasn't even on that night.",
+   "cap": "Oh, and the crowd that ran|screaming from the train?|That film wasn't even on|that night."
+  },
+  {
+   "id": "follow",
+   "say": "Follow Then and Wow. The past was weirder than you were taught.",
+   "cap": "Follow Then & Wow.|The past was weirder|than you were taught.",
+   "after": 0.8
+  }
+ ]
+}

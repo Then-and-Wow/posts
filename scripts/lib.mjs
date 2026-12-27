@@ -248,6 +248,8 @@ export function validateSchedule(sched) {
     if (p.alt && p.alt.length !== p.media?.length) errs.push(`${where}: needs one description per slide`);
     if (p.audio && (p.type !== 'reel' || !/^\d+$/.test(p.audio.id || '') || !p.audio.title)) errs.push(`${where}: music needs a Reel, an id from audio.json and a title`);
     if (p.trial && p.type !== 'reel') errs.push(`${where}: only a Reel can be a trial`);
+    if (p.labels?.format === 'Told story' && typeof p.ai_voice !== 'boolean') errs.push(`${where}: a told story must say "ai_voice": true (a computer voice, which needs Instagram's AI label) or false (a real person's)`);
+    if (p.ai_voice && p.type !== 'reel') errs.push(`${where}: only a Reel can have a computer voice`);
     for (const f of files) if (!f || !exists(f)) errs.push(`${where}: missing file ${f}`);
     if (p.type !== 'story') {
       const cap = p.caption || '';

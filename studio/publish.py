@@ -229,6 +229,8 @@ def main():
         elif os.path.exists(os.path.join(src, 'story.png')):
             Image.open(os.path.join(src, 'story.png')).convert('RGB').save(os.path.join(dst, 'story.jpg'), 'JPEG', quality=92, subsampling=0, optimize=True)
             entry['story'] = f'{rel}/story.jpg'
+        if 'ai_voice' in post:
+            entry['ai_voice'] = post['ai_voice']
         entry['caption'] = with_credit(post)
         if post.get('note'):
             entry['note'] = post['note']

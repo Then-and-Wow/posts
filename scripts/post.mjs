@@ -66,6 +66,8 @@ async function makeContainer(p, uid, token, urls) {
   }
   if (p.type === 'reel') {
     const params = { media_type: 'REELS', video_url: url(p.video), caption: p.caption };
+    // A computer voice must carry Instagram's AI label, or new people aren't shown the Reel.
+    if (p.ai_voice) params.is_ai_generated = 'true';
     // A trial is shown to people who don't follow us, and joins the page only if it does well.
     if (p.trial) params.trial_params = JSON.stringify({ graduation_strategy: 'SS_PERFORMANCE' });
     else params.share_to_feed = 'true';
@@ -105,7 +107,7 @@ async function makeContainer(p, uid, token, urls) {
 
 async function storyContainer(p, uid, token) {
   const video = /\.mp4$/i.test(p.story);
-  const c = await ig('POST', `/${uid}/media`, { media_type: 'STORIES', [video ? 'video_url' : 'image_url']: await urlFor(p.story) }, token);
+  const c = await ig('POST', `/${uid}/media`, { media_type: 'STORIES', [video ? 'video_url' : 'image_url']: await urlFor(p.story), ...(p.ai_voice ? { is_ai_generated: 'true' } : {}) }, token);
   await waitReady(c.id, token, video ? 10 : 3);
   return c.id;
 }
@@ -240,7 +242,7 @@ async function main() {
       // Uploads the next post of each kind and lets Instagram process it, but
       // never publishes. Instagram throws unpublished uploads away after a day.
       if (process.env.REHEARSE && me.username === sched.account) {
-        const next = ['carousel', 'reel', 'image'].map((t) => waiting.find((p) => p.type === t)).filter(Boolean);
+        const next = [...new Set([...['carousel', 'reel', 'image'].map((t) => waiting.find((p) => p.type === t)), waiting.find((p) => p.ai_voice)])].filter(Boolean);
         await Promise.all(next.map(async (p) => {
           const urls = {};
           try {
