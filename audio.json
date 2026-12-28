@@ -1,23 +1,13 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-27T06:20:22.687Z",
+  "updated": "2026-12-28T06:37:05.906Z",
   "music": [
     {
-      "audio_id": "617837080675976",
-      "duration_in_ms": 145400,
-      "title": "Santa Claus Is Coming To Town",
-      "display_artist": "Jackson 5",
+      "audio_id": "994267677050442",
+      "duration_in_ms": 105117,
+      "title": "We Wish You a Merry Christmas",
+      "display_artist": "Mercy Worship, WBM Christmas, Astris",
       "audio_type": "music",
-      "ig_username": "thejacksons",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "796832527780632",
-      "duration_in_ms": 239586,
-      "title": "One More Sleep",
-      "display_artist": "Leona Lewis",
-      "audio_type": "music",
-      "ig_username": "leonalewis",
       "is_ads_eligible": false
     },
     {
@@ -30,21 +20,30 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "289316868425025",
-      "duration_in_ms": 272626,
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "display_artist": "The Pogues",
+      "audio_id": "3446370445448478",
+      "duration_in_ms": 105306,
+      "title": "Holly Jolly Christmas",
+      "display_artist": "Meghan Trainor",
       "audio_type": "music",
-      "ig_username": "thepoguesofficial",
+      "ig_username": "meghantrainor",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1185413090653646",
-      "duration_in_ms": 533360,
-      "title": "Yenabi (Radio Edit)",
-      "display_artist": "Masud Khan",
+      "audio_id": "944456601590030",
+      "duration_in_ms": 105834,
+      "title": "Merry Christmas",
+      "display_artist": "Vladimir Takinov",
       "audio_type": "music",
-      "ig_username": "ramasudkhan",
+      "ig_username": "v.takinov",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "796832527780632",
+      "duration_in_ms": 239586,
+      "title": "One More Sleep",
+      "display_artist": "Leona Lewis",
+      "audio_type": "music",
+      "ig_username": "leonalewis",
       "is_ads_eligible": false
     },
     {
@@ -54,6 +53,42 @@
       "display_artist": "Sabrina Carpenter",
       "audio_type": "music",
       "ig_username": "sabrinacarpenter",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "2311855989235805",
+      "duration_in_ms": 113307,
+      "title": "Merry Christmas (Instrumental)",
+      "display_artist": "Adharsh Arjun",
+      "audio_type": "music",
+      "ig_username": "instru.mentalist_",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "289316868425025",
+      "duration_in_ms": 272626,
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "display_artist": "The Pogues",
+      "audio_type": "music",
+      "ig_username": "thepoguesofficial",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "236247110451646",
+      "duration_in_ms": 184360,
+      "title": "Feliz Navidad",
+      "display_artist": "José Feliciano",
+      "audio_type": "music",
+      "ig_username": "josefeliciano",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "146343409770944",
+      "duration_in_ms": 215695,
+      "title": "Happy Xmas (War Is Over) (Ultimate Mix)",
+      "display_artist": "John Lennon, Yoko Ono",
+      "audio_type": "music",
+      "ig_username": "johnlennon",
       "is_ads_eligible": false
     },
     {
@@ -75,39 +110,12 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1166855126277057",
-      "duration_in_ms": 196133,
-      "title": "Christmassy",
-      "display_artist": "Staying Relevant, Florrie Bark",
+      "audio_id": "4251212081689400",
+      "duration_in_ms": 223720,
+      "title": "Merry Xmas Everybody",
+      "display_artist": "Slade",
       "audio_type": "music",
-      "ig_username": "stayingrelevantpodcast",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "236247110451646",
-      "duration_in_ms": 184360,
-      "title": "Feliz Navidad",
-      "display_artist": "José Feliciano",
-      "audio_type": "music",
-      "ig_username": "josefeliciano",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "3446370445448478",
-      "duration_in_ms": 105306,
-      "title": "Holly Jolly Christmas",
-      "display_artist": "Meghan Trainor",
-      "audio_type": "music",
-      "ig_username": "meghantrainor",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "218186538911105",
-      "duration_in_ms": 203066,
-      "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
-      "display_artist": "Ennio Morricone",
-      "audio_type": "music",
-      "ig_username": "maestro_ennio_morricone",
+      "ig_username": "sladeband",
       "is_ads_eligible": false
     },
     {
@@ -115,66 +123,6 @@
       "duration_in_ms": 63973,
       "title": "Somewhere in My Memory from Home Alone Christmas Movie (Chorus & Orchestra Version)",
       "display_artist": "John Williams",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1063362048042399",
-      "duration_in_ms": 111711,
-      "title": "Ready For Christmas",
-      "display_artist": "Tabitha Meeks, Ryan Corn",
-      "audio_type": "music",
-      "ig_username": "piano_tabs",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1398377865561423",
-      "duration_in_ms": 167630,
-      "title": "Santa Mouse",
-      "display_artist": "T. Kyle",
-      "audio_type": "music",
-      "ig_username": "t.kyle",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2311855989235805",
-      "duration_in_ms": 113307,
-      "title": "Merry Christmas (Instrumental)",
-      "display_artist": "Adharsh Arjun",
-      "audio_type": "music",
-      "ig_username": "instru.mentalist_",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "4222440554715903",
-      "duration_in_ms": 207120,
-      "title": "Christmas Cheer",
-      "display_artist": "Mandy Madison",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1178245651403917",
-      "duration_in_ms": 174259,
-      "title": "Awe Yeah Yeah Yeah",
-      "display_artist": "Lexx Nova",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1754789477931252",
-      "duration_in_ms": 239266,
-      "title": "Driving Home for Christmas",
-      "display_artist": "Chris Rea",
-      "audio_type": "music",
-      "ig_username": "chrisreamusic",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "775990388248999",
-      "duration_in_ms": 201573,
-      "title": "Somewhere in My Memory",
-      "display_artist": "The City of Prague Philharmonic Orchestra, Crouch End Festival Chorus",
       "audio_type": "music",
       "is_ads_eligible": false
     },
@@ -188,91 +136,129 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "146343409770944",
-      "duration_in_ms": 215695,
-      "title": "Happy Xmas (War Is Over) (Ultimate Mix)",
-      "display_artist": "John Lennon, Yoko Ono",
+      "audio_id": "1702545827100087",
+      "duration_in_ms": 212458,
+      "title": "Twinkling Lights",
+      "display_artist": "Auni",
       "audio_type": "music",
-      "ig_username": "johnlennon",
+      "ig_username": "aunimusic",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1857112424919601",
-      "duration_in_ms": 193071,
-      "title": "THE POLAR EXPRESS",
-      "display_artist": "NoCleverName",
+      "audio_id": "617837080675976",
+      "duration_in_ms": 145400,
+      "title": "Santa Claus Is Coming To Town",
+      "display_artist": "Jackson 5",
       "audio_type": "music",
-      "ig_username": "noclevername_",
+      "ig_username": "thejacksons",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "2134199177972212",
-      "duration_in_ms": 160410,
-      "title": "It’s the Most Wonderful Time of the Year",
-      "display_artist": "Coco Jones",
+      "audio_id": "3362908543881904",
+      "duration_in_ms": 224773,
+      "title": "T'was the Night Before Christmas (1953 Version)",
+      "display_artist": "Perry Como",
       "audio_type": "music",
-      "ig_username": "cocojones",
+      "ig_username": "perrycomooffical",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "2058998797514397",
-      "duration_in_ms": 262960,
-      "title": "Last Christmas",
-      "display_artist": "Wham!",
+      "audio_id": "203193731254034",
+      "duration_in_ms": 269869,
+      "title": "All I Want For Christmas Is You (Magical Christmas Mix)",
+      "display_artist": "Mariah Carey",
       "audio_type": "music",
-      "ig_username": "whamofficial",
+      "ig_username": "mariahcarey",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "218186538911105",
+      "duration_in_ms": 203066,
+      "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
+      "display_artist": "Ennio Morricone",
+      "audio_type": "music",
+      "ig_username": "maestro_ennio_morricone",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "259920392939670",
+      "duration_in_ms": 210006,
+      "title": "Christmas Hip Hop",
+      "display_artist": "Tini Mc",
+      "audio_type": "music",
+      "ig_username": "tinimcmvp",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "775990388248999",
+      "duration_in_ms": 201573,
+      "title": "Somewhere in My Memory",
+      "display_artist": "The City of Prague Philharmonic Orchestra, Crouch End Festival Chorus",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "200254947461510",
+      "duration_in_ms": 235893,
+      "title": "Have Yourself a Merry Little Christmas",
+      "display_artist": "Kenny G",
+      "audio_type": "music",
+      "ig_username": "kennyg",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "406872856649851",
+      "duration_in_ms": 232106,
+      "title": "Have Yourself a Merry Little Christmas",
+      "display_artist": "Michael Bublé",
+      "audio_type": "music",
+      "ig_username": "michaelbuble",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "425362271235571",
+      "duration_in_ms": 289453,
+      "title": "I Wish It Could Be Christmas Everyday (2006 Remaster)",
+      "display_artist": "Wizzard",
+      "audio_type": "music",
       "is_ads_eligible": false
     }
   ],
   "original_sound": [
     {
-      "audio_id": "29957591700592848",
-      "duration_in_ms": 10308,
+      "audio_id": "32933421309636554",
+      "duration_in_ms": 14000,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "aniyacterry"
+      "ig_username": "jabrankhichi"
     },
     {
-      "audio_id": "29913892411557258",
-      "duration_in_ms": 8543,
-      "title": "Im OOO (djron24)",
-      "audio_type": "original_sound",
-      "ig_username": "djron24"
-    },
-    {
-      "audio_id": "40803736905938549",
-      "duration_in_ms": 18713,
+      "audio_id": "30107369385570405",
+      "duration_in_ms": 7666,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "diariodeumcaprica"
+      "ig_username": "thedrama.duo"
     },
     {
-      "audio_id": "28361776990110527",
-      "duration_in_ms": 27380,
+      "audio_id": "29315025534822859",
+      "duration_in_ms": 9027,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "jon_vlogger"
+      "ig_username": "sades_vlogs"
     },
     {
-      "audio_id": "24884411177927673",
-      "duration_in_ms": 62770,
+      "audio_id": "29537828712523599",
+      "duration_in_ms": 18400,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "davi87dp"
+      "ig_username": "imsadalex"
     },
     {
-      "audio_id": "41850333471224079",
-      "duration_in_ms": 10000,
-      "title": "This year i'm gonna be a slut",
-      "audio_type": "original_sound",
-      "ig_username": "fonky_nguyen"
-    },
-    {
-      "audio_id": "28850272014645868",
-      "duration_in_ms": 15216,
+      "audio_id": "1080126693362975",
+      "duration_in_ms": 14790,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "thatonehyunjinwannabe"
+      "ig_username": "its_rozi_hashmi"
     },
     {
       "audio_id": "3132622323696161",
@@ -282,34 +268,6 @@
       "ig_username": "madisoncalley"
     },
     {
-      "audio_id": "1016142193420494",
-      "duration_in_ms": 28815,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "f1rstmotors"
-    },
-    {
-      "audio_id": "1071729404559721",
-      "duration_in_ms": 39589,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "ayaibrahimx"
-    },
-    {
-      "audio_id": "832131135761254",
-      "duration_in_ms": 28582,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "rlobringitback"
-    },
-    {
-      "audio_id": "285192784590236",
-      "duration_in_ms": 39101,
-      "title": "Gifts to your future self",
-      "audio_type": "original_sound",
-      "ig_username": "adam.dodson"
-    },
-    {
       "audio_id": "1200062797291380",
       "duration_in_ms": 22591,
       "title": "DJ R-LO • Te Amo vs Ku Lo Sa Mashup",
@@ -317,11 +275,11 @@
       "ig_username": "rlobringitback"
     },
     {
-      "audio_id": "796523205870974",
-      "duration_in_ms": 55518,
+      "audio_id": "1016142193420494",
+      "duration_in_ms": 28815,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "sierramarie.1"
+      "ig_username": "f1rstmotors"
     },
     {
       "audio_id": "1048526387234935",
@@ -331,18 +289,32 @@
       "ig_username": "justtrip.it"
     },
     {
-      "audio_id": "835938957875597",
-      "duration_in_ms": 54287,
-      "title": "STILL DRE (SHILOHS VERSION)",
+      "audio_id": "832131135761254",
+      "duration_in_ms": 28582,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "shilohrodriguez"
+      "ig_username": "rlobringitback"
     },
     {
-      "audio_id": "8026510554048989",
-      "duration_in_ms": 20431,
-      "title": "billie eilish - chihiro (gravagerz remix)",
+      "audio_id": "1071729404559721",
+      "duration_in_ms": 39589,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "gravagerz"
+      "ig_username": "ayaibrahimx"
+    },
+    {
+      "audio_id": "796523205870974",
+      "duration_in_ms": 55518,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "sierramarie.1"
+    },
+    {
+      "audio_id": "285192784590236",
+      "duration_in_ms": 39101,
+      "title": "Gifts to your future self",
+      "audio_type": "original_sound",
+      "ig_username": "adam.dodson"
     },
     {
       "audio_id": "26268368322859166",
@@ -352,11 +324,11 @@
       "ig_username": "i.art.it_"
     },
     {
-      "audio_id": "1107660630498769",
-      "duration_in_ms": 29465,
-      "title": "Original audio",
+      "audio_id": "8026510554048989",
+      "duration_in_ms": 20431,
+      "title": "billie eilish - chihiro (gravagerz remix)",
       "audio_type": "original_sound",
-      "ig_username": "erewhon"
+      "ig_username": "gravagerz"
     },
     {
       "audio_id": "1095751228583611",
@@ -366,18 +338,25 @@
       "ig_username": "itischriswatson"
     },
     {
-      "audio_id": "3629624960687524",
-      "duration_in_ms": 58699,
-      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+      "audio_id": "1107660630498769",
+      "duration_in_ms": 29465,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "andreavanzo_composer"
+      "ig_username": "erewhon"
     },
     {
-      "audio_id": "420743174048876",
-      "duration_in_ms": 37569,
-      "title": "TOO SWEET X RIVERS - ALTEGO MIX",
+      "audio_id": "571512971048674",
+      "duration_in_ms": 10307,
+      "title": "Austin Millz - Love Like This",
       "audio_type": "original_sound",
-      "ig_username": "altego_music"
+      "ig_username": "austinmillz"
+    },
+    {
+      "audio_id": "1055243669659646",
+      "duration_in_ms": 36871,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "roryeliza"
     },
     {
       "audio_id": "879178747518812",
@@ -387,11 +366,18 @@
       "ig_username": "evanjacobson"
     },
     {
-      "audio_id": "957943916299728",
-      "duration_in_ms": 9683,
-      "title": "Original audio",
+      "audio_id": "420743174048876",
+      "duration_in_ms": 37569,
+      "title": "TOO SWEET X RIVERS - ALTEGO MIX",
       "audio_type": "original_sound",
-      "ig_username": "crochetwithnali"
+      "ig_username": "altego_music"
+    },
+    {
+      "audio_id": "835938957875597",
+      "duration_in_ms": 54287,
+      "title": "STILL DRE (SHILOHS VERSION)",
+      "audio_type": "original_sound",
+      "ig_username": "shilohrodriguez"
     },
     {
       "audio_id": "4824273211035600",
@@ -399,6 +385,20 @@
       "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "zedsly"
+    },
+    {
+      "audio_id": "3629624960687524",
+      "duration_in_ms": 58699,
+      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+      "audio_type": "original_sound",
+      "ig_username": "andreavanzo_composer"
+    },
+    {
+      "audio_id": "25559395583748280",
+      "duration_in_ms": 12400,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "elyashik"
     }
   ]
 }
