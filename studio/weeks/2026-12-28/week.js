@@ -206,6 +206,217 @@ module.exports = {
    "caption": "131 years ago today, about 35 people paid one franc each to watch ten very short films under a café in Paris. 🎬\n\nThey saw workers leaving a factory, a joke with a garden hose, and a baby having breakfast. No, they didn't run from a train: that film wasn't shown that night.\n\nWere they really first? Not quite. Two brothers in Berlin had charged people to see moving pictures eight weeks earlier. But it was the Lumières' machine that caught on.\n\nWhat was the last film you saw at the cinema? 👇\n\nSources: Google Arts & Culture with La Cinémathèque française; Hérodote; Martin Loiperdinger, \"Lumière's Arrival of the Train: Cinema's Founding Myth\" (2004); Visit Berlin.\n\n#history #historyfacts #didyouknow #cinema #filmhistory"
   },
   {
+   "slug": "buried-cheese",
+   "opening": "moving",
+   "story": "hoaxes",
+   "source": "trend",
+   "why": "A new American law has Europe arguing over who can call a cheese parmesan, brie or feta",
+   "hook": "question",
+   "topic": "food-drink",
+   "date": "2026-12-28",
+   "time": "23:00",
+   "format": "Guess first",
+   "title": "Guess first: what one man buried as London burned",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "London was burning, so he buried his cheese.",
+    "One man's plan for the Great Fire: save the cheese.",
+    "What would you save if your city was on fire?",
+    "He dug a hole and put his cheese in it.",
+    "As a city burned, this man was digging."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>London was on fire. What did one man rush to&nbsp;bury?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>London was on fire. What did one man rush to&nbsp;bury?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>London was on fire. What did one man rush to&nbsp;bury?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>London was on fire. What did one man rush to&nbsp;bury?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>His cheese.</h1><p class=\"big\">It was 1666. Samuel Pepys had a prized Parmesan, and the Great Fire was getting close. He buried his wine too.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 16661
+   },
+   "caption": "A burning city, a hole in the ground, and one very important Parmesan. 🧀\n\nOn 4 September 1666, with the Great Fire of London spreading, Samuel Pepys and a neighbour dug a pit. In went their wine, \"and I my Parmazan cheese\", as he wrote in his diary. It wasn't silly: Parmesan was a luxury, brought all the way from Italy.\n\nHis house survived. Nobody is sure what became of the cheese.\n\nEurope and America are arguing this week over who can call a cheese \"parmesan\". Pepys would have had views.\n\nWhat would you bury first? 👇\n\nSources: The Diary of Samuel Pepys (Project Gutenberg); Royal Museums Greenwich; British Food History; London Museum.\n\n#history #cheese #parmesan #london #historyfacts"
+  },
+  {
+   "slug": "voltaire-lottery",
+   "opening": "still",
+   "story": "power",
+   "source": "trend",
+   "why": "Big lottery draws are being searched for in America, Canada and the Philippines",
+   "hook": "surprise",
+   "topic": "work-money",
+   "date": "2026-12-29",
+   "time": "08:00",
+   "format": "True story",
+   "title": "True story: the writer who beat the lottery",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "218186538911105",
+    "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
+    "artist": "Ennio Morricone"
+   },
+   "openings": [
+    "A philosopher once broke the French lottery.",
+    "The lottery had a mistake in it. He noticed.",
+    "He won the lottery on purpose.",
+    "The government sued him for winning the lottery.",
+    "Is it cheating if the rules let you win?"
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>This famous writer got rich by beating the&nbsp;lottery.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>The rules had a mistake in&nbsp;them.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>So he and his friends kept&nbsp;winning.</h1>",
+     "twist2"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">True story</div><h2>He was Voltaire.</h2><p class=\"big\">In France in 1729, cheap tickets had the same chance as expensive&nbsp;ones. The government went to court, and&nbsp;lost.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 17291
+   },
+   "caption": "How do you beat the lottery? Read the rules more carefully than the people who wrote them. 🎟️\n\nIn 1729, France ran a lottery for people who owned government bonds. The bigger your bond, the more your ticket cost. But every ticket had the same chance of winning. The mathematician Charles-Marie de La Condamine spotted the mistake, and he and Voltaire got a group together to buy up cheap tickets.\n\nThe minister in charge took them to court. The court said they'd broken no rules. Voltaire's share is thought to have been about half a million livres, enough to write whatever he liked.\n\nSend this to whoever runs your lottery syndicate. 👇\n\nSources: Smithsonian Magazine; Damn Interesting; Bonjour Paris; BBC Mundo.\n\n#history #voltaire #lottery #france #historyfacts"
+  },
+  {
+   "slug": "invented-spies",
+   "opening": "moving",
+   "story": "war",
+   "source": "plan",
+   "why": "A great story that needs no news: a whole spy ring that never existed",
+   "hook": "question",
+   "topic": "war-spies",
+   "date": "2026-12-29",
+   "time": "12:00",
+   "format": "Guess first",
+   "title": "Guess first: the spy with 27 agents",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "This spy's 27 agents had one big problem.",
+    "The best spy ring of the war didn't exist.",
+    "Germany trusted 27 spies who weren't there.",
+    "He won medals from both sides.",
+    "He made up 27 people, and an army believed him."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>This spy ran 27&nbsp;agents for the Nazis. What was the&nbsp;catch?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>This spy ran 27&nbsp;agents for the Nazis. What was the&nbsp;catch?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>This spy ran 27&nbsp;agents for the Nazis. What was the&nbsp;catch?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>This spy ran 27&nbsp;agents for the Nazis. What was the&nbsp;catch?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>He made them all&nbsp;up.</h1><p class=\"big\">Juan Pujol was really working for Britain. His fake reports helped to hide the truth about D-Day.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 19441
+   },
+   "caption": "27 agents, each with a life story. Not one of them was real. 🕵️\n\nJuan Pujol was from Barcelona and hated the Nazis. He talked his way into a job as a German spy, then went to work for Britain under the code name Garbo. With his MI5 partner, Tomás Harris, he made up a whole network of helpers and sent Germany their \"reports\".\n\nIn June 1944 he told Germany that the Normandy landings were a trick, and that the real attack would come somewhere else. When one made-up agent \"died\", Germany agreed to pay his made-up widow a pension.\n\nIn 1944, Germany awarded him the Iron Cross and Britain gave him an MBE.\n\nWho do you know who could keep 27 lies straight? 👇\n\nSources: MI5; English Heritage; The National Archives; History.com; HistoryNet.\n\n#history #ww2 #spies #dday #historyfacts"
+  },
+  {
+   "slug": "nintendo-van-gogh",
+   "opening": "still",
+   "story": "origins",
+   "source": "trend",
+   "why": "The first trailer for the Legend of Zelda film came out on 22 December",
+   "hook": "contrast",
+   "topic": "technology",
+   "date": "2026-12-29",
+   "time": "16:00",
+   "format": "Same time in history",
+   "title": "Same time in history: Nintendo and The Starry Night",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Van Gogh was alive when Nintendo began.",
+    "Nintendo is older than sliced bread.",
+    "Mario's makers started out in 1889.",
+    "Nintendo began before video games, TV or radio.",
+    "Which is older: Nintendo or the Starry Night?"
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Same time in history</div><h1>Nintendo is as old as Van&nbsp;Gogh's Starry&nbsp;Night.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">Same time in history</div><h1>He painted it in June&nbsp;1889.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">Same time in history</div><h1>Nintendo says it began three months later.</h1>",
+     "twist2"
+    ],
+    [
+     6.2,
+     "<div class=\"kicker\">Same time in history</div><h2>It made playing cards.</h2><p class=\"big\">They were made by hand in Kyoto, Japan. The first Zelda game didn't come out until 1986.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 18891
+   },
+   "caption": "Van Gogh was still alive when Nintendo began. 🎴🌌\n\nHe painted The Starry Night in June 1889, from the view at a hospital window in the south of France. By Nintendo's own history, Fusajiro Yamauchi started the company in Kyoto that September. He sold hanafuda, Japanese playing cards with flowers on them. (Some researchers have looked for paperwork from 1889 and not found it, so the date is Nintendo's word.)\n\nAlmost a century later came The Legend of Zelda, and now there's a film on the way.\n\nSend this to the biggest Nintendo fan you know. 👇\n\nSources: Nintendo company history; MoMA; TechRadar; Kotaku.\n\n#history #nintendo #zelda #vangogh #historyfacts"
+  },
+  {
    "slug": "guess-first",
    "opening": "moving",
    "picture": {

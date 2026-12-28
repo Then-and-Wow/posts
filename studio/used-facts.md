@@ -70,6 +70,12 @@ One line per fact. Check here before using any fact, and never repeat one.
 - Franz Liszt's fans in the 1840s fought over his gloves, handkerchiefs and cigar ends; a lady at court wore his old cigar in a locket (Alan Walker's biography); first Berlin concert 27 December 1841; Heine named it "Lisztomania" in 1844. (He is said to have bought a dog to supply locks of hair: only one source, so not used.)
 - The longest gloved boxing match: Andy Bowen v Jack Burke, New Orleans, 6 April 1893, 110 rounds, 7 hours 19 minutes, no winner (no contest, some say later called a draw).
 - Nevil Maskelyne, a stage magician, hijacked a demonstration of Marconi's wireless at the Royal Institution in June 1903, sending "rats" in Morse code, six months before the Wright brothers flew (17 December 1903). (Sources disagree on 4 or 12 June.)
+- Samuel Pepys buried his "Parmazan cheese" and wine in a pit on 4 September 1666, during the Great Fire of London; his house survived. (Sources disagree on whether he got the cheese back: say nobody is sure.)
+- Voltaire and the mathematician La Condamine beat the French bond lottery of 1729: ticket prices rose with the bond, but every ticket had the same chance; the government went to court and lost. (Voltaire's share, about half a million livres, is an estimate. Sources give 1728 or 1729 for how it began.)
+
+## 29 December 2026
+- Juan Pujol, "Garbo", invented 27 agents with MI5's Tomás Harris; told Germany the Normandy landings were a trick (June 1944); Germany agreed to pay a made-up widow a pension; Iron Cross and MBE, both 1944. (Don't say he was the only person decorated by both sides: sources disagree.)
+- The Starry Night was painted in June 1889; Nintendo dates itself to September 1889 (Fusajiro Yamauchi, hanafuda cards, Kyoto). The first Zelda game was 1986. (No paperwork from 1889 has been found: always say "Nintendo says".)
 
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.
