@@ -76,6 +76,12 @@ One line per fact. Check here before using any fact, and never repeat one.
 ## 29 December 2026
 - Juan Pujol, "Garbo", invented 27 agents with MI5's Tomás Harris; told Germany the Normandy landings were a trick (June 1944); Germany agreed to pay a made-up widow a pension; Iron Cross and MBE, both 1944. (Don't say he was the only person decorated by both sides: sources disagree.)
 - The Starry Night was painted in June 1889; Nintendo dates itself to September 1889 (Fusajiro Yamauchi, hanafuda cards, Kyoto). The first Zelda game was 1986. (No paperwork from 1889 has been found: always say "Nintendo says".)
+- Agatha Christie went missing on 3 December 1926 and was recognised 11 days later at the Swan Hydropathic Hotel in Harrogate, signed in as Mrs Neele, the surname of her husband's lover, Nancy Neele. (Sources give 14 or 15 December, and the number of searchers varies widely: say "thousands". Why she went is unproven.)
+
+## 30 December 2026
+- The first international cricket match: USA v Canada, St George's Cricket Club, New York, September 1844; Canada won by 23 runs; 33 years before the first Test (1877). (Sources disagree on the dates and the size of the crowd.)
+- France began a fake Paris in 1918 to draw German bombers; a dummy station and train lights near Villepinte; Fernand Jacopozzi; never used, since raids ended in September 1918. (Sources disagree on where the other parts were planned, and which station was copied.) He lit up the Eiffel Tower in 1925.
+- Champagne cellar workers wore wire masks in the early 1800s because bottles exploded (Cyrus Redding, 1833). (Breakage figures vary widely: don't give one.)
 
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.

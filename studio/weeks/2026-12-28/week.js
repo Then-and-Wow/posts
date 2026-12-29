@@ -474,6 +474,212 @@ module.exports = {
    }
   },
   {
+   "slug": "agatha-christie-vanished",
+   "opening": "still",
+   "story": "fame",
+   "source": "trend",
+   "why": "It's exactly 100 years this month since Agatha Christie went missing",
+   "hook": "surprise",
+   "topic": "crime-scandal",
+   "date": "2026-12-29",
+   "time": "23:00",
+   "format": "True story",
+   "title": "True story: the crime writer who disappeared",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Agatha Christie was once a missing person.",
+    "A crime writer became her own mystery.",
+    "Thousands searched for her. She was at a spa.",
+    "She hid under her husband's lover's name.",
+    "The strangest Agatha Christie mystery was real."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>Crime writer Agatha&nbsp;Christie once vanished for 11&nbsp;days.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>Thousands of people searched for&nbsp;her.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>She was at a spa, under a false&nbsp;name.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">True story</div><h2>She'd signed in as Mrs&nbsp;Neele.</h2><p class=\"big\">Neele was the surname of her husband's lover. It was 1926. Her family blamed memory loss.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19261
+   },
+   "caption": "Agatha Christie wrote some of the best-known mysteries in the world. This one was real. 🔍\n\nOn 3 December 1926, 100 years ago this month, she left her home in Berkshire, England. Her car was found abandoned. Police and volunteers searched the countryside, planes joined in, and it made the newspapers around the world.\n\nEleven days later she was recognised at a spa hotel in Harrogate, about 200 miles north. Her husband had recently told her he loved another woman, Nancy Neele, and wanted a divorce.\n\nMemory loss, heartbreak or revenge? Nobody has ever proved which. What's your theory? 👇\n\nSources: The National Archives (UK); National Geographic; History Today; History.com.\n\n#history #agathachristie #truestory #mystery #books"
+  },
+  {
+   "slug": "first-cricket-international",
+   "opening": "moving",
+   "story": "power",
+   "source": "trend",
+   "why": "Australia and New Zealand are playing the Boxing Day Test, searched for in several countries for days",
+   "hook": "question",
+   "topic": "sport",
+   "date": "2026-12-30",
+   "time": "08:00",
+   "format": "Guess first",
+   "title": "Guess first: cricket's first international match",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "America played international cricket before England did.",
+    "The first cricket international was in New York.",
+    "Which two countries played the first international cricket match?",
+    "Cricket's oldest rivalry isn't the one you think.",
+    "New York hosted cricket's first international."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>England didn't play the first cricket match between countries. Who&nbsp;did?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>England didn't play the first cricket match between countries. Who&nbsp;did?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>England didn't play the first cricket match between countries. Who&nbsp;did?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>England didn't play the first cricket match between countries. Who&nbsp;did?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>The USA and&nbsp;Canada.</h1><p class=\"big\">They met in New York in 1844. Canada won. The first Test match came 33&nbsp;years later.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 18441
+   },
+   "caption": "Cricket's oldest international rivalry isn't England and Australia. 🏏\n\nIn September 1844, a Canadian team travelled to the St George's Cricket Club in New York to play the United States. Thousands came to watch. Canada won by 23 runs.\n\nIt's generally called the first international cricket match, and perhaps the first in any sport. England and Australia didn't play the first Test, the longest form of the game, until 1877.\n\nSend this to the cricket fan who thinks they know everything. 👇\n\nSources: ESPNcricinfo; USA Cricket; The Canadian Encyclopedia; CricketArchive.\n\n#history #cricket #crickethistory #testcricket #historyfacts"
+  },
+  {
+   "slug": "fake-paris",
+   "opening": "still",
+   "story": "war",
+   "source": "plan",
+   "why": "A great story that needs no news: a whole city built to be bombed",
+   "hook": "surprise",
+   "topic": "war-spies",
+   "date": "2026-12-30",
+   "time": "12:00",
+   "format": "True story",
+   "title": "True story: the fake Paris",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "There was nearly a second Paris.",
+    "This Paris was built to be bombed.",
+    "How do you hide a whole city? Build another.",
+    "France tried to trick bombers with a fake city.",
+    "One man planned a copy of Paris."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>France once started building a fake&nbsp;Paris.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>It had a fake train station.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>And lights made to look like a&nbsp;train.</h1>",
+     "twist2"
+    ],
+    [
+     6.6,
+     "<div class=\"kicker\">True story</div><h2>It was meant to be&nbsp;bombed.</h2><p class=\"big\">In 1918, German planes attacked Paris at night. The plan was to trick them into hitting the wrong&nbsp;place.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19181
+   },
+   "caption": "How do you protect a city from bombers? Give them another one to aim at. ✈️\n\nNear the end of the First World War, planes had no radar. Crews looked for lights and landmarks below. So France planned decoys of Paris outside the real city, and an electrical engineer called Fernand Jacopozzi worked on the lights.\n\nOnly part of it was built, near Villepinte, to the north-east. The last German air raid on Paris came in September 1918, before it could be used. Its secret came out in the newspapers in 1920.\n\nJacopozzi went on to light up the Eiffel Tower in 1925.\n\nWould it have fooled you? 👇\n\nSources: HistoryNet; BBC History Revealed; The Connexion; Bonjour Paris.\n\n#history #paris #ww1 #france #historyfacts"
+  },
+  {
+   "slug": "champagne-masks",
+   "opening": "moving",
+   "story": "origins",
+   "source": "trend",
+   "why": "New Year's Eve is tomorrow, and champagne is on everyone's shopping list",
+   "hook": "question",
+   "topic": "food-drink",
+   "date": "2026-12-30",
+   "time": "16:00",
+   "format": "Guess first",
+   "title": "Guess first: why champagne makers wore masks",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Making champagne used to be dangerous.",
+    "Champagne bottles used to blow up.",
+    "You needed a metal mask to make champagne.",
+    "Champagne once came with flying glass.",
+    "The most dangerous drink to make was champagne."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Champagne workers used to wear metal masks. Why?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Champagne workers used to wear metal masks. Why?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Champagne workers used to wear metal masks. Why?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Champagne workers used to wear metal masks. Why?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>The bottles kept exploding.</h1><p class=\"big\">The fizz was too strong for the glass. The masks kept flying pieces out of their&nbsp;faces.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 18331
+   },
+   "caption": "Careful with that cork tomorrow night. 🍾\n\nChampagne gets its bubbles by fermenting again inside the bottle, and that builds up a lot of pressure. In the early 1800s, nobody could control it well, and the glass was often too weak. In 1833, the wine writer Cyrus Redding said cellar workers had to wear wire masks to guard against broken glass.\n\nBetter glass, and learning how much sugar to add, finally calmed it down.\n\nSend this to whoever's opening the bottle on New Year's Eve. 👇\n\nSources: Cyrus Redding, \"A History and Description of Modern Wines\" (1833), via Atlas Obscura; JSTOR Daily; VinePair; Gizmodo.\n\n#history #champagne #newyearseve #wine #historyfacts"
+  },
+  {
    "slug": "moon-hoax",
    "story": "hoaxes",
    "source": "trend",
@@ -518,7 +724,12 @@ module.exports = {
     "New Yorkers once believed there were beavers on the Moon.",
     "Fake news is older than your great-great-grandparents.",
     "The Moon had wildlife, according to one newspaper."
-   ]
+   ],
+   "picture": {
+    "file": "moon-hoax.jpg",
+    "at": "50% 30%",
+    "shows": "an Italian print of the newspaper story, by Salvatore Fergola, 1835. It was drawn from imagination."
+   }
   },
   {
    "slug": "same-time",
