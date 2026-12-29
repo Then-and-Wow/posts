@@ -6,13 +6,14 @@
     "2026-12-25": 0,
     "2026-12-26": 0,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
   },
   "posts": {
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 4.5,
+        "age_days": 5.5,
         "likes": 2,
         "comments": 0,
         "views": 13,
@@ -40,7 +41,7 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 4.5,
+        "age_days": 5.5,
         "likes": 1,
         "comments": 0,
         "views": 8,
@@ -68,7 +69,7 @@
       "posted": "2026-12-24T12:01:01.109Z",
       "story": {},
       "latest": {
-        "age_days": 3.8,
+        "age_days": 4.8,
         "likes": 2,
         "comments": 0,
         "views": 17,
@@ -96,7 +97,7 @@
       "posted": "2026-12-24T19:01:16.215Z",
       "story": {},
       "latest": {
-        "age_days": 3.5,
+        "age_days": 4.5,
         "likes": 2,
         "comments": 0,
         "views": 8,
@@ -124,7 +125,7 @@
       "posted": "2026-12-24T23:01:27.994Z",
       "story": {},
       "latest": {
-        "age_days": 3.3,
+        "age_days": 4.3,
         "likes": 2,
         "comments": 0,
         "views": 35,
@@ -152,7 +153,19 @@
       "posted": "2026-12-25T08:01:20.266Z",
       "story": {},
       "latest": {
-        "age_days": 2.9,
+        "age_days": 4,
+        "likes": 2,
+        "comments": 0,
+        "views": 16,
+        "reach": 15,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 2942,
+        "reels_skip_rate": 80
+      },
+      "d3": {
+        "age_days": 4,
         "likes": 2,
         "comments": 0,
         "views": 16,
@@ -168,7 +181,19 @@
       "posted": "2026-12-25T12:01:04.708Z",
       "story": {},
       "latest": {
-        "age_days": 2.8,
+        "age_days": 3.8,
+        "likes": 2,
+        "comments": 0,
+        "views": 12,
+        "reach": 11,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 1454,
+        "reels_skip_rate": 91.7
+      },
+      "d3": {
+        "age_days": 3.8,
         "likes": 2,
         "comments": 0,
         "views": 12,
@@ -184,7 +209,19 @@
       "posted": "2026-12-25T16:01:03.008Z",
       "story": {},
       "latest": {
-        "age_days": 2.6,
+        "age_days": 3.6,
+        "likes": 2,
+        "comments": 0,
+        "views": 3,
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 1892,
+        "reels_skip_rate": 100
+      },
+      "d3": {
+        "age_days": 3.6,
         "likes": 2,
         "comments": 0,
         "views": 3,
@@ -199,7 +236,19 @@
     "2026-12-25-dark-side": {
       "posted": "2026-12-25T19:00:58.000Z",
       "latest": {
-        "age_days": 2.5,
+        "age_days": 3.5,
+        "likes": 2,
+        "comments": 0,
+        "views": 3,
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "d3": {
+        "age_days": 3.5,
         "likes": 2,
         "comments": 0,
         "views": 3,
@@ -214,7 +263,7 @@
     "2026-12-26-good-werewolf": {
       "posted": "2026-12-26T08:01:48.375Z",
       "latest": {
-        "age_days": 1.9,
+        "age_days": 3,
         "likes": 2,
         "comments": 0,
         "views": 59,
@@ -229,7 +278,7 @@
     "2026-12-26-boxing-day": {
       "posted": "2026-12-26T12:01:21.498Z",
       "latest": {
-        "age_days": 1.8,
+        "age_days": 2.8,
         "likes": 1,
         "comments": 0,
         "views": 4,
@@ -244,7 +293,7 @@
     "2026-12-26-wonderful-life": {
       "posted": "2026-12-26T16:00:58.962Z",
       "latest": {
-        "age_days": 1.6,
+        "age_days": 2.6,
         "likes": 1,
         "comments": 0,
         "views": 2,
@@ -259,7 +308,7 @@
     "2026-12-26-myth-vs-fact": {
       "posted": "2026-12-26T19:00:53.659Z",
       "latest": {
-        "age_days": 1.5,
+        "age_days": 2.5,
         "likes": 0,
         "comments": 0,
         "views": 22,
@@ -274,7 +323,7 @@
     "2026-12-26-boxing-day-1963": {
       "posted": "2026-12-26T23:00:57.076Z",
       "latest": {
-        "age_days": 1.3,
+        "age_days": 2.3,
         "likes": 0,
         "comments": 0,
         "views": 114,
@@ -289,7 +338,7 @@
     "2026-12-27-peter-pan-dust": {
       "posted": "2026-12-27T08:01:04.783Z",
       "latest": {
-        "age_days": 0.9,
+        "age_days": 2,
         "likes": 0,
         "comments": 0,
         "views": 64,
@@ -304,37 +353,37 @@
     "2026-12-27-marathon-by-car": {
       "posted": "2026-12-27T12:00:55.489Z",
       "latest": {
-        "age_days": 0.8,
+        "age_days": 1.8,
         "likes": 1,
         "comments": 0,
-        "views": 56,
-        "reach": 44,
+        "views": 67,
+        "reach": 55,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4062,
-        "reels_skip_rate": 65.2
+        "ig_reels_avg_watch_time": 4442,
+        "reels_skip_rate": 63.6
       }
     },
     "2026-12-27-swiss-vote": {
       "posted": "2026-12-27T16:01:12.205Z",
       "latest": {
-        "age_days": 0.6,
+        "age_days": 1.6,
         "likes": 0,
         "comments": 0,
-        "views": 37,
-        "reach": 29,
+        "views": 41,
+        "reach": 33,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3145,
-        "reels_skip_rate": 72.4
+        "ig_reels_avg_watch_time": 2852,
+        "reels_skip_rate": 75.8
       }
     },
     "2026-12-27-in-the-news": {
       "posted": "2026-12-27T19:01:00.875Z",
       "latest": {
-        "age_days": 0.5,
+        "age_days": 1.5,
         "likes": 1,
         "comments": 0,
         "views": 109,
@@ -349,18 +398,93 @@
     "2026-12-27-nobel-medals": {
       "posted": "2026-12-27T23:01:03.194Z",
       "latest": {
-        "age_days": 0.3,
+        "age_days": 1.3,
+        "likes": 1,
+        "comments": 0,
+        "views": 8,
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 4570,
+        "reels_skip_rate": 66.7
+      }
+    },
+    "2026-12-28-lisztomania": {
+      "posted": "2026-12-28T08:00:59.940Z",
+      "latest": {
+        "age_days": 1,
         "likes": 0,
         "comments": 0,
-        "views": 4,
-        "reach": 4,
+        "views": 74,
+        "reach": 70,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 2416,
-        "reels_skip_rate": 75
+        "ig_reels_avg_watch_time": 1856,
+        "reels_skip_rate": 83.1
+      }
+    },
+    "2026-12-28-seven-hour-fight": {
+      "posted": "2026-12-28T12:01:01.875Z",
+      "latest": {
+        "age_days": 0.8,
+        "likes": 0,
+        "comments": 0,
+        "views": 43,
+        "reach": 40,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1213,
+        "reels_skip_rate": 95
+      }
+    },
+    "2026-12-28-first-hacker": {
+      "posted": "2026-12-28T16:00:56.516Z",
+      "latest": {
+        "age_days": 0.6,
+        "likes": 1,
+        "comments": 0,
+        "views": 20,
+        "reach": 17,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 3533,
+        "reels_skip_rate": 72.2
+      }
+    },
+    "2026-12-28-first-cinema": {
+      "posted": "2026-12-28T19:00:59.427Z",
+      "latest": {
+        "age_days": 0.5,
+        "likes": 0,
+        "comments": 0,
+        "views": 6,
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1961,
+        "reels_skip_rate": 83.3
+      }
+    },
+    "2026-12-28-buried-cheese": {
+      "posted": "2026-12-28T23:01:24.019Z",
+      "latest": {
+        "age_days": 0.3,
+        "likes": 0,
+        "comments": 0,
+        "views": 2,
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 666,
+        "reels_skip_rate": 100
       }
     }
   },
-  "updated": "2026-12-28T06:37:03.135Z"
+  "updated": "2026-12-29T06:55:29.136Z"
 }
