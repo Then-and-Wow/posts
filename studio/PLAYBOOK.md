@@ -118,14 +118,14 @@ If no trend scores 4, use a planned idea instead. A forced trend is worse than n
 
 More posts means more chances to be shown to strangers, and faster answers from our tests. It only works if each one is a real attempt: ten versions of the same weak idea are one chance, not ten.
 
-- `posts_a_day` in `page.json` gives the times. Each entry starts on its `from` date, so always use the latest one that has begun. **The owner has asked for every slot to be filled, every day.** The **main post** (19:00 for this page) follows the weekly formats and is made about 10 days ahead, by Job A. The **extra posts** are made by Job C the same morning or the day before, half from what people are talking about now and half from great stories that need no news.
+- `posts_a_day` in `page.json` gives the times. Each entry starts on its `from` date, so always use the latest one that has begun. **The owner has asked for every slot to be filled, every day.** The **main post** (19:00 for this page) follows the weekly formats and is made about 10 days ahead, by Job A. The **extra posts** are made by Job C, twice a day, half from what people are talking about now and half from great stories that need no news.
 - **Reels, with two swipe posts (carousels) a week at most** (`carousels_a_week` in `page.json`), **and none at all until `no_carousels_until`**. Until then every post is a Reel, the main one included, and days whose format is a carousel tell that kind of story as a Reel. After it, `PAGE.md` says which days can be carousels. Why so few: for pages this small, the studies we found all say Reels reach more people, and our own first numbers agree (26 December: about 2 people for each swipe post, 11 or 12 for a typical Reel). Carousels get more saves and comments from people who already follow, so they earn their place later. Every month, read the report's `THE MIX` line (it needs 6 of each a week old) and add or drop one a week towards whichever is clearly ahead (see "Who decides, and when"). This is the only place to compare the two kinds. `publish.py` points out weeks with too many.
-- **Two posts on the same day never share a subject**, unless a holiday makes it unavoidable, and two posts in a row never share a colour. With three a day, none share a format or a colour either. With five a day, a format or a colour can come up twice, at least six hours apart (`publish.py` checks the format).
+- **Two posts on the same day never share a subject**, unless a holiday makes it unavoidable, and two posts in a row never share a colour. `publish.py` checks how often a format comes round: once a day under five posts, twice at five or six (six hours apart), three times at seven or eight (four hours apart), four times at nine or more (three hours apart). Colours follow the same rule.
 - **The number is a target, never an excuse.** If the bar can't be met for a slot, use the reserve. If the reserve is empty, leave the slot empty and say so: a wrong or dull post costs more than a missing one.
-- **Keep a reserve, so the bar never drops.** Always have at least 6 finished posts that suit any date, in `studio/weeks/reserve/week.js` with `date: 'reserve'`. To use one, move it to the right week's `week.js`, give it a date and time, and build it again. When no trend scores 4, use one of those, and make another. Never skip a fact check, reuse a fact or force a trend to fill a slot. If a slot really can't be filled honestly, leave it and tell the owner why.
-- **Never go faster than `posts_a_day`,** and never put it up yourself. If the numbers say more would reach more people in total, recommend it.
+- **Keep a reserve, so the bar never drops.** Always have at least 6 finished posts (10 from ten a day) that suit any date, in `studio/weeks/reserve/week.js` with `date: 'reserve'`. To use one, move it to the right week's `week.js`, give it a date and time, and build it again. When no trend scores 4, use one of those, and make another. Never skip a fact check, reuse a fact or force a trend to fill a slot. If a slot really can't be filled honestly, leave it and tell the owner why.
+- **Never go faster than `posts_a_day`.** Only the growth review (Job D) changes it, on a page where `PAGE.md` leaves the number to us; elsewhere it recommends a number to the owner.
 - **Spread them out.** Each post then gets its own time zone and its own chance, and the robot posts one thing at a time.
-- **Check it every month** (and on the dates in `learnings.md`): is the *total* number of people reached per week growing, and has every post gone out without a correction? If the total is flat, we may only be splitting the same audience. Show the owner the numbers and recommend a change; the number of posts is the owner's decision.
+- **When to go up, and when not to.** Compare the last four full days with the four before. **Up** (two or three more a day at a time) while nothing has really failed, no Reel has had a spam warning, no post was wrong or repeated, and the *total* reached a day is growing or level. **Hold** for four days after a warning on a Reel. **Down one step** when a post really fails twice in a row, or the total stays flat for a week while the typical post reaches half as many: then we're only splitting the same audience, and better openings are worth more than more posts.
 
 ### When Instagram blocks posting
 
@@ -138,7 +138,7 @@ What to do:
 
 - **Never tell the owner a post failed without checking the page.** Start the robot by hand as a practice run (`post.yml` with `dry_run=true`, which posts nothing): it lists the newest posts, and says if any is there twice.
 - **Every daily run checks for warnings:** any `warned` in `posted.json` since the last run. Say in the final message which post, and whether it was a Reel or a swipe post. **A warning on a Reel is news:** until now only swipe posts have had one (both of the last two, against none of eight Reels; about a 1 in 45 chance if it were luck). It would mean swipe posts aren't the cause, so change the next likeliest thing on the list in "The goal", keep the pace, and say what you changed.
-- **After a real failure, keep the volume up** (the owner's instruction, 26 December, which replaces the earlier one to slow down). Work down the list in "The goal". Leave `posts_a_day` alone: fewer posts a day is the owner's decision, like more. If three in a row really fail, or Account Status says the account is restricted, tell the owner the same day, with the videos ready to post by hand and a recommendation.
+- **After a real failure, keep the volume up** (the owner's instruction, 26 December, which replaces the earlier one to slow down). Work down the list in "The goal". Leave `posts_a_day` alone: only the growth review changes it. If three in a row really fail, or Account Status says the account is restricted, tell the owner the same day, with the videos ready to post by hand and a recommendation.
 - **Every run checks `pause.json` first.** If `until` is still to come, don't make posts for the times before it. Say in the final message that posting is paused, and until when.
 - **Put `held` posts back to use.** Take them out of `schedule.json` and `media/`, and move them to the reserve (`studio/weeks/christmas-2027/week.js` holds the Christmas ones).
 - **Swipe posts come back with a test.** From `no_carousels_until`, make one short one, five slides at most. If it gets a warning, stop making them and tell the owner. If not, go up to two a week. The finished ones are in the reserve; the best can become Reels.
@@ -241,9 +241,10 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 
 `PAGE.md` says what the owner has handed over. For those things, decide, do it, and say so afterwards: don't ask, and don't leave a clear result waiting. For everything else, recommend it with the numbers and wait for a yes.
 
-- **Only the Thursday run changes how we work**, using posts that are a week old. The daily and Sunday runs follow what's written here. The two exceptions are `TAKING OFF`, and a mistake or something insensitive, which any run fixes straight away.
-- **Change on a result, not on a feeling.** That means a `TEST RESULT` with a winner, a `SIGNAL`, or `THE MIX` with one kind reaching at least 1.5 times as many people and not behind on shares.
-- **One change at a time to the shape of the day** (the mix, the times, a format), then two weeks before the next, or we won't know which one worked. Openings and wording can improve every week.
+- **Two runs change how we work:** the growth review (Job D), every other day, makes the big moves; the Thursday run settles tests, using posts that are a week old. The daily and Sunday runs follow what's written here. The two exceptions are `TAKING OFF`, and a mistake or something insensitive, which any run fixes straight away.
+- **Something proven needs a result:** a `TEST RESULT` with a winner, a `SIGNAL`, or `THE MIX` with one kind reaching at least 1.5 times as many people and not behind on shares. Only those go under "Doing now, because it's proven".
+- **A bet doesn't.** While the page is small, waiting for proof costs more than being wrong, so the growth review may act on a strong hunch or on what bigger pages plainly do. It must be easy to undo, called a bet in the log, and have a date to check it.
+- **At most three bets at once, on different things** (how many, the opening, the format, the ending, the topics), so we can still tell what worked. Check each after about 20 posts or a week, then keep it or drop it.
 - **Always keep about one post in five for trying something new,** even when something is winning. Otherwise we only ever get better at one thing.
 - **If the numbers are too small to decide anything, that is the result.** Don't wait for ever on a test that can't finish: try something clearly different instead, as the log's dates say.
 - **Write it down so it can be undone.** Start the line in the log with `DECIDED:`, then what changed, the numbers behind it, and the date to check whether it worked. If it didn't, change it back and say so. Put it in the final message too, in one plain sentence.
@@ -287,9 +288,11 @@ Makes today's post from something happening this week. It goes out at 19:00, so 
 3. Make one post, a Reel unless `PAGE.md` makes this day a carousel. A Reel tells the story in four frames. In a carousel, slide 1 names the news hook in a few words plus the surprise; slides 2 to 5 tell the story; the last slide asks a question people will answer in the comments. The caption starts with the news and ends with sources. Its `source` is `trend` and its `hook` is `news`. Set its `week` to the subject in a few words.
 4. Build, look, schedule for 19:00 today, record the facts, save and preview, as in Job A steps 7 to 11. Add it to that week's `week.js` (the folder for the Monday before) with today's date and the Sunday slug from PAGE.md, then publish just that post: `python3 studio/publish.py studio/weeks/<monday-date> <slug>`. If nothing scores 4, use a strong evergreen idea from `bank.json`, label it `plan`, and say so.
 
-## Job C: the daily run (every morning)
+## Job C: the daily run (every morning and every evening)
 
-Looks at what people care about today, and fills **every empty time from tonight's 23:00 up to and including tomorrow's 16:00** (the times are in `posts_a_day`, and change with the date: at five a day that's four posts: 23:00, 08:00, 12:00 and 16:00; at three it's 23:00 and 12:00; at one a day there are none). The 19:00 slot belongs to Jobs A and B, but if tonight's is empty, fill that first.
+Looks at what people care about today, and fills **every empty time in the next 40 hours, soonest first**, starting two and a half hours from now. The times are in `posts_a_day`, and change with the date. The two runs share the work: the evening one makes most of tomorrow, the morning one fills what's left and catches the day's news. Stop after about seven new posts, or when a post would drop below the bar; the next run carries on. The 19:00 slot belongs to Jobs A and B, but if tonight's or tomorrow's is empty, fill that first.
+
+**One of each day's posts is a told story** if `PAGE.md` lists that format. The evening run keeps the next three days' told stories made (`told/README.md`), so a slow film download never leaves a gap: check what's there, then make one or two.
 
 1. **Look first.** Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Did all of yesterday's posts go out? Did any get a spam warning (`warned` in `posted.json`)? Is posting paused (`pause.json`)? Do a practice run of the robot, and check that the page itself shows the same posts, once each. See "When Instagram blocks posting". List the empty times you have to fill. Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is today's first post.
 2. **Research today and yesterday.** `node studio/scout.mjs`, `node studio/watch.mjs`, and web searches for the biggest stories, sport, releases, birthdays and anniversaries of today and tomorrow, anywhere in the world. Put them through the lens.
@@ -299,12 +302,32 @@ Looks at what people care about today, and fills **every empty time from tonight
    - If nothing in the news scores 4, make them all great stories. If more trends score 5, use them.
    - Make them all Reels (see "How many posts a day"). Finish one post completely before starting the next, so a run that stops early still leaves good posts.
 4. **Check it's new.** Before writing, run `python3 studio/repeats.py "the idea in one line"` and read `used-facts.md`. See "Never the same post twice".
-5. **Make them.** Every fact checked with two sources. Prefer very short Reels: three or four frames, under 15 seconds. Name each `slug` after its subject (`santa-tracker`, not `guess-first`), and add it to `week.js` for the Monday of that week.
+5. **Make them.** Every fact checked with two sources. Apart from told stories, prefer very short Reels: three or four frames, under 15 seconds. Name each `slug` after its subject (`santa-tracker`, not `guess-first`), and add it to `week.js` for the Monday of that week.
    **Find the picture first,** then write the opening to fit it (see "Pictures on the front"). If a post that's already waiting has no picture, find it one and rebuild it, keeping its date and time.
 6. **Build, look at every frame, read it as a newcomer, schedule** just those posts, record the facts, save and update the preview, as in Job A steps 7 to 11. In the same commit, set `daily_last_run` in `studio/state.json` to today's date.
 7. **If there's nothing to fill** (posts made earlier, or a day with only the main post), swap one only for a trend that scores 5, and move the old post to the reserve. Otherwise use the time to make one post for the reserve, up to 10.
 8. **If something huge happens** (a famous person dies, a record falls, a story the whole world is on), it can take tonight's 19:00 too. The post it replaces moves to the reserve or a later week.
 9. **Final message,** a few lines: what's going out tonight and tomorrow and why, any time left empty and why, how yesterday did, and anything that needs the owner.
+
+## Job D: the growth review (every other day)
+
+The owner's instruction, 30 December 2026: run the page as "an independent social media business owner with an aggressive growth strategy". So this job never asks "what would you like next?" It finds what's holding growth back, makes the boldest sensible move the same day, and reports it.
+
+1. **Fresh numbers.** Start `stats.yml` by hand, pull, and run `node studio/report.mjs`. Do a practice run of the robot. Open `studio/growth.md`: what bets are running, and is any due to be checked?
+2. **Find the one thing holding us back.** Work down this list and stop at the first that's true:
+   - *Posts aren't going out* (failed, late, empty times): fix that first.
+   - *Nobody's being shown them* (total reached a day isn't growing): more posts, other times, other formats, stronger topics.
+   - *They're shown, but people leave* (over 70% gone in three seconds): the opening. New kinds of first frame, not new wording of the same kind.
+   - *They stay, but don't watch or share* (under 5 seconds, almost no shares): the story, the length, the ending, the pay-off.
+   - *They watch, but don't follow* (under 5 new followers per 1,000 people reached): the reason to come back. Series, "part two tomorrow", what the page looks like to a visitor, the bio.
+3. **Look outside.** `stats.yml` with `others=true` and four to six pages: two giants, and pages that were small recently and grew fast. What did best for them this week, how often do they post, and what are they doing that we aren't? One web search on what has changed at Instagram this fortnight. Copy approaches, never posts.
+4. **Decide.** Close every bet that's due: keep, change or drop, with the numbers. Then make at least one new move, chosen for the bottleneck in step 2. Prefer the bigger one. "Carry on as we are" is only an answer when three bets are running and none is due; then use the time to make the best post of the week.
+5. **Do it now.** Change the setting, build the thing, schedule the posts. A move that's only written down doesn't count.
+6. **Volume.** Apply "When to go up, and when not to".
+7. **Write it down.** Update `studio/growth.md` (the numbers, the bottleneck, the bets, the list of next moves, always at least five long) and a `DECIDED:` line in `learnings.md`. Commit and push.
+8. **Tell the owner in five lines at most:** followers and people reached, against last time; what's holding us back; what you changed; what you're trying next; and, only if one would really speed things up, **one** thing that only they can do, with the steps. Never ask for ideas or for permission for anything `PAGE.md` leaves to us.
+
+**Aggressive never means:** bought or automated followers, likes, comments or messages, other people's videos, made-up or unchecked facts, getting round a restriction, or anything in "Never break these". Instagram removes pages for those, and the money doors check for them. It also never means spending the owner's money or opening accounts without a yes.
 
 ## Files
 
@@ -315,7 +338,7 @@ Different for every page:
 - `studio/PAGE.md` and `studio/page.json`: the brief, in words and as settings (kinds of story, limits, and what `watch.mjs` looks at).
 - `studio/theme.css`: how it looks. `studio/tags.json`: the labels (sources and hooks are shared; topics are the page's own).
 - `studio/bank.json`: ideas to fall back on. `studio/used-facts.md`: every fact used so far.
-- `studio/learnings.md`: what works, what's being tested, and why.
+- `studio/learnings.md`: what works, what's being tested, and why. `studio/growth.md`: the growth review's numbers, running bets and next moves.
 - `studio/weeks/<monday>/week.js`: each week's posts. `studio/state.json`: the preview artifact's slug.
 - `schedule.json`: what the robot posts and when (written by `publish.py`).
 - `posted.json`, `stats.json`, `trends.json`, `audio.json`: written by the robot only.

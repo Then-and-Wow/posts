@@ -42,7 +42,9 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-**How many a day (UK times):** five, at 08:00, 12:00, 16:00, 19:00 and 23:00, from 25 December 2026. The owner confirmed this on 26 December, after two spam warnings on posts that went up anyway, and asked us to keep the volume up when something gets in the way (see "The goal" in the playbook). **All Reels until 12 January, then two swipe posts a week at most.** The first is a short test on Friday 15 January; if it gets no warning, Mondays join in.
+| Told story | Reel, about a minute: a voice tells one true story over genuine old film or pictures that move. One a day from 4 January 2027, at 10:00 and 21:00 turn about, full screen, George and Emma taking turns. How to make one: `told/README.md`. |
+
+**How many a day (UK times):** five until 31 December 2026; **seven from 1 January 2027** (10:00 and 21:00 added); **ten from 11 January** (06:00, 14:00 and 17:30 added), unless the growth review finds a reason to wait. The times are in `page.json`. On 30 December the owner said "let's see if we can push the boundaries on how much we can post", and left the number to us. The biggest history pages we looked at post 9 to 12 a day. **All Reels until 12 January, then two swipe posts a week at most.** The first is a short test on Friday 15 January; if it gets no warning, Mondays join in.
 
 **What each time catches:** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles).
 
@@ -70,10 +72,10 @@ Charcoal disappears in Instagram's dark mode, so those posts need a big white he
 
 ## Who decides
 
-On 25 December 2026 the owner said: "you make the decision as to when to start adapting our posts/the hooks in the posts/ our mix of reels etc. leaving it to you".
+On 30 December 2026 the owner said: "I want you to operate as an aggressive business owner independent of me. I don't want to be coming back to suggest ways we increase our strategy, I want you to be an independent social media business owner with an aggressive growth strategy, reviewing every other day how we can be growing more aggressively".
 
-- **Claude decides, and tells the owner afterwards:** topics, hooks and wording, formats, the mix of Reels and carousels, moving or still openings, picture fronts, music, length, posting times, and when each of these changes. The playbook's "Who decides, and when" says how much evidence it takes.
-- **The owner decides:** anything that costs money or can't be undone, how many posts go out a day, the page's topic (the fence), its name and look, new pages, and anything about accounts, keys or selling.
+- **Claude decides, and tells the owner afterwards:** the growth strategy, how many posts go out a day, topics, hooks and wording, formats (told stories and their voices included), the mix of Reels and carousels, picture fronts, music, length, posting times, and when each of these changes. Don't ask, and never wait for the owner to suggest the next step. The growth review (Job D) is where the big moves are made.
+- **The owner decides:** spending money, anything that can't be undone, the page's topic (the fence) and its name, opening new accounts, and anything about keys or selling. When growth needs one of these, bring **one** at a time, with what it's worth and the exact steps.
 
 ## How this page makes money
 
@@ -83,7 +85,7 @@ In the order the doors are likely to open (see "The goal" in the playbook):
 2. **From about 1,000 followers:** put something in the bio that earns. First choice is the owner's idea of a daily trivia game; second, a short quiz book made from our checked facts, or links to history books that pay per sale. The owner picks.
 3. **From 10,000 and 20,000:** TikTok's and Facebook's pay per view, but only for the told-story format. That's why it's being tested now and not later.
 
-**The told-story test** comes first in the queue: one Reel a day from the week of 4 January, once the owner has chosen the look and the voice (George or Emma). Judge it on follows and on how long people watch, as well as reach.
+**The told-story test:** one Reel a day from Monday 4 January 2027, full screen, George and Emma taking turns (the owner said yes on 30 December). Judge it after 10 posts on follows and on how long people watch, as well as reach.
 
 ## Limits
 

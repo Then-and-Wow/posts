@@ -34,7 +34,7 @@ def labels(post, tags):
     for k in ('source', 'hook', 'topic'):
         if post.get(k) not in tags[k]:
             sys.exit(f"{post['slug']}: {k} is {post.get(k)!r}; pick one from studio/tags.json: {', '.join(tags[k])}")
-    out = {'picture': 'picture' if post.get('picture') else 'plain', 'format': post['format'], 'source': post['source'], 'hook': post['hook'], 'story': post.get('story', 'page'), 'topic': post['topic']}
+    out = {'picture': 'film' if post.get('told') else 'picture' if post.get('picture') else 'plain', 'format': post['format'], 'source': post['source'], 'hook': post['hook'], 'story': post.get('story', 'page'), 'topic': post['topic']}
     if post.get('test'):
         if not re.fullmatch(r'[a-z0-9-]+:[AB]', post['test']):
             sys.exit(f"{post['slug']}: test should look like 'length:A' or 'length:B', not {post['test']!r}")
@@ -106,6 +106,14 @@ def check_opening(post, scheduled):
 
 def check_picture(post):
     """A picture on the front has to be allowed yet, free to use, and explained."""
+    if post.get('told'):
+        book = os.path.join(ROOT, 'studio', 'told', post['told']['story'], 'films.json')
+        for name, f in json.load(open(book)).items():
+            if not f.get('page') or not re.match(r'(public domain|cc0|pdm|no restrictions)', f.get('licence', ''), re.I):
+                sys.exit(f"{post['slug']}: {name} in told/{post['told']['story']}/films.json has no page, or no free licence")
+        if 'computer' not in post['caption']:
+            sys.exit(f"{post['slug']}: the caption has to say the film is real and the voice is a computer's (see told/README.md)")
+        return
     pic = post.get('picture')
     if not pic:
         if post['date'] >= PAGE.get('pictures_every_post_from', '9999') and not post.get('plain'):
@@ -146,13 +154,14 @@ def check_repeats(posts):
         for n in notes:
             print('CHECK:', n)
         slots = [d['times'] for d in PAGE['posts_a_day'] if d['from'] <= post['date']]
-        most = 2 if slots and len(slots[-1]) >= 5 else 1
+        n = len(slots[-1]) if slots else 1
+        most, apart = (1, 24) if n < 5 else (2, 6) if n < 7 else (3, 4) if n < 9 else (4, 3)  # more posts a day, so formats come round sooner
         twins = [o for o in everything if o['date'] == post['date'] and o['slug'] != post['slug'] and o.get('format') == post.get('format')]
         if len(twins) >= most:
             sys.exit(f"{post['date']} would have {len(twins) + 1} \"{post['format']}\" posts ({', '.join([post['slug']] + [o['slug'] for o in twins])}). Give one of them another format")
         for o in twins:
-            if abs(hours(o) - hours(post)) < 6:
-                sys.exit(f"{post['date']}: {post['slug']} and {o['slug']} are both \"{post['format']}\" and less than 6 hours apart. Move one, or give it another format")
+            if abs(hours(o) - hours(post)) < apart:
+                sys.exit(f"{post['date']}: {post['slug']} and {o['slug']} are both \"{post['format']}\" and less than {apart} hours apart. Move one, or give it another format")
 
 
 def main():

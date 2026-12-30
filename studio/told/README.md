@@ -4,8 +4,8 @@ A Reel of about a minute: a voice tells one checked story over genuine old
 film that moves, with a few words on screen. This is the format that can be
 paid (see "The goal" in `PLAYBOOK.md`): not mostly text, not a slideshow.
 
-**The owner chooses the look and the voice first. Nothing in this format is
-posted until they have.** The choice goes in `PAGE.md` once it's made.
+**The look and the voices** are in `PAGE.md`. For Then & Wow: full screen, with
+George and Emma taking turns (the owner said yes on 30 December 2026).
 
 ## The AI label
 
@@ -37,18 +37,36 @@ Copy `first-cinema/` to a new folder and change four things:
   shot must finish on), `to` (stretch or squeeze to reach this second), `x2`
   (pan to here), `still` (hold the first frame), `lift` (brighten), `crop`.
 
-Then, from this folder:
+Or use **pictures instead of film**, or a mix: put `film/<name>.jpg` in, list it in
+`films.json` with `"from": 0`, and use it in `shots.json` like a clip. The view
+moves slowly across it. Extras for pictures: `x2`, `y`, `y2` (where it slides),
+`zoom`, `zoom2`, `zx`, `zy` (how close, and towards what), and `fit` (show the whole
+picture over a blurred copy of itself; good for portraits). A story told only
+with pictures needs a new one every 3 to 5 seconds, so 12 or more. Aim for at
+least half moving film, because slideshows can't be paid.
 
-    python voice.py  <story> bm_george         # needs the voices, below
-    python sound.py  <story> bm_george
-    node captions.js <story> bm_george full     # or: frame
-    python cut.py    <story> bm_george full     # about a minute; out/ holds the result
+In `story.json`, `beats` needs only `stop` (the line where the music cuts out)
+and `big` (the line where it all comes back). The first line is the hook: 13
+words at most. `crf` (26 unless set) makes the file smaller as it goes up.
 
-Voices: George `bm_george`, Emma `bf_emma`. To set up:
-`pip install kokoro-onnx soundfile numpy`, then put `kokoro.onnx` and
-`voices.bin` in `voices/` (the "model-files-v1.0" release of
-thewh1teagle/kokoro-onnx on GitHub; the smaller int8 model is fine). They're
-free to use, and too big to keep here.
+Then make it, from the `studio` folder:
+
+    python3 told/make.py <story> bm_george      # or bf_emma
+
+It sets the voices up by itself the first time, then does everything: voice,
+music, captions, picture and cover, in about a minute. It writes `made.json`,
+which goes in the commit.
+
+## Schedule one
+
+In that week's `week.js`, with `const told = require('../../told/post.js');` at the top:
+
+    { ...told('banned-vampire', 'bf_emma'), slug: 'banned-vampire', date, time,
+      title: 'Told story: ...', cover: 'A headline<br>for the grid', story: 'fame',
+      source, hook, topic, why, openings: [four you turned down], caption }
+
+Then `node build.js` and `publish.py` as for any other post. The caption must say
+"Real film from 1922. The voice is a computer's."
 
 ## What makes it work
 
@@ -66,9 +84,10 @@ free to use, and too big to keep here.
 - **Say nothing the film doesn't show.** The Moon film is from 1902 and the
   train film wasn't shown that night, so the words say so.
 
-- **Watch the size.** A finished one is 20 to 25 MB, against under 1 MB for a
-  text Reel. At one a day the project fills up within months, so go for 10 to
-  15 MB (`-crf 28` in `cut.py`) and keep only the clips a story uses.
+- **Watch the size.** Aim for 8 to 15 MB, against under 1 MB for a text Reel, and
+  keep only the clips a story uses. At one a day this adds about 400 MB a month.
+  When `du -sh .git` passes 2 GB, tell the owner it's time for a second project
+  just for videos.
 
 ## Finding film
 

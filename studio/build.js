@@ -121,6 +121,21 @@ function cues(post) {
     fs.mkdirSync(out, { recursive: true });
     fs.mkdirSync(htmlDir, { recursive: true });
     if (!post.theme && !PAGE.stories[post.story]) throw new Error(`${post.slug}: story is ${post.story}; pick one from page.json: ${Object.keys(PAGE.stories).join(', ')}`);
+    if (post.told) {
+      const { story, voice, look } = post.told, dir = path.join(STUDIO, 'told', story);
+      execFileSync('python3', [path.join(STUDIO, 'told', 'make.py'), story, voice, look], { stdio: 'inherit' });
+      fs.copyFileSync(path.join(dir, 'out', `${look}-${voice}.mp4`), path.join(out, 'reel.mp4'));
+      const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 }), f = path.join(htmlDir, `${post.slug}-cover.html`);
+      const pic = { file: `../told/${story}/out/cover-${look}-${voice}.png`, at: post.told.at || '50% 40%' };
+      fs.writeFileSync(f, page(`<h1>${post.cover}</h1>`, { reel: true, story: post.story, theme: PAGE.stories[post.story], week: '', n: 1, total: 2, first: true, picture: pic }));
+      await p.goto('file://' + f);
+      await p.evaluate(() => document.fonts.ready);
+      await p.evaluate(growHeadline, true);
+      await p.screenshot({ path: path.join(out, 'cover.png') });
+      await p.close();
+      console.log('built', post.slug, '(told story)');
+      continue;
+    }
     const reel = post.kind === 'reel';
     const items = reel ? post.frames.map((f) => f[1]) : post.slides;
     // With a picture, a countdown keeps the front exactly as it is and only the number changes.
