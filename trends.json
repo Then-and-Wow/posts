@@ -7659,121 +7659,116 @@
     "2026-12-30": {
       "searches": [
         {
-          "q": "new year's eve",
-          "traffic": 23000,
+          "q": "india vs south africa",
+          "traffic": 512700,
           "in": [
+            "GB",
+            "IN",
             "AU",
-            "NZ",
-            "JP"
+            "ZA",
+            "DE"
           ],
           "news": [
-            "Where to catch the fireworks in your city this New Year's Eve",
-            "Fireworks, festive rooftops and family-friendly concerts: what’s on for New Year’s Eve in Australia’s capital cities?"
+            "Kapp, Tryon turn on the style as South Africa square T20I series",
+            "We could have chased this down – Smriti Mandhana on India’s loss against South Africa"
           ]
         },
         {
-          "q": "amad diallo",
-          "traffic": 1500,
+          "q": "new year's eve",
+          "traffic": 45000,
+          "in": [
+            "AU",
+            "NZ",
+            "PH"
+          ],
+          "news": [
+            "Where to catch the fireworks in your city this New Year's Eve",
+            "Skies set to sizzle and drizzle on new year's revellers"
+          ]
+        },
+        {
+          "q": "six kings slam",
+          "traffic": 1700,
+          "in": [
+            "GB",
+            "DE",
+            "MX"
+          ],
+          "news": [
+            "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final",
+            "Six Kings Slam: Alexander Zverev sets up Novak Djokovic semi-final, Lorenzo Musetti to face Carlos Alcaraz"
+          ]
+        },
+        {
+          "q": "diogenes santos",
+          "traffic": 500,
+          "in": [
+            "AU",
+            "ZA",
+            "NG"
+          ],
+          "news": [
+            "Corpo de Diógenes, goleiro do Santos, é encontrado após acidente em Búzios",
+            "Principal hipótese é que onda fez barco inclinar e lançar passageiros ao mar em Búzios, diz Marinha"
+          ]
+        },
+        {
+          "q": "man utd vs sunderland",
+          "traffic": 7000,
           "in": [
             "GB",
             "NG"
           ],
           "news": [
-            "Man Utd ready to sell £50m forward to fund January striker hunt",
-            "Man Utd tell Arsenal how much to pay to sign wantaway winger in January"
+            "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
+            "How to watch Man Utd vs Sunderland: Live streams, TV channels & kick-off time for Premier League 2026/27 fixture"
           ]
         },
         {
-          "q": "bb stock",
-          "traffic": 400,
-          "in": [
-            "US",
-            "CA"
-          ],
-          "news": [
-            "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
-            "Why Is BlackBerry Stock Trading Higher Wednesday?"
-          ]
-        },
-        {
-          "q": "seth rogen",
-          "traffic": 400,
-          "in": [
-            "CA",
-            "IE"
-          ],
-          "news": [
-            "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-            "Seth Rogen’s Mom Gets an Apology from Joyce Carol Oates After Author Calls Her Son ‘Thoroughly Unattractive’"
-          ]
-        },
-        {
-          "q": "s-400 missile system",
-          "traffic": 400,
+          "q": "跨年夜",
+          "traffic": 1100,
           "in": [
             "AU",
+            "JP"
+          ],
+          "news": [
+            "跨年夜變天！ 看曙光往中南部跑…兩波冷空氣襲台 中間只有一天空檔",
+            "明天天氣多雲到晴 跨年夜冷空氣南下 元旦起連2波冷氣團低溫下探12℃"
+          ]
+        },
+        {
+          "q": "diogenes vinicius",
+          "traffic": 700,
+          "in": [
+            "IN",
             "NG"
           ],
           "news": [
-            "Turkiye says Russian-made S-400 missile systems have left the country",
-            "Turkey says its Russian S-400 defence systems have left the country"
+            "Santos cuida de traslado e organiza velório de Diógenes em salão nobre da Vila Belmiro",
+            "Principal hipótese é que onda fez barco inclinar e lançar passageiros ao mar em Búzios, diz Marinha"
           ]
         },
         {
-          "q": "charles leclerc",
-          "traffic": 300,
+          "q": "antonio nusa",
+          "traffic": 400,
           "in": [
-            "CA",
-            "ZA"
-          ],
-          "news": [
-            "Charles Leclerc spotted in what could be latest luxury car in his collection",
-            "Leclerc’s Silver Range Rover Indicates A Shift In F1 Life With Newborn Bianca"
-          ]
-        },
-        {
-          "q": "diogenes santos",
-          "traffic": 300,
-          "in": [
-            "AU",
+            "GB",
             "NG"
           ],
           "news": [
-            "Vídeo mostra lancha inclinando antes de tragédia com Diógenes no RJ; veja",
-            "Caso Diógenes: Maioria dos tripulantes estava sem colete e condutor 'se desesperou', afirma delegado"
+            "How Manchester United can help Arsenal complete Antonio Nusa signing",
+            "Arsenal January Transfer DealSheet: Latest on Antonio Nusa and Breno Sales ahead of window - The Athletic"
           ]
         },
         {
-          "q": "beau greaves world championship exit",
-          "traffic": 100000,
-          "in": [
-            "GB"
-          ],
-          "news": [
-            "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
-            "Beau Greaves posts emotional tribute to her two sisters and partner Shan before World Darts Championship exit"
-          ]
-        },
-        {
-          "q": "আগামীকালের আবহাওয়া",
+          "q": "indw vs sa-w",
           "traffic": 20000,
           "in": [
             "IN"
           ],
           "news": [
-            "ঠান্ডা ফিরছে বছরের শেষ দিন থেকেই! দক্ষিণবঙ্গে ৬ ডিগ্রি পর্যন্ত নামবে পারদ, কেমন হবে শীতের ‘দ্বিতীয় ইনিংস’?",
-            "বছরের গোড়াতেই কলকাতায় হাড় কাঁপানো ঠান্ডা, বরফে ঢাকবে দার্জিলিং! সুখবর হাওয়া অফিসের"
-          ]
-        },
-        {
-          "q": "singer",
-          "traffic": 10000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song",
-            "Zach Bryan Teases Short Film with ‘Better Friends’ Snippet: “News Soon”"
+            "Suné Luus rues lack of application after Paarl loss, praises Wyngaard fire",
+            "Tryon five-for, Kapp 71 end India's 12-match winning run"
           ]
         },
         {
@@ -7783,8 +7778,8 @@
             "AU"
           ],
           "news": [
-            "Bosisto joins squad for Perth clash at Optus Stadium",
-            "Gilkes' 99 problems leave Scorchers Thunder struck"
+            "Perth Scorchers v Sydney Thunder: match preview",
+            "'As frustrated as anyone': Perth skipper refuses to panic despite worst-ever BBL defeat in club history"
           ]
         },
         {
@@ -7794,107 +7789,107 @@
             "NZ"
           ],
           "news": [
-            "Strong Storms for the West and the East",
-            "Storms move in for most of the week"
+            "WEATHER TOMORROW: Severe thunderstorms forecast as temperatures reach 40°C in parts of SA",
+            "Stormy end to 2026 as severe thunderstorms loom over KZN"
           ]
         },
         {
-          "q": "polizei",
+          "q": "anne laure star ac",
           "traffic": 10000,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "Berlin: Berlin-Lichtenberg: Polizei räumt mit Feuerwerk vollgestopfte Halle",
-            "Mehr als eine Tonne Pyrotechnik in Berlin beschlagnahmt"
-          ]
-        },
-        {
-          "q": "tbs",
-          "traffic": 10000,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "タモリの後釜》『Mステ』35歳新MCの“凄腕”ぶり…入社1年目に「TBS人気No.1アナ」とデート報道も（女性自身",
-            "Mステ新MCの草薙和輝アナ 入社直後に注目を集めたデート報道 (2026年12月30日掲載)"
-          ]
-        },
-        {
-          "q": "gucci owner",
-          "traffic": 5000,
-          "in": [
-            "GB"
-          ],
-          "news": [
-            "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-            "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video"
-          ]
-        },
-        {
-          "q": "bauer sucht frau (rtl)",
-          "traffic": 5000,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "\"Bauer sucht Frau\": Hannah und Daniel feiern ihr Liebesglück – dann folgt eine traurige Nachricht",
-            "\"Bauer sucht Frau\"-Star meldet sich mit trauriger Nachricht"
-          ]
-        },
-        {
-          "q": "loi epargne salariale deblocage",
-          "traffic": 5000,
           "in": [
             "FR"
           ],
           "news": [
-            "Épargne salariale : la loi est parue, vous pouvez débloquer jusqu'à 7 500 euros pendant un an, à quelles conditions",
-            "Epargne salariale : vers un déblocage exceptionnel et de nouvelles obligations à la charge de l’employeur"
+            "Star Academy 2026 - Quotidienne 79 du 29 décembre 2026",
+            "Raphaëlle Ricci ne sera pas présente au prime des 25 ans de la Star Academy : retenue à 5 650 km de Paris, “mamie Raphie” a la plus craquante des excuses"
           ]
         },
         {
-          "q": "ação",
+          "q": "pitso mosimane on rhulani mokwena",
+          "traffic": 5000,
+          "in": [
+            "ZA"
+          ],
+          "news": [
+            "Pitso On Why He Chose Inexperienced Rulani As Assistant",
+            "Bafana Bafana coach Pitso Mosimane explains why he fast-tracked Rhulani Mokwena during Mamelodi Sundowns era - 'I knew what I was doing'"
+          ]
+        },
+        {
+          "q": "jason statham",
           "traffic": 5000,
           "in": [
             "BR"
           ],
           "news": [
-            "Rossano Maranhão será o novo presidente do Banco do Brasil: saiba quem é o executivo",
-            "Banco do Brasil: O que o mercado espera de Rossano Maranhão"
+            "'Meet the Beekeepers' Featurette for 'The Beekeeper 2' Action Sequel",
+            "Jason Statham Takes on an Army in Explosive New Look at Next Month's Action Thriller Sequel"
           ]
         },
         {
-          "q": "muere actor",
+          "q": "中村ゆり",
           "traffic": 5000,
           "in": [
-            "MX"
+            "JP"
           ],
           "news": [
-            "Luto en la televisión mexicana: mueren Gilda Méndez, José Antonio Iturriaga y 3 actrices más",
-            "Muere actor de Soñadoras, Muchachitas y Dos Mujeres, Un Camino"
+            "エンタメ界・2026年に亡くなった方々＞巨匠の死去に世界の映画ファンが涙（クランクイン！）",
+            "テレビや音楽の世界で活躍 久米宏さん、美輪明宏さん、菅原洋一さんら2026年1月～6月の訃報を振り返る【データ箱】"
           ]
         },
         {
-          "q": "the chase death bambi",
+          "q": "toledo vs michigan",
           "traffic": 2000,
           "in": [
-            "GB"
+            "US"
           ],
           "news": [
-            "The Chase ends Christmas episode with emotional tribute after tragic death",
-            "Who was Allegra Bambi Haines? The Chase pays tribute to 'beloved member' of family"
+            "Preview and prediction: Michigan basketball vs. Toledo",
+            "Toledo at Michigan College Basketball Preview"
           ]
         },
         {
-          "q": "new year late late lineup",
+          "q": "briggs cherry",
+          "traffic": 2000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Seahawks Show 'Competitive Stamina' On Way To Their Fourth Straight Win",
+            "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes"
+          ]
+        },
+        {
+          "q": "deepti sharma",
+          "traffic": 2000,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Amanjot Kaur speaks to the media following India's second T20I against South Africa",
+            "IND v SA: Underbowling Deepti Sharma could prove costly for India against South Africa"
+          ]
+        },
+        {
+          "q": "storm eric",
           "traffic": 2000,
           "in": [
             "IE"
           ],
           "news": [
-            "Line-up revealed for New Year's Eve Late Late Show",
-            "Meet Graham Norton's New Year's Eve 2026 guests and find out everything you need to know about the show"
+            "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+            "Temperatures to drop as New Year approaches - with snow warnings for some"
+          ]
+        },
+        {
+          "q": "gucci ceo francesca bellettini",
+          "traffic": 2000,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+            "Gucci battles PR disaster after boss says top customers ‘milked like cows’"
           ]
         },
         {
@@ -7909,17 +7904,6 @@
           ]
         },
         {
-          "q": "sassa social grants january 2027",
-          "traffic": 2000,
-          "in": [
-            "ZA"
-          ],
-          "news": [
-            "No SASSA office visits until January 2027: Here is what you need to know",
-            "Sassa January 2027 grant dates: Here’s when beneficiaries will be paid"
-          ]
-        },
-        {
           "q": "sotto quo warranto legal issues",
           "traffic": 2000,
           "in": [
@@ -7927,7 +7911,7 @@
           ],
           "news": [
             "Expert sees ‘problems’ in proposed quo warranto to remove Sotto",
-            "Sara ally eyes quo warranto petition vs Sotto"
+            "Sotto: Sara’s ouster final, unappealable"
           ]
         },
         {
@@ -7938,169 +7922,128 @@
           ],
           "news": [
             "Man, son split P57.5 million lotto prize",
-            "PCSO Lotto Results: No winners of major jackpot draws on Dec. 30, 2026"
+            "Lotto draw results on Tuesday, Dec. 29, 2026"
           ]
         },
         {
-          "q": "tagesschau24",
+          "q": "knallkörper",
           "traffic": 2000,
           "in": [
             "DE"
           ],
           "news": [
-            "ARD und ZDF: Welche Sender und Programme im neuen Jahr wegfallen",
-            "Welche ÖRR-Kanäle zum Jahresende wegfallen"
+            "Mehr als 4.000 Feuerwerkskörper und 640 Schachteln Knallkörper in Morina beschlagnahmt",
+            "18-Jähriger mit 33 Kilo Feuerwerk an Grenze gestoppt"
           ]
         },
         {
-          "q": "résidence secondaire",
+          "q": "michael olise",
           "traffic": 2000,
           "in": [
             "FR"
           ],
           "news": [
-            "Résidences secondaires : la revanche des propriétaires surtaxés qui menacent de faire basculer les élections",
-            "La situation fiscale des résidences secondaires devient source de débats"
+            "Face au PSG et au Real Madrid, le Bayern Munich sort le grand jeu pour Michael Olise",
+            "Le Bayern en panique pour Olise !"
           ]
         },
         {
-          "q": "ee uu cuba",
+          "q": "anadolu efes - barça",
           "traffic": 2000,
           "in": [
             "ES"
           ],
           "news": [
-            "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
-            "Ataque de EEUU a Cuba, en directo | Díaz-Canel insiste en que no está dispuesto a \"plegarse, rendirse o arrodillarse\" ante EEUU"
+            "Anadolu Efes Euroleague'de Barcelona ile karşılaşacak: Euroleague'de Anadolu Efes çıkış arıyor | Basketbol Haberleri",
+            "Mahalleye inen kurt kamerada"
           ]
         },
         {
-          "q": "allerta meteo",
+          "q": "inps aumenti pensioni 2027",
           "traffic": 2000,
           "in": [
             "IT"
           ],
           "news": [
-            "Meteo.it: Tg Meteo Regionale Toscana Video",
-            "Maltempo, il 31 dicembre pioggia e mareggiate in Toscana"
+            "Pensioni 2027, aumenti ridotti a gennaio per 2,7 milioni di pensionati: conguagli entro marzo",
+            "Pagamenti Inps di gennaio 2027, il calendario delle date più importanti"
           ]
         },
         {
-          "q": "bellama'",
-          "traffic": 2000,
-          "in": [
-            "IT"
-          ],
-          "news": [
-            "BellaMa’, stop temporaneo per Diaco dal 4 gennaio al 22 febbraio: avviate iniziative disciplinari",
-            "Rai, concluso l'audit su 'Bellamà', sospensione temporanea del programma"
-          ]
-        },
-        {
-          "q": "gasolina",
+          "q": "america vs santos",
           "traffic": 2000,
           "in": [
             "MX"
           ],
           "news": [
-            "Cinco municipios de Veracruz se quedan sin gasolina",
-            "Escasez de gasolina afecta varios municipios en Veracruz"
+            "Ultimos entrenamientos del año 2026 | Rumbo al CL27",
+            "América entrena con todo e Israel Reyes de cara a la temporada 2027"
           ]
         },
         {
-          "q": "長谷川あかり",
-          "traffic": 2000,
+          "q": "larry johnson ohio state",
+          "traffic": 1000,
           "in": [
-            "JP"
+            "US"
           ],
           "news": [
-            "anan AWARD 2026＜ライフスタイル部門＞ 長谷川あかり ── 食の価値観を軽やかにアップデートし続ける",
-            "長谷川あかりさんが、朝井リョウさん、加藤千恵さんからのリクエストレシピを考案！｜＠BAILA（バイラ）"
+            "See Larry Johnson, Ohio State football assistant, over the years",
+            "Ohio State DL coach Larry Johnson retires, putting bow on stellar career"
           ]
         },
         {
-          "q": "পশ্চিমবঙ্গ সরকার",
+          "q": "lily rose depp",
+          "traffic": 1000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "‘Werwulf’ audiences flee theaters over horror film’s grisly scenes: ‘I could not stomach it’",
+            "‘Evil Film’: Werwulf Viewers Debate if Movie Should’ve Gotten NC-17 Rating for NSFW Content"
+          ]
+        },
+        {
+          "q": "kate middleton ring stack change",
+          "traffic": 1000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+            "Kate Middleton Makes a Major Change to Her $527K Ring Stack During Latest Appearance"
+          ]
+        },
+        {
+          "q": "मकर संक्रान्ति",
           "traffic": 1000,
           "in": [
             "IN"
           ],
-          "news": []
+          "news": [
+            "Makar Sankranti 2027: मकर संक्रांति पर 18 साल बाद शुभ योग, इन 3 राशियों की चांदी ही चांदी",
+            "कहीं उत्तरायण तो कहीं पोंगल, भारत के इन राज्यों में अलग अंदाज में मनाया जाता है मकर संक्रांति का पर्व"
+          ]
         },
         {
-          "q": "north korea cuba",
+          "q": "rockstar games gta vi",
           "traffic": 1000,
           "in": [
             "CA"
           ],
           "news": [
-            "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-            "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion"
+            "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
+            "Broadway actor sues ‘GTA 6’ makers for allegedly using face for strip club owner without permission"
           ]
         },
         {
-          "q": "stat",
-          "traffic": 1000,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "NBA roundup: Canada's Alexander-Walker steps up in fourth, Hawks beat Bulls",
-            "Chicago Bulls Come Up Just Short To Hawks, 112-111"
-          ]
-        },
-        {
-          "q": "corey rocchiccioli",
-          "traffic": 1000,
-          "in": [
-            "AU"
-          ],
-          "news": [
-            "Corey Rocchiccioli reveals lengths he is going to in order to overcome fractured finger in time to tour India",
-            "Bad news for Australia with Corey Rocchiccioli to miss at least first two Border-Gavaskar Tests"
-          ]
-        },
-        {
-          "q": "gucci ceo francesca bellettini",
+          "q": "seth rogen",
           "traffic": 1000,
           "in": [
             "IE"
           ],
           "news": [
-            "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-            "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video"
-          ]
-        },
-        {
-          "q": "raymond van barneveld",
-          "traffic": 1000,
-          "in": [
-            "IE"
-          ],
-          "news": [
-            "Van Gerwen sluit vanavond derde ronde af tegen Joyce • Later Greaves en Littler in actie",
-            "Van Barneveld op 34ste WK darts in derde ronde uitgeschakeld"
-          ]
-        },
-        {
-          "q": "cork hurling goalkeeper paddy barry",
-          "traffic": 1000,
-          "in": [
-            "IE"
-          ],
-          "news": [
-            "Tributes paid to Cork goalkeeping great Paddy Barry, who has died aged 85",
-            "Tributes paid on passing of former Cork hurling goalkeeper and two-time All-Ireland winner Paddy Barry"
-          ]
-        },
-        {
-          "q": "jarlath burns mary mcaleese friendship",
-          "traffic": 1000,
-          "in": [
-            "IE"
-          ],
-          "news": [
-            "‘I know she was very hurt that I didn’t speak out’ – Jarlath Burns laments falling out with Mary McAleese over GAA integration row",
-            "Jarlath Burns: GAA chief will have 'fond memories' as his tenure winds down"
+            "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+            "Joyce Carol Oates Body Shames Seth Rogen, and Then Claps Back at His Mom"
           ]
         },
         {
@@ -8115,223 +8058,143 @@
           ]
         },
         {
-          "q": "powerball xtra results",
-          "traffic": 1000,
-          "in": [
-            "ZA"
-          ],
-          "news": [
-            "Here are the Powerball and Powerball Xtra results",
-            "Five South Africans ring in the New Year as multimillionaires"
-          ]
-        },
-        {
-          "q": "man u vs sunderland",
+          "q": "rauf aregbesola",
           "traffic": 1000,
           "in": [
             "NG"
           ],
           "news": [
-            "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
-            "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head"
+            "2027: Don’t delist Atiku, ADC warns INEC",
+            "ADC files appeal at s’court against judgment nullifying Mark's leadership, seeks stay of execution"
           ]
         },
         {
-          "q": "torwart",
+          "q": "prinz harry",
           "traffic": 1000,
           "in": [
             "DE"
           ],
           "news": [
-            "Brasilianischer Torwart stirbt bei Horror-Unfall",
-            "Diógenes Vinicius da Silva: Fußballer stirbt mit Sohn, Mutter und Nanny bei Unfall"
+            "Prinz Harry: Ganz schön frech! Sein Weihnachtsgeschenk wurde in Sandringham gesichtet",
+            "Prinz Harry: Sein Weihnachtsgeschenk wurde in Sandringham gesichtet"
           ]
         },
         {
-          "q": "steve walker",
-          "traffic": 1000,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "DEL: Trainer-Rauswurf kurz vor Silvester",
-            "WILD WINGS trennen sich von Steve Walker"
-          ]
-        },
-        {
-          "q": "arthur",
+          "q": "chiot",
           "traffic": 1000,
           "in": [
             "FR"
           ],
           "news": [
-            "Arthur, sourd d'une oreille : \"j'ai franchi le pas\"",
-            "À 60 ans, Arthur reconnaît avoir recours à une prothèse auditive : “J’entends désormais tout ce qu’il se dit”"
+            "Max, un chiot au sein de la famille pontificale",
+            "\"Ce n'est pas vraiment le chien du pape\" : pourquoi Max, le chow-chow offert à Léon XIV, fait-il tant parler au Vatican ?"
           ]
         },
         {
-          "q": "achille barosi",
+          "q": "paula echevarría",
+          "traffic": 1000,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Paula Echevarría, 49 años: «Odio el cardio, prefiero trabajar con pesas o máquinas; podría hacer sentadillas sin parar porque son muy eficaces»",
+            "El año en que descubrimos a Daniella, hija de David Bustamante y Paula Echevarría: independiente, apasionada de la lectura y sin prisa por enamorarse"
+          ]
+        },
+        {
+          "q": "breogán - leyma coruña",
+          "traffic": 1000,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Río Breogán - Leyma Coruña: horario, dónde ver, bajas, estadísticas y pronósticos",
+            "Breo y Leyma despiden un dulce 2026"
+          ]
+        },
+        {
+          "q": "russia",
           "traffic": 1000,
           "in": [
             "IT"
           ],
           "news": [
-            "Capodanno, Rai e Mediaset insieme per ricordare le vittime di Crans-Montana",
-            "Crans-Montana, la mamma di Achille: «Mi manca da morire, ma sento che è vicino. Gli parlo e chiedo di aiutare chi soffre da \"lassù\"»"
+            "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+            "At Least 15 Killed in Ukrainian Strike on Kursk Region"
           ]
         },
         {
-          "q": "galaxy s27",
+          "q": "alberto matano",
+          "traffic": 1000,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "\"Mio marito stava prendendo male i 60 anni, così gli ho organizzato una festa a tema 007. Da 18 anni ci svegliamo e ci addormentiamo insieme\": Alberto Matano racconta l'amore per Riccardo Mannino",
+            "Alberto Matano: «Quello con mio marito Riccardo Mannino è un grande amore. Siamo due uomini risolti. Lui è un eterno Peter Pan»"
+          ]
+        },
+        {
+          "q": "concurso público",
           "traffic": 1000,
           "in": [
             "BR"
           ],
-          "news": [
-            "Top da Samsung pode ter duas câmeras de 200 MP para melhorar zoom",
-            "Galaxy S27: data do Unpacked vaza e indica lançamento antecipado da linha"
-          ]
+          "news": []
         },
         {
-          "q": "novas regras do pix banco central",
-          "traffic": 1000,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Pix terá novas regras; veja o que muda para empréstimos e pagamentos",
-            "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX"
-          ]
-        },
-        {
-          "q": "padrasto",
-          "traffic": 1000,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Irmãos de 13 e 15 anos admitem ter matado padrasto no Natal e alegam legítima defesa no PI",
-            "Irmãos de 13 e 15 anos confessam ter matado padrasto a facadas no Natal"
-          ]
-        },
-        {
-          "q": "accidente",
+          "q": "normas de tránsito",
           "traffic": 1000,
           "in": [
             "MX"
           ],
           "news": [
-            "Diógenes, portero del Santos de Brasil, desaparecido tras accidente",
-            "Desaparece Diógenes Vinicius, compañero de Neymar: Tuvo accidente en lancha y su bebé murió"
+            "Artículo 48 del Reglamento de Tránsito | Sancionarán a los conductores que circulen con parabrisas, ventanas o espejos cubiertos",
+            "Por disposición del Reglamento de Tránsito, multarán a los conductores que no permitan la incorporación de otros autos a los carriles laterales en Edomex"
           ]
         },
         {
-          "q": "坂本勇人",
+          "q": "salario minimo 2027",
           "traffic": 1000,
           "in": [
-            "JP"
+            "MX"
           ],
           "news": [
-            "【巨人】丸佳浩が歴代１０傑入り目前の大記録 衰え知らずの選球眼 プロ２０年目の記録ラッシュなるか",
-            "【巨人】坂本勇人２５００安打、丸佳浩２０００安打、大城卓三１００本塁打…来季達成が予想される打撃記録"
+            "Salario mínimo y ajuste de jornada laboral meterán presión en 2027, estima Canacintra en Puebla",
+            "Sube el salario mínimo y cae la pobreza. ¿Qué quedó del dogma neoliberal? ¬ RADICALES"
           ]
         },
         {
-          "q": "サカナクション",
-          "traffic": 1000,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "サカナクション『夜の踊り子』、モナキ、King ＆ Prince『Theater』、=LOVE『絶対アイドル辞めないで』バズからヒットに導いた“仕掛け人”が明かす裏側（めざましmedia）",
-            "オリコンニュース：サカナクション、14年の時を経てリバイバルヒット「夜の踊り子」 貴重なMVメイキング映像を公開"
-          ]
-        },
-        {
-          "q": "nebraska football",
+          "q": "gary anderson",
           "traffic": 500,
           "in": [
-            "US"
+            "IE"
           ],
           "news": [
-            "Florida vs. Nebraska primer: ReliaQuest Bowl storylines, betting odds, how to watch/listen",
-            "ReliaQuest Bowl 2026: Kickoff time, parade schedule and road closures"
+            "World Darts Championship 2027 LIVE: Ross Smith vs Stephen Bunting - scores, results & updates",
+            "World Darts Championship: Gary Anderson sweeps to victory against Daryl Gurney as Andrew Gilding and Alan Soutar win thrillers"
           ]
         },
         {
-          "q": "fed minutes",
+          "q": "vernon kay",
           "traffic": 500,
           "in": [
-            "US"
+            "IE"
           ],
           "news": [
-            "Stocks seesaw as traders brace for Fed minutes: Live updates",
-            "U.S. stocks and Treasurys mixed ahead of the release of Fed minutes"
+            "Tess Daly shows support for ex-Vernon Kay over Christmas",
+            "Tess Daly and Vernon Kay reunite at Christmas as Tess makes gushing admission"
           ]
         },
         {
-          "q": "oates seth rogen appearance comments",
+          "q": "george best",
           "traffic": 500,
           "in": [
-            "GB"
+            "IE"
           ],
           "news": [
-            "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-            "Joyce Carol Oates Body Shames Seth Rogen, and Then Claps Back at His Mom"
-          ]
-        },
-        {
-          "q": "lindsay clancy",
-          "traffic": 500,
-          "in": [
-            "GB"
-          ],
-          "news": [
-            "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing",
-            "‘Who decided what would not be done?’: Lindsay Clancy’s defense demands police records"
-          ]
-        },
-        {
-          "q": "friday ott releases",
-          "traffic": 500,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "Friday OTT releases (January 1, 2027): 4 new movies & shows on Netflix & more",
-            "OTT Releases In January 2027: Pushpak Vimaan, Harry Potter, Baawri & More"
-          ]
-        },
-        {
-          "q": "ક્રિકેટ",
-          "traffic": 500,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "સૂર્યવંશીની ગુંજ વચ્ચે ઈશાન-અભિષેકના નામે રહ્યું 2026: વન-ડેનો બ્રેડમેન બન્યો શુભમન ગિલ; ટેસ્ટમાં ઝાંખા પડ્...",
-            "Indias Prachand Helicopter After missiles and fighter jets will Indias indigenous helicopter now be the era of drones"
-          ]
-        },
-        {
-          "q": "lily rose depp",
-          "traffic": 500,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’",
-            "Aaron Taylor-Johnson: My new werewolf film was traumatic experience"
-          ]
-        },
-        {
-          "q": "sandra bullock",
-          "traffic": 500,
-          "in": [
-            "AU"
-          ],
-          "news": [
-            "\"To Grow Organic is Hard and Expensive\" : In 2007, Sandra Bullock Bought a $2.72 Million Ranch. She Turned It Into an Organic Avocado Farm",
-            "Sandra Bullock confirms While You Were Sleeping is a Christmas film and settles the holiday movie debate"
+            "Newly released government files show concerns over George Best's funeral funding",
+            "Public complained about ‘appalling abuse of taxpayer money’ on George Best’s funeral"
           ]
         },
         {
@@ -8341,41 +8204,30 @@
             "NZ"
           ],
           "news": [
-            "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
-            "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says"
+            "Florida clean energy company owners indicted on federal fraud, conspiracy charges",
+            "How an NYC illegal immigrant played ‘integral role’ in sprawling $3B Russian mob Medicare scam: feds"
           ]
         },
         {
-          "q": "eyrewell",
-          "traffic": 500,
-          "in": [
-            "NZ"
-          ],
-          "news": [
-            "West Melton fire: FENZ deploying more firefighters as 52 buildings red-stickered",
-            "West Melton fire ‘up there’ with Australian wildfires, experienced firefighter says"
-          ]
-        },
-        {
-          "q": "lightning",
+          "q": "charles leclerc",
           "traffic": 500,
           "in": [
             "ZA"
           ],
           "news": [
-            "Lightning Morning News: Snatching Defeat From the Jaws of Victory",
-            "MSD warns of heavy downpours, lightning and hail from 2 to 6 January"
+            "Charles Leclerc Spotted With Range Rover Alongside Ferrari Collection",
+            "Charles Leclerc spotted in what could be latest luxury car in his collection"
           ]
         },
         {
-          "q": "uebert angel",
+          "q": "kagiso rabada",
           "traffic": 500,
           "in": [
             "ZA"
           ],
           "news": [
-            "Uebert Angel remanded to January 25, 2027",
-            "Uebert Angel is expected back in court today"
+            "South Africa vs England: Kagiso Rabada and Anrich Nortje destroy tourists in second Test",
+            "England player ratings for second Test vs South Africa: Harry Brook's concerning form continues as top order struggle"
           ]
         },
         {
@@ -8390,156 +8242,311 @@
           ]
         },
         {
-          "q": "fireworks",
-          "traffic": 500,
-          "in": [
-            "PH"
-          ],
-          "news": [
-            "A quieter countdown: Why Europe is ditching fireworks in 2027",
-            "Hattiesburg vet shares ways to keep pets safe during New Year’s Eve fireworks"
-          ]
-        },
-        {
-          "q": "bullets vs 36ers",
-          "traffic": 500,
-          "in": [
-            "PH"
-          ],
-          "news": [
-            "Bullets on notice as 'different' 36ers hit town",
-            "Brisbane Bullets vs Adelaide 36ers Prediction, Betting Tips & Odds | 30 Dec 2026"
-          ]
-        },
-        {
-          "q": "tunji disu",
-          "traffic": 500,
-          "in": [
-            "NG"
-          ],
-          "news": [
-            "Stampedes: Former air force man urges FG, states to introduce crowd safety guidelines",
-            "Stampede: Kano CP issues directive on crowd control"
-          ]
-        },
-        {
-          "q": "aston villa vs liverpool",
-          "traffic": 500,
-          "in": [
-            "NG"
-          ],
-          "news": [
-            "Aston Villa v Liverpool: Team news",
-            "Aston Villa vs Liverpool Prediction, Betting Tips, Lineups & Odds | 30 Dec 2026"
-          ]
-        },
-        {
-          "q": "sat.1-frühstücksfernsehen",
+          "q": "klimaschutz",
           "traffic": 500,
           "in": [
             "DE"
           ],
           "news": [
-            "Moderatorin Martina Reuter verrät ihr Abnehm-Geheimnis: \"Funktioniert nicht mit Alkohol\"",
-            "Nach 65 Kilo Gewichtsverlust: Martina Reuter will nun Profi-Bodybuilder werden"
+            "Emissionshandel: Deutschland bald allein? Jetzt plant sogar Frankreich den Rückzug vom Klimaschutz",
+            "CO₂-Abgabe auf Benzin und Heizen: Deutschland bald allein?"
           ]
         },
         {
-          "q": "menowin fröhlich",
-          "traffic": 500,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "Menowin Fröhlich: Münchner DSDS-Sieger trifft Bruder nach 20 Jahren wieder",
-            "Mit Sido ganz oben – doch jetzt hat Menowin ganz andere Pläne!"
-          ]
-        },
-        {
-          "q": "zeitz",
-          "traffic": 500,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "Schlichterin im Ehrenamt: Wenn in Zeitz Nachbarn streiten, ist Sylvia Borowski gefragt",
-            "Städtisches Bauordnungsamt vor Ort: Warum sich Autofahrer auf eine längere Sperrung einrichten müssen"
-          ]
-        },
-        {
-          "q": "ici tout commence",
+          "q": "paris",
           "traffic": 500,
           "in": [
             "FR"
           ],
           "news": [
-            "Ici tout commence du mardi 29 décembre 2026 - Episode 1599",
-            "Ici tout commence : Billie et Ferdinand vont-ils se remettre ensemble ? On a la réponse"
+            "Lily Collins Shuts Down Rumors of a Mannequin in ‘Emily in Paris’ Car Scene",
+            "No Mannequins Found in ‘Emily in Paris’ Driving Scene"
           ]
         },
         {
-          "q": "nadir hifi",
+          "q": "chimiothérapie",
           "traffic": 500,
           "in": [
             "FR"
           ],
           "news": [
-            "Nadir Hifi, star du Paris Basketball, demande en mariage Lou Ruat, dauphine de Miss France 2020, face à la tour Eiffel",
-            "Le programme basket du 30 décembre : l'anniv de LeBron James"
+            "Après quatre séances de chimio qui ont fragilisé sa santé, un patient du CHD de Vendée découvre qu’il n’a pas de cancer",
+            "Vendée. Un patient reçoit quatre séances de chimio : les médecins découvrent qu'il n'avait pas de cancer"
           ]
         },
         {
-          "q": "expulsión gh vip",
+          "q": "exilio",
           "traffic": 500,
           "in": [
             "ES"
           ],
           "news": [
-            "Shock absoluto en 'GH VIP 9' al conocer el nombre del expulsado esta semana: \"Me parece injustísimo\"",
-            "El cambio de planes de Telecinco con 'GH VIP 9': así serán todas sus galas a partir de ahora"
+            "Ayuso aplaude el ataque de Trump a Cuba y Emilio Delgado responde llamándola \"cínica\"",
+            "El PSOE y la extrema izquierda calientan la calle tras la victoria de Feijóo con una manifestación por el a..."
           ]
         },
         {
-          "q": "empresario jose elias",
+          "q": "gadi eisenkot",
           "traffic": 500,
           "in": [
             "ES"
           ],
           "news": [
-            "José Elías, empresario catalán: «Que un repartidor acabe ganando lo mismo que un médico en la sanidad pública en España no tiene sentido»"
+            "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
+            "Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive"
           ]
         },
         {
-          "q": "guerra ucraina russia",
+          "q": "insider trading",
           "traffic": 500,
           "in": [
             "IT"
           ],
           "news": [
-            "Trump: \"Ho parlato con Putin, vuole la pace\". Nuovo round di colloqui Russia-Ucraina-Usa a gennaio - Il Cremlino annuncia: concordato oggi un nuovo round di negoziati negli Emirati Arabi tra Mosca e Kiev, con la mediazione Usa",
-            "Cremlino, Putin e Trump hanno concordato nuovi negoziati negli Emirati in gennaio"
+            "Atlassian Drains From $227 to $127 While the Founder Files a Buy Nearly Every Night",
+            "Atlassian Shares Rise Following Recent Insider Trading Activity"
           ]
         },
         {
-          "q": "rafael câmara",
+          "q": "stretto",
+          "traffic": 500,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Attacco con drone uccide un marittimo indiano nello Stretto di Hormuz",
+            "Attacco con drone uccide un marinaio indiano nello Stretto di Hormuz"
+          ]
+        },
+        {
+          "q": "4a games",
+          "traffic": 500,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Justice Ministry Designates Maker of Metro Video Games as ‘Undesirable’",
+            "Russia bans developer of Metro video game series as 'undesirable' weeks before new release"
+          ]
+        },
+        {
+          "q": "playstation",
           "traffic": 500,
           "in": [
             "BR"
           ],
           "news": [
-            "Post da Academia impacta futuro de Câmara com Ferrari na F1?",
-            "F1: Rafael Câmara deixa academia de pilotos da Ferrari"
+            "PlayStation Plus revela jogos mensais de janeiro de 2027, com Ghost of Yōtei Legends e mais",
+            "PlayStation Plus Essential: Sony revela os jogos grátis de janeiro de 2027"
           ]
         },
         {
-          "q": "embaixador",
+          "q": "loterias da caixa",
           "traffic": 500,
           "in": [
             "BR"
           ],
           "news": [
-            "Novo embaixador dos EUA chega ao Brasil no sábado e deve participar da posse de Lula",
-            "Setor privado prevê mais animosidade entre Brasil e EUA, mas pede cautela para evitar piora das relações comerciais"
+            "Loterias da Caixa têm sorteios suspensos a partir de quinta-feira (31); entenda",
+            "Resultados das loterias de terça-feira (29/12/2026): quatro concursos somam R$ 12,9 milhões em premiações"
+          ]
+        },
+        {
+          "q": "carlos alcaraz",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Carlos Alcaraz, the best in the ATP under pressure",
+            "Carlos Alcaraz in 2026: A Year of History"
+          ]
+        },
+        {
+          "q": "sheryl lee ralph",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Sheryl Lee Ralph Is 70! See the Emmy Award-Winning Actress’ Life and Career in Photos",
+            "Sheryl Lee Ralph: Bio And Career Highlights"
+          ]
+        },
+        {
+          "q": "michael schumacher",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
+            "Michael Schumacher’s One-of-One 1994 Bugatti EB110 Super Sport Is Headed to Auction in Paris"
+          ]
+        },
+        {
+          "q": "meghan markle news",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’",
+            "Meghan Markle reveals which singer made her completely lose her cool"
+          ]
+        },
+        {
+          "q": "wilmerhale",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+            "China used lawyer to target US diplomats: Report"
+          ]
+        },
+        {
+          "q": "beau greaves 2027 darts warning",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Beau Greaves handed 2027 Premier League Darts warning amid calls for inclusion",
+            "Why Beau Greaves should be included in the 2027 Premier League despite World Darts Championship exit"
+          ]
+        },
+        {
+          "q": "phil taylor",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Team Taylor vs Team Barneveld LIVE RESULTS: The Power THRASHES old rival",
+            "What is the World Darts Championship 2027 prize money? All-time stats"
+          ]
+        },
+        {
+          "q": "aston villa vs liverpool",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+            "Aston Villa v Liverpool: Team news"
+          ]
+        },
+        {
+          "q": "fireworks",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "New Year's Eve road and station closures in London",
+            "Londoners Are Being Told to Stay Away From These Areas on New Year’s Eve 2026"
+          ]
+        },
+        {
+          "q": "kia",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "North Carolina to receive nearly $2 million in Hyundai, Kia settlement",
+            "Hyundai and Kia will pay $80 million in settlement over engine defects"
+          ]
+        },
+        {
+          "q": "project hail mary",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "5 Ryan Gosling Movies That Are Even Better Than Project Hail Mary, Ranked",
+            "Best Movies of 2026"
+          ]
+        },
+        {
+          "q": "who",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "WHO chief warns next pandemic could strike anytime, urges global preparedness",
+            "WHO urges countries to strengthen pandemic preparedness, warns next outbreak could emerge anytime"
+          ]
+        },
+        {
+          "q": "starlink",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Elon Musk’s Starlink gets licence to operate in India",
+            "Starlink, Jio and OneWeb have licences, spectrum allocation pending, Centre tells Rajya Sabha"
+          ]
+        },
+        {
+          "q": "सुहाना ख़ान",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "'Balance, Technique, Confidence': Suhana Khan's Coach Reveals How She Trained For King's Stunts Over 2 Years",
+            "Shah Rukh Khan gives a glimpse of Suhana’s gruelling action prep for King - watch"
+          ]
+        },
+        {
+          "q": "കക്കോടി",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "രാഷ്ട്രീയ സംഘർഷം; കോഴിക്കോട്ടെ കുരുവട്ടൂർ, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളിൽ നിരോധനാജ്ഞ",
+            "കോഴിക്കോട്ടെ കുരുവട്ടൂര്‍, കക്കോടി ഗ്രാമപഞ്ചായത്തുകളിലെ വിവിധ പ്രദേശങ്ങളില്‍ നിരോധനാജ്ഞ"
+          ]
+        },
+        {
+          "q": "pope leo chow chow puppy",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "The Pope Got a Surprise Present: A Puppy",
+            "Max, a puppy welcomed into the papal household"
+          ]
+        },
+        {
+          "q": "quebec snow storm",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Power outages and road closures after snowstorm sweeps through Quebec",
+            "Nearly 100,000 Quebec households without power after winter snowstorm"
+          ]
+        },
+        {
+          "q": "football scores",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
+            "College Football Playoff bracket, schedule, scores, rankings"
           ]
         }
       ],
