@@ -102,5 +102,21 @@
     "date": "1870",
     "by": "Jean-Paul Laurens",
     "what": ""
+  },
+  "new-year-ball": {
+    "title": "File:Exterior view of the Times Building, New York City LCCN2006681168.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Times_Building,_New_York_City_LCCN2006681168.jpg",
+    "licence": "Public domain",
+    "date": "1905",
+    "by": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+    "what": "Title: Exterior view of the Times Building, New York City Abstract/medium: 1 photographic print."
+  },
+  "no-weekend": {
+    "title": "File:Soviet calendar 1930 color.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Soviet_calendar_1930_color.jpg",
+    "licence": "Public domain",
+    "date": "1929",
+    "by": "Anonymous Unknown author",
+    "what": "Soviet calendar for 1930 showing Gregorian months, traditional seven-day week, five national holidays, plus colored five-day work week."
   }
 }

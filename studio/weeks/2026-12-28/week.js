@@ -892,7 +892,7 @@ module.exports = {
   },
   {
    "slug": "new-year-ball",
-   "opening": "moving",
+   "opening": "still",
    "story": "rebels",
    "source": "trend",
    "why": "It's New Year's Eve, and the ball drops in New York tonight",
@@ -916,6 +916,16 @@ module.exports = {
     "Sailors gave New York its New Year ball.",
     "New York once banned New Year fireworks."
    ],
+   "picture": {
+    "file": "new-year-ball.jpg",
+    "at": "50% 0%",
+    "up": 60,
+    "focus": [
+     0.55,
+     0.1
+    ],
+    "shows": "the New York Times tower by A. Loeffler, 1905. The first ball came down its flagpole in 1907."
+   },
    "frames": [
     [
      3,

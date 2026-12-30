@@ -115,6 +115,9 @@ def main():
         p = (named([title], 1920) or [None])[0]
         if not p:
             raise SystemExit('Check the name, or search again.')
+        if p['width'] <= 1920:  # asking for more than there is gets the original, which Commons soon refuses
+            time.sleep(2)
+            p = named([title], next((w for w in (1280, 960) if w < p['width']), 500))[0]
         if not FREE.match(p['licence']):
             raise SystemExit(f"{title} isn't free to use ({p['licence'] or 'no licence given'}). Pick another.")
         folder = os.path.join(HERE, 'pictures')
