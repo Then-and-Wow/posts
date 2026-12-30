@@ -29,11 +29,11 @@ function backdrop(pic) {
   return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}${pic.down ? `;top:${pic.down}px;height:calc(66% - ${pic.down}px)` : pic.up ? `;height:calc(66% - ${pic.up}px)` : ''}"></div><div class="shade"${pic.dark ? ` style="background:linear-gradient(to top,#101114 ${pic.dark}%,rgba(16,17,20,.5) ${pic.dark + 9}%,rgba(16,17,20,0) ${pic.dark + 28}%)"` : ''}></div><div class="corner"></div>${pic.down ? `<div class="strip" style="height:${pic.down}px"></div>` : ''}`;
 }
 
-function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture, pill }) {
+function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture, one }) {
   // A Reel ends with a reason to follow.
-  const bottom = reel ? (n === total && total > 1 && (pill || PAGE.follow_line) ? `<div class="bottom"><div class="pill">${pill || PAGE.follow_line}</div></div>` : '') : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
+  const bottom = one ? `<div class="bottom"${n < total ? ' style="visibility:hidden"' : ''}><div class="pill">The story is in the caption</div></div>` : reel ? (n === total && total > 1 && PAGE.follow_line ? `<div class="bottom"><div class="pill">${PAGE.follow_line}</div></div>` : '') : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
-<body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''} ${picture ? 'pic' : ''}">${backdrop(picture)}<div class="frame">
+<body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''} ${picture ? 'pic' : ''} ${one ? 'one' : ''}">${backdrop(picture)}<div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
 <div class="main">${body}</div>${bottom}</div><script>
 const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;while((t=tw.nextNode())){t.nodeValue=t.nodeValue.replace(/(^|[\\s(\u2014])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019').replace(/(\\d) (?=(January|February|March|April|May|June|July|August|September|October|November|December|days|minutes|seconds|years)\\b)/g,'$1\u00A0');}
@@ -157,12 +157,12 @@ function cues(post) {
     const p = await b.newPage({ viewport: { width: 1080, height: reel ? 1920 : 1350 }, deviceScaleFactor: 1 });
     p.on('pageerror', (e) => problems.push(post.slug + ': ' + e.message));
     for (let k = 0; k < items.length; k++) {
-      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0, picture: front.has(k) && post.picture, pill: post.one && 'The story is in the caption' });
+      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0, picture: front.has(k) && post.picture, one: post.one });
       const f = path.join(htmlDir, `${post.slug}-${k + 1}.html`);
       fs.writeFileSync(f, html);
       await p.goto('file://' + f);
       await p.evaluate(() => document.fonts.ready);
-      if (front.has(k)) await p.evaluate(growHeadline, !!post.picture);
+      if (front.has(k) && !post.one) await p.evaluate(growHeadline, !!post.picture);
       const o = await p.evaluate(() => { const m = document.querySelector('.main'); return { sh: m.scrollHeight, ch: m.clientHeight, sw: document.body.scrollWidth }; });
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;

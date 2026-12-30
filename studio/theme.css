@@ -109,3 +109,9 @@ body.pic{background:#101114}
 .pic.war .corner{background:linear-gradient(135deg,var(--c) calc(50% - 5px),rgba(255,255,255,.75) calc(50% - 5px))}
 .pic.reel .corner{width:500px;height:500px}
 .pic.reel .photo,.pic.reel .shade{height:66%}
+/* One picture Reels: the photograph fills the screen and the words stay small. */
+.pic.reel.one .photo,.pic.reel.one .shade{height:100%}
+.pic.reel.one .shade{background:linear-gradient(to top,rgba(16,17,20,.95) 0,rgba(16,17,20,.88) 26%,rgba(16,17,20,.5) 39%,rgba(16,17,20,0) 52%)}
+.pic.reel.one .corner{width:400px;height:400px}
+.pic.reel.one h1{font-size:88px;line-height:1.06;letter-spacing:-2.5px}
+.pic.reel.one .main{gap:30px}

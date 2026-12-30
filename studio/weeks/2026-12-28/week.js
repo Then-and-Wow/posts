@@ -1482,5 +1482,21 @@ module.exports = {
    "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. Every 4th year is a leap year? 1900 wasn't. 2000 was.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar",
    "test": "music:A"
   }
+  ,
+  // One picture Reels: see "One picture" in PAGE.md.
+  {
+   slug: 'phone-tower', date: '2027-01-02', time: '10:00', kind: 'reel', one: true,
+   story: 'origins', source: 'new', hook: 'surprise', topic: 'technology', format: 'One picture',
+   why: 'first One picture Reel: the big history pages get most of their likes from a single odd photograph with the story in the caption',
+   title: 'One picture: the tower that held up a city\'s phone calls',
+   openings: ['Every wire here is a phone line.', 'Imagine this outside your window.', 'Nobody had thought of burying the wires yet.', 'This is a phone network, frozen.'],
+   picture: { file: 'phone-tower.jpg', at: '44% 50%', zoom: 0.16, shows: 'the telephone tower in Stockholm covered in frost, about 1890. Photographer unknown; from Sweden\'s National Museum of Science and Technology.' },
+   frames: [
+    [2.6, `<div class="kicker">Stockholm, about 1890</div><h1>This is what a phone network used to look&nbsp;like.</h1>`, 'intro'],
+    [4.4, `<div class="kicker">Stockholm, about 1890</div><h1>This is what a phone network used to look&nbsp;like.</h1>`, 'twist1'],
+   ],
+   music: { kind: 'sametime', seed: 18901 },
+   caption: "Those white lines are phone wires, covered in frost. 📞❄️\n\nBefore the wires went underground, they had to hang in the air. So in 1887 a phone company in Stockholm put up this tower to hold them all: around 5,000 lines, from all over the city, meeting in one place.\n\nIt was out of date within a generation. By 1913 the wires had been buried. The empty tower stayed up as a landmark until a fire weakened it, and it was pulled down in 1953.\n\nWould you have wanted to live underneath? 👇\n\nSources: Ericsson; The Local Sweden; ZME Science.\n\n#history #stockholm #sweden #oldphotos #technology",
+  }
  ]
 };
