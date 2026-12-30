@@ -1084,6 +1084,128 @@ module.exports = {
    "caption": "One of the most famous photos of Nikola Tesla is a trick. ⚡\n\nIt was taken in his lab in Colorado Springs, around 1899, by a photographer called Dickenson Alley. The same photographic plate was used twice: once for the lightning, and once for Tesla in his chair, with the machine off. Tesla said so himself in his notes. He added that he didn't like the idea, but that some people find photos like this interesting.\n\nHe still signed a copy for the scientist Sir William Crookes, \"whose kind letters I never answer!\"\n\nDid you spot it? Send it to someone who thinks fake photos are new. 👇\n\nSources: Nikola Tesla, Colorado Springs Notes; Wellcome Collection; PBS.\n\n#history #nikolatesla #tesla #photography #science"
   },
   {
+   "slug": "roosevelt-handshakes",
+   "story": "power",
+   "source": "trend",
+   "why": "It's New Year's Day, 120 years to the day after it happened",
+   "hook": "surprise",
+   "topic": "royals-power",
+   "date": "2027-01-01",
+   "time": "08:00",
+   "format": "True story",
+   "title": "True story: 8,513 handshakes in a day",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "1925792488382219",
+    "title": "Get Ready for 2027",
+    "artist": "SVBenz"
+   },
+   "openings": [
+    "The White House once let the public in every New Year's Day.",
+    "One president's New Year's Day would horrify a doctor.",
+    "He shook 8,513 hands. Then he scrubbed his own.",
+    "The worst New Year's Day job in America.",
+    "Your New Year's Day is quieter than his."
+   ],
+   "picture": {
+    "file": "roosevelt-handshakes.jpg",
+    "at": "50% 0%",
+    "down": 120,
+    "shows": "Theodore Roosevelt laughing. Photographer and date unknown."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>This president shook 8,513&nbsp;hands in one&nbsp;day.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>It was New&nbsp;Year's Day, 1907.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>The public queued to meet him at the White&nbsp;House.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">True story</div><h2>He was Theodore Roosevelt.</h2><p class=\"big\">Guinness lists it as a record for a head of state. He's said to have scrubbed himself clean&nbsp;afterwards.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 190701
+   },
+   "caption": "120 years ago today, one man's right hand had a very long day. 🤝\n\nFrom 1801 until the early 1930s, America's presidents opened the White House to the public on New Year's Day. In 1907 the queue was so long that Theodore Roosevelt shook 8,513 hands, by Guinness World Records' count. (Other counts are a little lower: one biographer says 8,150.) The same biographer, Edmund Morris, wrote that he then went upstairs and scrubbed himself clean.\n\nHow many people have you hugged since midnight? Send this to the friend who greets everyone at a party. 👇\n\nSources: Guinness World Records; US National Archives (Hoover Library); TIME, citing Edmund Morris; White House Historical Association.\n\n#history #newyearsday #theodoreroosevelt #whitehouse #historyfacts",
+   "opening": "still"
+  },
+  {
+   "slug": "pigeon-cameras",
+   "story": "origins",
+   "source": "plan",
+   "hook": "question",
+   "topic": "technology",
+   "date": "2027-01-01",
+   "time": "10:00",
+   "format": "Guess first",
+   "title": "Guess first: the pigeon with a camera",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Before drones, there were pigeons.",
+    "This pigeon took photos from the sky.",
+    "The first drone had feathers.",
+    "A chemist once hired pigeons as photographers.",
+    "He wanted to know where his pigeon had been."
+   ],
+   "picture": {
+    "file": "pigeon-cameras.jpg",
+    "at": "52% 0%",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "shows": "pigeons fitted with cameras by Julius Neubronner, 1909."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Why is this pigeon wearing a&nbsp;camera?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Why is this pigeon wearing a&nbsp;camera?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Why is this pigeon wearing a&nbsp;camera?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Why is this pigeon wearing a&nbsp;camera?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">Answer</div><h1>To see where it&nbsp;went.</h1><p class=\"big\">A German chemist's pigeon vanished for weeks, then came home. So he built tiny cameras that took photos in&nbsp;flight.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 19081
+   },
+   "caption": "The first bird's-eye photos really were a bird's. 🐦📷\n\nJulius Neubronner was a chemist in Kronberg, Germany, who used pigeons to carry prescriptions and urgent medicine. When a missing one came back weeks later, he wondered where it had been. So he built a light camera with a timer and strapped it to a pigeon's chest. The patent office first said no, because a pigeon couldn't carry the weight. He sent them the photos, and got his patent in December 1908.\n\nIn his most famous picture, you can see the photographer's wing tips.\n\nSend this to someone who owns a drone. 👇\n\nSources: Deutsches Technikmuseum (Google Arts & Culture); Public Domain Review; Atlas Obscura.\n\n#history #pigeons #photography #inventions #drone",
+   "opening": "still"
+  },
+  {
    "slug": "no-weekend",
    "opening": "still",
    "story": "power",
@@ -1136,6 +1258,120 @@ module.exports = {
     "seed": 10127
    },
    "caption": "Enjoying the bank holiday? In 1929, the Soviet Union abolished the weekend.\n\nThe new week was five days long: four days on, one off. Your day off depended on which group you were put in, so a couple in different groups might only get the national holidays off together. Machines wore out, workers complained, and the seven-day week came back in 1940.\n\nFour days on, one off, every week. Would you take it? 👇\n\nSources: TIME magazine, \"Staggerers Unstaggered\" (1931); International Labour Office report (1931); Seventeen Moments in Soviet History, Michigan State University; History.com.\n\n#history #historyfacts #didyouknow #sovietunion #ussr"
+  },
+  {
+   "slug": "open-air-school",
+   "story": "origins",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "everyday-life",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "format": "Did you know?",
+   "title": "Did you know? School with the windows open all winter",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "These children wore blankets to school.",
+    "Why is this whole class wearing hoods?",
+    "School used to be freezing on purpose.",
+    "Doctors once prescribed a freezing classroom.",
+    "Your school was never this cold."
+   ],
+   "picture": {
+    "file": "open-air-school.jpg",
+    "at": "22% 0%",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "shows": "an open-air class in Chicago, from the book Open Air Crusaders, 1911."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Did you know?</div><h1>Their classroom windows stayed open all winter. On&nbsp;purpose.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">Did you know?</div><h1>So they wore hooded suits made from&nbsp;blankets.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">Did you know?</div><h1>Some schools put hot stones at their&nbsp;feet.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">Did you know?</div><h2>Fresh air was the&nbsp;medicine.</h2><p class=\"big\">Tuberculosis, a deadly lung disease, had no cure yet. So children at risk were taught in the&nbsp;cold.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19111
+   },
+   "caption": "Next time someone says the classroom's cold, show them this. 🥶\n\nIn the early 1900s, tuberculosis was one of the biggest killers there was, and there was no drug for it. Doctors believed in fresh air. So from 1904, starting near Berlin, \"open-air schools\" taught children at risk outdoors, or with the windows wide open. In Providence, in the United States, they sat in wearable blankets with heated stones at their feet. In Chicago, they wore hooded suits.\n\nThe schools faded away after the 1940s, once antibiotics could treat the disease.\n\nSend this to the teacher who always opens a window. 👇\n\nSources: Smithsonian Magazine; History.com; Library of Congress; Open Air Crusaders (1911).\n\n#history #school #teachers #historyfacts #didyouknow",
+   "opening": "still"
+  },
+  {
+   "slug": "crash-at-crush",
+   "story": "hoaxes",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "crime-scandal",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "format": "The dark side",
+   "title": "The dark side: the train crash people came to watch",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "This train crash was planned for months.",
+    "They built a town just to crash two trains.",
+    "The most dangerous show in Texas.",
+    "This train crash had an audience of thousands.",
+    "He crashed two trains to sell tickets."
+   ],
+   "picture": {
+    "file": "crash-at-crush.jpg",
+    "at": "50% 0%",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "shows": "the moment the trains met, by Jervis Deane, 15 September 1896."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">The dark side</div><h1>A railway crashed two trains as a show. Thousands came to&nbsp;watch.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">The dark side</div><h1>Its engineers had said it was&nbsp;safe.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">The dark side</div><h1>Then the boilers blew&nbsp;up.</h1>",
+     "twist2"
+    ],
+    [
+     7,
+     "<div class=\"kicker\">The dark side</div><h2>At least two people were&nbsp;killed.</h2><p class=\"big\">It was Texas, 1896. William Crush, whose idea it was, was fired that night. The railway hired him back the next&nbsp;day.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 18961
+   },
+   "caption": "The man who took this photograph was hurt by the crash he was photographing.\n\nThe Missouri, Kansas & Texas Railway wanted publicity. So its passenger agent, William Crush, set up a town for one day, named it after himself, and sold cheap train tickets to it. On 15 September 1896, a crowd put at 30,000 to 40,000 watched two empty trains meet head-on. Pieces of the engines flew into the crowd. Two or three people died, depending on the source, and at least six were badly hurt.\n\nCrush was sacked that evening and rehired the next day. He stayed until he retired.\n\nWould you have gone to watch? 👇\n\nSources: Texas State Historical Association; Texas Historical Commission; Smithsonian Magazine; Trains magazine.\n\n#history #texas #trains #darkhistory #historyfacts",
+   "opening": "still"
   },
   {
    "slug": "myth-vs-fact",

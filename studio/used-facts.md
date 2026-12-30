@@ -88,6 +88,12 @@ One line per fact. Check here before using any fact, and never repeat one.
 - The first basketball game, Springfield, Massachusetts, December 1891: 1-0, William Chase scored, 18 students, peach baskets with the bottoms still in; James Naismith. (Sources disagree on how the ball was fetched, ladder or balcony, and on when nets were opened.)
 - New York's New Year ball began on 31 December 1907, after the city banned the New York Times's fireworks; Adolph Ochs; iron and wood, 700 pounds, 100 bulbs. It copied time balls, like the one at Greenwich (1833, dropped at 1pm for ships' clocks). (Sources disagree on whether the ban came in 1906 or 1907.)
 
+## 1 January 2027
+- Theodore Roosevelt shook 8,513 hands at the White House New Year's reception, 1 January 1907 (Guinness). (Edmund Morris says 8,150, and that he scrubbed himself clean afterwards: say "he's said to".) Public receptions ran from 1801 to the early 1930s; sources disagree on who ended them.
+- Julius Neubronner, chemist in Kronberg, Germany: a pigeon missing for weeks came home, so he built pigeon cameras; patent refused, then granted December 1908; wing tips show in his best-known photo.
+- Open-air schools against tuberculosis: Charlottenburg near Berlin, 1904; Providence, USA, 1908 (some say 1907: don't give the date), wearable blankets and heated soapstones; Chicago's hooded blanket suits (Open Air Crusaders, 1911).
+- The Crash at Crush, Texas, 15 September 1896: William Crush's staged train crash, 30,000 to 40,000 watching, boilers exploded, two or three dead (say "at least two"); Crush fired that night, rehired next day; photographer Jervis Deane hurt. (Fares vary by source: don't give one.)
+
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.
 - The Cadaver Synod, January 897: Pope Stephen VI put the dead Pope Formosus on trial, with a deacon answering; Stephen was deposed, jailed and strangled within months; verdict cancelled later that year.
