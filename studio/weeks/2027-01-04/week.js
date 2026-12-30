@@ -5,8 +5,8 @@ module.exports = {
   {
    ...told('station-crash', 'bm_george'),
    "slug": "station-crash",
-   "date": "2027-01-07",
-   "time": "21:00",
+   "date": "2027-01-04",
+   "time": "08:00",
    "title": "Told story: the train that went through the wall",
    "cover": "The train that didn't stop",
    "story": "hoaxes",
@@ -267,7 +267,7 @@ module.exports = {
   // Told stories: a voice over real old film. See studio/told/README.md.
   {
    ...told('before-the-quake', 'bm_george'),
-   slug: 'before-the-quake', date: '2027-01-04', time: '10:00', story: 'hoaxes', source: 'new', hook: 'surprise', topic: 'places-travel',
+   slug: 'before-the-quake', date: '2027-01-02', time: '08:00', story: 'hoaxes', source: 'new', hook: 'surprise', topic: 'places-travel',
    why: 'our first told story: a voice over real film, which can hold people longer and is the only format that can be paid',
    title: 'Told story: the street before the earthquake', cover: 'This street was about to vanish',
    openings: ['This film was shot days before the city burned.', 'Watch the cars. Something is wrong with this street.', 'Four days later, all of this was gone.', 'Nobody in this film knows what is coming.'],
@@ -275,7 +275,7 @@ module.exports = {
   },
   {
    ...told('oldest-film', 'bf_emma'),
-   slug: 'oldest-film', date: '2027-01-05', time: '21:00', story: 'origins', source: 'new', hook: 'surprise', topic: 'technology',
+   slug: 'oldest-film', date: '2027-01-05', time: '08:00', story: 'origins', source: 'new', hook: 'surprise', topic: 'technology',
    why: 'a told story built on a real mystery, to see if a question with no answer makes people comment',
    title: 'Told story: the oldest film, and the man who vanished', cover: 'He made the oldest film. Then he vanished',
    openings: ['Two seconds of film. One missing man.', 'He filmed this, then disappeared from a train.', 'The first film-maker got on a train and was never seen again.', 'One of these people had ten days to live.'],
@@ -283,7 +283,7 @@ module.exports = {
   },
   {
    ...told('banned-vampire', 'bf_emma'),
-   slug: 'banned-vampire', date: '2027-01-06', time: '10:00', story: 'fame', source: 'new', hook: 'surprise', topic: 'film-tv',
+   slug: 'banned-vampire', date: '2027-01-03', time: '08:00', story: 'fame', source: 'new', hook: 'surprise', topic: 'film-tv',
    why: 'a told story about a film everyone half knows, with the best old footage we have',
    title: 'Told story: the vampire film a court tried to destroy', cover: 'A court ordered this film destroyed',
    openings: ['This film was supposed to be burned.', "Dracula's widow tried to kill this film.", 'A judge once sentenced a vampire film to death.', 'You were never meant to see this.'],

@@ -42,9 +42,10 @@ Take whatever's popular and ask: **"What's the history of this?"**
 | --- | --- |
 | True story | Reel, 12 to 15 s, music `sametime`: three short lines that each make it stranger, then the explanation. Tags `intro`, `twist1`, `twist2`, `explain`. First used for the Christmas UFO and the 1904 marathon. |
 
-| Told story | Reel, about a minute: a voice tells one true story over genuine old film or pictures that move. One a day from 4 January 2027, at 10:00 and 21:00 turn about, full screen, George and Emma taking turns. How to make one: `told/README.md`. |
+| Told story | Reel, about a minute: a voice tells one true story over genuine old film or pictures that move. One a day from 2 January 2027, always at 08:00 (the first post of the day has been shown to the most people), full screen, George and Emma taking turns. How to make one: `told/README.md`. |
+| One picture | Reel, 7 s: one photograph so odd that it needs no introduction, one line on it, and the whole story in the caption (`one: true` in week.js, no `explain` frame). One a day from 2 January 2027, at 10:00 or 12:00. |
 
-**How many a day (UK times):** five until 31 December 2026; **seven from 1 January 2027** (10:00 and 21:00 added); **ten from 11 January** (06:00, 14:00 and 17:30 added), unless the growth review finds a reason to wait. The times are in `page.json`. On 30 December the owner said "let's see if we can push the boundaries on how much we can post", and left the number to us. The biggest history pages we looked at post 9 to 12 a day. **All Reels until 12 January, then two swipe posts a week at most.** The first is a short test on Friday 15 January; if it gets no warning, Mondays join in.
+**How many a day (UK times):** five until 31 December 2026; **seven from 1 January 2027** (10:00 and 14:00 added); **ten from 11 January** (06:00, 14:00 and 17:30 added), unless the growth review finds a reason to wait. The times are in `page.json`. On 30 December the owner said "let's see if we can push the boundaries on how much we can post", and left the number to us. The biggest history pages we looked at post 9 to 12 a day. **All Reels until 12 January, then two swipe posts a week at most.** The first is a short test on Friday 15 January; if it gets no warning, Mondays join in.
 
 **What each time catches:** 08:00 (breakfast in Britain, afternoon in India, evening in Sydney), 12:00 (lunch in Britain, breakfast in New York), 16:00 (late morning in New York, breakfast in Los Angeles), 19:00 (evening in Britain, afternoon in New York) and 23:00 (6pm in New York, 3pm in Los Angeles).
 
@@ -85,7 +86,7 @@ In the order the doors are likely to open (see "The goal" in the playbook):
 2. **From about 1,000 followers:** put something in the bio that earns. First choice is the owner's idea of a daily trivia game; second, a short quiz book made from our checked facts, or links to history books that pay per sale. The owner picks.
 3. **From 10,000 and 20,000:** TikTok's and Facebook's pay per view, but only for the told-story format. That's why it's being tested now and not later.
 
-**The told-story test:** one Reel a day from Monday 4 January 2027, full screen, George and Emma taking turns (the owner said yes on 30 December). Judge it after 10 posts on follows and on how long people watch, as well as reach.
+**The told-story test:** one Reel a day from Saturday 2 January 2027 (brought forward from the 4th), full screen, George and Emma taking turns (the owner said yes on 30 December). Judge it after 10 posts on follows and on how long people watch, as well as reach.
 
 ## Limits
 

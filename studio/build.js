@@ -29,9 +29,9 @@ function backdrop(pic) {
   return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}${pic.down ? `;top:${pic.down}px;height:calc(66% - ${pic.down}px)` : pic.up ? `;height:calc(66% - ${pic.up}px)` : ''}"></div><div class="shade"${pic.dark ? ` style="background:linear-gradient(to top,#101114 ${pic.dark}%,rgba(16,17,20,.5) ${pic.dark + 9}%,rgba(16,17,20,0) ${pic.dark + 28}%)"` : ''}></div><div class="corner"></div>${pic.down ? `<div class="strip" style="height:${pic.down}px"></div>` : ''}`;
 }
 
-function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture }) {
+function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture, pill }) {
   // A Reel ends with a reason to follow.
-  const bottom = reel ? (n === total && total > 1 && PAGE.follow_line ? `<div class="bottom"><div class="pill">${PAGE.follow_line}</div></div>` : '') : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
+  const bottom = reel ? (n === total && total > 1 && (pill || PAGE.follow_line) ? `<div class="bottom"><div class="pill">${pill || PAGE.follow_line}</div></div>` : '') : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
 <body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''} ${picture ? 'pic' : ''}">${backdrop(picture)}<div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
@@ -104,6 +104,7 @@ function cues(post) {
     t += dur;
   }
   const k = post.music.kind;
+  if (post.one) return [0.7, post.frames[0][0] - 0.5, post.frames[0][0]];
   if (k === 'guess') return [at.count, at.reveal];
   if (k === 'sametime') return [at.twist1, at.twist2, at.explain];
   if (k === 'myth') return starts;
@@ -149,13 +150,14 @@ function cues(post) {
     });
     // The picture stays, slowly coming closer, until the last frame explains it.
     // (Three myths in a row need their own cards. `carry: false` turns it off.)
+    // `one: true` is a One picture Reel: the picture stays to the very end, and the story is in the caption.
     const carry = reel && post.picture && post.picture.carry !== false && post.music.kind !== 'myth';
-    if (carry) for (let k = 0; k < items.length - 1; k++) front.add(k);
+    if (carry) for (let k = 0; k < items.length - (post.one ? 0 : 1); k++) front.add(k);
     const lift = []; // the words alone, see-through, to lay over the moving picture
     const p = await b.newPage({ viewport: { width: 1080, height: reel ? 1920 : 1350 }, deviceScaleFactor: 1 });
     p.on('pageerror', (e) => problems.push(post.slug + ': ' + e.message));
     for (let k = 0; k < items.length; k++) {
-      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0, picture: front.has(k) && post.picture });
+      const html = page(items[k], { reel, paper: post.paper, story: post.story, theme: post.theme || PAGE.stories[post.story], week: post.week || W.week || '', n: k + 1, total: items.length, first: k === 0, picture: front.has(k) && post.picture, pill: post.one && 'The story is in the caption' });
       const f = path.join(htmlDir, `${post.slug}-${k + 1}.html`);
       fs.writeFileSync(f, html);
       await p.goto('file://' + f);
@@ -211,7 +213,7 @@ function cues(post) {
         lift[0][1] -= moves / FPS;
         const at = (post.picture.at || '50% 50%').split(' ').map((x) => parseFloat(x) / 100);
         const n = post.frames.length;
-        fs.writeFileSync(path.join(out, 'push.json'), JSON.stringify({ photo: 'photo.png', ...lift.box, focus: post.picture.focus || [0.5, at[1] ?? 0.5], zoom: post.picture.zoom ?? 0.12, front: [...words, ...lift], rest: [[`frame-${String(n).padStart(2, '0')}.png`, post.frames[n - 1][0]]], out: 'silent.mp4' }));
+        fs.writeFileSync(path.join(out, 'push.json'), JSON.stringify({ photo: 'photo.png', ...lift.box, focus: post.picture.focus || [0.5, at[1] ?? 0.5], zoom: post.picture.zoom ?? 0.12, front: [...words, ...lift], rest: post.one ? [] : [[`frame-${String(n).padStart(2, '0')}.png`, post.frames[n - 1][0]]], out: 'silent.mp4' }));
         execFileSync('python3', [path.join(STUDIO, 'push.py'), path.join(out, 'push.json')]);
         for (const x of ['photo.png', 'push.json', ...lift.map((l) => l[0])]) fs.unlinkSync(path.join(out, x));
       } else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'frames.txt',

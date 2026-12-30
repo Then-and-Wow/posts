@@ -1016,7 +1016,7 @@
     {
       "id": "2027-01-01-open-air-school",
       "title": "Did you know? School with the windows open all winter",
-      "when": "2027-01-01T16:00:00+00:00",
+      "when": "2027-01-01T14:00:00+00:00",
       "labels": {
         "picture": "picture",
         "format": "Did you know?",
@@ -1035,30 +1035,9 @@
       "caption": "Next time someone says the classroom's cold, show them this. 🥶\n\nIn the early 1900s, tuberculosis was one of the biggest killers there was, and there was no drug for it. Doctors believed in fresh air. So from 1904, starting near Berlin, \"open-air schools\" taught children at risk outdoors, or with the windows wide open. In Providence, in the United States, they sat in wearable blankets with heated stones at their feet. In Chicago, they wore hooded suits.\n\nThe schools faded away after the 1940s, once antibiotics could treat the disease.\n\nSend this to the teacher who always opens a window. 👇\n\nPicture: an open-air class in Chicago, from the book Open Air Crusaders, 1911.\n\nSources: Smithsonian Magazine; History.com; Library of Congress; Open Air Crusaders (1911).\n\n#history #school #teachers #historyfacts #didyouknow"
     },
     {
-      "id": "2027-01-01-crash-at-crush",
-      "title": "The dark side: the train crash people came to watch",
-      "when": "2027-01-01T19:00:00+00:00",
-      "labels": {
-        "picture": "picture",
-        "format": "The dark side",
-        "source": "plan",
-        "hook": "surprise",
-        "story": "hoaxes",
-        "topic": "crime-scandal",
-        "test": "music:A",
-        "opening": "still",
-        "seconds": 15.2
-      },
-      "type": "reel",
-      "video": "media/2027-01-01-crash-at-crush/reel.mp4",
-      "cover": "media/2027-01-01-crash-at-crush/cover.jpg",
-      "story": "media/2027-01-01-crash-at-crush/reel.mp4",
-      "caption": "The man who took this photograph was hurt by the crash he was photographing.\n\nThe Missouri, Kansas & Texas Railway wanted publicity. So its passenger agent, William Crush, set up a town for one day, named it after himself, and sold cheap train tickets to it. On 15 September 1896, a crowd put at 30,000 to 40,000 watched two empty trains meet head-on. Pieces of the engines flew into the crowd. Two or three people died, depending on the source, and at least six were badly hurt.\n\nCrush was sacked that evening and rehired the next day. He stayed until he retired.\n\nWould you have gone to watch? 👇\n\nPicture: the moment the trains met, by Jervis Deane, 15 September 1896.\n\nSources: Texas State Historical Association; Texas Historical Commission; Smithsonian Magazine; Trains magazine.\n\n#history #texas #trains #darkhistory #historyfacts"
-    },
-    {
       "id": "2027-01-01-swimsuit-police",
       "title": "True story: the beach policeman with a tape measure",
-      "when": "2027-01-01T21:00:00+00:00",
+      "when": "2027-01-01T16:00:00+00:00",
       "labels": {
         "picture": "picture",
         "format": "True story",
@@ -1082,6 +1061,49 @@
       "caption": "Six inches (15 cm) above the knee. Not one more. 📏\n\nIn the summer of 1922, the official in charge of Washington's public beach ordered that no swimsuit could end any higher. Bill Norton, the beach policeman, was sent out to check. Chicago and Atlantic City had rules too, and women there were arrested for breaking them.\n\nThe beach had a far worse rule: only white people could use it. Black residents campaigned for a beach as good. In 1925, Congress had it pulled down rather than open it to everyone.\n\nWhich rule from today will look this silly in 100 years? 👇\n\nPicture: Bill Norton measuring a swimsuit in Washington, by Herbert E. French of the National Photo Company, June 1922.\n\nSources: Library of Congress; NPR; Washingtonian; Histories of the National Mall.\n\n#history #womenshistory #1920s #washingtondc #historyfacts"
     },
     {
+      "id": "2027-01-01-crash-at-crush",
+      "title": "The dark side: the train crash people came to watch",
+      "when": "2027-01-01T19:00:00+00:00",
+      "labels": {
+        "picture": "picture",
+        "format": "The dark side",
+        "source": "plan",
+        "hook": "surprise",
+        "story": "hoaxes",
+        "topic": "crime-scandal",
+        "test": "music:A",
+        "opening": "still",
+        "seconds": 15.2
+      },
+      "type": "reel",
+      "video": "media/2027-01-01-crash-at-crush/reel.mp4",
+      "cover": "media/2027-01-01-crash-at-crush/cover.jpg",
+      "story": "media/2027-01-01-crash-at-crush/reel.mp4",
+      "caption": "The man who took this photograph was hurt by the crash he was photographing.\n\nThe Missouri, Kansas & Texas Railway wanted publicity. So its passenger agent, William Crush, set up a town for one day, named it after himself, and sold cheap train tickets to it. On 15 September 1896, a crowd put at 30,000 to 40,000 watched two empty trains meet head-on. Pieces of the engines flew into the crowd. Two or three people died, depending on the source, and at least six were badly hurt.\n\nCrush was sacked that evening and rehired the next day. He stayed until he retired.\n\nWould you have gone to watch? 👇\n\nPicture: the moment the trains met, by Jervis Deane, 15 September 1896.\n\nSources: Texas State Historical Association; Texas Historical Commission; Smithsonian Magazine; Trains magazine.\n\n#history #texas #trains #darkhistory #historyfacts"
+    },
+    {
+      "id": "2027-01-02-before-the-quake",
+      "title": "Told story: the street before the earthquake",
+      "when": "2027-01-02T08:00:00+00:00",
+      "labels": {
+        "picture": "film",
+        "format": "Told story",
+        "source": "new",
+        "hook": "surprise",
+        "story": "hoaxes",
+        "topic": "places-travel",
+        "why": "our first told story: a voice over real film, which can hold people longer and is the only format that can be paid",
+        "opening": "still",
+        "seconds": 52.2
+      },
+      "type": "reel",
+      "video": "media/2027-01-02-before-the-quake/reel.mp4",
+      "cover": "media/2027-01-02-before-the-quake/cover.jpg",
+      "story": "media/2027-01-02-before-the-quake/reel.mp4",
+      "ai_voice": true,
+      "caption": "San Francisco, spring 1906. Almost nobody here knows how little time this street has left. 🚋\n\nThe film was on a train to New York when the earthquake hit on 18 April. That's the only reason we can still watch it.\n\nThe Library of Congress dates it to 14 April. Some researchers think it was filmed a few weeks earlier.\n\nDid you spot the same cars going round? Send this to someone who loves old cities.\n\nReal film from 1906. The voice is a computer's.\n\nSources: Library of Congress; US Geological Survey; San Francisco Municipal Transportation Agency.\n\n#history #historyfacts #sanfrancisco #oldfilm #1906"
+    },
+    {
       "id": "2027-01-02-myth-vs-fact",
       "title": "Myth vs fact: calendar myths",
       "when": "2027-01-02T19:00:00+00:00",
@@ -1103,26 +1125,48 @@
       "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. Every 4th year is a leap year? 1900 wasn't. 2000 was.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
     },
     {
-      "id": "2027-01-04-before-the-quake",
-      "title": "Told story: the street before the earthquake",
-      "when": "2027-01-04T10:00:00+00:00",
+      "id": "2027-01-03-banned-vampire",
+      "title": "Told story: the vampire film a court tried to destroy",
+      "when": "2027-01-03T08:00:00+00:00",
+      "labels": {
+        "picture": "film",
+        "format": "Told story",
+        "source": "new",
+        "hook": "surprise",
+        "story": "fame",
+        "topic": "film-tv",
+        "why": "a told story about a film everyone half knows, with the best old footage we have",
+        "opening": "still",
+        "seconds": 46.0
+      },
+      "type": "reel",
+      "video": "media/2027-01-03-banned-vampire/reel.mp4",
+      "cover": "media/2027-01-03-banned-vampire/cover.jpg",
+      "story": "media/2027-01-03-banned-vampire/reel.mp4",
+      "ai_voice": true,
+      "caption": "Nosferatu, 1922. A court tried to wipe out every copy. 🧛\n\nThe studio never had permission to film Dracula, so it changed the names. Bram Stoker's widow, Florence, found out from an unsigned letter.\n\nThe film survived because copies were already abroad. And it gave us the idea that sunlight kills vampires.\n\nSend this to the friend who loves horror films.\n\nReal film from 1922. The voice is a computer's.\n\nSources: NPR; The Irish Times; History.com; EBSCO.\n\n#history #historyfacts #nosferatu #dracula #horrorfilms"
+    },
+    {
+      "id": "2027-01-04-station-crash",
+      "title": "Told story: the train that went through the wall",
+      "when": "2027-01-04T08:00:00+00:00",
       "labels": {
         "picture": "film",
         "format": "Told story",
         "source": "new",
         "hook": "surprise",
         "story": "hoaxes",
-        "topic": "places-travel",
-        "why": "our first told story: a voice over real film, which can hold people longer and is the only format that can be paid",
+        "topic": "technology",
+        "why": "A told story made mostly of photographs, to compare with the ones on moving film: a voice over the best train-crash photographs there are",
         "opening": "still",
-        "seconds": 52.2
+        "seconds": 54.4
       },
       "type": "reel",
-      "video": "media/2027-01-04-before-the-quake/reel.mp4",
-      "cover": "media/2027-01-04-before-the-quake/cover.jpg",
-      "story": "media/2027-01-04-before-the-quake/reel.mp4",
+      "video": "media/2027-01-04-station-crash/reel.mp4",
+      "cover": "media/2027-01-04-station-crash/cover.jpg",
+      "story": "media/2027-01-04-station-crash/reel.mp4",
       "ai_voice": true,
-      "caption": "San Francisco, spring 1906. Almost nobody here knows how little time this street has left. 🚋\n\nThe film was on a train to New York when the earthquake hit on 18 April. That's the only reason we can still watch it.\n\nThe Library of Congress dates it to 14 April. Some researchers think it was filmed a few weeks earlier.\n\nDid you spot the same cars going round? Send this to someone who loves old cities.\n\nReal film from 1906. The voice is a computer's.\n\nSources: Library of Congress; US Geological Survey; San Francisco Municipal Transportation Agency.\n\n#history #historyfacts #sanfrancisco #oldfilm #1906"
+      "caption": "The driver was running late. That's how it started. 🚂\n\nOn 22 October 1895, the express from Granville reached Paris too fast, and its air brake didn't stop it. It ran through the end of Montparnasse station and dropped into the square outside. All 131 passengers lived. One woman did not: Marie-Augustine Aguilard, who was looking after her husband's newspaper stand. (Some sources spell her name Haguillard.)\n\nThe driver was fined 50 francs and given a prison sentence, which some accounts say was suspended.\n\nReal pictures from 1895: photographs of the crash, and a newspaper engraving. The moving train is a different one, filmed by the Lumière brothers. The voice is a computer's.\n\nSend this to someone who's always running late. 👇\n\nSources: Danger Ahead; Sortir à Paris; Rare Historical Photos. Pictures: Lévy & Fils, Hippolyte Blancard, Fortuné Méaulle and unknown photographers.\n\n#history #paris #trains #truestory #historyfacts"
     },
     {
       "id": "2027-01-04-newton-forger",
@@ -1146,29 +1190,9 @@
       "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nDid you guess it? Be honest 👇\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow"
     },
     {
-      "id": "2027-01-05-guess-first",
-      "title": "Guess first: fax machine or telephone?",
-      "when": "2027-01-05T19:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "Guess first",
-        "source": "plan",
-        "hook": "question",
-        "story": "origins",
-        "topic": "technology",
-        "test": "music:A",
-        "seconds": 10.9
-      },
-      "type": "reel",
-      "video": "media/2027-01-05-guess-first/reel.mp4",
-      "cover": "media/2027-01-05-guess-first/cover.jpg",
-      "story": "media/2027-01-05-guess-first/reel.mp4",
-      "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia"
-    },
-    {
       "id": "2027-01-05-oldest-film",
       "title": "Told story: the oldest film, and the man who vanished",
-      "when": "2027-01-05T21:00:00+00:00",
+      "when": "2027-01-05T08:00:00+00:00",
       "labels": {
         "picture": "film",
         "format": "Told story",
@@ -1188,26 +1212,24 @@
       "caption": "Leeds, England, October 1888. This is the oldest film known to survive. 🎞️\n\nIts maker, Louis Le Prince, disappeared two years later on his way to Paris. No body and no luggage were ever found. In 1897 he was declared dead.\n\nMoney trouble, murder, or something else? People still argue about it. What's your theory? 👇\n\nThe garden film is from 1888. The train and street films were shot in France in 1895. The voice is a computer's.\n\nSources: Leeds Museums and Galleries; National Science and Media Museum; Library of Congress; Guinness World Records.\n\n#history #historyfacts #unsolved #leeds #oldfilm"
     },
     {
-      "id": "2027-01-06-banned-vampire",
-      "title": "Told story: the vampire film a court tried to destroy",
-      "when": "2027-01-06T10:00:00+00:00",
+      "id": "2027-01-05-guess-first",
+      "title": "Guess first: fax machine or telephone?",
+      "when": "2027-01-05T19:00:00+00:00",
       "labels": {
-        "picture": "film",
-        "format": "Told story",
-        "source": "new",
-        "hook": "surprise",
-        "story": "fame",
-        "topic": "film-tv",
-        "why": "a told story about a film everyone half knows, with the best old footage we have",
-        "opening": "still",
-        "seconds": 46.0
+        "picture": "plain",
+        "format": "Guess first",
+        "source": "plan",
+        "hook": "question",
+        "story": "origins",
+        "topic": "technology",
+        "test": "music:A",
+        "seconds": 10.9
       },
       "type": "reel",
-      "video": "media/2027-01-06-banned-vampire/reel.mp4",
-      "cover": "media/2027-01-06-banned-vampire/cover.jpg",
-      "story": "media/2027-01-06-banned-vampire/reel.mp4",
-      "ai_voice": true,
-      "caption": "Nosferatu, 1922. A court tried to wipe out every copy. 🧛\n\nThe studio never had permission to film Dracula, so it changed the names. Bram Stoker's widow, Florence, found out from an unsigned letter.\n\nThe film survived because copies were already abroad. And it gave us the idea that sunlight kills vampires.\n\nSend this to the friend who loves horror films.\n\nReal film from 1922. The voice is a computer's.\n\nSources: NPR; The Irish Times; History.com; EBSCO.\n\n#history #historyfacts #nosferatu #dracula #horrorfilms"
+      "video": "media/2027-01-05-guess-first/reel.mp4",
+      "cover": "media/2027-01-05-guess-first/cover.jpg",
+      "story": "media/2027-01-05-guess-first/reel.mp4",
+      "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia"
     },
     {
       "id": "2027-01-06-emu-war",
@@ -1249,28 +1271,6 @@
       "cover": "media/2027-01-07-same-time/cover.jpg",
       "story": "media/2027-01-07-same-time/reel.mp4",
       "caption": "100 years ago today, you could phone New York from London. You just couldn't buy a sliced loaf. 📞🍞\n\nOn 7 January 1927, the head of the American phone company AT&T rang the head of the British Post Office to open the first transatlantic phone service. The call crossed the ocean by radio. Three minutes cost $75, or about £15 at the time.\n\nMachine-sliced bread first went on sale in Missouri in July 1928.\n\nWho would you have rung? 👇\n\nSources: IEEE Communications Society; History.com; Rugby Radio Station history; Smithsonian Magazine (sliced bread).\n\n#history #historyfacts #didyouknow #onthisday #1920s"
-    },
-    {
-      "id": "2027-01-07-station-crash",
-      "title": "Told story: the train that went through the wall",
-      "when": "2027-01-07T21:00:00+00:00",
-      "labels": {
-        "picture": "film",
-        "format": "Told story",
-        "source": "new",
-        "hook": "surprise",
-        "story": "hoaxes",
-        "topic": "technology",
-        "why": "A told story made mostly of photographs, to compare with the ones on moving film: a voice over the best train-crash photographs there are",
-        "opening": "still",
-        "seconds": 54.4
-      },
-      "type": "reel",
-      "video": "media/2027-01-07-station-crash/reel.mp4",
-      "cover": "media/2027-01-07-station-crash/cover.jpg",
-      "story": "media/2027-01-07-station-crash/reel.mp4",
-      "ai_voice": true,
-      "caption": "The driver was running late. That's how it started. 🚂\n\nOn 22 October 1895, the express from Granville reached Paris too fast, and its air brake didn't stop it. It ran through the end of Montparnasse station and dropped into the square outside. All 131 passengers lived. One woman did not: Marie-Augustine Aguilard, who was looking after her husband's newspaper stand. (Some sources spell her name Haguillard.)\n\nThe driver was fined 50 francs and given a prison sentence, which some accounts say was suspended.\n\nReal pictures from 1895: photographs of the crash, and a newspaper engraving. The moving train is a different one, filmed by the Lumière brothers. The voice is a computer's.\n\nSend this to someone who's always running late. 👇\n\nSources: Danger Ahead; Sortir à Paris; Rare Historical Photos. Pictures: Lévy & Fils, Hippolyte Blancard, Fortuné Méaulle and unknown photographers.\n\n#history #paris #trains #truestory #historyfacts"
     },
     {
       "id": "2027-01-09-myth-vs-fact",
