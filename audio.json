@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-30T06:33:46.666Z",
+  "updated": "2026-12-30T15:51:14.847Z",
   "music": [
     {
       "audio_id": "800344256434955",
@@ -365,11 +365,11 @@
       "ig_username": "elyashik"
     },
     {
-      "audio_id": "26268368322859166",
-      "duration_in_ms": 9000,
-      "title": "Original audio",
+      "audio_id": "285192784590236",
+      "duration_in_ms": 39101,
+      "title": "Gifts to your future self",
       "audio_type": "original_sound",
-      "ig_username": "i.art.it_"
+      "ig_username": "adam.dodson"
     },
     {
       "audio_id": "938379164688807",
@@ -379,18 +379,18 @@
       "ig_username": "altego_music"
     },
     {
+      "audio_id": "26268368322859166",
+      "duration_in_ms": 9000,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "i.art.it_"
+    },
+    {
       "audio_id": "879178747518812",
       "duration_in_ms": 31648,
       "title": "Sparks by Evan Jacobson",
       "audio_type": "original_sound",
       "ig_username": "evanjacobson"
-    },
-    {
-      "audio_id": "285192784590236",
-      "duration_in_ms": 39101,
-      "title": "Gifts to your future self",
-      "audio_type": "original_sound",
-      "ig_username": "adam.dodson"
     },
     {
       "audio_id": "1200062797291380",
