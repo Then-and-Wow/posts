@@ -16,7 +16,7 @@ SEGMENT, SEEKHEAD, SEEK, SEEKID, SEEKPOS, CLUSTER, CUES, CUEPOINT, CUETIME, CUET
 
 def get(url, a, b):
     """Bytes a to b. One request at a time, waiting as long as the site asks."""
-    for _ in range(20):
+    for _ in range(60):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': AGENT, 'Range': f'bytes={a}-{b}'}), timeout=120) as r:
                 if r.status != 206:
@@ -27,7 +27,7 @@ def get(url, a, b):
         except urllib.error.HTTPError as e:
             if e.code != 429:
                 raise
-            wait = max(45, int(e.headers.get('Retry-After') or 0))
+            wait = int(e.headers.get('Retry-After') or 45)
             print(time.strftime('%T'), 'asked to wait', wait, 's', flush=True)
             time.sleep(wait + 1)
     sys.exit('still being asked to wait: try again later')

@@ -30,3 +30,4 @@ The growth review's board (Job D in `PLAYBOOK.md`), every other day. Newest numb
 ## Moves made
 
 - 30 December 2026: pictures on every post, a reason to follow at the end of each, seven a day from 1 January, told stories from 4 January, a second daily run, and this review.
+- 30 December 2026, evening: the first told stories are scheduled (San Francisco before the earthquake on the 4th, the oldest film on the 5th). In a practice upload Instagram accepted the "made with AI" label. The files of posts older than 30 days now clear themselves, because ten posts a day plus a told story would have filled the 1 GB web space in about six weeks.

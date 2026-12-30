@@ -23,6 +23,8 @@ computer's."
 
 ## Make one
 
+Stories waiting to be made are in `told/ideas.md`.
+
 Copy `first-cinema/` to a new folder and change four things:
 
 - `story.json`: the lines. `say` is what the voice reads, `cap` is the same
