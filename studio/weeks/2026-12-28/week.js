@@ -1433,7 +1433,7 @@ module.exports = {
   },
   {
    "slug": "myth-vs-fact",
-   "opening": "moving",
+   "opening": "still",
    "story": "hoaxes",
    "source": "plan",
    "hook": "myth",
@@ -1445,33 +1445,33 @@ module.exports = {
    "kind": "reel",
    "frames": [
     [
+     2.8,
+     "<div class=\"kicker\">Myth or fact?</div><h1>In 1752, people rioted to get 11&nbsp;days&nbsp;back.</h1>",
+     "myth"
+    ],
+    [
+     5.2,
+     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag\">Myth</div><p class=\"big\">Britain did skip 11&nbsp;days that year, to fix its calendar. But there's little proof that anyone rioted.</p>",
+     "fact"
+    ],
+    [
      2.2,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag\">Myth</div><h2>Every 4th year is a leap year.</h2>",
+     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag\">Myth</div><h2>Every 4th year is a leap year.</h2>",
      "myth"
     ],
     [
      4.2,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Not the ones ending in 00, unless they divide by 400.</p><h2>1900 wasn't. 2000 was.</h2>",
+     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Not the ones ending in 00, unless they divide by 400.</p><h2>1900 wasn't. 2000 was.</h2>",
      "fact"
     ],
     [
      2.2,
-     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag\">Myth</div><h2>September was always the 9th month.</h2>",
+     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag\">Myth</div><h2>September was always the 9th month.</h2>",
      "myth"
     ],
     [
      4,
-     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">\"Septem\" means seven in Latin. Rome's year once began in March, so September came 7th.</p>",
-     "fact"
-    ],
-    [
-     2.6,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag\">Myth</div><h2>Crowds rioted in 1752, chanting \"Give us our 11 days!\"</h2>",
-     "myth"
-    ],
-    [
-     5,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">Britain did skip 11&nbsp;days that year, to fix its calendar. But there's little proof that anyone rioted.</p>",
+     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">\"Septem\" means seven in Latin. Rome's year once began in March, so September came 7th.</p>",
      "fact"
     ]
    ],
@@ -1479,8 +1479,19 @@ module.exports = {
     "kind": "myth",
     "seed": 102
    },
-   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. Every 4th year is a leap year? 1900 wasn't. 2000 was.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar",
-   "test": "music:A"
+   "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted. The slogan is on a banner in this painting, a joke about a real election.\n2. Every 4th year is a leap year? 1900 wasn't. 2000 was.\n3. September means \"seventh\". Rome's early calendar started in March.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar",
+   "test": "music:A",
+   "picture": {
+    "file": "hogarth-eleven-days.jpg",
+    "at": "50% 50%",
+    "shows": "William Hogarth's painting of a rowdy election dinner, 1755. The banner on the floor says \"Give us our Eleven Days\"."
+   },
+   "openings": [
+    "Britain went to bed on 2 September and woke up on the 14th.",
+    "The riot over 11 missing days never happened.",
+    "This painting helped start a myth.",
+    "People really believed they'd lost 11 days of their lives."
+   ]
   }
   ,
   // One picture Reels: see "One picture" in PAGE.md.

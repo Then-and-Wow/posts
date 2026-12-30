@@ -1129,21 +1129,21 @@
       "title": "Myth vs fact: calendar myths",
       "when": "2027-01-02T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Myth vs fact",
         "source": "plan",
         "hook": "myth",
         "story": "hoaxes",
         "topic": "calendar-time",
         "test": "music:A",
-        "opening": "moving",
-        "seconds": 20.2
+        "opening": "still",
+        "seconds": 20.6
       },
       "type": "reel",
       "video": "media/2027-01-02-myth-vs-fact/reel.mp4",
       "cover": "media/2027-01-02-myth-vs-fact/cover.jpg",
       "story": "media/2027-01-02-myth-vs-fact/reel.mp4",
-      "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. Every 4th year is a leap year? 1900 wasn't. 2000 was.\n2. September means \"seventh\". Rome's early calendar started in March.\n3. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted.\n\nWhich one did you believe? 👇\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
+      "caption": "Three calendar myths, busted in 20 seconds. ⏱️\n\n1. The 1752 \"Give us our 11 days\" riots? Britain did skip 11 days, but there's little evidence anyone rioted. The slogan is on a banner in this painting, a joke about a real election.\n2. Every 4th year is a leap year? 1900 wasn't. 2000 was.\n3. September means \"seventh\". Rome's early calendar started in March.\n\nWhich one did you believe? 👇\n\nPicture: William Hogarth's painting of a rowdy election dinner, 1755. The banner on the floor says \"Give us our Eleven Days\".\n\nSources: Robert Poole, \"Give us our eleven days!\", Past & Present (1995); History Today; timeanddate.com.\n\n#history #historyfacts #didyouknow #mythbusting #calendar"
     },
     {
       "id": "2027-01-03-banned-vampire",
