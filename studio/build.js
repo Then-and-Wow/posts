@@ -22,10 +22,13 @@ const CSS = 'file://' + path.join(STUDIO, 'theme.css');
 // If a head is right at the top of the picture, `down: 200` starts it 200px lower (Reels).
 // If something near the bottom would sit behind the words, `up: 170` ends it 170px higher
 // (use it with `dark: 15`, so the edge doesn't show).
+// On a One picture Reel a wide photograph would lose its sides: `wide: 1000` shows it 1000px
+// tall across the top, with the words underneath. Crop the file to about 1080 by that first.
 function backdrop(pic) {
   if (!pic) return '';
   const f = path.join(STUDIO, 'pictures', pic.file);
   if (!fs.existsSync(f)) throw new Error(`picture not found: studio/pictures/${pic.file}`);
+  if (pic.wide) return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'};height:${pic.wide}px"></div><div class="shade" style="height:${pic.wide}px;background:linear-gradient(to top,#101114 0,rgba(16,17,20,0) 14%)"></div><div class="corner"></div>`;
   return `<div class="photo" style="background-image:url('file://${f}');background-position:${pic.at || '50% 50%'}${pic.down ? `;top:${pic.down}px;height:calc(66% - ${pic.down}px)` : pic.up ? `;height:calc(66% - ${pic.up}px)` : ''}"></div><div class="shade"${pic.dark ? ` style="background:linear-gradient(to top,#101114 ${pic.dark}%,rgba(16,17,20,.5) ${pic.dark + 9}%,rgba(16,17,20,0) ${pic.dark + 28}%)"` : ''}></div><div class="corner"></div>${pic.down ? `<div class="strip" style="height:${pic.down}px"></div>` : ''}`;
 }
 

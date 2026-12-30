@@ -1498,5 +1498,20 @@ module.exports = {
    music: { kind: 'sametime', seed: 18901 },
    caption: "Those white lines are phone wires, covered in frost. 📞❄️\n\nBefore the wires went underground, they had to hang in the air. So in 1887 a phone company in Stockholm put up this tower to hold them all: around 5,000 lines, from all over the city, meeting in one place.\n\nIt was out of date within a generation. By 1913 the wires had been buried. The empty tower stayed up as a landmark until a fire weakened it, and it was pulled down in 1953.\n\nWould you have wanted to live underneath? 👇\n\nSources: Ericsson; The Local Sweden; ZME Science.\n\n#history #stockholm #sweden #oldphotos #technology",
   }
+  ,
+  {
+   slug: 'zebra-carriage', date: '2027-01-03', time: '12:00', kind: 'reel', one: true,
+   story: 'rebels', source: 'new', hook: 'surprise', topic: 'science-nature', format: 'One picture',
+   why: 'second One picture Reel: a single odd photograph with the story in the caption, this one of an animal',
+   title: 'One picture: driving zebras to Buckingham Palace',
+   openings: ['Everyone said zebras could never be tamed.', 'This is a banker on his day off.', 'Why don\'t we ride zebras?', 'No, that horse isn\'t painted.'],
+   picture: { file: 'zebra-carriage.jpg', at: '50% 50%', wide: 1000, zoom: 0.02, shows: 'Walter Rothschild driving a zebra, printed in the Smithsonian\'s yearly report for 1901. Photographer unknown.' },
+   frames: [
+    [2.6, `<div class="kicker">England, about 1900</div><h1>This man drove zebras to Buckingham&nbsp;Palace.</h1>`, 'intro'],
+    [4.4, `<div class="kicker">England, about 1900</div><h1>This man drove zebras to Buckingham&nbsp;Palace.</h1>`, 'twist1'],
+   ],
+   music: { kind: 'sametime', seed: 19013 },
+   caption: "People said zebras couldn't be tamed. He took that personally. 🦓\n\nWalter Rothschild was born into one of the richest banking families in the world. He worked at the bank, but what he loved was animals. So he trained zebras to pull his carriage, and drove a team of three, with a pony to help, to Buckingham Palace.\n\nIt didn't catch on. Zebras panic easily, and they tire sooner than a mule.\n\nHe also rode a giant tortoise, and there's a photo of that too. His collection of animals became a museum in Tring, England, and you can still visit it for free.\n\nWould you get in? 👇\n\nSources: Natural History Museum, London; The Spectator, 4 May 1901; Rare Historical Photos.\n\n#history #zebra #animals #oldphotos #london",
+  }
  ]
 };
