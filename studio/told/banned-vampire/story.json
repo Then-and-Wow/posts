@@ -1,0 +1,91 @@
+{
+ "title": "The court said:<br>destroy every copy",
+ "seed": 1922,
+ "beats": {
+  "stop": "end",
+  "big": "escaped"
+ },
+ "projector": [
+  [
+   "hook",
+   "hook"
+  ],
+  [
+   "escaped",
+   "sun"
+  ]
+ ],
+ "strong": [
+  "destroyed.",
+  "It doesn't have permission.",
+  "Count Orlok.",
+  "anyway.",
+  "must be destroyed.",
+  "had already left the country.",
+  "That comes from this film."
+ ],
+ "fix": [],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "A court ordered every copy of this film destroyed.",
+   "cap": "A court ordered|every copy of this film|destroyed.",
+   "after": 0.3
+  },
+  {
+   "id": "studio",
+   "say": "A small German studio wants to make a film of Dracula. There's one problem. It doesn't have permission.",
+   "cap": "A small German studio|wants to film Dracula.|There's one problem.|It doesn't have permission."
+  },
+  {
+   "id": "names",
+   "say": "So it changes the names. Dracula becomes... Count Orlok.",
+   "cap": "So it changes the names.|Dracula becomes...|Count Orlok.",
+   "after": 0.4
+  },
+  {
+   "id": "oops",
+   "say": "And then, on the opening night, it puts Dracula on the programme anyway.",
+   "cap": "And then, on opening night,|it puts Dracula|on the programme|anyway."
+  },
+  {
+   "id": "letter",
+   "say": "In London, the author's widow gets a letter from Berlin. Nobody has signed it. Inside, there's that programme.",
+   "cap": "In London,|the author's widow|gets a letter from Berlin.|Nobody has signed it.|Inside, there's|that programme."
+  },
+  {
+   "id": "court",
+   "say": "Florence Stoker goes to court. But the studio has gone bust. There's no money to win.",
+   "cap": "Florence Stoker|goes to court.|But the studio|has gone bust.|There's no money to win."
+  },
+  {
+   "id": "order",
+   "say": "So in nineteen twenty-five, the court goes further. The film, and every copy of it, must be destroyed.",
+   "cap": "So in 1925,|the court goes further.|The film,|and every copy of it,|must be destroyed.",
+   "after": 0.4
+  },
+  {
+   "id": "end",
+   "say": "And that should be the end of the vampire.",
+   "cap": "And that should be|the end of the vampire.",
+   "after": 1.3
+  },
+  {
+   "id": "escaped",
+   "say": "But he had already left the country. Copies had gone abroad, where a German court couldn't touch them.",
+   "cap": "But he|had already left the country.|Copies had gone abroad,|where a German court|couldn't touch them."
+  },
+  {
+   "id": "sun",
+   "say": "And he changed vampires for good. In the book, Dracula can walk about in daylight. Killed by the sun? That comes from this film.",
+   "cap": "And he changed|vampires for good.|In the book, Dracula|can walk about in daylight.|Killed by the sun?|That comes from this film.",
+   "after": 0.3
+  },
+  {
+   "id": "follow",
+   "say": "Follow Then and Wow. The past was weirder than you were taught.",
+   "cap": "Follow Then & Wow.|The past was weirder|than you were taught.",
+   "after": 0.8
+  }
+ ]
+}

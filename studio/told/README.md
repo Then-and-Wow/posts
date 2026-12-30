@@ -35,7 +35,9 @@ Copy `first-cinema/` to a new folder and change four things:
 - `shots.json`: for each line, `[clip, second of the full film, caption it
   starts on, left-right position 0-1, extras]`. Extras: `end` (the second the
   shot must finish on), `to` (stretch or squeeze to reach this second), `x2`
-  (pan to here), `still` (hold the first frame), `lift` (brighten), `crop`.
+  (pan to here), `still` (hold the first frame), `lift` (brighten), `crop`, `fit` (show
+  the whole frame over a blurred copy of itself, for tiny or wide films), `loop`
+  (start again when the clip runs out, for films of a second or two).
 
 Or use **pictures instead of film**, or a mix: put `film/<name>.jpg` in, list it in
 `films.json` with `"from": 0`, and use it in `shots.json` like a clip. The view
@@ -47,7 +49,7 @@ least half moving film, because slideshows can't be paid.
 
 In `story.json`, `beats` needs only `stop` (the line where the music cuts out)
 and `big` (the line where it all comes back). The first line is the hook: 13
-words at most. `crf` (26 unless set) makes the file smaller as it goes up.
+words at most. `crf` (29 unless set) makes the file smaller as it goes up.
 
 Then make it, from the `studio` folder:
 
@@ -84,15 +86,20 @@ Then `node build.js` and `publish.py` as for any other post. The caption must sa
 - **Say nothing the film doesn't show.** The Moon film is from 1902 and the
   train film wasn't shown that night, so the words say so.
 
-- **Watch the size.** Aim for 8 to 15 MB, against under 1 MB for a text Reel, and
-  keep only the clips a story uses. At one a day this adds about 400 MB a month.
-  When `du -sh .git` passes 2 GB, tell the owner it's time for a second project
-  just for videos.
+- **Watch the size.** Aim for 8 to 15 MB, against under 1 MB for a text Reel. The
+  pieces of film (`film/*.mp4`) are left out of the commit on purpose: `films.json`
+  says exactly where each came from, so they can be fetched again. The robot clears
+  the files of posts from more than 30 days ago (`scripts/tidy.mjs`), because
+  GitHub's web space holds 1 GB. When `du -sh .git` passes 2 GB, tell the owner it's
+  time for a second project just for videos.
 
 ## Finding film
 
 Wikimedia Commons, films marked public domain, made before 1930. One request
 at a time, wait as long as it asks after a 429, and use the lighter copies under
-`/commons/transcoded/`: the originals are nearly always refused. Fetch only the
-part you need: `ffmpeg -ss 318 -i <address> -t 70 -c copy part.webm`. Leave an
-evening for it, not an hour before posting.
+`/commons/transcoded/`: the originals are nearly always refused. To find the best
+moments, fetch the whole film once in the smallest copy (240p) and look at sheets of
+frames. Then fetch only those moments in the big copy, with one request each:
+`python3 told/clips.py <address> <folder> name=start+seconds ...`. For a picture,
+never ask for the original: take a ready-made size (500, 960, 1280 or 1920). Leave
+an evening for it, not an hour before posting.

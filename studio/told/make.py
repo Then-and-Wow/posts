@@ -55,7 +55,7 @@ def main():
     run('ffmpeg', '-loglevel', 'error', '-y', '-i', out, '-vf', 'fps=1/2,scale=216:384,tile=10x4', '-frames:v', '1', sheet)
     print(f'{out}: {T["total"]} s, {mb:.1f} MB. Now look at {sheet}')
     if mb > MOST_MB:
-        print(f'CHECK: over {MOST_MB} MB. Raise "crf" in story.json (26 now unless set), or use shorter clips')
+        print(f'CHECK: over {MOST_MB} MB. Raise "crf" in story.json (29 now unless set), or use shorter clips')
 
 
 main()

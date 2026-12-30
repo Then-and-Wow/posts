@@ -1,3 +1,4 @@
+const told = require('../../told/post.js');
 module.exports = {
  "week": "Everyday things, surprising origins",
  "posts": [
@@ -240,6 +241,32 @@ module.exports = {
    },
    "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n2. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia",
    "test": "music:A"
+  }
+  ,
+  // Told stories: a voice over real old film. See studio/told/README.md.
+  {
+   ...told('before-the-quake', 'bm_george'),
+   slug: 'before-the-quake', date: '2027-01-04', time: '10:00', story: 'hoaxes', source: 'new', hook: 'surprise', topic: 'places-travel',
+   why: 'our first told story: a voice over real film, which can hold people longer and is the only format that can be paid',
+   title: 'Told story: the street before the earthquake', cover: 'This street was about to vanish',
+   openings: ['This film was shot days before the city burned.', 'Watch the cars. Something is wrong with this street.', 'Four days later, all of this was gone.', 'Nobody in this film knows what is coming.'],
+   caption: "San Francisco, spring 1906. Almost nobody here knows how little time this street has left. 🚋\n\nThe film was on a train to New York when the earthquake hit on 18 April. That's the only reason we can still watch it.\n\nThe Library of Congress dates it to 14 April. Some researchers think it was filmed a few weeks earlier.\n\nDid you spot the same cars going round? Send this to someone who loves old cities.\n\nReal film from 1906. The voice is a computer's.\n\nSources: Library of Congress; US Geological Survey; San Francisco Municipal Transportation Agency.\n\n#history #historyfacts #sanfrancisco #oldfilm #1906"
+  },
+  {
+   ...told('oldest-film', 'bf_emma'),
+   slug: 'oldest-film', date: '2027-01-05', time: '21:00', story: 'origins', source: 'new', hook: 'surprise', topic: 'technology',
+   why: 'a told story built on a real mystery, to see if a question with no answer makes people comment',
+   title: 'Told story: the oldest film, and the man who vanished', cover: 'He made the oldest film. Then he vanished',
+   openings: ['Two seconds of film. One missing man.', 'He filmed this, then disappeared from a train.', 'The first film-maker got on a train and was never seen again.', 'One of these people had ten days to live.'],
+   caption: "Leeds, England, October 1888. This is the oldest film known to survive. 🎞️\n\nIts maker, Louis Le Prince, disappeared two years later on his way to Paris. No body and no luggage were ever found. In 1897 he was declared dead.\n\nMoney trouble, murder, or something else? People still argue about it. What's your theory? 👇\n\nThe garden film is from 1888. The train and street films were shot in France in 1895. The voice is a computer's.\n\nSources: Leeds Museums and Galleries; National Science and Media Museum; Library of Congress; Guinness World Records.\n\n#history #historyfacts #unsolved #leeds #oldfilm"
+  },
+  {
+   ...told('banned-vampire', 'bf_emma'),
+   slug: 'banned-vampire', date: '2027-01-06', time: '10:00', story: 'fame', source: 'new', hook: 'surprise', topic: 'film-tv',
+   why: 'a told story about a film everyone half knows, with the best old footage we have',
+   title: 'Told story: the vampire film a court tried to destroy', cover: 'A court ordered this film destroyed',
+   openings: ['This film was supposed to be burned.', "Dracula's widow tried to kill this film.", 'A judge once sentenced a vampire film to death.', 'You were never meant to see this.'],
+   caption: "Nosferatu, 1922. A court tried to wipe out every copy. 🧛\n\nThe studio never had permission to film Dracula, so it changed the names. Bram Stoker's widow, Florence, found out from an unsigned letter.\n\nThe film survived because copies were already abroad. And it gave us the idea that sunlight kills vampires.\n\nSend this to the friend who loves horror films.\n\nReal film from 1922. The voice is a computer's.\n\nSources: NPR; The Irish Times; History.com; EBSCO.\n\n#history #historyfacts #nosferatu #dracula #horrorfilms"
   }
  ]
 };

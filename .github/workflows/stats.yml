@@ -59,6 +59,9 @@ jobs:
       - name: Note what's trending
         if: always()
         run: node scripts/trends.mjs
+      - name: Clear the files of posts from more than a month ago
+        if: always()
+        run: node scripts/tidy.mjs
       - name: Tell the owner something went wrong
         if: failure()
         env:

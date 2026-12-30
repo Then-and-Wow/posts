@@ -1,0 +1,63 @@
+{
+ "garden": {
+  "from": 0,
+  "to": 1.75,
+  "film": "Roundhay Garden Scene.ogv",
+  "by": "Louis Le Prince",
+  "year": "1888",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Roundhay_Garden_Scene.ogv"
+ },
+ "factory": {
+  "from": 26,
+  "to": 31.5,
+  "film": "La Sortie de l'Usine Lumière à Lyon I 1895.webm",
+  "by": "Louis Lumière",
+  "year": "1895",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Sortie_de_l%27Usine_Lumi%C3%A8re_%C3%A0_Lyon_I_1895.webm"
+ },
+ "photographers": {
+  "from": 9,
+  "to": 14,
+  "film": "Débarquement du congrès de photographie à Lyon (1895).webm",
+  "by": "Louis Lumière",
+  "year": "1895",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:D%C3%A9barquement_du_congr%C3%A8s_de_photographie_%C3%A0_Lyon_(1895).webm"
+ },
+ "street-tram": {
+  "from": 5,
+  "to": 10,
+  "film": "Place des Cordeliers (1895).webm",
+  "by": "Louis Lumière",
+  "year": "1895",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Place_des_Cordeliers_(1895).webm"
+ },
+ "train": {
+  "from": 5,
+  "to": 11,
+  "film": "1895. Прибытие поезда на вокзал Ля-Сьота ( L'Arrivee d'un train en gare de la Ciotat).ogv",
+  "by": "Auguste Lumière e Louis Lumière",
+  "year": "1895",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:1895._%D0%9F%D1%80%D0%B8%D0%B1%D1%8B%D1%82%D0%B8%D0%B5_%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%D0%B0_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%9B%D1%8F-%D0%A1%D1%8C%D0%BE%D1%82%D0%B0_(_L%27Arrivee_d%27un_train_en_gare_de_la_Ciotat).ogv"
+ },
+ "leprince": {
+  "from": 0,
+  "film": "Louis Le Prince, 1880s.jpg",
+  "by": "Unknown",
+  "year": "1880s",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_Le_Prince,_1880s.jpg"
+ },
+ "edison": {
+  "from": 0,
+  "film": "Edison and phonograph edit1.jpg",
+  "by": "Levin C. Handy",
+  "year": "1878",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg"
+ }
+}

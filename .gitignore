@@ -6,3 +6,6 @@ studio/preview/
 studio/look/
 studio/told/voices/
 studio/told/*/out/
+# Pieces of film can be fetched again with told/clips.py; films.json says from where
+studio/told/*/film/*.mp4
+studio/told/*/film/*.webm

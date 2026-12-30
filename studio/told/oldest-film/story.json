@@ -1,0 +1,97 @@
+{
+ "title": "He made the oldest film.<br>Then he vanished",
+ "seed": 1888,
+ "beats": {
+  "stop": "never",
+  "big": "this"
+ },
+ "projector": [
+  [
+   "hook",
+   "when"
+  ],
+  [
+   "this",
+   "this"
+  ]
+ ],
+ "strong": [
+  "Its maker vanished.",
+  "dies ten days later.",
+  "He never arrives.",
+  "But there's no proof.",
+  "Two seconds, in a garden.",
+  "Only two seconds survive."
+ ],
+ "fix": [
+  [
+   "lə pɹˈɪns",
+   "lə pɹˈans"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "This is the oldest film we still have. Its maker vanished.",
+   "cap": "This is the oldest film|we still have.|Its maker vanished.",
+   "after": 0.3
+  },
+  {
+   "id": "when",
+   "say": "It's eighteen eighty-eight. A garden in Leeds, in England. A family larks about for the camera. Only two seconds survive.",
+   "cap": "It's 1888.|A garden in Leeds, England.|A family larks about|for the camera.|Only two seconds survive."
+  },
+  {
+   "id": "four",
+   "say": "One of these four people dies ten days later.",
+   "cap": "One of these four people|dies ten days later.",
+   "after": 0.3
+  },
+  {
+   "id": "who",
+   "say": "The man filming is Louis Le Prince. And he's done it seven years before cinema opens in Paris.",
+   "cap": "The man filming is|Louis Le Prince.|And he's done it|seven years before|cinema opens in Paris."
+  },
+  {
+   "id": "plan",
+   "say": "Two years later, he's ready to show New York. But first, he visits his brother, in France.",
+   "cap": "Two years later,|he's ready|to show New York.|But first,|he visits his brother|in France."
+  },
+  {
+   "id": "train",
+   "say": "On the sixteenth of September, he sets off for Paris, by train. His brother is the last person known to see him.",
+   "cap": "On 16 September,|he sets off for Paris,|by train.|His brother is|the last person known|to see him.",
+   "after": 0.3
+  },
+  {
+   "id": "never",
+   "say": "He never arrives.",
+   "cap": "He never arrives.",
+   "after": 0.9
+  },
+  {
+   "id": "gone",
+   "say": "No body. No bags. Nobody has ever found out why.",
+   "cap": "No body.|No bags.|Nobody has ever|found out why.",
+   "after": 0.4
+  },
+  {
+   "id": "edison",
+   "say": "The next year, Thomas Edison asks for a patent on a film camera. Le Prince's wife is sure he had something to do with it. But there's no proof.",
+   "cap": "The next year,|Thomas Edison asks for|a patent on a film camera.|Le Prince's wife is sure|he had something|to do with it.|But there's no proof.",
+   "after": 0.5
+  },
+  {
+   "id": "this",
+   "say": "All we really have... is this. Two seconds, in a garden.",
+   "cap": "All we really have...|is this.|Two seconds, in a garden.",
+   "after": 0.5
+  },
+  {
+   "id": "follow",
+   "say": "Follow Then and Wow. The past was weirder than you were taught.",
+   "cap": "Follow Then & Wow.|The past was weirder|than you were taught.",
+   "after": 0.8
+  }
+ ]
+}

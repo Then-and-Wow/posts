@@ -73,5 +73,8 @@ upk=np.exp(-step/(.03*SR)); dnk=np.exp(-step/(.35*SR))
 for q in a2: k_=upk if q>s else dnk; s=q+(s-q)*k_; o.append(s)
 g=1-0.68*np.interp(np.arange(len(voice)),np.arange(len(o))*step,o)
 out=m*g*.62+voice*.80
+on=act>.5; lead=20*np.log10(np.sqrt(np.mean((voice[on]*.8)**2))/np.sqrt(np.mean((m*g*.62)[:,on]**2)))
+if lead<11: out-=m*g*.62*(1-10**((lead-11)/20))   # the voice stays at least 11 dB clear of the music
+print(f'voice ahead of the music by {max(lead,11):.1f} dB (was {lead:.1f})')
 out/=max(1,np.abs(out).max()/.95)
 sf.write(f'{O}sound-{v}.wav',out.T,SR); print(v,total,{k:round(x['start'],1) for k,x in at.items()})

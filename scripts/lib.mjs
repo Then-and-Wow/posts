@@ -218,6 +218,13 @@ export function commitPush(files, message) {
   }
 }
 
+// ---------- Room on the web space ----------
+// GitHub's web space holds 1 GB, and Instagram keeps its own copy of everything we post.
+// So a post's files are cleared this many days after it went up (scripts/tidy.mjs).
+export const KEEP_DAYS = 30;
+const longGone = (p) => Date.parse(p.when) < Date.now() - KEEP_DAYS * 864e5;
+export const toClear = (sched, posted) => sched.posts.filter((p) => longGone(p) && posted[p.id]?.status === 'posted' && /^[\w-]+$/.test(p.id)).map((p) => p.id);
+
 // ---------- Checks on the schedule itself ----------
 export function validateSchedule(sched) {
   const errs = [];
@@ -250,7 +257,7 @@ export function validateSchedule(sched) {
     if (p.trial && p.type !== 'reel') errs.push(`${where}: only a Reel can be a trial`);
     if (p.labels?.format === 'Told story' && typeof p.ai_voice !== 'boolean') errs.push(`${where}: a told story must say "ai_voice": true (a computer voice, which needs Instagram's AI label) or false (a real person's)`);
     if (p.ai_voice && p.type !== 'reel') errs.push(`${where}: only a Reel can have a computer voice`);
-    for (const f of files) if (!f || !exists(f)) errs.push(`${where}: missing file ${f}`);
+    for (const f of files) if (!f || (!exists(f) && !longGone(p))) errs.push(`${where}: missing file ${f}`);
     if (p.type !== 'story') {
       const cap = p.caption || '';
       if (!cap.trim()) errs.push(`${where} has no caption`);
