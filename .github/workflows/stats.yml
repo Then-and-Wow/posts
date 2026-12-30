@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: '41 5 * * *'   # every day, 5:41am UTC, before the weekly run
   workflow_dispatch:
+    inputs:
+      others:
+        description: 'Only look at how other pages are doing (saves nothing)'
+        type: boolean
+        default: false
+      pages:
+        description: 'Which pages, by username (empty: the list in studio/page.json)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -14,7 +23,20 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  others:
+    if: ${{ inputs.others }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TOKEN_PASSWORD: ${{ secrets.TOKEN_PASSWORD }}
+          PAGES: ${{ inputs.pages }}
+        run: node scripts/others.mjs
+
   collect:
+    if: ${{ !inputs.others }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
