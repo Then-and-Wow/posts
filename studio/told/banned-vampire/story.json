@@ -68,6 +68,7 @@
    "id": "end",
    "say": "And that should be the end of the vampire.",
    "cap": "And that should be|the end of the vampire.",
+   "pace": 0.88,
    "after": 1.3
   },
   {

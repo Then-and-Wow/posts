@@ -28,7 +28,9 @@ Stories waiting to be made are in `told/ideas.md`.
 Copy `first-cinema/` to a new folder and change four things:
 
 - `story.json`: the lines. `say` is what the voice reads, `cap` is the same
-  words split by `|` into captions, `after` is a longer pause. `beats` names
+  words split by `|` into captions, `after` is a longer pause, `pace` is
+  how fast it's read (0.9 is a tenth slower: use it when `publish.py` says a line goes by
+  too fast). `beats` names
   the lines where the music stops, comes back, gets a "no", and hits its
   biggest moment. `fix` corrects names the voice gets wrong.
 - `film/`: the clips, trimmed to what's used.

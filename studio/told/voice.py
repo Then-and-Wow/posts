@@ -10,5 +10,5 @@ out=[]
 for i,l in enumerate(L):
     p=k.tokenizer.phonemize(l['say'],'en-gb')
     for x,y in FIX: p=p.replace(x,y)
-    a,r=k.create(p,voice=v,speed=SPEED.get(v,1.05),is_phonemes=True); sf.write(f'{story}/out/{v}-{i:02d}.wav',a,r); out.append(round(len(a)/r,2))
+    a,r=k.create(p,voice=v,speed=SPEED.get(v,1.05)*l.get('pace',1),is_phonemes=True); sf.write(f'{story}/out/{v}-{i:02d}.wav',a,r); out.append(round(len(a)/r,2))
 print(v,out,round(sum(out),1))
