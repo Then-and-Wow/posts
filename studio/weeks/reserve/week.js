@@ -295,6 +295,60 @@ module.exports = {
    "caption": "In 1752, Britain deleted 11 days. 📅\n\nPeople went to bed on Wednesday 2 September and woke up on Thursday 14 September. Swipe to see why, and how 1751 ended up only 282 days long.\n\nBirthday between 3 and 13 September? In 1752 it didn't happen. Send this to someone who'd have lost theirs.\n\nSources: Calendar (New Style) Act 1750; History Today; JSTOR Daily.\n\n#history #historyfacts #didyouknow #britishhistory #calendar",
    "note": "Pin this post to the top of the profile (Instagram doesn't let the robot do it).",
    "week": "How the calendar got weird"
+  },
+  {
+   "slug": "first-basketball-game",
+   "opening": "still",
+   "story": "power",
+   "source": "trend",
+   "why": "Needs a stronger picture than the empty gym: a man, a ball and a basket",
+   "hook": "surprise",
+   "topic": "sport",
+   "date": "reserve",
+   "time": "16:00",
+   "format": "True story",
+   "title": "True story: the first basketball game",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "158225598186321",
+    "title": "Best of My Love",
+    "artist": "The Emotions"
+   },
+   "openings": [
+    "The first basketball game had one basket.",
+    "Basketball was invented with a hole missing.",
+    "Basketball began with fruit baskets.",
+    "The lowest-scoring basketball game was the first.",
+    "Basketball was invented to calm down a class."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>The first basketball game ended <span style='white-space:nowrap'>1–0.</span></h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>The hoops were peach baskets.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>Nobody had cut the bottoms&nbsp;out.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">True story</div><h2>So someone had to fetch the&nbsp;ball.</h2><p class=\"big\">Luckily, only once. In 1891, a teacher made up the game to keep 18&nbsp;bored students&nbsp;busy.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 18911
+   },
+   "caption": "One basket. In the whole game. 🏀\n\nIn December 1891, James Naismith had to find an indoor game for a restless class in Springfield, Massachusetts. He split 18 students into two teams of nine and gave them a football to throw. A student called William Chase scored the only point, reportedly from about 25 feet away.\n\nThe baskets still had their bottoms, so the ball stayed in. Some accounts say a man with a ladder got it out, others that someone waited on the balcony. It was years before nets were left open.\n\nSend this to someone who'd still have missed. 👇\n\nSources: FIBA; National Geographic; Smithsonian Magazine; History.com.\n\n#history #basketball #nba #sporthistory #historyfacts"
   }
  ]
 };

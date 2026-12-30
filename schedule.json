@@ -457,7 +457,7 @@
         "test": "music:B",
         "why": "The new Harry Potter series started on Christmas Day, and Flamel is in it; a Paris museum has a Flamel exhibition on too",
         "opening": "still",
-        "seconds": 15.0
+        "seconds": 15
       },
       "type": "reel",
       "video": "media/2026-12-27-in-the-news/reel.mp4",
@@ -504,7 +504,7 @@
         "topic": "art-culture",
         "test": "music:A",
         "opening": "moving",
-        "seconds": 14.0
+        "seconds": 14
       },
       "type": "reel",
       "video": "media/2026-12-28-lisztomania/reel.mp4",
@@ -548,7 +548,7 @@
         "test": "music:A",
         "why": "Cyber attacks are in the news in several countries, from supermarkets in New Zealand to Spain's traffic office",
         "opening": "moving",
-        "seconds": 15.0
+        "seconds": 15
       },
       "type": "reel",
       "video": "media/2026-12-28-first-hacker/reel.mp4",
@@ -614,7 +614,7 @@
         "test": "music:B",
         "why": "Big lottery draws are being searched for in America, Canada and the Philippines",
         "opening": "still",
-        "seconds": 14.0
+        "seconds": 14
       },
       "type": "reel",
       "video": "media/2026-12-29-voltaire-lottery/reel.mp4",
@@ -662,7 +662,7 @@
         "test": "music:A",
         "why": "The first trailer for the Legend of Zelda film came out on 22 December",
         "opening": "still",
-        "seconds": 14.0
+        "seconds": 14
       },
       "type": "reel",
       "video": "media/2026-12-29-nintendo-van-gogh/reel.mp4",
@@ -797,7 +797,7 @@
         "test": "music:A",
         "why": "Follows the Christmas supermoon, and made-up news is always in the news",
         "opening": "still",
-        "seconds": 14.0
+        "seconds": 14
       },
       "type": "reel",
       "video": "media/2026-12-30-moon-hoax/reel.mp4",
@@ -828,31 +828,25 @@
       "caption": "Two of Ireland's most famous writers fell for the same woman. 🧛\n\nOscar Wilde gave Florence Balcombe, from Dublin, a small gold cross for Christmas 1876. Two years later she married Bram Stoker instead. Wilde wrote to ask for the cross back. Nobody knows if she returned it.\n\nIn May 1897, Wilde was freed after two years in prison. Dracula is usually dated to 26 May, a week later, though some experts think it reached the shops in early June. Stoker and Wilde did make up, and Stoker is said to have visited him abroad.\n\nWould you have given the cross back? 👇\n\nPicture: Oscar Wilde in New York, by Napoleon Sarony, 1882.\n\nSources: Bram Stoker Estate; The Paris Review; History.com (Wilde's release); CESNUR (when Dracula came out).\n\n#history #dracula #oscarwilde #bramstoker #books"
     },
     {
-      "id": "2026-12-31-first-basketball-game",
-      "title": "True story: the first basketball game",
+      "id": "2026-12-31-dead-pope-trial",
+      "title": "True story: the dead pope who was put on trial",
       "when": "2026-12-31T08:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "True story",
-        "source": "trend",
+        "source": "plan",
         "hook": "surprise",
         "story": "power",
-        "topic": "sport",
-        "test": "music:B",
-        "why": "Basketball games are being searched for in more countries than almost anything else this week, and the sport turned 135 this month",
+        "topic": "religion-ritual",
+        "test": "music:A",
         "opening": "still",
         "seconds": 14.2
       },
       "type": "reel",
-      "video": "media/2026-12-31-first-basketball-game/reel.mp4",
-      "cover": "media/2026-12-31-first-basketball-game/cover.jpg",
-      "audio": {
-        "id": "158225598186321",
-        "title": "Best of My Love",
-        "artist": "The Emotions"
-      },
-      "story": "media/2026-12-31-first-basketball-game/reel.mp4",
-      "caption": "One basket. In the whole game. 🏀\n\nIn December 1891, 135 years ago this month, James Naismith had to find an indoor game for a restless class in Springfield, Massachusetts. He split 18 students into two teams of nine and gave them a football to throw. A student called William Chase scored the only point, reportedly from about 25 feet away.\n\nThe baskets still had their bottoms, so the ball stayed in. Some accounts say a man with a ladder got it out, others that someone waited on the balcony. It was years before nets were left open.\n\nSend this to someone who'd still have missed. 👇\n\nSources: FIBA; National Geographic; Smithsonian Magazine; History.com.\n\n#history #basketball #nba #sporthistory #historyfacts"
+      "video": "media/2026-12-31-dead-pope-trial/reel.mp4",
+      "cover": "media/2026-12-31-dead-pope-trial/cover.jpg",
+      "story": "media/2026-12-31-dead-pope-trial/reel.mp4",
+      "caption": "He had someone to speak for him. It didn't help. ⚖️\n\nIn January 897, Pope Stephen VI had the body of Pope Formosus dug up, dressed in church robes and propped on a throne in Rome. Stephen made the accusations himself. Formosus was found guilty of breaking church law, and his body ended up in the River Tiber.\n\nIt went badly for Stephen too. Within months he was thrown in prison and killed there. Later that year another pope cancelled the verdict, and Formosus was buried again in St Peter's.\n\nHistorians call it the Cadaver Synod. Send it to someone who thinks politics is strange now. 👇\n\nPicture: the trial, painted by Jean-Paul Laurens in 1870, almost 1,000 years later.\n\nSources: National Geographic; JSTOR Daily; Atlas Obscura.\n\n#history #medievalhistory #popes #rome #historyfacts"
     },
     {
       "id": "2026-12-31-same-time",
@@ -1072,27 +1066,6 @@
       "cover": "media/2027-01-07-same-time/cover.jpg",
       "story": "media/2027-01-07-same-time/reel.mp4",
       "caption": "100 years ago today, you could phone New York from London. You just couldn't buy a sliced loaf. 📞🍞\n\nOn 7 January 1927, the head of the American phone company AT&T rang the head of the British Post Office to open the first transatlantic phone service. The call crossed the ocean by radio. Three minutes cost $75, or about £15 at the time.\n\nMachine-sliced bread first went on sale in Missouri in July 1928.\n\nWho would you have rung? 👇\n\nSources: IEEE Communications Society; History.com; Rugby Radio Station history; Smithsonian Magazine (sliced bread).\n\n#history #historyfacts #didyouknow #onthisday #1920s"
-    },
-    {
-      "id": "2027-01-08-dead-pope-trial",
-      "title": "True story: the dead pope who was put on trial",
-      "when": "2027-01-08T19:00:00+00:00",
-      "labels": {
-        "picture": "plain",
-        "format": "True story",
-        "source": "plan",
-        "hook": "surprise",
-        "story": "power",
-        "topic": "religion-ritual",
-        "test": "music:A",
-        "opening": "still",
-        "seconds": 14.2
-      },
-      "type": "reel",
-      "video": "media/2027-01-08-dead-pope-trial/reel.mp4",
-      "cover": "media/2027-01-08-dead-pope-trial/cover.jpg",
-      "story": "media/2027-01-08-dead-pope-trial/reel.mp4",
-      "caption": "He had someone to speak for him. It didn't help. ⚖️\n\nIn January 897, Pope Stephen VI had the body of Pope Formosus dug up, dressed in church robes and propped on a throne in Rome. Stephen made the accusations himself. Formosus was found guilty of breaking church law, and his body ended up in the River Tiber.\n\nIt went badly for Stephen too. Within months he was thrown in prison and killed there. Later that year another pope cancelled the verdict, and Formosus was buried again in St Peter's.\n\nHistorians call it the Cadaver Synod. Send it to someone who thinks politics is strange now. 👇\n\nSources: National Geographic; JSTOR Daily; Atlas Obscura.\n\n#history #medievalhistory #popes #rome #historyfacts"
     },
     {
       "id": "2027-01-09-myth-vs-fact",

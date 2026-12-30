@@ -207,7 +207,7 @@ People read these half-distracted, on a phone, often in their second language. I
 - **It must be real and free.** Only photographs, prints and paintings from the time of the story, or a well-known later painting if the caption says so. Never AI, never a film still, never a modern photo. Britain protects a picture until 70 years after its maker's death, so check the maker died before 1956, or is unknown and it was made before 1931, or that it's more than 120 years old and nobody knows when the maker died. The "public domain" label on the site is often only about America.
 - **It must show what the headline says.** Never let someone think the person in the picture did it if they didn't.
 - **Never spoil a guessing post.** If the answer is Isaac Newton, no portrait of Isaac Newton. The picture stays up during the countdown.
-- **It should stop someone by itself:** a face, an action, or something odd. A dull picture is worse than none. No bodies, no suffering.
+- **It should stop someone by itself:** a face, an action, or something odd. A dull picture is worse than none. No bodies, no suffering. (A well-known old painting without blood is all right, such as the dead pope on trial.)
 - **`shows` says what it is, who made it and when.** `publish.py` puts it in the caption. If it was made later, or from imagination, `shows` says so.
 - If nothing good turns up in ten minutes, tell a different story.
 - **The picture can be the puzzle.** "What's wrong with this photo?" gives people a reason to stay and look. Being tried from 31 December 2026.

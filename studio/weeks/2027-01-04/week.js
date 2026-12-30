@@ -191,53 +191,6 @@ module.exports = {
    "test": "music:A"
   },
   {
-   "slug": "dead-pope-trial",
-   "story": "power",
-   "source": "plan",
-   "hook": "surprise",
-   "topic": "religion-ritual",
-   "date": "2027-01-08",
-   "time": "19:00",
-   "format": "True story",
-   "title": "True story: the dead pope who was put on trial",
-   "kind": "reel",
-   "test": "music:A",
-   "openings": [
-    "The man on trial had been dead for months.",
-    "In 897, a pope was put on trial.",
-    "A pope dug up another pope to put him on trial.",
-    "How do you put a dead man on trial?",
-    "The accused said nothing. He was dead."
-   ],
-   "frames": [
-    [
-     3,
-     "<div class=\"kicker\">True story</div><h1>A dead pope was once put on&nbsp;trial.</h1>",
-     "intro"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>They sat his body on a&nbsp;throne.</h1>",
-     "twist1"
-    ],
-    [
-     2.4,
-     "<div class=\"kicker\">True story</div><h1>A deacon had to answer for&nbsp;him.</h1>",
-     "twist2"
-    ],
-    [
-     6.4,
-     "<div class=\"kicker\">True story</div><h2>He lost.</h2><p class=\"big\">Pope Stephen VI had dug up Formosus to accuse him. Within months, Stephen was in prison himself.</p>",
-     "explain"
-    ]
-   ],
-   "music": {
-    "kind": "sametime",
-    "seed": 8971
-   },
-   "caption": "He had someone to speak for him. It didn't help. ⚖️\n\nIn January 897, Pope Stephen VI had the body of Pope Formosus dug up, dressed in church robes and propped on a throne in Rome. Stephen made the accusations himself. Formosus was found guilty of breaking church law, and his body ended up in the River Tiber.\n\nIt went badly for Stephen too. Within months he was thrown in prison and killed there. Later that year another pope cancelled the verdict, and Formosus was buried again in St Peter's.\n\nHistorians call it the Cadaver Synod. Send it to someone who thinks politics is strange now. 👇\n\nSources: National Geographic; JSTOR Daily; Atlas Obscura.\n\n#history #medievalhistory #popes #rome #historyfacts"
-  },
-  {
    "slug": "myth-vs-fact",
    "opening": "moving",
    "story": "hoaxes",

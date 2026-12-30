@@ -93,6 +93,8 @@ def main():
             how = dict(generator='search', gsrnamespace=6, gsrlimit=12, gsrsearch=f'{q} filetype:bitmap') if job == 'find' else \
                 dict(generator='categorymembers', gcmtitle='Category:' + q.removeprefix('Category:'), gcmtype='file', gcmlimit=50)
             for p in ask(**how):
+                if job == 'inside' and re.search(r'19[6-9]\d|20\d\d', p['date']):
+                    continue  # modern photos are no use to us
                 if FREE.match(p['licence']) and min(p['width'], p['height']) >= 700:
                     print(f"  {p['title']}\n      {p['width']}x{p['height']} | {p['date'] or 'no date'} | {p['by'] or 'unknown'} | {p['what'][:120]}")
                     shown += 1

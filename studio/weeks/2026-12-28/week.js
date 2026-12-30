@@ -786,63 +786,64 @@ module.exports = {
    "caption": "Two of Ireland's most famous writers fell for the same woman. 🧛\n\nOscar Wilde gave Florence Balcombe, from Dublin, a small gold cross for Christmas 1876. Two years later she married Bram Stoker instead. Wilde wrote to ask for the cross back. Nobody knows if she returned it.\n\nIn May 1897, Wilde was freed after two years in prison. Dracula is usually dated to 26 May, a week later, though some experts think it reached the shops in early June. Stoker and Wilde did make up, and Stoker is said to have visited him abroad.\n\nWould you have given the cross back? 👇\n\nSources: Bram Stoker Estate; The Paris Review; History.com (Wilde's release); CESNUR (when Dracula came out).\n\n#history #dracula #oscarwilde #bramstoker #books"
   },
   {
-   "slug": "first-basketball-game",
-   "opening": "still",
+   "slug": "dead-pope-trial",
    "story": "power",
-   "source": "trend",
-   "why": "Basketball games are being searched for in more countries than almost anything else this week, and the sport turned 135 this month",
+   "source": "plan",
    "hook": "surprise",
-   "topic": "sport",
+   "topic": "religion-ritual",
    "date": "2026-12-31",
    "time": "08:00",
    "format": "True story",
-   "title": "True story: the first basketball game",
+   "title": "True story: the dead pope who was put on trial",
    "kind": "reel",
-   "test": "music:B",
-   "audio": {
-    "id": "158225598186321",
-    "title": "Best of My Love",
-    "artist": "The Emotions"
-   },
+   "test": "music:A",
    "openings": [
-    "The first basketball game had one basket.",
-    "Basketball was invented with a hole missing.",
-    "Basketball began with fruit baskets.",
-    "The lowest-scoring basketball game was the first.",
-    "Basketball was invented to calm down a class."
+    "The man on trial had been dead for months.",
+    "In 897, a pope was put on trial.",
+    "A pope dug up another pope to put him on trial.",
+    "How do you put a dead man on trial?",
+    "The accused said nothing. He was dead."
    ],
    "picture": {
-    "file": "first-basketball-game.jpg",
-    "at": "50% 0%",
-    "shows": "the first basketball court, in Springfield, Massachusetts. Photographer unknown."
+    "file": "dead-pope-trial.jpg",
+    "at": "82% 0%",
+    "up": 170,
+    "dark": 15,
+    "focus": [
+     0.7,
+     0.4
+    ],
+    "shows": "the trial, painted by Jean-Paul Laurens in 1870, almost 1,000 years later."
    },
    "frames": [
     [
      3,
-     "<div class=\"kicker\">True story</div><h1>The first basketball game ended <span style='white-space:nowrap'>1–0.</span></h1>",
+     "<div class=\"kicker\">True story</div><h1>A dead pope was once put on&nbsp;trial.</h1>",
      "intro"
     ],
     [
      2.4,
-     "<div class=\"kicker\">True story</div><h1>The hoops were peach baskets.</h1>",
+     "<div class=\"kicker\">True story</div><h1>They sat his body on a&nbsp;throne.</h1>",
      "twist1"
     ],
     [
      2.4,
-     "<div class=\"kicker\">True story</div><h1>Nobody had cut the bottoms&nbsp;out.</h1>",
+     "<div class=\"kicker\">True story</div><h1>A deacon had to answer for&nbsp;him.</h1>",
      "twist2"
     ],
     [
      6.4,
-     "<div class=\"kicker\">True story</div><h2>So someone had to fetch the&nbsp;ball.</h2><p class=\"big\">Luckily, only once. In 1891, a teacher made up the game to keep 18&nbsp;bored students&nbsp;busy.</p>",
+     "<div class=\"kicker\">True story</div><h2>He lost.</h2><p class=\"big\">Pope Stephen VI had dug up Formosus to accuse him. Within months, Stephen was in prison himself.</p>",
      "explain"
     ]
    ],
    "music": {
     "kind": "sametime",
-    "seed": 18911
+    "seed": 8971
    },
-   "caption": "One basket. In the whole game. 🏀\n\nIn December 1891, 135 years ago this month, James Naismith had to find an indoor game for a restless class in Springfield, Massachusetts. He split 18 students into two teams of nine and gave them a football to throw. A student called William Chase scored the only point, reportedly from about 25 feet away.\n\nThe baskets still had their bottoms, so the ball stayed in. Some accounts say a man with a ladder got it out, others that someone waited on the balcony. It was years before nets were left open.\n\nSend this to someone who'd still have missed. 👇\n\nSources: FIBA; National Geographic; Smithsonian Magazine; History.com.\n\n#history #basketball #nba #sporthistory #historyfacts"
+   "caption": "He had someone to speak for him. It didn't help. ⚖️\n\nIn January 897, Pope Stephen VI had the body of Pope Formosus dug up, dressed in church robes and propped on a throne in Rome. Stephen made the accusations himself. Formosus was found guilty of breaking church law, and his body ended up in the River Tiber.\n\nIt went badly for Stephen too. Within months he was thrown in prison and killed there. Later that year another pope cancelled the verdict, and Formosus was buried again in St Peter's.\n\nHistorians call it the Cadaver Synod. Send it to someone who thinks politics is strange now. 👇\n\nSources: National Geographic; JSTOR Daily; Atlas Obscura.\n\n#history #medievalhistory #popes #rome #historyfacts",
+   "opening": "still",
+   "why": "The strongest picture we have, so it gets our best time of day"
   },
   {
    "slug": "same-time",
@@ -1031,12 +1032,12 @@ module.exports = {
    "picture": {
     "file": "tesla-fake-photo.jpg",
     "at": "3% 0%",
-     "up": 170,
-     "dark": 15,
-     "focus": [
-      0.35,
-      0.9
-     ],
+    "up": 170,
+    "dark": 15,
+    "focus": [
+     0.35,
+     0.9
+    ],
     "shows": "Nikola Tesla in his laboratory in Colorado Springs, by Dickenson Alley, about 1899."
    },
    "frames": [
@@ -1074,7 +1075,7 @@ module.exports = {
   },
   {
    "slug": "no-weekend",
-   "opening": "moving",
+   "opening": "still",
    "story": "power",
    "source": "plan",
    "hook": "surprise",
@@ -1091,6 +1092,13 @@ module.exports = {
     "One country got rid of Saturday and Sunday.",
     "Five-day weeks sound great. They were not."
    ],
+   "picture": {
+    "file": "no-weekend.jpg",
+    "at": "50% 0%",
+    "up": 170,
+    "dark": 15,
+    "shows": "a Soviet calendar for 1930, with five colours for the five days off. Artist unknown."
+   },
    "frames": [
     [
      3,
