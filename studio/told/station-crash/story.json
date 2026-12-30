@@ -1,0 +1,92 @@
+{
+ "title": "The train that<br>didn't stop",
+ "seed": 18951,
+ "beats": {
+  "stop": "brake",
+  "big": "crash"
+ },
+ "strong": [
+  "It went through the wall.",
+  "lands on its nose.",
+  "Every passenger survives.",
+  "Follow Then & Wow."
+ ],
+ "fix": [
+  [
+   "mɐɹˈiːˈɔːɡəstˌiːn ˈaɡwɪlˌɑːd",
+   "mɐɹˈiː ˌəʊɡuːstˈiːn ˌaɡiːlˈɑː"
+  ],
+  [
+   "ɡɹˈanvɪl",
+   "ɡɹɒnvˈiːl"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "This train didn't stop at the station. It went through the wall.",
+   "cap": "This train didn't stop|at the station.|It went through the wall."
+  },
+  {
+   "id": "when",
+   "say": "It's the twenty-second of October, eighteen ninety-five. The express from Granville, on the coast, is coming into Paris.",
+   "cap": "It's 22 October 1895.|The express from Granville,|on the coast,|is coming into Paris."
+  },
+  {
+   "id": "late",
+   "say": "There are a hundred and thirty-one passengers on board. And it's running late.",
+   "cap": "There are 131 passengers|on board.|And it's running late."
+  },
+  {
+   "id": "brake",
+   "say": "So the driver comes in fast. He goes for the brake. And the train keeps going.",
+   "cap": "So the driver comes in fast.|He goes for the brake.|And the train keeps going.",
+   "after": 0.7
+  },
+  {
+   "id": "crash",
+   "say": "It smashes through the buffers. It crosses the whole station hall. And it bursts out of the front.",
+   "cap": "It smashes through|the buffers.|It crosses the whole|station hall.|And it bursts out|of the front."
+  },
+  {
+   "id": "nose",
+   "say": "The engine drops into the street below, and lands on its nose.",
+   "cap": "The engine drops|into the street below,|and lands on its nose.",
+   "after": 0.5
+  },
+  {
+   "id": "alive",
+   "say": "Every passenger survives.",
+   "cap": "Every passenger survives.",
+   "after": 0.5
+  },
+  {
+   "id": "woman",
+   "say": "But down in the square, a woman is looking after her husband's newspaper stand. Falling stone kills her. Her name was Marie-Augustine Aguilard.",
+   "cap": "But down in the square,|a woman is looking after|her husband's newspaper stand.|Falling stone kills her.|Her name was|Marie-Augustine Aguilard.",
+   "after": 0.7
+  },
+  {
+   "id": "days",
+   "say": "For days, the engine just hangs there. Photographers come to see it. A team of horses tries to move it, and fails.",
+   "cap": "For days, the engine|just hangs there.|Photographers come|to see it.|A team of horses tries|to move it, and fails."
+  },
+  {
+   "id": "fine",
+   "say": "The driver is fined fifty francs. The guard, who had a brake of his own, is fined twenty-five.",
+   "cap": "The driver is fined 50 francs.|The guard, who had|a brake of his own,|is fined 25."
+  },
+  {
+   "id": "engine",
+   "say": "And the engine? It was hardly damaged.",
+   "cap": "And the engine?|It was hardly damaged.",
+   "after": 0.4
+  },
+  {
+   "id": "follow",
+   "say": "Follow Then and Wow. The past was weirder than you were taught.",
+   "cap": "Follow Then & Wow.|The past was weirder|than you were taught.",
+   "after": 0.8
+  }
+ ]
+}

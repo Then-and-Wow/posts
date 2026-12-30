@@ -3,6 +3,27 @@ module.exports = {
  "week": "Everyday things, surprising origins",
  "posts": [
   {
+   ...told('station-crash', 'bm_george'),
+   "slug": "station-crash",
+   "date": "2027-01-07",
+   "time": "21:00",
+   "title": "Told story: the train that went through the wall",
+   "cover": "The train that didn't stop",
+   "story": "hoaxes",
+   "source": "new",
+   "why": "A told story made mostly of photographs, to compare with the ones on moving film: a voice over the best train-crash photographs there are",
+   "hook": "surprise",
+   "topic": "technology",
+   "openings": [
+    "How does a train end up on its nose in the street?",
+    "This is what running late looked like in 1895.",
+    "This train was only a few minutes late.",
+    "Everyone on this train survived.",
+    "The most famous train crash photo has a sad secret."
+   ],
+   "caption": "The driver was running late. That's how it started. 🚂\n\nOn 22 October 1895, the express from Granville reached Paris too fast, and its air brake didn't stop it. It ran through the end of Montparnasse station and dropped into the square outside. All 131 passengers lived. One woman did not: Marie-Augustine Aguilard, who was looking after her husband's newspaper stand. (Some sources spell her name Haguillard.)\n\nThe driver was fined 50 francs and given a prison sentence, which some accounts say was suspended.\n\nReal pictures from 1895: photographs of the crash, and a newspaper engraving. The moving train is a different one, filmed by the Lumière brothers. The voice is a computer's.\n\nSend this to someone who's always running late. 👇\n\nSources: Danger Ahead; Sortir à Paris; Rare Historical Photos. Pictures: Lévy & Fils, Hippolyte Blancard, Fortuné Méaulle and unknown photographers.\n\n#history #paris #trains #truestory #historyfacts"
+  },
+  {
    "slug": "newton-forger",
    "opening": "moving",
    "story": "rebels",
