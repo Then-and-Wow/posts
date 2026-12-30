@@ -733,7 +733,7 @@ module.exports = {
   },
   {
    "slug": "dracula-oscar-wilde",
-   "opening": "moving",
+   "opening": "still",
    "story": "fame",
    "source": "trend",
    "why": "Robert Eggers's horror film Werwulf has been one of the most looked-up subjects all week",
@@ -747,20 +747,25 @@ module.exports = {
    "test": "music:A",
    "openings": [
     "Dracula came out just as Oscar Wilde left prison.",
-    "Oscar Wilde lost his sweetheart to Dracula's author.",
+    "The man who wrote Dracula married Oscar Wilde's old sweetheart.",
     "Oscar Wilde wanted his necklace back.",
     "One woman, two of Ireland's most famous writers.",
     "She turned down Oscar Wilde for the Dracula guy."
    ],
+   "picture": {
+    "file": "dracula-oscar-wilde.jpg",
+    "at": "50% 30%",
+    "shows": "Oscar Wilde in New York, by Napoleon Sarony, 1882."
+   },
    "frames": [
     [
      3,
-     "<div class=\"kicker\">Same time in history</div><h1>The man who wrote Dracula married Oscar&nbsp;Wilde's old&nbsp;sweetheart.</h1>",
+     "<div class=\"kicker\">Same time in history</div><h1>Oscar Wilde lost his sweetheart to the man who wrote&nbsp;Dracula.</h1>",
      "intro"
     ],
     [
      2.4,
-     "<div class=\"kicker\">Same time in history</div><h1>Wilde asked for his gold cross&nbsp;back.</h1>",
+     "<div class=\"kicker\">Same time in history</div><h1>He asked for his gold cross&nbsp;back.</h1>",
      "twist1"
     ],
     [
@@ -806,6 +811,11 @@ module.exports = {
     "The lowest-scoring basketball game was the first.",
     "Basketball was invented to calm down a class."
    ],
+   "picture": {
+    "file": "first-basketball-game.jpg",
+    "at": "50% 0%",
+    "shows": "the first basketball court, in Springfield, Massachusetts. Photographer unknown."
+   },
    "frames": [
     [
      3,

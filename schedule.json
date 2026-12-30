@@ -810,7 +810,7 @@
       "title": "Same time in history: Dracula and Oscar Wilde",
       "when": "2026-12-30T23:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Same time in history",
         "source": "trend",
         "hook": "contrast",
@@ -818,14 +818,14 @@
         "topic": "love-sex",
         "test": "music:A",
         "why": "Robert Eggers's horror film Werwulf has been one of the most looked-up subjects all week",
-        "opening": "moving",
+        "opening": "still",
         "seconds": 14.4
       },
       "type": "reel",
       "video": "media/2026-12-30-dracula-oscar-wilde/reel.mp4",
       "cover": "media/2026-12-30-dracula-oscar-wilde/cover.jpg",
       "story": "media/2026-12-30-dracula-oscar-wilde/reel.mp4",
-      "caption": "Two of Ireland's most famous writers fell for the same woman. 🧛\n\nOscar Wilde gave Florence Balcombe, from Dublin, a small gold cross for Christmas 1876. Two years later she married Bram Stoker instead. Wilde wrote to ask for the cross back. Nobody knows if she returned it.\n\nIn May 1897, Wilde was freed after two years in prison. Dracula is usually dated to 26 May, a week later, though some experts think it reached the shops in early June. Stoker and Wilde did make up, and Stoker is said to have visited him abroad.\n\nWould you have given the cross back? 👇\n\nSources: Bram Stoker Estate; The Paris Review; History.com (Wilde's release); CESNUR (when Dracula came out).\n\n#history #dracula #oscarwilde #bramstoker #books"
+      "caption": "Two of Ireland's most famous writers fell for the same woman. 🧛\n\nOscar Wilde gave Florence Balcombe, from Dublin, a small gold cross for Christmas 1876. Two years later she married Bram Stoker instead. Wilde wrote to ask for the cross back. Nobody knows if she returned it.\n\nIn May 1897, Wilde was freed after two years in prison. Dracula is usually dated to 26 May, a week later, though some experts think it reached the shops in early June. Stoker and Wilde did make up, and Stoker is said to have visited him abroad.\n\nWould you have given the cross back? 👇\n\nPicture: Oscar Wilde in New York, by Napoleon Sarony, 1882.\n\nSources: Bram Stoker Estate; The Paris Review; History.com (Wilde's release); CESNUR (when Dracula came out).\n\n#history #dracula #oscarwilde #bramstoker #books"
     },
     {
       "id": "2026-12-31-first-basketball-game",

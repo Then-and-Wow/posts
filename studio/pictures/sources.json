@@ -62,5 +62,37 @@
     "date": "June 1924 date QS:P571,+1924-06-00T00:00:00Z/10",
     "by": "George Bellows",
     "what": ""
+  },
+  "dracula-oscar-wilde": {
+    "title": "File:Oscar Wilde portrait by Napoleon Sarony - albumen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_portrait_by_Napoleon_Sarony_-_albumen.jpg",
+    "licence": "Public domain",
+    "date": "circa 1882 date QS:P,+1882-00-00T00:00:00Z/9,P1480,Q5727902",
+    "by": "Napoleon Sarony",
+    "what": "Three quarter length portrait of Oscar Wilde (en) by Napoleon Sarony (en) . 1 photographic print on card mount : albumen."
+  },
+  "tesla-fake-photo": {
+    "title": "File:Nikola Tesla, with his equipment Wellcome M0014782 - restoration1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782_-_restoration1.jpg",
+    "licence": "Public domain",
+    "date": "circa 1899 date QS:P571,+1899-00-00T00:00:00Z/9,P1480,Q57279",
+    "by": "",
+    "what": "Famous photograph of Serbian-American inventor Nikola Tesla in his laboratory in Colorado Springs around 1899, supposedly sitting reading next to his giant \" magnifying transmitter \" high voltage generator while the machine produced huge bo"
+  },
+  "first-basketball-game": {
+    "title": "File:Firstbasketball.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Firstbasketball.jpg",
+    "licence": "Public domain",
+    "date": "1891",
+    "by": "Unknown author Unknown author",
+    "what": "The first basketball court at Springfield College in Springfield, Massachusetts, USA."
+  },
+  "niagara-barrel": {
+    "title": "File:Annie Taylor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Annie_Taylor.jpg",
+    "licence": "Public domain",
+    "date": "1901",
+    "by": "Unknown author Unknown author",
+    "what": "Photograph of en:Annie Edson Taylor , the first person who'd survived a trip over Niagara Falls in a barrel on 24 October 1901."
   }
 }
