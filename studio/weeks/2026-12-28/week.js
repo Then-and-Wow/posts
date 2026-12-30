@@ -1374,6 +1374,64 @@ module.exports = {
    "opening": "still"
   },
   {
+   "slug": "swimsuit-police",
+   "story": "rebels",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "protest-rights",
+   "date": "2027-01-01",
+   "time": "21:00",
+   "format": "True story",
+   "title": "True story: the beach policeman with a tape measure",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "286468258728327",
+    "title": "Sometimes",
+    "artist": "Fleetwood Mac"
+   },
+   "openings": [
+    "This policeman's job was measuring swimsuits.",
+    "Your swimsuit would have got you sent home.",
+    "Beach police once carried tape measures.",
+    "Six inches above the knee, or go home.",
+    "The worst job on the beach in 1922."
+   ],
+   "picture": {
+    "file": "swimsuit-police.jpg",
+    "at": "50% 0%",
+    "shows": "Bill Norton measuring a swimsuit in Washington, by Herbert E. French of the National Photo Company, June 1922."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>He's measuring her swimsuit. It's his&nbsp;job.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>This was the city beach in Washington, 1922.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>Swimsuits had to end near the&nbsp;knee.</h1>",
+     "twist2"
+    ],
+    [
+     6.8,
+     "<div class=\"kicker\">True story</div><h2>Six inches above it was the&nbsp;limit.</h2><p class=\"big\">So the beach had its own policeman, Bill Norton, with a tape measure. In other cities, women were&nbsp;arrested.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19221
+   },
+   "caption": "Six inches (15 cm) above the knee. Not one more. 📏\n\nIn the summer of 1922, the official in charge of Washington's public beach ordered that no swimsuit could end any higher. Bill Norton, the beach policeman, was sent out to check. Chicago and Atlantic City had rules too, and women there were arrested for breaking them.\n\nThe beach had a far worse rule: only white people could use it. Black residents campaigned for a beach as good. In 1925, Congress had it pulled down rather than open it to everyone.\n\nWhich rule from today will look this silly in 100 years? 👇\n\nSources: Library of Congress; NPR; Washingtonian; Histories of the National Mall.\n\n#history #womenshistory #1920s #washingtondc #historyfacts",
+   "opening": "still"
+  },
+  {
    "slug": "myth-vs-fact",
    "opening": "moving",
    "story": "hoaxes",

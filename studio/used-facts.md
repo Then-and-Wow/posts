@@ -93,6 +93,7 @@ One line per fact. Check here before using any fact, and never repeat one.
 - Julius Neubronner, chemist in Kronberg, Germany: a pigeon missing for weeks came home, so he built pigeon cameras; patent refused, then granted December 1908; wing tips show in his best-known photo.
 - Open-air schools against tuberculosis: Charlottenburg near Berlin, 1904; Providence, USA, 1908 (some say 1907: don't give the date), wearable blankets and heated soapstones; Chicago's hooded blanket suits (Open Air Crusaders, 1911).
 - The Crash at Crush, Texas, 15 September 1896: William Crush's staged train crash, 30,000 to 40,000 watching, boilers exploded, two or three dead (say "at least two"); Crush fired that night, rehired next day; photographer Jervis Deane hurt. (Fares vary by source: don't give one.)
+- Bill Norton, beach policeman, measured swimsuits at Washington's Tidal Basin beach, June 1922; limit six inches above the knee (Col. Sherrill's order); the beach was for white people only, and Congress had it pulled down in 1925. (Louise Rosine's 1921 Atlantic City arrest: only blogs found, so not used.)
 
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.
