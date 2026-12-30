@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-30T17:44:12.317Z",
+  "updated": "2026-12-30T20:24:36.738Z",
   "music": [
     {
       "audio_id": "800344256434955",
@@ -351,13 +351,6 @@
       "ig_username": "sierramarie.1"
     },
     {
-      "audio_id": "1071729404559721",
-      "duration_in_ms": 39589,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "ayaibrahimx"
-    },
-    {
       "audio_id": "25559395583748280",
       "duration_in_ms": 12400,
       "title": "Original audio",
@@ -365,11 +358,25 @@
       "ig_username": "elyashik"
     },
     {
+      "audio_id": "1071729404559721",
+      "duration_in_ms": 39589,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "ayaibrahimx"
+    },
+    {
       "audio_id": "938379164688807",
       "duration_in_ms": 33110,
       "title": "BEAUTY AND A BEAT X COLA (ALTÉGO MIX)",
       "audio_type": "original_sound",
       "ig_username": "altego_music"
+    },
+    {
+      "audio_id": "26268368322859166",
+      "duration_in_ms": 9000,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "i.art.it_"
     },
     {
       "audio_id": "285192784590236",
@@ -386,18 +393,11 @@
       "ig_username": "evanjacobson"
     },
     {
-      "audio_id": "26268368322859166",
-      "duration_in_ms": 9000,
-      "title": "Original audio",
+      "audio_id": "1200062797291380",
+      "duration_in_ms": 22591,
+      "title": "DJ R-LO • Te Amo vs Ku Lo Sa Mashup",
       "audio_type": "original_sound",
-      "ig_username": "i.art.it_"
-    },
-    {
-      "audio_id": "1107660630498769",
-      "duration_in_ms": 29465,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "erewhon"
+      "ig_username": "rlobringitback"
     }
   ]
 }
