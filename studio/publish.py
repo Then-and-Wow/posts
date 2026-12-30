@@ -108,6 +108,8 @@ def check_picture(post):
     """A picture on the front has to be allowed yet, free to use, and explained."""
     pic = post.get('picture')
     if not pic:
+        if post['date'] >= PAGE.get('pictures_every_post_from', '9999') and not post.get('plain'):
+            sys.exit(f"{post['slug']}: every post opens on a real picture now, because plain cards lose most people in three seconds. Find one, or pick a story that has one. If there's truly none, say why in `plain`")
         return
     start = PAGE.get('pictures_from')
     if not start or post['date'] < start:
@@ -241,7 +243,8 @@ def main():
     for day in sorted({pid[:10] for pid in done}):
         if PAGE.get('pictures_from') and day >= PAGE['pictures_from']:
             pics = [pid for pid, p in by_id.items() if pid.startswith(day) and p['labels'].get('picture') == 'picture']
-            if len(pics) > 1:
+            every = day >= PAGE.get('pictures_every_post_from', '9999')
+            if len(pics) > 1 and not every:
                 sys.exit(f"{day} has {len(pics)} posts with a picture on the front ({', '.join(pics)}). One a day, or the comparison means nothing")
             if not pics:
                 print(f'CHECK: no post on {day} has a picture on the front yet')

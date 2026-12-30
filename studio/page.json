@@ -20,12 +20,14 @@
     },
     "instagram": ["history", "historyphotographed", "historyinmemes", "historycoolkids", "historyhit", "historyextra", "smithsonianmagazine", "britishmuseum", "metmuseum", "imperialwarmuseums", "worldhistoryencyclopedia", "worldhistoryart", "tastinghistorywithmaxmiller", "museumofartifacts", "archaeologymag"]
   },
+  "follow_line": "Follow for weird history every day",
   "limits": { "grim": 2 },
   "stories_a_week": 4,
   "carousels_a_week": 2,
   "no_carousels_until": "2027-01-12",
   "trial_from_followers": 200,
   "pictures_from": "2026-12-24",
+  "pictures_every_post_from": "2026-12-30",
   "posts_a_day": [
     { "from": "2026-12-24", "times": ["12:00", "19:00", "23:00"] },
     { "from": "2026-12-25", "times": ["08:00", "12:00", "16:00", "19:00", "23:00"] }

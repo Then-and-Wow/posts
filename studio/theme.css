@@ -107,5 +107,5 @@ body.pic{background:#101114}
 .pic .bottom .pill{background:#fff;color:#111}
 .pic.war .kicker{box-shadow:0 0 0 2px rgba(255,255,255,.55)}
 .pic.war .corner{background:linear-gradient(135deg,var(--c) calc(50% - 5px),rgba(255,255,255,.75) calc(50% - 5px))}
-.pic.reel .corner{width:680px;height:680px}
+.pic.reel .corner{width:500px;height:500px}
 .pic.reel .photo,.pic.reel .shade{height:66%}

@@ -28,7 +28,8 @@ function backdrop(pic) {
 }
 
 function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture }) {
-  const bottom = reel ? '' : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
+  // A Reel ends with a reason to follow.
+  const bottom = reel ? (n === total && total > 1 && PAGE.follow_line ? `<div class="bottom"><div class="pill">${PAGE.follow_line}</div></div>` : '') : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
 <body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''} ${picture ? 'pic' : ''}">${backdrop(picture)}<div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
@@ -129,6 +130,11 @@ function cues(post) {
       items[k] = items[0].replace(/<p class="big">.*?<\/p>/, `<p class="big">Answer in <span class="tick">${n[1]}</span></p>`);
       front.add(k);
     });
+    // The picture stays, slowly coming closer, until the last frame explains it.
+    // (Three myths in a row need their own cards. `carry: false` turns it off.)
+    const carry = reel && post.picture && post.picture.carry !== false && post.music.kind !== 'myth';
+    if (carry) for (let k = 0; k < items.length - 1; k++) front.add(k);
+    const lift = []; // the words alone, see-through, to lay over the moving picture
     const p = await b.newPage({ viewport: { width: 1080, height: reel ? 1920 : 1350 }, deviceScaleFactor: 1 });
     p.on('pageerror', (e) => problems.push(post.slug + ': ' + e.message));
     for (let k = 0; k < items.length; k++) {
@@ -142,12 +148,25 @@ function cues(post) {
       if (o.sh > o.ch + 2 || o.sw > 1080) problems.push(`${post.slug} #${k + 1} overflows (${o.sh}>${o.ch}, w ${o.sw})`);
       const name = reel ? `frame-${String(k + 1).padStart(2, '0')}.png` : `slide-${k + 1}.png`;
       await p.screenshot({ path: path.join(out, name) });
+      if (carry && front.has(k)) {
+        if (k === 0) {
+          const big = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 2 });
+          await big.goto('file://' + f);
+          await big.addStyleTag({ content: '.shade,.corner,.strip,.frame{display:none!important}' });
+          lift.box = await big.evaluate(() => { const r = document.querySelector('.photo').getBoundingClientRect(); return { top: Math.round(r.top), height: Math.round(r.height) }; });
+          await big.screenshot({ path: path.join(out, 'photo.png'), clip: { x: 0, y: lift.box.top, width: 1080, height: lift.box.height } });
+          await big.close();
+        }
+        await p.addStyleTag({ content: 'html,body.pic{background:transparent!important}.photo{display:none}' });
+        await p.screenshot({ path: path.join(out, `over-${k}.png`), omitBackground: true });
+        lift.push([`over-${k}.png`, post.frames[k][0]]);
+      }
       if (reel && k === 0 && post.opening === 'moving') {
         const n = await p.evaluate(splitHeadline);
         moves = Math.ceil((n * Math.min(0.11, 1 / n) + 0.16) * FPS);
         for (let m = 0; m < moves; m++) {
           await p.evaluate(moveTo, m / FPS);
-          await p.screenshot({ path: path.join(out, `move-${String(m).padStart(2, '0')}.png`) });
+          await p.screenshot({ path: path.join(out, `move-${String(m).padStart(2, '0')}.png`), omitBackground: !!carry });
         }
       }
     }
@@ -170,7 +189,15 @@ function cues(post) {
       const list = opening + post.frames.map((f, k) => `file 'frame-${String(k + 1).padStart(2, '0')}.png'\nduration ${k ? f[0] : f[0] - moves / FPS}`).join('\n') + `\nfile 'frame-${String(post.frames.length).padStart(2, '0')}.png'\n`;
       fs.writeFileSync(path.join(out, 'frames.txt'), list);
       const total = post.frames.reduce((s, f) => s + f[0], 0);
-      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'frames.txt',
+      if (carry) {
+        const words = Array.from({ length: moves }, (_, m) => [`move-${String(m).padStart(2, '0')}.png`, 1 / FPS]);
+        lift[0][1] -= moves / FPS;
+        const at = (post.picture.at || '50% 50%').split(' ').map((x) => parseFloat(x) / 100);
+        const n = post.frames.length;
+        fs.writeFileSync(path.join(out, 'push.json'), JSON.stringify({ photo: 'photo.png', ...lift.box, focus: post.picture.focus || [0.5, at[1] ?? 0.5], zoom: post.picture.zoom ?? 0.12, front: [...words, ...lift], rest: [[`frame-${String(n).padStart(2, '0')}.png`, post.frames[n - 1][0]]], out: 'silent.mp4' }));
+        execFileSync('python3', [path.join(STUDIO, 'push.py'), path.join(out, 'push.json')]);
+        for (const x of ['photo.png', 'push.json', ...lift.map((l) => l[0])]) fs.unlinkSync(path.join(out, x));
+      } else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'frames.txt',
         '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-profile:v', 'high',
         '-t', String(total), '-movflags', '+faststart', 'silent.mp4'], { cwd: out });
       fs.unlinkSync(path.join(out, 'frames.txt'));
