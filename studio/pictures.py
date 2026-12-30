@@ -1,6 +1,8 @@
 """Finds genuine, out-of-copyright pictures for the front of a post.
 
   python3 studio/pictures.py find "Thomas Hicks 1904 marathon"   lists candidates
+  python3 studio/pictures.py inside "One Times Square"           lists what's in a Commons category. Much
+                                                       quicker than `find`, whose search is often busy
   python3 studio/pictures.py look "File:Name.jpg" ["File:..."]    saves small copies in studio/look/ to choose from
   python3 studio/pictures.py get "File:Name.jpg" marathon-by-car  saves studio/pictures/marathon-by-car.jpg
   python3 studio/pictures.py get "File:Name.jpg" moon-hoax 21,45,79,82   the same, keeping only that part
@@ -84,16 +86,22 @@ def main():
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
     job, args = sys.argv[1], sys.argv[2:]
-    if job == 'find':
+    if job in ('find', 'inside'):
         for q in args:
             print(f'\n{q}')
             shown = 0
-            for p in ask(generator='search', gsrnamespace=6, gsrlimit=12, gsrsearch=f'{q} filetype:bitmap'):
+            how = dict(generator='search', gsrnamespace=6, gsrlimit=12, gsrsearch=f'{q} filetype:bitmap') if job == 'find' else \
+                dict(generator='categorymembers', gcmtitle='Category:' + q.removeprefix('Category:'), gcmtype='file', gcmlimit=50)
+            for p in ask(**how):
                 if FREE.match(p['licence']) and min(p['width'], p['height']) >= 700:
                     print(f"  {p['title']}\n      {p['width']}x{p['height']} | {p['date'] or 'no date'} | {p['by'] or 'unknown'} | {p['what'][:120]}")
                     shown += 1
             if not shown:
                 print('  nothing free and big enough; try other words')
+            if job == 'inside':
+                more = json.loads(fetch('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'list': 'categorymembers', 'cmtype': 'subcat', 'cmlimit': 50, 'cmtitle': how['gcmtitle']})))
+                subs = [c['title'].removeprefix('Category:') for c in more.get('query', {}).get('categorymembers', [])]
+                print('  categories inside it: ' + ('; '.join(subs) or 'none'))
     elif job == 'look':
         folder = os.path.join(HERE, 'look')
         os.makedirs(folder, exist_ok=True)

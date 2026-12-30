@@ -18,7 +18,7 @@
       "language": "en",
       "charts": ["US", "GB", "IN"]
     },
-    "instagram": ["history", "historyphotographed", "historyinmemes", "historycoolkids", "historyhit", "historyextra", "smithsonianmagazine", "britishmuseum", "metmuseum", "imperialwarmuseums", "worldhistoryencyclopedia", "worldhistoryart", "tastinghistorywithmaxmiller", "museumofartifacts", "archaeologymag"]
+    "instagram": ["history", "historyphotographed", "historyinmemes", "historycoolkids", "historyhit", "historyextra", "smithsonianmagazine", "britishmuseum", "metmuseum", "imperialwarmuseums", "worldhistoryart", "tastinghistorywithmaxmiller"]
   },
   "follow_line": "Follow for weird history every day",
   "limits": { "grim": 2 },

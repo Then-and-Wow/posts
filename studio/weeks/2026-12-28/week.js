@@ -949,6 +949,130 @@ module.exports = {
    "caption": "Tonight's most famous party trick was a plan B. 🎆\n\nThe New York Times used to see in the New Year by setting off fireworks from its own tower, in what became Times Square. Then the city banned them. So on 31 December 1907, its owner, Adolph Ochs, had a ball of iron and wood lowered down a flagpole instead. It weighed 700 pounds (about 320 kg) and had 100 light bulbs on it.\n\nFalling balls weren't new. Since the 1830s, one at Greenwich in London has dropped at 1pm, so that ships on the river could set their clocks.\n\nSend this to whoever you're counting down with tonight. 👇\n\nSources: Smithsonian Magazine; NPR; Times Square Alliance; Royal Museums Greenwich.\n\n#history #newyearseve #timessquare #newyork #nye"
   },
   {
+   "slug": "niagara-barrel",
+   "opening": "still",
+   "story": "rebels",
+   "source": "plan",
+   "why": "A stranger-than-fiction dare with a photo that stops people by itself, on the night of big plans and bad ideas",
+   "hook": "surprise",
+   "topic": "places-travel",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "format": "True story",
+   "title": "True story: over Niagara Falls in a barrel",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "929702656684530",
+    "title": "Free Bird",
+    "artist": "MOONLGHT"
+   },
+   "openings": [
+    "She went over Niagara Falls in a barrel to pay her bills.",
+    "The first person to survive Niagara in a barrel was 63.",
+    "A teacher once went over Niagara Falls in a barrel.",
+    "Her manager stole the barrel she nearly died in.",
+    "The worst birthday idea in history worked."
+   ],
+   "picture": {
+    "file": "niagara-barrel.jpg",
+    "at": "100% 0%",
+    "shows": "Annie Edson Taylor with a barrel painted for her shows, about 1901. Photographer unknown."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>On her 63rd birthday, she went over Niagara Falls in a&nbsp;barrel.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>Nobody had ever done that and&nbsp;lived.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>Then her manager ran off with the&nbsp;barrel.</h1>",
+     "twist2"
+    ],
+    [
+     6.6,
+     "<div class=\"kicker\">True story</div><h2>She was Annie Edson&nbsp;Taylor.</h2><p class=\"big\">She was a teacher who hoped it would make her rich. She hired detectives to get it&nbsp;back.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19011
+   },
+   "caption": "Look at the name on the side of the barrel: F. M. Russell, Mgr. That's the manager who ran off with it. 🛢️\n\nAnnie Edson Taylor was a teacher worried about money in her old age. On 24 October 1901, her 63rd birthday, she climbed into a padded barrel and became the first person to survive going over Niagara Falls in one. She came out with little more than a cut on her head.\n\nThe fame didn't last. Frank Russell disappeared with the barrel, and she spent much of her savings on private detectives. It was tracked down in Chicago, then lost for good.\n\nSend this to the friend who never turns down a dare. 👇\n\nSources: Guinness World Records; History.com; Mental Floss; Atlas Obscura.\n\n#history #niagarafalls #truestory #womenshistory #historyfacts"
+  },
+  {
+   "slug": "tesla-fake-photo",
+   "opening": "still",
+   "story": "hoaxes",
+   "source": "new",
+   "why": "First 'What's wrong with this photo?' post: a puzzle in the picture itself, to see if people stay to work it out",
+   "hook": "question",
+   "topic": "technology",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "format": "Guess first",
+   "title": "Guess first: Nikola Tesla's trick photo",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "This photo of Nikola Tesla is a fake.",
+    "Nikola Tesla faked his most famous photo.",
+    "The lightning was real. The photo wasn't.",
+    "Photo tricks are older than you think.",
+    "Would you sit there?"
+   ],
+   "picture": {
+    "file": "tesla-fake-photo.jpg",
+    "at": "3% 0%",
+     "up": 170,
+     "dark": 15,
+     "focus": [
+      0.35,
+      0.9
+     ],
+    "shows": "Nikola Tesla in his laboratory in Colorado Springs, by Dickenson Alley, about 1899."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>What's wrong with this photo of Nikola&nbsp;Tesla?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>What's wrong with this photo of Nikola&nbsp;Tesla?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>What's wrong with this photo of Nikola&nbsp;Tesla?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>What's wrong with this photo of Nikola&nbsp;Tesla?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">Answer</div><h1>It's two photos in&nbsp;one.</h1><p class=\"big\">The lightning was real. But Tesla sat down for a separate shot, with the machine switched&nbsp;off.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 18991
+   },
+   "caption": "One of the most famous photos of Nikola Tesla is a trick. ⚡\n\nIt was taken in his lab in Colorado Springs, around 1899, by a photographer called Dickenson Alley. The same photographic plate was used twice: once for the lightning, and once for Tesla in his chair, with the machine off. Tesla said so himself in his notes. He added that he didn't like the idea, but that some people find photos like this interesting.\n\nHe still signed a copy for the scientist Sir William Crookes, \"whose kind letters I never answer!\"\n\nDid you spot it? Send it to someone who thinks fake photos are new. 👇\n\nSources: Nikola Tesla, Colorado Springs Notes; Wellcome Collection; PBS.\n\n#history #nikolatesla #tesla #photography #science"
+  },
+  {
    "slug": "no-weekend",
    "opening": "moving",
    "story": "power",
