@@ -732,6 +732,109 @@ module.exports = {
    }
   },
   {
+   "slug": "dracula-oscar-wilde",
+   "opening": "moving",
+   "story": "fame",
+   "source": "trend",
+   "why": "Robert Eggers's horror film Werwulf has been one of the most looked-up subjects all week",
+   "hook": "contrast",
+   "topic": "love-sex",
+   "date": "2026-12-30",
+   "time": "23:00",
+   "format": "Same time in history",
+   "title": "Same time in history: Dracula and Oscar Wilde",
+   "kind": "reel",
+   "test": "music:A",
+   "openings": [
+    "Dracula came out just as Oscar Wilde left prison.",
+    "Oscar Wilde lost his sweetheart to Dracula's author.",
+    "Oscar Wilde wanted his necklace back.",
+    "One woman, two of Ireland's most famous writers.",
+    "She turned down Oscar Wilde for the Dracula guy."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Same time in history</div><h1>The man who wrote Dracula married Oscar&nbsp;Wilde's old&nbsp;sweetheart.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">Same time in history</div><h1>Wilde asked for his gold cross&nbsp;back.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">Same time in history</div><h1>Nobody knows if he got&nbsp;it.</h1>",
+     "twist2"
+    ],
+    [
+     6.6,
+     "<div class=\"kicker\">Same time in history</div><h2>She was Florence Balcombe.</h2><p class=\"big\">She married Bram Stoker in 1878. In 1897, Dracula came out just as Wilde left prison, jailed for relationships with&nbsp;men.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 18971
+   },
+   "caption": "Two of Ireland's most famous writers fell for the same woman. 🧛\n\nOscar Wilde gave Florence Balcombe, from Dublin, a small gold cross for Christmas 1876. Two years later she married Bram Stoker instead. Wilde wrote to ask for the cross back. Nobody knows if she returned it.\n\nIn May 1897, Wilde was freed after two years in prison. Dracula is usually dated to 26 May, a week later, though some experts think it reached the shops in early June. Stoker and Wilde did make up, and Stoker is said to have visited him abroad.\n\nWould you have given the cross back? 👇\n\nSources: Bram Stoker Estate; The Paris Review; History.com (Wilde's release); CESNUR (when Dracula came out).\n\n#history #dracula #oscarwilde #bramstoker #books"
+  },
+  {
+   "slug": "first-basketball-game",
+   "opening": "still",
+   "story": "power",
+   "source": "trend",
+   "why": "Basketball games are being searched for in more countries than almost anything else this week, and the sport turned 135 this month",
+   "hook": "surprise",
+   "topic": "sport",
+   "date": "2026-12-31",
+   "time": "08:00",
+   "format": "True story",
+   "title": "True story: the first basketball game",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "158225598186321",
+    "title": "Best of My Love",
+    "artist": "The Emotions"
+   },
+   "openings": [
+    "The first basketball game had one basket.",
+    "Basketball was invented with a hole missing.",
+    "Basketball began with fruit baskets.",
+    "The lowest-scoring basketball game was the first.",
+    "Basketball was invented to calm down a class."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>The first basketball game ended <span style='white-space:nowrap'>1–0.</span></h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>The hoops were peach baskets.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>Nobody had cut the bottoms&nbsp;out.</h1>",
+     "twist2"
+    ],
+    [
+     6.4,
+     "<div class=\"kicker\">True story</div><h2>So someone had to fetch the&nbsp;ball.</h2><p class=\"big\">Luckily, only once. In 1891, a teacher made up the game to keep 18&nbsp;bored students&nbsp;busy.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 18911
+   },
+   "caption": "One basket. In the whole game. 🏀\n\nIn December 1891, 135 years ago this month, James Naismith had to find an indoor game for a restless class in Springfield, Massachusetts. He split 18 students into two teams of nine and gave them a football to throw. A student called William Chase scored the only point, reportedly from about 25 feet away.\n\nThe baskets still had their bottoms, so the ball stayed in. Some accounts say a man with a ladder got it out, others that someone waited on the balcony. It was years before nets were left open.\n\nSend this to someone who'd still have missed. 👇\n\nSources: FIBA; National Geographic; Smithsonian Magazine; History.com.\n\n#history #basketball #nba #sporthistory #historyfacts"
+  },
+  {
    "slug": "same-time",
    "picture": {
     "file": "same-time-shakespeare.jpg",
@@ -775,6 +878,65 @@ module.exports = {
    },
    "caption": "Shakespeare and Cervantes both died on \"23 April 1616\". Just not on the same day. 📚\n\nEngland still used the old Julian calendar. Spain had already switched to the new Gregorian one. In today's dates, Shakespeare died on 3 May, more than a week after Cervantes. (Cervantes may really have died on the 22nd: Spanish records of the time often gave the burial date.)\n\nWhich one did you have to read at school? 👇\n\nSources: Folger Shakespeare Library; Oxford University Press blog; Rosenbach Museum.\n\n#history #historyfacts #didyouknow #shakespeare #books",
    "test": "music:A"
+  },
+  {
+   "slug": "new-year-ball",
+   "opening": "moving",
+   "story": "rebels",
+   "source": "trend",
+   "why": "It's New Year's Eve, and the ball drops in New York tonight",
+   "hook": "question",
+   "topic": "calendar-time",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "format": "Guess first",
+   "title": "Guess first: New York's New Year ball",
+   "kind": "reel",
+   "test": "music:B",
+   "audio": {
+    "id": "3066000936878288",
+    "title": "is it new years yet?",
+    "artist": "Sabrina Carpenter"
+   },
+   "openings": [
+    "New York's New Year ball exists because of a ban.",
+    "The New Year ball began as a backup plan.",
+    "Tonight, a billion people watch a ball. Why?",
+    "Sailors gave New York its New Year ball.",
+    "New York once banned New Year fireworks."
+   ],
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Guess first</div><h1>Why does New York drop a giant ball at New&nbsp;Year?</h1><p class=\"big\">Answer in 3 seconds.</p>",
+     "q"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Why does New York drop a giant ball at New&nbsp;Year?</h3><div class=\"cd\">3</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Why does New York drop a giant ball at New&nbsp;Year?</h3><div class=\"cd\">2</div>",
+     "count"
+    ],
+    [
+     0.8,
+     "<div class=\"kicker\">Guess first</div><h3>Why does New York drop a giant ball at New&nbsp;Year?</h3><div class=\"cd\">1</div>",
+     "count"
+    ],
+    [
+     6,
+     "<div class=\"kicker\">Answer</div><h1>Its fireworks were&nbsp;banned.</h1><p class=\"big\">So in 1907, a newspaper lowered a ball instead. Ships already used them to set their&nbsp;clocks.</p>",
+     "reveal"
+    ]
+   ],
+   "music": {
+    "kind": "guess",
+    "seed": 19071
+   },
+   "caption": "Tonight's most famous party trick was a plan B. 🎆\n\nThe New York Times used to see in the New Year by setting off fireworks from its own tower, in what became Times Square. Then the city banned them. So on 31 December 1907, its owner, Adolph Ochs, had a ball of iron and wood lowered down a flagpole instead. It weighed 700 pounds (about 320 kg) and had 100 light bulbs on it.\n\nFalling balls weren't new. Since the 1830s, one at Greenwich in London has dropped at 1pm, so that ships on the river could set their clocks.\n\nSend this to whoever you're counting down with tonight. 👇\n\nSources: Smithsonian Magazine; NPR; Times Square Alliance; Royal Museums Greenwich.\n\n#history #newyearseve #timessquare #newyork #nye"
   },
   {
    "slug": "no-weekend",

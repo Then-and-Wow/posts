@@ -82,6 +82,11 @@ One line per fact. Check here before using any fact, and never repeat one.
 - The first international cricket match: USA v Canada, St George's Cricket Club, New York, September 1844; Canada won by 23 runs; 33 years before the first Test (1877). (Sources disagree on the dates and the size of the crowd.)
 - France began a fake Paris in 1918 to draw German bombers; a dummy station and train lights near Villepinte; Fernand Jacopozzi; never used, since raids ended in September 1918. (Sources disagree on where the other parts were planned, and which station was copied.) He lit up the Eiffel Tower in 1925.
 - Champagne cellar workers wore wire masks in the early 1800s because bottles exploded (Cyrus Redding, 1833). (Breakage figures vary widely: don't give one.)
+- Bram Stoker (Dracula) married Florence Balcombe of Dublin in December 1878; Oscar Wilde had courted her, gave her a gold cross at Christmas 1876 and asked for it back. Wilde left prison on 19 May 1897; Dracula is usually dated 26 May 1897. (Some experts say early June: say "just as", never "a week later" as plain fact. The "two sweet years" quote was found in only one source, so it wasn't used.)
+
+## 31 December 2026
+- The first basketball game, Springfield, Massachusetts, December 1891: 1-0, William Chase scored, 18 students, peach baskets with the bottoms still in; James Naismith. (Sources disagree on how the ball was fetched, ladder or balcony, and on when nets were opened.)
+- New York's New Year ball began on 31 December 1907, after the city banned the New York Times's fireworks; Adolph Ochs; iron and wood, 700 pounds, 100 bulbs. It copied time balls, like the one at Greenwich (1833, dropped at 1pm for ships' clocks). (Sources disagree on whether the ban came in 1906 or 1907.)
 
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.
