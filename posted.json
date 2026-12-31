@@ -299,8 +299,10 @@
     "music": "trending"
   },
   "2026-12-31-tesla-fake-photo": {
-    "status": "publishing",
-    "at": "2026-12-31T23:00:22.792Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2026-12-31T23:01:05.208Z",
+    "media_id": "17989506183130568",
+    "permalink": "https://www.instagram.com/reel/DhoW6BWz6rV/",
+    "music": "ours"
   }
 }
