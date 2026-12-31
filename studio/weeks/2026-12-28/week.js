@@ -1524,5 +1524,22 @@ module.exports = {
    music: { kind: 'sametime', seed: 19013 },
    caption: "People said zebras couldn't be tamed. He took that personally. 🦓\n\nWalter Rothschild was born into one of the richest banking families in the world. He worked at the bank, but what he loved was animals. So he trained zebras to pull his carriage, and drove a team of three, with a pony to help, to Buckingham Palace.\n\nIt didn't catch on. Zebras panic easily, and they tire sooner than a mule.\n\nHe also rode a giant tortoise, and there's a photo of that too. His collection of animals became a museum in Tring, England, and you can still visit it for free.\n\nWould you get in? 👇\n\nSources: Natural History Museum, London; The Spectator, 4 May 1901; Rare Historical Photos.\n\n#history #zebra #animals #oldphotos #london",
   }
+  ,
+  {
+   slug: 'plane-listener', date: '2027-01-01', time: '23:00', kind: 'reel', opening: 'still',
+   story: 'war', source: 'plan', hook: 'surprise', topic: 'war-spies', format: 'Did you know?', test: 'music:A',
+   why: 'an odd thing from the war archives, the kind that travels on the big history pages, with a photograph that looks invented',
+   title: 'Did you know? The man who listened for planes',
+   openings: ['Before radar, armies had giant ears.', 'This was an air raid warning in 1915.', 'Paris was once guarded by four giant horns.', 'You could hear a bomber before you saw it.', 'No, this isn\'t a musical instrument.'],
+   picture: { file: 'plane-listener.jpg', at: '50% 0%', focus: [0.55, 0.3], shows: 'a listening post near Paris, December 1915. Photographer unknown.' },
+   frames: [
+    [3, `<div class="kicker">Did you know?</div><h1>This man is listening for enemy&nbsp;planes.</h1>`, 'intro'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>It's Paris, 1915. Radar doesn't exist&nbsp;yet.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>So four giant horns bring the sound to his&nbsp;ears.</h1>`, 'twist2'],
+    [6.8, `<div class="kicker">Did you know?</div><h2>He turned the horns until the engines were&nbsp;loudest.</h2><p class="big">That showed where to look. It gave a few minutes' warning, until radar took&nbsp;over.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19151 },
+   caption: "Imagine this being your job: stand in a field and listen for bombers. 👂✈️\n\nIn the First World War, planes and airships began to attack cities, often at night. Nobody could see them coming, and radar hadn't been invented. So armies built giant ears. In 1915, Paris had listening posts with four huge horns on a pivot, which could be swung to point anywhere in the sky. Tubes carried the sound to the listener's ears.\n\nOther armies built their own versions. But planes kept getting faster, so there was less and less time to react. By the Second World War, radar was taking over.\n\nSend this to the friend who hears everything. 👇\n\nSources: Scientific American (October 1915); US National Archives; Canadian War Museum; CNN.\n\n#history #ww1 #paris #aviation #oldphotos",
+  }
  ]
 };
