@@ -262,5 +262,37 @@
     "date": "Unknown date",
     "by": "Unknown author Unknown author",
     "what": "Note: For documentary purposes the original description has been retained. Factual corrections and alternative descriptions are encouraged separately from the original description. Fotografi av Les Landes Nyckelord : Les Landes, Foto, Fotog"
+  },
+  "newton-forger": {
+    "title": "File:GodfreyKneller-IsaacNewton-1689.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg",
+    "licence": "Public domain",
+    "date": "1689",
+    "by": "Godfrey Kneller",
+    "what": "Portrait of Isaac Newton (1642-1727). This is a copy of a painting by Sir Godfrey Kneller (1689)."
+  },
+  "fax-or-phone": {
+    "title": "File:Alexander Graham Telephone in Newyork.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Telephone_in_Newyork.jpg",
+    "licence": "Public domain",
+    "date": "1892",
+    "by": "Gilbert H. Grosvenor Collection, Prints and Photographs Division, Library of Con",
+    "what": "Bell on the telephone in New York (calling Chicago) in 1892"
+  },
+  "emu-war": {
+    "title": "File:John Gould Emu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Gould_Emu.jpg",
+    "licence": "Public domain",
+    "date": "1848",
+    "by": "John Gould",
+    "what": "Illustration of an Emu and chicks, Dromaius novaehollandiae , by Elizabeth Gould, from The Birds of Australia in seven volumes by John Gould published by the author, 1848, printed by Richard and John E. Taylor, Londom"
+  },
+  "ring-of-roses": {
+    "title": "File:Hans Thoma - Der Kinderreigen (1872).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hans_Thoma_-_Der_Kinderreigen_(1872).jpg",
+    "licence": "Public domain",
+    "date": "1872 date QS:P571,+1872-00-00T00:00:00Z/9",
+    "by": "Hans Thoma",
+    "what": ""
   }
 }

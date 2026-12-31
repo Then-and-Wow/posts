@@ -36,7 +36,7 @@ module.exports = {
    "title": "True story: the scientist who hunted forgers",
    "kind": "reel",
    "test": "music:A",
-   "picture": { "file": "newton-forger.jpg", "at": "50% 0%", "shows": "Isaac Newton in 1689, by Godfrey Kneller." },
+   "picture": { "file": "newton-forger.jpg", "at": "50% 0%", "shows": "Isaac Newton, a copy of the portrait Godfrey Kneller painted in 1689." },
    "frames": [
     [3, "<div class=\"kicker\">True story</div><h1>Isaac Newton had a second job. It got a man&nbsp;hanged.</h1>", "intro"],
     [2.8, "<div class=\"kicker\">True story</div><h1>After gravity, he went to work at England's&nbsp;mint.</h1>", "twist1"],
@@ -109,7 +109,7 @@ module.exports = {
    "format": "True story",
    "title": "True story: the war Australia lost",
    "kind": "reel",
-   "picture": { "file": "emu-war.jpg", "at": "50% 0%", "shows": "an emu, by John Gould, from The Birds of Australia, 1840s." },
+   "picture": { "file": "emu-war.jpg", "at": "50% 0%", "shows": "an emu with its chicks, by Elizabeth Gould, from John Gould's The Birds of Australia, 1848." },
    "frames": [
     [2.6, "<div class=\"kicker\">True story</div><h1>This bird once beat an&nbsp;army.</h1>", "intro"],
     [2.8, "<div class=\"kicker\">True story</div><h1>In 1932, thousands of emus were wrecking Australia's&nbsp;wheat.</h1>", "twist1"],
@@ -166,7 +166,7 @@ module.exports = {
   },
   {
    "slug": "myth-vs-fact",
-   "opening": "moving",
+   "opening": "still",
    "story": "hoaxes",
    "source": "plan",
    "hook": "myth",
@@ -176,43 +176,21 @@ module.exports = {
    "format": "Myth vs fact",
    "title": "Myth vs fact: everyday origins",
    "kind": "reel",
+   "picture": { "file": "ring-of-roses.jpg", "at": "50% 0%", "shows": "The Children's Dance, by Hans Thoma, 1872." },
+   "openings": ["This nursery rhyme isn't about the plague.", "The dark secret of a nursery rhyme. Or is it?", "Everyone knows what this rhyme means. Everyone's wrong.", "Thomas Crapper invented the toilet."],
    "frames": [
-    [
-     2.6,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag\">Myth</div><h2>Thomas Crapper invented the toilet.</h2>",
-     "myth"
-    ],
-    [
-     4.4,
-     "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">An English writer described one in 1596. Crapper was a plumber, almost 300&nbsp;years later.</p>",
-     "fact"
-    ],
-    [
-     2.6,
-     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag\">Myth</div><h2>\"Ring a Ring o' Roses\" is about the plague.</h2>",
-     "myth"
-    ],
-    [
-     4.4,
-     "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">There's no proof. It was first printed about 200&nbsp;years after the Great Plague.</p>",
-     "fact"
-    ],
-    [
-     2.6,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag\">Myth</div><h2>Fortune cookies come from China.</h2>",
-     "myth"
-    ],
-    [
-     4.4,
-     "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">They probably began in Japan. A Japanese book from 1878 shows them being made.</p>",
-     "fact"
-    ]
+    [2.8, "<div class=\"kicker\">Myth or fact?</div><h1>\"Ring a Ring o' Roses\" is about the&nbsp;plague.</h1>", "myth"],
+    [4.8, "<div class=\"label\">Myth vs fact · 1 of 3</div><div class=\"tag\">Myth</div><p class=\"big\">There's no proof. The rhyme was first printed about 200&nbsp;years after London's Great Plague.</p>", "fact"],
+    [2.6, "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag\">Myth</div><h2>Thomas Crapper invented the toilet.</h2>", "myth"],
+    [4.4, "<div class=\"label\">Myth vs fact · 2 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">An English writer described one in 1596. Crapper was a plumber, almost 300&nbsp;years later.</p>", "fact"],
+    [2.6, "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag\">Myth</div><h2>Fortune cookies come from China.</h2>", "myth"],
+    [4.4, "<div class=\"label\">Myth vs fact · 3 of 3</div><div class=\"tag f\">Fact</div><p class=\"big\">They probably began in Japan. A Japanese book from 1878 shows them being made.</p>", "fact"]
    ],
    "music": {
     "kind": "myth",
     "seed": 109
    },
-   "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n2. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia",
+   "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n2. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia",
    "test": "music:A"
   }
   ,

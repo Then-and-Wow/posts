@@ -1383,24 +1383,24 @@
     },
     {
       "id": "2027-01-04-newton-forger",
-      "title": "Guess first: the scientist who hunted forgers",
+      "title": "True story: the scientist who hunted forgers",
       "when": "2027-01-04T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
-        "format": "Guess first",
+        "picture": "picture",
+        "format": "True story",
         "source": "plan",
-        "hook": "question",
+        "hook": "surprise",
         "story": "rebels",
         "topic": "crime-scandal",
         "test": "music:A",
-        "opening": "moving",
-        "seconds": 10.9
+        "opening": "still",
+        "seconds": 14.6
       },
       "type": "reel",
       "video": "media/2027-01-04-newton-forger/reel.mp4",
       "cover": "media/2027-01-04-newton-forger/cover.jpg",
       "story": "media/2027-01-04-newton-forger/reel.mp4",
-      "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nDid you guess it? Be honest 👇\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow"
+      "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nSend this to someone who only knows about the apple. 👇\n\nPicture: Isaac Newton, a copy of the portrait Godfrey Kneller painted in 1689.\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow"
     },
     {
       "id": "2027-01-05-oldest-film",
@@ -1429,41 +1429,42 @@
       "title": "Guess first: fax machine or telephone?",
       "when": "2027-01-05T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Guess first",
         "source": "plan",
         "hook": "question",
         "story": "origins",
         "topic": "technology",
         "test": "music:A",
+        "opening": "still",
         "seconds": 10.9
       },
       "type": "reel",
       "video": "media/2027-01-05-guess-first/reel.mp4",
       "cover": "media/2027-01-05-guess-first/cover.jpg",
       "story": "media/2027-01-05-guess-first/reel.mp4",
-      "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia"
+      "caption": "The fax machine is older than the telephone. 📠\n\nIn 1843, Scottish inventor Alexander Bain patented a way to copy an image down a telegraph wire, using clockwork pendulums to scan it line by line. Alexander Graham Bell's telephone patent came in 1876. Bain's machine was an early ancestor of the office fax, not a finished product.\n\nDid you get it before the answer? Be honest 👇\n\nPicture: Alexander Graham Bell opening the phone line from New York to Chicago, 1892. Photographer unknown.\n\nSources: EBSCO Research Starters, \"Alexander Bain\"; ITPro, \"Fax machine patented\"; Hackaday, \"Faxing in 1843\".\n\n#history #historyfacts #didyouknow #inventions #historytrivia"
     },
     {
       "id": "2027-01-06-emu-war",
-      "title": "Guess first: the war Australia lost",
+      "title": "True story: the war Australia lost",
       "when": "2027-01-06T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
-        "format": "Guess first",
+        "picture": "picture",
+        "format": "True story",
         "source": "plan",
-        "hook": "question",
+        "hook": "surprise",
         "story": "war",
         "topic": "war-spies",
         "test": "music:A",
-        "opening": "moving",
-        "seconds": 10.9
+        "opening": "still",
+        "seconds": 14.6
       },
       "type": "reel",
       "video": "media/2027-01-06-emu-war/reel.mp4",
       "cover": "media/2027-01-06-emu-war/cover.jpg",
       "story": "media/2027-01-06-emu-war/reel.mp4",
-      "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow"
+      "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nSend this to an Australian. 👇\n\nPicture: an emu with its chicks, by Elizabeth Gould, from John Gould's The Birds of Australia, 1848.\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow"
     },
     {
       "id": "2027-01-07-same-time",
@@ -1511,21 +1512,21 @@
       "title": "Myth vs fact: everyday origins",
       "when": "2027-01-09T19:00:00+00:00",
       "labels": {
-        "picture": "plain",
+        "picture": "picture",
         "format": "Myth vs fact",
         "source": "plan",
         "hook": "myth",
         "story": "hoaxes",
         "topic": "everyday-life",
         "test": "music:A",
-        "opening": "moving",
-        "seconds": 21
+        "opening": "still",
+        "seconds": 21.6
       },
       "type": "reel",
       "video": "media/2027-01-09-myth-vs-fact/reel.mp4",
       "cover": "media/2027-01-09-myth-vs-fact/cover.jpg",
       "story": "media/2027-01-09-myth-vs-fact/reel.mp4",
-      "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n2. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia"
+      "caption": "Three everyday myths, busted in about 20 seconds. ⏱️\n\n1. \"Ring a Ring o' Roses\" and the plague? Folklorists have found no evidence.\n2. Thomas Crapper didn't invent the toilet. Sir John Harington described a flushing one in 1596.\n3. Fortune cookies probably started in Japan, not China.\n\nWhich one did you believe? 👇\n\nPicture: The Children's Dance, by Hans Thoma, 1872.\n\nSources: Science Museum and Snopes (Crapper); Library of Congress (the rhyme); Smithsonian Magazine and History.com (fortune cookies).\n\n#history #historyfacts #didyouknow #mythbusting #historytrivia"
     },
     {
       "id": "2027-01-11-kite-photo",
