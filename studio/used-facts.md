@@ -101,6 +101,12 @@ One line per fact. Check here before using any fact, and never repeat one.
 - Fake trees as lookout posts in the First World War: French idea, first British one March 1916; steel trunk, swapped at night under gunfire; Germans had them too.
 - Rose Parade, Pasadena: first football game 1 January 1902, Michigan 49, Stanford 0; chariot races 1904 to 1915, inspired by Ben-Hur; football back for good in 1916.
 
+- Prohibition in America, 1920 to 1933: making, selling and moving alcohol was banned, not drinking it (some states were stricter); doctors prescribed whiskey on government forms, about 11 million a year by one estimate. (Limits per person vary by source: don't give one.)
+
+## 3 January 2027
+- The Olympic tug of war, 1900 to 1920: Liverpool police beat the Americans in London, July 1908; protest over their boots rejected; they offered to pull barefoot; City of London police won the final. (The photo is from Stockholm, 1912.)
+- Boulevard du Temple, Paris, Daguerre, about 1838: thought to be the first photograph of a person; anything moving vanished. (Exposure time varies, 4 to 20 minutes: say "minutes". The boot cleaning is a guess.)
+
 ## 4 to 6 January 2027, told stories
 - (Told story) A Trip Down Market Street, San Francisco, Miles Brothers, 1906: the Library of Congress dates it to 14 April 1906 and says the negative left for New York by train on 17 April (some researchers think late March: always say who dates it). The same few cars circle the camera, number plate 4867 again and again, probably staged. Earthquake 18 April, 5:12 am, about 3,000 killed, 225,000 of 400,000 homeless. The Ferry Building's tower survived and is still there.
 - (Told story) Roundhay Garden Scene, Leeds, 14 October 1888, the oldest film known to survive, about two seconds. Sarah Whitley, who is in it, died ten days later. Louis Le Prince disappeared on 16 September 1890 on his way from Dijon to Paris; his brother was the last person known to have seen him; no body or luggage; declared dead 1897. Edison filed for film camera patents 24 August 1891; Lizzie Le Prince suspected him, with no proof.

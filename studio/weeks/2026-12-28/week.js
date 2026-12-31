@@ -1646,7 +1646,7 @@ module.exports = {
    story: 'origins', source: 'plan', hook: 'question', topic: 'technology', format: 'Guess first', test: 'music:A',
    title: 'Guess first: the busy street that looks empty',
    openings: ['Two people are hiding in this photo.', 'This street was full of people. Where are they?', 'He had no idea he was making history.', 'The first person ever photographed was getting his boots cleaned.', 'What\'s wrong with this photo of Paris?'],
-   picture: { file: 'empty-street.jpg', at: '10% 0%', focus: [0.3, 0.75], shows: 'the Boulevard du Temple in Paris, by Louis Daguerre, about 1838.' },
+   picture: { file: 'empty-street.jpg', at: '6% 0%', up: 320, zoom: 0.25, focus: [0.3, 0.8], shows: 'the Boulevard du Temple in Paris, by Louis Daguerre, about 1838.' },
    frames: [
     [3, `<div class="kicker">Guess first</div><h1>This Paris street was busy. Why does it look&nbsp;empty?</h1><p class="big">Answer in 3 seconds.</p>`, 'q'],
     [0.8, `<div class="kicker">Guess first</div><h3>This Paris street was busy. Why does it look&nbsp;empty?</h3><div class="cd">3</div>`, 'count'],
