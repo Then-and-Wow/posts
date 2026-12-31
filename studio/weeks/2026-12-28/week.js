@@ -1541,5 +1541,121 @@ module.exports = {
    music: { kind: 'sametime', seed: 19151 },
    caption: "Imagine this being your job: stand in a field and listen for bombers. 👂✈️\n\nIn the First World War, planes and airships began to attack cities, often at night. Nobody could see them coming, and radar hadn't been invented. So armies built giant ears. In 1915, Paris had listening posts with four huge horns on a pivot, which could be swung to point anywhere in the sky. Tubes carried the sound to the listener's ears.\n\nOther armies built their own versions. But planes kept getting faster, so there was less and less time to react. By the Second World War, radar was taking over.\n\nSend this to the friend who hears everything. 👇\n\nSources: Scientific American (October 1915); US National Archives; Canadian War Museum; CNN.\n\n#history #ww1 #paris #aviation #oldphotos",
   }
+  ,
+  {
+   slug: 'prison-treadmill', date: '2027-01-02', time: '12:00', kind: 'reel', opening: 'still',
+   story: 'power', source: 'trend', hook: 'surprise', topic: 'crime-scandal', format: 'Did you know?', test: 'music:A',
+   why: 'the first weekend of January, when gyms fill up with people keeping a New Year promise',
+   title: 'Did you know? The treadmill was a prison punishment',
+   openings: ['Hate the treadmill? So did these prisoners.', 'Your gym has a prison punishment in it.', 'These men are being punished on a treadmill.', 'Eight hours on a treadmill. Every day.', 'The first treadmill workout was a prison sentence.'],
+   picture: { file: 'prison-treadmill.jpg', at: '45% 0%', wide: 1000, zoom: 0.06, focus: [0.45, 0.4], shows: 'prisoners on the treadmill at Pentonville Prison, London, about 1895. Photographer unknown.' },
+   frames: [
+    [3, `<div class="kicker">Did you know?</div><h1>This is an early treadmill. It was a&nbsp;punishment.</h1>`, 'intro'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>These men are in a London prison, about&nbsp;1895.</h1>`, 'twist1'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>They climbed for eight hours a&nbsp;day.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>Ten minutes on, five minutes&nbsp;off.</h2><p class="big">An engineer built the first ones around 1818, to keep prisoners busy. Often, all that climbing made nothing at&nbsp;all.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 18951 },
+   caption: "If you're dreading the gym this January, it could be worse. 🏃\n\nThis is the treadmill at Pentonville Prison in London. Prisoners held a bar and kept stepping up, as if on stairs that never ended. In a day, they climbed more than 8,000 feet (2,400 metres).\n\nAn engineer, William Cubitt, brought it into English prisons around 1818, to give idle prisoners something to do. Some treadmills ground corn or pumped water. Many did nothing useful. They were stopped in Britain in 1902.\n\nThe one in your gym is a different machine, but it kept the name.\n\nSend this to your gym partner. 👇\n\nSources: The National Archives (UK); The Open University; JSTOR Daily; Smithsonian Magazine.\n\n#history #treadmill #gym #london #historyfacts",
+  }
+  ,
+  {
+   slug: 'fake-tree', date: '2027-01-02', time: '14:00', kind: 'reel', opening: 'still',
+   story: 'war', source: 'plan', hook: 'surprise', topic: 'war-spies', format: 'True story', test: 'music:A',
+   title: 'True story: the soldier inside the tree',
+   openings: ['This tree is made of steel.', 'Never trust a tree in a war.', 'The tree that appeared overnight was a spy.', 'Look closely at this tree. It has a face.', 'Armies once hid soldiers in fake trees.'],
+   picture: { file: 'fake-tree.jpg', at: '52% 0%', focus: [0.5, 0.45], shows: 'the back of a fake tree near Souchez, France, by David McLellan, 15 May 1918.' },
+   frames: [
+    [3, `<div class="kicker">True story</div><h1>This tree is fake. There's a soldier&nbsp;inside.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">True story</div><h1>First World War artists copied a real&nbsp;tree.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">True story</div><h1>One night, the two were&nbsp;swapped.</h1>`, 'twist2'],
+    [7, `<div class="kicker">True story</div><h2>By morning, the tree could see.</h2><p class="big">A soldier climbed up inside the steel trunk to watch the enemy. Guns were fired to hide the noise of the&nbsp;swap.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19181 },
+   caption: "Imagine climbing inside this, close to the enemy, and hoping nobody noticed the tree had changed. 🌳👀\n\nOn the flat battlefields of the First World War, anyone who looked over the top of a trench could be shot. So the French, and then the British, turned to trees. Artists made careful drawings of a real, shattered one. A copy was built from steel, made to look like bark on the outside. Then, at night, the real tree was cut down and the copy went up in the same place.\n\nThe first British one was put up in March 1916. The Germans made them too.\n\nSend this to someone who'd be useless at hide and seek. 👇\n\nSources: Imperial War Museums; Smithsonian Magazine; Countryfile.\n\n#history #ww1 #camouflage #oldphotos #historyfacts",
+  }
+  ,
+  {
+   slug: 'rose-chariots', date: '2027-01-02', time: '16:00', kind: 'reel', opening: 'still',
+   story: 'power', source: 'trend', hook: 'surprise', topic: 'sport', format: 'Did you know?', test: 'music:A',
+   why: "Storms pushed California's Rose Parade back to 2 January, reported as its first weather postponement, and it's in the news everywhere; this goes out at about the time it's due to start",
+   title: 'Did you know? The football game replaced by chariots',
+   openings: ['This is California, not ancient Rome.', 'Chariot racing came back in 1904.', 'The match was so one-sided they switched to chariots.', 'America once swapped football for chariot racing.', 'They really held chariot races in California.'],
+   picture: { file: 'rose-chariots.jpg', at: '62% 0%', focus: [0.5, 0.6], shows: 'a chariot race at the Tournament of Roses in Pasadena, 1911. Photographer unknown.' },
+   frames: [
+    [3, `<div class="kicker">Did you know?</div><h1>This chariot race isn't ancient. It's California,&nbsp;1911.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>The New Year's Rose Parade had tried football&nbsp;first.</h1>`, 'twist1'],
+    [2.4, `<div class="kicker">Did you know?</div><h1>One team won 49 to&nbsp;0.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>So they dropped football for years.</h2><p class="big">From 1904, crowds watched chariots instead. The races were stopped after 1915, as too dangerous and too&nbsp;expensive.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19111 },
+   caption: "A storm has upset this year's Rose Parade, the big New Year flower parade in Pasadena, California. But its past is stranger than the weather. 🌹🏇\n\nOn 1 January 1902, the organisers added a football game to help pay for the parade. Michigan beat Stanford 49-0. It would be 1916 before football came back for good.\n\nIn between, they tried other things. The best remembered is chariot racing, from 1904 to 1915, inspired by the hugely popular novel Ben-Hur. Each chariot had four horses.\n\nThat first, hopeless match is now remembered as the first Rose Bowl.\n\nFootball or chariots: which would you pay to watch? 👇\n\nSources: Tournament of Roses; Library of Congress; Sports Illustrated.\n\n#history #roseparade #rosebowl #california #historyfacts",
+  }
+  ,
+  {
+   slug: 'whiskey-prescription', date: '2027-01-02', time: '23:00', kind: 'reel', opening: 'still',
+   story: 'rebels', source: 'trend', hook: 'surprise', topic: 'food-drink', format: 'True story', test: 'music:A',
+   why: 'the first weekend of Dry January, when a lot of people have just given up drinking',
+   title: 'True story: whiskey from the doctor',
+   openings: ['Drinking was never actually banned.', 'America banned alcohol. Doctors found a way.', 'Would your doctor give you whiskey?', 'The legal way to buy whiskey in 1924.', 'All that beer, straight down the drain.'],
+   picture: { file: 'whiskey-prescription.jpg', at: '35% 0%', focus: [0.35, 0.6], shows: 'police in New York watching alcohol go down a sewer after a raid, during Prohibition. Photographer unknown.' },
+   frames: [
+    [3, `<div class="kicker">True story</div><h1>America banned alcohol. But a doctor could give you&nbsp;whiskey.</h1>`, 'intro'],
+    [2.6, `<div class="kicker">True story</div><h1>The ban began in 1920. Bars had to&nbsp;close.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">True story</div><h1>But whiskey still counted as a&nbsp;medicine.</h1>`, 'twist2'],
+    [7.6, `<div class="kicker">True story</div><h2>All you needed was a government&nbsp;form.</h2><p class="big">A doctor filled it in, and a chemist sold you the bottle. Millions of these were written before the ban ended in&nbsp;1933.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19241 },
+   caption: "Doing Dry January? America tried it for 13 years. 🥃\n\nFrom 1920 to 1933, a law known as Prohibition stopped people making, selling or moving alcohol. Drinking it wasn't a crime under that national law, though some states had stricter rules.\n\nAnd there was a famous way round it. Doctors could prescribe whiskey or brandy, on special government forms, and patients took them to a pharmacy. One estimate puts it at about 11 million prescriptions a year in the 1920s.\n\nSend this to a friend who's giving up drink this month. 👇\n\nSources: Ohio State University; Smithsonian Magazine; History.com; Atlas Obscura.\n\n#history #prohibition #dryjanuary #1920s #historyfacts",
+  }
+  ,
+  {
+   slug: 'stilt-shepherds', date: '2027-01-03', time: '10:00', kind: 'reel', opening: 'still',
+   story: 'origins', source: 'plan', hook: 'question', topic: 'everyday-life', format: 'Did you know?', test: 'music:A',
+   title: 'Did you know? The shepherds who lived on stilts',
+   openings: ['This family wore stilts to work.', 'In one part of France, everyone was three metres tall.', 'No, this isn\'t a circus.', 'Even children here went out on stilts.', 'These shepherds spent their days on stilts.'],
+   picture: { file: 'stilt-shepherds.jpg', at: '50% 0%', focus: [0.5, 0.35], shows: 'people on stilts in the Landes, France, early 1900s. Photographer and exact date unknown; from the Hallwyl Museum in Sweden.' },
+   frames: [
+    [3, `<div class="kicker">Did you know?</div><h1>This isn't a circus. Why are they on&nbsp;stilts?</h1>`, 'intro'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>They're dressed as shepherds in south-west&nbsp;France.</h1>`, 'twist1'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>The land there was flat and&nbsp;boggy.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>Stilts kept their feet&nbsp;dry.</h2><p class="big">From up there, a shepherd could watch his whole flock. Many passed the time by&nbsp;knitting.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19051 },
+   caption: "Going to work was a balancing act. 🐑\n\nThe Landes, in south-west France, used to be a huge, flat, open moor. It had few roads, and it turned to marsh after rain. So shepherds strapped on tall wooden stilts. They could cross the wet ground, see their sheep from far away, and lean back on a long pole to rest and knit.\n\nIn the 1800s the land was drained and planted with pine trees, and the sheep and the stilts slowly disappeared. People there still use them for dancing and festivals.\n\nIn 1891 a local man, Sylvain Dornon, set off on stilts from Paris and walked all the way to Moscow.\n\nHow long would you last up there? 👇\n\nSources: Google Arts & Culture; Connexion France; Scientific American Supplement (1891); Rare Historical Photos.\n\n#history #france #oldphotos #everydaylife #didyouknow",
+  }
+  ,
+  {
+   slug: 'tug-of-war', date: '2027-01-03', time: '14:00', kind: 'reel', opening: 'still',
+   story: 'power', source: 'plan', hook: 'surprise', topic: 'sport', format: 'True story', test: 'music:A',
+   title: 'True story: the Olympic row about boots',
+   openings: ['Yes, this is the Olympics.', 'The Olympic sport we all played at school.', 'America walked out of the Olympics over some boots.', 'The angriest tug of war in history.', 'Policemen once won Olympic medals for pulling a rope.'],
+   picture: { file: 'tug-of-war.jpg', at: '30% 0%', focus: [0.3, 0.6], shows: 'tug of war at the 1912 Olympics in Stockholm, four years after the row. Photographer unknown.' },
+   frames: [
+    [3, `<div class="kicker">True story</div><h1>Tug of war was an Olympic sport. It got&nbsp;ugly.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">True story</div><h1>In 1908, British policemen beat the&nbsp;Americans.</h1>`, 'twist1'],
+    [2.6, `<div class="kicker">True story</div><h1>America blamed the policemen's&nbsp;boots.</h1>`, 'twist2'],
+    [7, `<div class="kicker">True story</div><h2>They offered to do it again&nbsp;barefoot.</h2><p class="big">The Liverpool police said they were just old work boots. The Americans said no, and walked&nbsp;out.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19081 },
+   caption: "The most British argument in Olympic history was about shoes. 🥾\n\nTug of war was at every Olympics from 1900 to 1920. In London in 1908, a team of Liverpool policemen pulled the Americans over almost at once. The Americans complained that the policemen's boots were unfairly heavy. The Liverpool men said they were ordinary duty boots, too shabby to wear on the street any more, and offered to pull again in bare feet. The offer was turned down, the complaint was rejected, and the Americans pulled out.\n\nLiverpool didn't win, though. They lost the final to another police team, from the City of London.\n\nShould tug of war come back? 👇\n\nSources: Olympedia; Canadian Olympic Committee; HistoryNet; Mental Floss.\n\n#history #olympics #tugofwar #sporthistory #historyfacts",
+  }
+  ,
+  {
+   slug: 'empty-street', date: '2027-01-03', time: '16:00', kind: 'reel', opening: 'still',
+   story: 'origins', source: 'plan', hook: 'question', topic: 'technology', format: 'Guess first', test: 'music:A',
+   title: 'Guess first: the busy street that looks empty',
+   openings: ['Two people are hiding in this photo.', 'This street was full of people. Where are they?', 'He had no idea he was making history.', 'The first person ever photographed was getting his boots cleaned.', 'What\'s wrong with this photo of Paris?'],
+   picture: { file: 'empty-street.jpg', at: '10% 0%', focus: [0.3, 0.75], shows: 'the Boulevard du Temple in Paris, by Louis Daguerre, about 1838.' },
+   frames: [
+    [3, `<div class="kicker">Guess first</div><h1>This Paris street was busy. Why does it look&nbsp;empty?</h1><p class="big">Answer in 3 seconds.</p>`, 'q'],
+    [0.8, `<div class="kicker">Guess first</div><h3>This Paris street was busy. Why does it look&nbsp;empty?</h3><div class="cd">3</div>`, 'count'],
+    [0.8, `<div class="kicker">Guess first</div><h3>This Paris street was busy. Why does it look&nbsp;empty?</h3><div class="cd">2</div>`, 'count'],
+    [0.8, `<div class="kicker">Guess first</div><h3>This Paris street was busy. Why does it look&nbsp;empty?</h3><div class="cd">1</div>`, 'count'],
+    [6.8, `<div class="kicker">Answer</div><h1>They moved.</h1><p class="big">The photo took minutes to make, so anything moving vanished. One man stood still, perhaps to have his boots&nbsp;cleaned.</p>`, 'reveal'],
+   ],
+   music: { kind: 'guess', seed: 18381 },
+   caption: "Look at the bottom left, on the corner of the pavement. That's thought to be the first person ever caught in a photograph. 📸\n\nLouis Daguerre pointed his camera out of a window in Paris in about 1838. The street was full of carriages and people walking. But his plate needed several minutes of light, so everything that moved left no mark. One man stayed in the same place long enough to show up. It looks as if someone is cleaning his boots, though nobody can be certain.\n\nWe still don't know his name. He almost certainly never knew either.\n\nDid you find him? Send it to someone with sharp eyes. 👇\n\nSources: History.com; Artnet News; PetaPixel.\n\n#history #paris #photography #oldphotos #firstphoto",
+  }
  ]
 };

@@ -206,5 +206,53 @@
     "date": "1906",
     "by": "George R. Lawrence",
     "what": "Same picture and licence record as told/before-the-quake/films.json"
+  },
+  "prison-treadmill": {
+    "title": "File:Pentonville Prison Treadmill 1895.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pentonville_Prison_Treadmill_1895.jpg",
+    "licence": "Public domain",
+    "date": "1930",
+    "by": "Unknown author Unknown author",
+    "what": "Pentonville Prison UK. Treadmill"
+  },
+  "fake-tree": {
+    "title": "File:The Military Deception on the Western Front, 1914-1918 Q10308.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Military_Deception_on_the_Western_Front,_1914-1918_Q10308.jpg",
+    "licence": "Public domain",
+    "date": "15 May 1918 (First World War)",
+    "by": "David McLellan",
+    "what": "The Military Deception on the Western Front, 1914-1918 The back of a canvas and steel tree observation post, near Souchez. 15 May 1918."
+  },
+  "rose-chariots": {
+    "title": "File:Pasadena Tournament of Roses chariot race, 1911 (CHS-309).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pasadena_Tournament_of_Roses_chariot_race,_1911_(CHS-309).jpg",
+    "licence": "Public domain",
+    "date": "1911",
+    "by": "Unknown author Unknown author",
+    "what": "Pasadena Tournament of Roses chariot race, 1911 Photograph of chariot races at the Pasadena Tournament of Roses celebration which, for many years, was a regular feature of the festival on New Year's Day, 1911. Two four-horse chariots are ro"
+  },
+  "whiskey-prescription": {
+    "title": "File:5 Prohibition Disposal(9).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:5_Prohibition_Disposal(9).jpg",
+    "licence": "Public domain",
+    "date": "Prohibition",
+    "by": "Unknown author Unknown author",
+    "what": "New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the height of prohibition"
+  },
+  "tug-of-war": {
+    "title": "File:1912 summer olympics tug of war.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1912_summer_olympics_tug_of_war.jpg",
+    "licence": "Public domain",
+    "date": "2012-07-07",
+    "by": "Specific photographer unknown, but was produced by a member of the Swedish press",
+    "what": "The photograph of the only tug of war bout at the 1912 Summer Olympics with Great Britain versus Sweden. GB is on the left."
+  },
+  "empty-street": {
+    "title": "File:Boulevard du Temple by Daguerre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
+    "licence": "Public domain",
+    "date": "between 24 April 1838 and 4 May 1838 (or possibly 1837)",
+    "by": "Louis Daguerre",
+    "what": "Boulevard du Temple , Paris , 3rd arrondissement, Daguerreotype . Made in 1838 by inventor Louis Daguerre , this is believed to be the earliest photograph showing a living person. It is a view of a busy street, but because the exposure last"
   }
 }
