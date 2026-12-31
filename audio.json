@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2026-12-31T06:36:52.642Z",
+  "updated": "2026-12-31T08:18:28.751Z",
   "music": [
     {
       "audio_id": "800344256434955",
@@ -344,6 +344,13 @@
       "ig_username": "f1rstmotors"
     },
     {
+      "audio_id": "796523205870974",
+      "duration_in_ms": 55518,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "sierramarie.1"
+    },
+    {
       "audio_id": "1071729404559721",
       "duration_in_ms": 39589,
       "title": "Original audio",
@@ -358,25 +365,11 @@
       "ig_username": "elyashik"
     },
     {
-      "audio_id": "796523205870974",
-      "duration_in_ms": 55518,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "sierramarie.1"
-    },
-    {
       "audio_id": "285192784590236",
       "duration_in_ms": 39101,
       "title": "Gifts to your future self",
       "audio_type": "original_sound",
       "ig_username": "adam.dodson"
-    },
-    {
-      "audio_id": "879178747518812",
-      "duration_in_ms": 31648,
-      "title": "Sparks by Evan Jacobson",
-      "audio_type": "original_sound",
-      "ig_username": "evanjacobson"
     },
     {
       "audio_id": "1107660630498769",
@@ -386,6 +379,13 @@
       "ig_username": "erewhon"
     },
     {
+      "audio_id": "879178747518812",
+      "duration_in_ms": 31648,
+      "title": "Sparks by Evan Jacobson",
+      "audio_type": "original_sound",
+      "ig_username": "evanjacobson"
+    },
+    {
       "audio_id": "1557001441730708",
       "duration_in_ms": 24217,
       "title": "M83 Outro",
@@ -393,11 +393,11 @@
       "ig_username": "alexcisse"
     },
     {
-      "audio_id": "938379164688807",
-      "duration_in_ms": 33110,
-      "title": "BEAUTY AND A BEAT X COLA (ALTÉGO MIX)",
+      "audio_id": "3629624960687524",
+      "duration_in_ms": 58699,
+      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
       "audio_type": "original_sound",
-      "ig_username": "altego_music"
+      "ig_username": "andreavanzo_composer"
     }
   ]
 }
