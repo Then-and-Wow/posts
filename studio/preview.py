@@ -7,7 +7,7 @@ git), ready to publish to the artifact in studio/state.json: every post that
 hasn't gone out, soonest first, then the last week's posts with their links.
 note.html holds the paragraphs for "What the numbers say".
 """
-import html, json, os, shutil, sys
+import html, json, os, re, shutil, sys
 from datetime import datetime, timedelta, timezone
 from PIL import Image
 
@@ -68,6 +68,14 @@ recent = sorted((p for p in posts if posted.get(p['id'], {}).get('permalink') an
 out = '<h2>What the numbers say</h2>' + note
 if recent:
     out += '<h2>Live now</h2><ul>' + ''.join(f'<li><a href="{e(posted[p["id"]]["permalink"])}">{e(p["title"])}</a>, {day(when(p))}</li>' for p in recent) + '</ul>'
+# What we've learned, straight from LESSONS.md: its five-column tables, sorted by how sure we are.
+rows = [[c.strip() for c in l.strip().strip('|').split(' | ')] for l in open(os.path.join(ROOT, 'studio', 'LESSONS.md')) if l.startswith('| ') and l.count(' | ') >= 3]
+rows = [c for c in rows if len(c) >= 4 and re.match('Known|Strong|Likely|Hunch', c[2])]
+plain = lambda t: e(re.sub(r'[*`]', '', t), quote=False)
+for title, sure in (('What we know so far', ('Known', 'Strong')), ('Our best guesses, still being tested', ('Likely', 'Hunch'))):
+    some = [c for c in rows if c[2].startswith(sure)]
+    if some:
+        out += f'<h2>{title}</h2><ul>' + ''.join(f'<li><b>{plain(c[0])}</b> {plain(c[1])}</li>' for c in some) + '</ul>'
 out += '<h2>Coming up</h2>' + ''.join(map(article, waiting))
 span = f'{day(when(waiting[0]))} to {day(when(waiting[-1]))}' if waiting else 'the next few days'
 open(f'{OUT}/index.html', 'w').write(f"""<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>{e(name)}: coming up</title>

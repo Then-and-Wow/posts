@@ -10,7 +10,7 @@ export const median = (a) => {
 
 // Mann-Whitney test: how likely is a gap this big if the label made no
 // difference? Compares rankings, so one viral post can't decide the result.
-function pValue(a, b) {
+export function pValue(a, b) {
   let u = 0;
   for (const x of a) for (const y of b) u += x > y ? 1 : x === y ? 0.5 : 0;
   const m = a.length, n = b.length, big = Math.ceil(Math.max(u, m * n - u) - 0.5);

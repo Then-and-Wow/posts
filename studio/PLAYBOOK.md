@@ -237,6 +237,15 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 | `SIGNAL worse` | Do less of it. If it's a format, with at least 6 posts, replace that day's format with a new one, update PAGE.md, and tell the owner. If a pinned post lists the formats, offer a new one to pin. |
 | `TEST RESULT` | If there's a winner, make it the default. If there isn't after 8 posts a side, it doesn't matter much: keep whichever is easier. Record it either way, and start the next test. |
 
+### Lessons: every day, every week, every page
+
+The owner's instruction, 31 December 2026: learn from what works and what doesn't, store it, use it so we're better every week, and take it forward so each new page starts with its best foot forward. **`studio/LESSONS.md` is where it's stored.** It holds what we know, how sure we are, and what a new page should do about it. `learnings.md` stays as this page's own diary.
+
+- **Every day (Job C): notice.** Run `node studio/evidence.mjs`. Look at the posts that have just turned a day old, the best and the worst: did they do what their `why` expected? Write one line in the log. If a number in `LESSONS.md` has moved, change it there. Don't change how we work for one day's numbers: a single post swings by ten times for no reason.
+- **Every other day (Job D): bet.** Choose the next move from the hunches in `LESSONS.md` that matter most to what's holding us back, and say which one it tests.
+- **Every Thursday (Job A): decide.** Go down `LESSONS.md` line by line. Has anything become *Likely* or *Strong*? Build it in (a setting, a check in a tool, or a line here), and name the place in the last column: a lesson nobody has built in gets forgotten. Has anything faded? Move it to "Looked true, and wasn't", with the numbers. Add at most three new lessons a week and keep the file under about 1,600 words, so it's always read.
+- **Every page we run: pool.** All pages use the same labels, so `evidence.mjs` adds their posts together, each measured against its own page's usual. List the other pages in `sisters` in `page.json` (`"Then-and-Wow/posts"`). On Thursdays, read each sister's `LESSONS.md` as well, and copy over what's new. If a lesson holds on two different topics, it's about Instagram; if it only holds on one, say so in the "On a new page" column.
+
 ### Who decides, and when
 
 `PAGE.md` says what the owner has handed over. For those things, decide, do it, and say so afterwards: don't ask, and don't leave a clear result waiting. For everything else, recommend it with the numbers and wait for a yes.
@@ -261,8 +270,8 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 
 ## Job A: the weekly run (Thursdays)
 
-1. **Look first.** Read `studio/PAGE.md`, `schedule.json`, `posted.json`, `studio/learnings.md`, `studio/used-facts.md` and `studio/bank.json`. The *coming week* is next Monday to Saturday. The *week to make* is the first Monday-to-Saturday week with no posts in `schedule.json`, as long as it starts within the next 12 days.
-2. **Learn.** Run the report and update `studio/learnings.md`.
+1. **Look first.** Read `studio/PAGE.md`, `studio/LESSONS.md`, `schedule.json`, `posted.json`, `studio/learnings.md` (the top, and the last week of the log), `studio/used-facts.md` and `studio/bank.json`. The *coming week* is next Monday to Saturday. The *week to make* is the first Monday-to-Saturday week with no posts in `schedule.json`, as long as it starts within the next 12 days.
+2. **Learn.** Run the report and `node studio/evidence.mjs`, and update `studio/learnings.md`. Then go through `studio/LESSONS.md` line by line (see "Lessons").
 3. **Scout.**
 4. **Review what's already made** for the next 10 days. Has the news made any of it awkward or insensitive? Then remake it. **Any post still waiting with a plain card on the front gets a picture and a rebuild,** the soonest first (`schedule.json` says `"picture": "plain"`). If its story has no good picture, swap in a story that does and put the old one in `bank.json`. Don't change anything due within 24 hours unless it would be insensitive to post it.
 5. **Pick** up to 3 trend posts for the coming week, and the mix for the week to make. For each trend post: write it into the coming week's `week.js` with the same date and slug as the post it replaces (so `publish.py` swaps them), and move the old post into the week to make, on the same weekday. If that day's format doesn't suit the story, change the slug, and take the old post out of `schedule.json` and `media/` by hand. Give the running tests their A and B posts.
@@ -272,7 +281,7 @@ The robot saves every post's numbers to `stats.json` each morning. `node studio/
 9. **Record facts used:** add each post's main facts to `studio/used-facts.md`. Never reuse one. **Then the extra posts,** but only if the daily run has stopped (see below): fill the empty times, building, checking, scheduling and recording them the same way. Do this before the week to make if time is short: those slots come first.
 10. **Save:** commit with a clear message and `git push origin main`. If the push is refused, `git pull --rebase origin main` and push again. Never force-push.
 11. **Preview for the owner:** write two or three sentences on what the numbers say (followers, the best and worst post of the last week, what's proven, what's being tested) as HTML paragraphs in a temporary file, and run `python3 studio/preview.py <that file>`. Then publish everything in `studio/preview/` to the "coming up" artifact, whose slug is in `studio/state.json`, and remove files there for posts that have gone out. If there isn't an artifact yet, create it and save its slug.
-12. **Final message**, in plain English for a non-developer: what's scheduled; which trends you used and which you turned down; what the numbers say in two or three sentences (including "too early to tell" when it is); anything you decided to change, and why; anything that needs the owner; and the preview link. Also check `posted.json` and the open GitHub issues for robot problems, and mention any.
+12. **Final message**, in plain English for a non-developer: what's scheduled; which trends you used and which you turned down; what the numbers say in two or three sentences (including "too early to tell" when it is); which lessons got surer, faded or were added this week; anything you decided to change, and why; anything that needs the owner; and the preview link. Also check `posted.json` and the open GitHub issues for robot problems, and mention any.
 
 ### If the daily run has stopped
 
@@ -296,7 +305,7 @@ Looks at what people care about today, and fills **every empty time in the next 
 
 **One is a One picture Reel**, if `PAGE.md` lists that format: a genuine photograph so odd that people stop before they know what it is. Choose the photograph first and the story second. In `week.js`: `one: true`, `format: 'One picture'`, a kicker with the place and year, one headline of about ten words, the same headline in both frames (about 2.6 and 4.4 seconds, tagged `intro` and `twist1`), `music` of kind `sametime`. The photo fills the screen, so pick one that works tall, and set `at` so the subject sits in the top half. A wide photo that would lose its sides: crop it to about 1080 by 1000 and add `wide: 1000` to `picture`, with `zoom: 0.02` if the subject reaches the edges (see `zebra-carriage`). The caption carries the whole story, checked as always. Copy `phone-tower` in the week of 28 December. If the headline would be needed to see what's odd, it's the wrong photograph.
 
-1. **Look first.** Read `studio/PAGE.md`, `studio/learnings.md`, `studio/used-facts.md`, `schedule.json` and `posted.json`. Did all of yesterday's posts go out? Did any get a spam warning (`warned` in `posted.json`)? Is posting paused (`pause.json`)? Do a practice run of the robot, and check that the page itself shows the same posts, once each. See "When Instagram blocks posting". List the empty times you have to fill. Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is today's first post.
+1. **Look first.** Read `studio/PAGE.md`, `studio/LESSONS.md`, `studio/learnings.md` (the top, and the last few days of the log), `studio/used-facts.md`, `schedule.json` and `posted.json`. Did all of yesterday's posts go out? Did any get a spam warning (`warned` in `posted.json`)? Is posting paused (`pause.json`)? Do a practice run of the robot, and check that the page itself shows the same posts, once each. See "When Instagram blocks posting". List the empty times you have to fill. Run `node studio/report.mjs`; if something is `TAKING OFF`, its follow-up is today's first post. Then run `node studio/evidence.mjs` and write down what yesterday taught us (see "Lessons").
 2. **Research today and yesterday.** `node studio/scout.mjs`, `node studio/watch.mjs`, and web searches for the biggest stories, sport, releases, birthdays and anniversaries of today and tomorrow, anywhere in the world. Put them through the lens.
 3. **Pick one for each empty time:**
    - **About half from today's interest**, if they score 4 or 5 (`source` `trend`).
@@ -309,13 +318,13 @@ Looks at what people care about today, and fills **every empty time in the next 
 6. **Build, look at every frame, read it as a newcomer, schedule** just those posts, record the facts, save and update the preview, as in Job A steps 7 to 11. In the same commit, set `daily_last_run` in `studio/state.json` to today's date.
 7. **If there's nothing to fill** (posts made earlier, or a day with only the main post), swap one only for a trend that scores 5, and move the old post to the reserve. Otherwise use the time to make one post for the reserve, up to 10.
 8. **If something huge happens** (a famous person dies, a record falls, a story the whole world is on), it can take tonight's 19:00 too. The post it replaces moves to the reserve or a later week.
-9. **Final message,** a few lines: what's going out tonight and tomorrow and why, any time left empty and why, how yesterday did, and anything that needs the owner.
+9. **Final message,** a few lines: what's going out tonight and tomorrow and why, any time left empty and why, how yesterday did, **one thing we learned and what we did about it** (or "nothing new yet", if that's the truth), and anything that needs the owner.
 
 ## Job D: the growth review (every other day)
 
 The owner's instruction, 30 December 2026: run the page as "an independent social media business owner with an aggressive growth strategy". So this job never asks "what would you like next?" It finds what's holding growth back, makes the boldest sensible move the same day, and reports it.
 
-1. **Fresh numbers.** Start `stats.yml` by hand, pull, and run `node studio/report.mjs`. Do a practice run of the robot. Open `studio/growth.md`: what bets are running, and is any due to be checked?
+1. **Fresh numbers.** Start `stats.yml` by hand, pull, and run `node studio/report.mjs` and `node studio/evidence.mjs`. Read `studio/LESSONS.md`. Do a practice run of the robot. Open `studio/growth.md`: what bets are running, and is any due to be checked?
 2. **Find the one thing holding us back.** Work down this list and stop at the first that's true:
    - *Posts aren't going out* (failed, late, empty times): fix that first.
    - *Nobody's being shown them* (total reached a day isn't growing): more posts, other times, other formats, stronger topics.
@@ -326,15 +335,27 @@ The owner's instruction, 30 December 2026: run the page as "an independent socia
 4. **Decide.** Close every bet that's due: keep, change or drop, with the numbers. Then make at least one new move, chosen for the bottleneck in step 2. Prefer the bigger one. "Carry on as we are" is only an answer when three bets are running and none is due; then use the time to make the best post of the week.
 5. **Do it now.** Change the setting, build the thing, schedule the posts. A move that's only written down doesn't count.
 6. **Volume.** Apply "When to go up, and when not to".
-7. **Write it down.** Update `studio/growth.md` (the numbers, the bottleneck, the bets, the list of next moves, always at least five long) and a `DECIDED:` line in `learnings.md`. Commit and push.
+7. **Write it down.** Update `studio/growth.md` (the numbers, the bottleneck, the bets, the list of next moves, always at least five long) a `DECIDED:` line in `learnings.md`, and any lesson that changed in `LESSONS.md`. Commit and push.
 8. **Tell the owner in five lines at most:** followers and people reached, against last time; what's holding us back; what you changed; what you're trying next; and, only if one would really speed things up, **one** thing that only they can do, with the steps. Never ask for ideas or for permission for anything `PAGE.md` leaves to us.
 
 **Aggressive never means:** bought or automated followers, likes, comments or messages, other people's videos, made-up or unchecked facts, getting round a restriction, or anything in "Never break these". Instagram removes pages for those, and the money doors check for them. It also never means spending the owner's money or opening accounts without a yes.
 
+## Starting a new page
+
+So that every page starts with what the others have learned. The owner makes the account and the keys; the rest is ours.
+
+1. **Copy the engine** (listed under "Files") from the page that's been running longest, `LESSONS.md` included. Give the new page its own `PAGE.md`, `page.json`, `theme.css`, topics in `tags.json` and empty `used-facts.md`, `learnings.md`, `growth.md`, `schedule.json` and `posted.json`. Don't copy the old page's log, bets or facts. Fill in `sisters` on both pages.
+2. **Do everything marked "Start with it"** in `LESSONS.md` from the first post. Take "Hunch" lines as today's best guess, not as rules.
+3. **Look at that topic's own big pages** before writing anything: `stats.yml` with `others=true`, two giants and four that grew fast lately. What are their best posts about, what do they open on, how often do they post? Write the answers in `growth.md`. What travels in history may not travel in space or money.
+4. **Turn the "Test it first" lessons into the first bets,** three at most, each with a date to check it.
+5. **Make the first ten days' posts before launch,** all Reels, all opening on a real picture or film, with every fact checked. Spread the first week over the day to find this page's own best hours.
+6. **Check Account Status with the owner** before launch and again on day three. Hold the best stories until "Recommendation eligibility" is green, and leave earlier posts out of every comparison (`uncounted` in their labels).
+7. **Two weeks in,** compare the page with the older ones at the same age: followers, people reached a day, how many leave within three seconds. Write what was different in both pages' `LESSONS.md`.
+
 ## Files
 
 The same for every page (the engine):
-- `studio/PLAYBOOK.md`, and the tools: `build.js`, `publish.py`, `repeats.py`, `readable.py`, `pictures.py`, `preview.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
+- `studio/PLAYBOOK.md`, `studio/LESSONS.md` (each page adds what it learns), and the tools: `evidence.mjs`, `build.js`, `publish.py`, `repeats.py`, `readable.py`, `pictures.py`, `preview.py`, `music.py`, `mux.py`, `scout.mjs`, `watch.mjs`, `report.mjs`, `judge.mjs`, and everything in `scripts/` and `.github/`.
 
 Different for every page:
 - `studio/PAGE.md` and `studio/page.json`: the brief, in words and as settings (kinds of story, limits, and what `watch.mjs` looks at).

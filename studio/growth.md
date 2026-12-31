@@ -9,6 +9,8 @@ The growth review's board (Job D in `PLAYBOOK.md`), every other day. Newest numb
 | 30 December 2026, 20:25 (first review) | 1 | about 143 (28th: 149, 29th: 136; the 27th was 253) | 80% | 2.6 s | about 1 | **Nobody's being shown them.** Reach is falling with the number of posts level, and since the 27th at 19:00 no post after 4pm has reached more than 10 people. |
 | 30 December 2026 | 1 | about 120 | 80% | 2.6 s | about 1 | People are shown it and leave. Then: too few chances. |
 
+*31 December, 08:15: the owner's Account Status is all green for being recommended, so nothing is limiting us. 30 December finished on 126, not the 38 of that evening: the 23:00 post reached 83 overnight. Wait a full day before judging a day.*
+
 ## Bets running (three at most)
 
 | Bet | Since | Check on | It's working if |
@@ -20,7 +22,7 @@ The growth review's board (Job D in `PLAYBOOK.md`), every other day. Newest numb
 ## Next moves, best first
 
 1. **The same videos on YouTube Shorts, then TikTok.** The most views we could add without asking more of Instagram. The owner has been asked to open the YouTube channel (30 December). Our own robot can post there.
-2. **If evenings stay dead, move 19:00 and 23:00 to the morning** (06:00 and 09:00). Look on 5 January: at least eight more evening posts will have had a day to settle.
+2. **If evenings stay dead, move 19:00 to the morning** (06:00 or 09:00). Leave 23:00 for now: two of our three best posts went out then. Look on 5 January: at least eight more evening posts will have had a day to settle.
 3. **A series people have to come back for.** One big story told over three days, each part ending on the question the next one answers. Good for "they watch but don't follow".
 4. **"What's wrong with this photo?" as a regular.** The picture is the puzzle. First one on 31 December, 23:00.
 5. **Follow a hit within a day.** When a post does three times our usual, its follow-up goes in the next free time, not within three days.
