@@ -27,7 +27,7 @@ What running these pages has taught us, shared by all of them. The owner's instr
 | Open on a genuine picture, never a plain card. | Pictures: 66% leave within 3 seconds and 4.2 s watched. Plain cards: 81% and 2.4 s. All 15 big history pages we looked at use real pictures. **The doubt:** the first five picture posts reached *fewer* people (6 against 24 for a typical post). To be settled on 14 January. | Hunch | Start with it | `publish.py` asks for a picture |
 | Don't start with a date. | "In 1504," lost 85%. | Hunch | Start with it | "The front slide" |
 | A guessing question on a plain card is our weakest opening. | 10 posts: typical reach 12 against 27, and 86% leave against 78%. They're also our shortest posts, so it could be either. | Hunch | Start with it: let the picture be the puzzle instead. | Job C |
-| One strange photograph, with the story in the caption, is what big pages live on. | 47 to 50 of the last 50 posts on two big history pages. Ours start on 2 January. | Hunch | Test it first, by looking at that topic's own big pages. | "One picture" in `PAGE.md` |
+| One strange photograph, with the story in the caption, is what big pages live on. | 47 to 50 of the last 50 posts on two big history pages, and 49 of 50 on a third (31 December). Ours start on 2 January. | Hunch | Test it first, by looking at that topic's own big pages. | "One picture" in `PAGE.md` |
 
 ## What people are shown, and when
 
@@ -35,7 +35,7 @@ What running these pages has taught us, shared by all of them. The owner's instr
 | --- | --- | --- | --- | --- |
 | Posts before 3pm reach more people, 08:00 most of all. | Typical reach 44 against 15. But our two best posts and the Dracula one went out at 19:00 and 23:00. | Hunch | Start with it, and spread the first week's posts over the day to find that page's own best hours. | `posts_a_day` |
 | **A post being skipped a lot hasn't stopped it being shown.** | Posts at 08:00 lose the most people (88%) and reach the most. So for now reach looks like a helping Instagram hands out, not a reward. | Hunch | Keep watching: if it holds, more tries matter more than better openings while a page is tiny. | Job D |
-| Famous people and things travel. | Best so far: Harry Potter's alchemist (101), 66 goals in one day (99), Dracula and Oscar Wilde (83), Liszt's fans (70). | Hunch | Start with it: something they already know, then the part they don't. | "Pick" |
+| Famous people and things travel. | Best so far: Harry Potter's alchemist (101), 66 goals in one day (99), Dracula and Oscar Wilde (87), Liszt's fans (70). | Hunch | Start with it: something they already know, then the part they don't. | "Pick" |
 | Ordinary life long ago, train crashes and small human quarrels travel. | The best posts on the big history pages. | Hunch | Only this page. Find that topic's own list first. | Job C |
 
 ## How we work

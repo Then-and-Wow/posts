@@ -289,5 +289,64 @@ module.exports = {
    openings: ['This film was supposed to be burned.', "Dracula's widow tried to kill this film.", 'A judge once sentenced a vampire film to death.', 'You were never meant to see this.'],
    caption: "Nosferatu, 1922. A court tried to wipe out every copy. 🧛\n\nThe studio never had permission to film Dracula, so it changed the names. Bram Stoker's widow, Florence, found out from an unsigned letter.\n\nThe film survived because copies were already abroad. And it gave us the idea that sunlight kills vampires.\n\nSend this to the friend who loves horror films.\n\nReal film from 1922. The voice is a computer's.\n\nSources: NPR; The Irish Times; History.com; EBSCO.\n\n#history #historyfacts #nosferatu #dracula #horrorfilms"
   }
+  ,
+  {
+   "slug": "shot-then-spoke",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "kind": "reel",
+   "opening": "still",
+   "story": "power",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "crime-scandal",
+   "format": "True story",
+   "test": "music:A",
+   "title": "True story: the man who was shot, then gave a speech",
+   "openings": [
+    "A 50-page speech stopped a bullet.",
+    "He was shot on the way to give a speech.",
+    "The bullet stayed in him for the rest of his life.",
+    "He opened his coat and showed the crowd the blood.",
+    "Being long-winded may have saved his life."
+   ],
+   "picture": {
+    "file": "roosevelt-handshakes.jpg",
+    "at": "50% 0%",
+    "down": 120,
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "shows": "Theodore Roosevelt on another day. Photographer and date unknown."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>This man was shot in the chest. Then he gave a&nbsp;speech.</h1>",
+     "intro"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">True story</div><h1>It was 1912. He wanted to be America's president&nbsp;again.</h1>",
+     "twist1"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">True story</div><h1>He talked for over an hour. Then he went to&nbsp;hospital.</h1>",
+     "twist2"
+    ],
+    [
+     6.8,
+     "<div class=\"kicker\">True story</div><h2>Fifty pages may have saved&nbsp;him.</h2><p class=\"big\">Theodore Roosevelt had his speech folded in his coat pocket. It slowed the bullet, which stayed in his chest for&nbsp;life.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19121
+   },
+   "caption": "He told the crowd he'd just been shot. Many didn't believe him, until he opened his coat.\n\nOn 14 October 1912, Theodore Roosevelt was leaving his hotel in Milwaukee, in the United States, when a man fired at him from close range. The bullet went through a metal glasses case and a thick speech, folded in his pocket, before it reached his chest. He insisted on speaking first. \"It takes more than that to kill a Bull Moose,\" he said, using his party's nickname.\n\nMost accounts say he spoke for about 80 or 90 minutes. Doctors decided it was safer to leave the bullet where it was. He lost the election three weeks later.\n\nWould you have gone on stage? 👇\n\nSources: Library of Congress; Smithsonian Magazine; History.com; Theodore Roosevelt Center.\n\n#history #theodoreroosevelt #truestory #ushistory #historyfacts"
+  }
  ]
 };

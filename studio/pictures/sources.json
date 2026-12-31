@@ -190,5 +190,21 @@
     "date": "1915-12",
     "by": "Unknown author Unknown author",
     "what": "A French acoustic aircraft locater near Paris in World War 1, 1915. Before radar was developed, air defense forces used acoustic horn devices like this to detect incoming enemy aircraft by listening for the sound of their engines. The horn "
+  },
+  "edison-myths": {
+    "title": "File:Edison and phonograph edit1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg",
+    "licence": "Public domain",
+    "date": "1878",
+    "by": "Levin C. Handy",
+    "what": "Same picture and licence record as told/oldest-film/films.json"
+  },
+  "kite-photo": {
+    "title": "File:San Francisco in ruin edit2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_in_ruin_edit2.jpg",
+    "licence": "Public domain",
+    "date": "1906",
+    "by": "George R. Lawrence",
+    "what": "Same picture and licence record as told/before-the-quake/films.json"
   }
 }

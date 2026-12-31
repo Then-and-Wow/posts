@@ -104,6 +104,15 @@ One line per fact. Check here before using any fact, and never repeat one.
 ## 7 January 2027, told story
 - Montparnasse, Paris, 22 October 1895: the Granville express (131 passengers) ran through the station wall; air brake; all passengers lived; Marie-Augustine Aguilard, minding her husband's newspaper stand, was killed; driver fined 50 francs, guard 25; a team of horses failed to move the engine; it was hardly damaged. (Sources disagree on speed, minutes late, number of horses and the spelling of her name.)
 
+## 8 January 2027, and week of 11 January 2027
+- Theodore Roosevelt was shot in Milwaukee on 14 October 1912 and gave his speech first; the 50 folded pages and a metal glasses case slowed the bullet, which stayed in him. (Length of the speech varies, 80 to 90 minutes in most accounts: say "over an hour".)
+- George R. Lawrence photographed San Francisco from kites, May 1906; camera 46 to 49 pounds; reportedly made $15,000. (The photo says 2,000 feet; a US Geological Survey page says about 1,000: don't state a height as fact.)
+- Dempsey v Firpo, New York, 14 September 1923: Firpo down seven times in round one, Dempsey knocked out of the ring, Dempsey won in round two; Bellows was ringside. (Seconds out of the ring, and the typewriter story, are disputed: leave both out.)
+- Shakespeare: the second-best bed in his will; baptised 26 April 1564, birthday not recorded; six accepted signatures, spelled differently.
+- Oscar Wilde lectured in St Joseph, Missouri, on 18 April 1882, two weeks after Jesse James was shot there (3 April); James's things were auctioned; Wilde's letter of 19 April on Americans and the criminal classes. (Only one source for the dustbin: use the door knocker.)
+- Mount Tambora, April 1815; snow in New York State, June 1816; the ghost-story challenge at Lake Geneva; Polidori's The Vampyre, 1819. (Deaths: at least 71,000 by most counts. How far the weather shaped the book is debated.)
+- Joseph Swan showed a light bulb in Newcastle, winter 1878 to 1879, before Edison's success of October 1879 (sources disagree on the day); Benz's patent, 29 January 1886; Ford's first car, June 1896; Newton said he saw an apple fall, with no record that it hit him.
+
 ## Reserve posts (any date)
 - George de Hevesy dissolved the gold Nobel medals of Max von Laue and James Franck in aqua regia in Copenhagen, April 1940; the gold was recovered and made into new medals.
 - The Cadaver Synod, January 897: Pope Stephen VI put the dead Pope Formosus on trial, with a deacon answering; Stephen was deposed, jailed and strangled within months; verdict cancelled later that year.
