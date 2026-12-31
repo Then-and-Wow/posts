@@ -105,6 +105,7 @@ One line per fact. Check here before using any fact, and never repeat one.
 
 ## 3 January 2027
 - The Olympic tug of war, 1900 to 1920: Liverpool police beat the Americans in London, July 1908; protest over their boots rejected; they offered to pull barefoot; City of London police won the final. (The photo is from Stockholm, 1912.)
+- Shepherds on stilts in the Landes, France: flat, boggy moor; watching the flock, knitting; ended as pine forest was planted in the 1800s. Sylvain Dornon walked from Paris to Moscow on stilts in 1891. (Distance varies by source: leave it out.)
 - Boulevard du Temple, Paris, Daguerre, about 1838: thought to be the first photograph of a person; anything moving vanished. (Exposure time varies, 4 to 20 minutes: say "minutes". The boot cleaning is a guess.)
 
 ## 4 to 6 January 2027, told stories

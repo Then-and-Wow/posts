@@ -1614,10 +1614,10 @@ module.exports = {
    story: 'origins', source: 'plan', hook: 'question', topic: 'everyday-life', format: 'Did you know?', test: 'music:A',
    title: 'Did you know? The shepherds who lived on stilts',
    openings: ['This family wore stilts to work.', 'In one part of France, everyone was three metres tall.', 'No, this isn\'t a circus.', 'Even children here went out on stilts.', 'These shepherds spent their days on stilts.'],
-   picture: { file: 'stilt-shepherds.jpg', at: '50% 0%', focus: [0.5, 0.35], shows: 'people on stilts in the Landes, France, early 1900s. Photographer and exact date unknown; from the Hallwyl Museum in Sweden.' },
+   picture: { file: 'stilt-shepherds.jpg', at: '50% 72%', up: 230, zoom: 0.05, focus: [0.5, 0.6], shows: 'people on stilts in the Landes, France, probably early 1900s. Photographer and date unknown; from the Hallwyl Museum in Sweden.' },
    frames: [
-    [3, `<div class="kicker">Did you know?</div><h1>This isn't a circus. Why are they on&nbsp;stilts?</h1>`, 'intro'],
-    [2.6, `<div class="kicker">Did you know?</div><h1>They're dressed as shepherds in south-west&nbsp;France.</h1>`, 'twist1'],
+    [3, `<div class="kicker">Did you know?</div><h1>This isn't a circus. Why the&nbsp;stilts?</h1>`, 'intro'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>They're dressed as shepherds in the south of&nbsp;France.</h1>`, 'twist1'],
     [2.6, `<div class="kicker">Did you know?</div><h1>The land there was flat and&nbsp;boggy.</h1>`, 'twist2'],
     [7, `<div class="kicker">Did you know?</div><h2>Stilts kept their feet&nbsp;dry.</h2><p class="big">From up there, a shepherd could watch his whole flock. Many passed the time by&nbsp;knitting.</p>`, 'explain'],
    ],

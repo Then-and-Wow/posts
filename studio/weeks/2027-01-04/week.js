@@ -25,55 +25,30 @@ module.exports = {
   },
   {
    "slug": "newton-forger",
-   "opening": "moving",
+   "opening": "still",
    "story": "rebels",
    "source": "plan",
-   "hook": "question",
+   "hook": "surprise",
    "topic": "crime-scandal",
    "date": "2027-01-04",
    "time": "19:00",
-   "format": "Guess first",
-   "title": "Guess first: the scientist who hunted forgers",
+   "format": "True story",
+   "title": "True story: the scientist who hunted forgers",
    "kind": "reel",
    "test": "music:A",
+   "picture": { "file": "newton-forger.jpg", "at": "50% 0%", "shows": "Isaac Newton in 1689, by Godfrey Kneller." },
    "frames": [
-    [
-     3,
-     "<div class=\"kicker\">Guess first</div><h1>Which famous scientist got a forger hanged?</h1><p class=\"big\">Answer in 3 seconds.</p>",
-     "q"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">3</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">2</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Which famous scientist got a forger hanged?</h3><div class=\"cd\">1</div>",
-     "count"
-    ],
-    [
-     5.5,
-     "<div class=\"kicker\">Answer</div><h1>Isaac Newton.</h1><p class=\"big\">He worked where England's coins were made, and hunted down forgers. His biggest catch was hanged in 1699.</p>",
-     "reveal"
-    ]
+    [3, "<div class=\"kicker\">True story</div><h1>Isaac Newton had a second job. It got a man&nbsp;hanged.</h1>", "intro"],
+    [2.8, "<div class=\"kicker\">True story</div><h1>After gravity, he went to work at England's&nbsp;mint.</h1>", "twist1"],
+    [2.4, "<div class=\"kicker\">True story</div><h1>Fake coins were&nbsp;everywhere.</h1>", "twist2"],
+    [6.4, "<div class=\"kicker\">True story</div><h2>So the great scientist hunted&nbsp;forgers.</h2><p class=\"big\">He questioned witnesses, informers and suspects himself. His biggest catch, William Chaloner, was hanged in&nbsp;1699.</p>", "explain"]
    ],
    "music": {
-    "kind": "guess",
+    "kind": "sametime",
     "seed": 12282
    },
-   "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nDid you guess it? Be honest 👇\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow",
-   "openings": [
-    "Isaac Newton had a second job. What was it?",
-    "A great scientist once sent a man to the gallows.",
-    "Gravity was only his day job.",
-    "Who hunted criminals when he wasn't doing maths?"
-   ]
+   "caption": "After gravity, Isaac Newton's next job was catching criminals. 🪙\n\nHe joined the Royal Mint in London in 1696, when fake coins were everywhere. He carried out more than 100 interviews with witnesses, informers and suspects, and built the case against William Chaloner, a master forger who was executed in March 1699.\n\nSend this to someone who only knows about the apple. 👇\n\nSources: American Physical Society; University of Oxford, Newton and the Mint; The Newton Project.\n\n#history #isaacnewton #truecrime #historyfacts #didyouknow",
+   "openings": ["Isaac Newton had a second job. What was it?", "A great scientist once sent a man to the gallows.", "Gravity was only his day job.", "Isaac Newton, criminal hunter.", "You know him for the apple. Forgers feared him."]
   },
   {
    "slug": "guess-first",
@@ -86,6 +61,8 @@ module.exports = {
    "format": "Guess first",
    "title": "Guess first: fax machine or telephone?",
    "kind": "reel",
+   "picture": { "file": "fax-or-phone.jpg", "at": "50% 0%", "shows": "Alexander Graham Bell opening the phone line from New York to Chicago, 1892. Photographer unknown." },
+   "openings": ["The fax is older than you think.", "Your office fax has a Victorian grandfather.", "Before phones, people could already send pictures.", "One of these is 33 years older than the other."],
    "frames": [
     [
      3,
@@ -122,55 +99,30 @@ module.exports = {
   },
   {
    "slug": "emu-war",
-   "opening": "moving",
+   "opening": "still",
    "story": "war",
    "source": "plan",
-   "hook": "question",
+   "hook": "surprise",
    "topic": "war-spies",
    "date": "2027-01-06",
    "time": "19:00",
-   "format": "Guess first",
-   "title": "Guess first: the war Australia lost",
+   "format": "True story",
+   "title": "True story: the war Australia lost",
    "kind": "reel",
+   "picture": { "file": "emu-war.jpg", "at": "50% 0%", "shows": "an emu, by John Gould, from The Birds of Australia, 1840s." },
    "frames": [
-    [
-     3,
-     "<div class=\"kicker\">Guess first</div><h1>Australia's army once lost a \"war\" to which animal?</h1><p class=\"big\">Answer in 3 seconds.</p>",
-     "q"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">3</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">2</div>",
-     "count"
-    ],
-    [
-     0.8,
-     "<div class=\"kicker\">Guess first</div><h3>Australia's army once lost a \"war\" to which animal?</h3><div class=\"cd\">1</div>",
-     "count"
-    ],
-    [
-     5.5,
-     "<div class=\"kicker\">Answer</div><h1 class=\"xl\">Emus.</h1><p class=\"big\">Soldiers came with machine guns to save the wheat. After a week, the army pulled out. Most emus were fine.</p>",
-     "reveal"
-    ]
+    [2.6, "<div class=\"kicker\">True story</div><h1>This bird once beat an&nbsp;army.</h1>", "intro"],
+    [2.8, "<div class=\"kicker\">True story</div><h1>In 1932, thousands of emus were wrecking Australia's&nbsp;wheat.</h1>", "twist1"],
+    [2.6, "<div class=\"kicker\">True story</div><h1>So the army came with machine&nbsp;guns.</h1>", "twist2"],
+    [6.6, "<div class=\"kicker\">True story</div><h2>The emus scattered.</h2><p class=\"big\">They were too fast and too spread out. After a week the soldiers were called back, and most emus were&nbsp;fine.</p>", "explain"]
    ],
    "music": {
-    "kind": "guess",
+    "kind": "sametime",
     "seed": 12272
    },
-   "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nDid you guess it? Send this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow",
+   "caption": "Australia once sent soldiers with machine guns to fight emus. The emus won. 🪶\n\nIn November 1932, thousands of emus were flattening wheat farms in Western Australia. The army sent Major G.P.W. Meredith with two Lewis guns and 10,000 rounds. The birds scattered, and he was called back within a week. A second try did better, but the emus stayed.\n\nSend this to an Australian. 👇\n\nSources: National Geographic; Scientific American; Australian Geographic.\n\n#history #australia #emuwar #historyfacts #didyouknow",
    "test": "music:A",
-   "openings": [
-    "In 1932, Australia's army lost a \"war\" to which animal?",
-    "Soldiers with machine guns once lost to an animal.",
-    "Which animal beat an army?",
-    "Australia declared war on an animal. It lost."
-   ]
+   "openings": ["In 1932, Australia's army lost a \"war\" to which animal?", "Soldiers with machine guns once lost to a bird.", "Which animal beat an army?", "Australia declared war on an animal. It lost.", "Never pick a fight with this bird."]
   },
   {
    "slug": "same-time",
