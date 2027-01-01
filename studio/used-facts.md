@@ -126,6 +126,8 @@ One line per fact. Check here before using any fact, and never repeat one.
 - (Posted 4 January) Hobble skirts, about 1910; New York's low-floor "hobble skirt car", spring 1912, door in the middle; other cities followed. (Step height varies, 6 to 10 inches, and the story that it was copied from a woman's tied skirt on a Wright brothers flight is disputed: leave both out.)
 - USS Recruit, wooden battleship in Union Square, New York, 1917 to 1920; about 40 crew; 25,000 recruits ("said to"); repainted in camouflage by women in 1918; taken apart for Coney Island and lost track of. (Some sources say it did get there: say "as far as anyone can tell".)
 
+- (Told story, 6 January) Annie Oakley: filmed by Edison's company 1 November 1894; August 1903, two Hearst papers in Chicago said she was jailed for stealing trousers to buy cocaine; it was a performer calling herself "Any Oakley"; 55 newspapers sued, 54 won or settled by 1910; Hearst's detective found nothing. (Sums vary, $20,000 to $27,500 from Hearst: don't give one. Frank Butler match and the Kaiser's cigarette not used.)
+
 ## 7 January 2027, told story
 - Montparnasse, Paris, 22 October 1895: the Granville express (131 passengers) ran through the station wall; air brake; all passengers lived; Marie-Augustine Aguilard, minding her husband's newspaper stand, was killed; driver fined 50 francs, guard 25; a team of horses failed to move the engine; it was hardly damaged. (Sources disagree on speed, minutes late, number of horses and the spelling of her name.)
 
