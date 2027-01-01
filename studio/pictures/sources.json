@@ -294,5 +294,53 @@
     "date": "1872 date QS:P571,+1872-00-00T00:00:00Z/9",
     "by": "Hans Thoma",
     "what": ""
+  },
+  "houdini-lincoln": {
+    "title": "File:Houdini and Lincoln.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Houdini_and_Lincoln.jpg",
+    "licence": "Public domain",
+    "date": "",
+    "by": "Harry Houdini",
+    "what": "Houdini and the ghost of Abraham Lincoln , c. 1920-1930."
+  },
+  "auto-polo": {
+    "title": "File:Auto polo from Library of Congress 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Auto_polo_from_Library_of_Congress_1.jpg",
+    "licence": "Public domain",
+    "date": "1910-01-01 00:00:00",
+    "by": "The Library of Congress",
+    "what": "Bain News Service,, publisher. Auto polo [between ca. 1910 and ca. 1915] 1 negative : glass ; 5 x 7 in. or smaller. Notes: Title from unverified data provided by the Bain News Service on the negatives or caption cards. Forms part of: George"
+  },
+  "pin-boys": {
+    "title": "File:Pinboys nclc.04636.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pinboys_nclc.04636.jpg",
+    "licence": "Public domain",
+    "date": "1910-04",
+    "by": "Lewis Wickes Hine, 1874-1940, photographer.",
+    "what": "1:00 A.M. Pin boys working in Subway Bowling Alleys, 65 South St., B'klyn, N.Y. every night. 3 smaller boys were kept out of the photo by Boss. Location: New York--Brooklyn, New York (State)."
+  },
+  "jiu-jitsu-suffragette": {
+    "title": "File:Suffragette-that-knew-jiujitsu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Suffragette-that-knew-jiujitsu.jpg",
+    "licence": "Public domain",
+    "date": "1910-06-06",
+    "by": "Arthur Wallis Mills",
+    "what": "The Suffragette that Knew Jiu-Jitsu. The Arrest. ( Edith Margaret Garrud )"
+  },
+  "ice-girls": {
+    "title": "File:Girls deliver ice. Heavy work that formerly belonged to men only is being done by girls. The ice girls are delivering... - NARA - 533758.tif",
+    "page": "https://commons.wikimedia.org/wiki/File:Girls_deliver_ice._Heavy_work_that_formerly_belonged_to_men_only_is_being_done_by_girls._The_ice_girls_are_delivering..._-_NARA_-_533758.tif",
+    "licence": "Public domain",
+    "date": "16 September 1918 date QS:P571,+1918-09-16T00:00:00Z/11",
+    "by": "International Film Service, Photographer ( NARA record: 544230 )",
+    "what": ""
+  },
+  "mona-lisa-gap": {
+    "title": "File:Mona Lisa stolen-1911.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg",
+    "licence": "Public domain",
+    "date": "1911-08",
+    "by": "Unknown author Unknown author",
+    "what": "The Mona Lisa 's vacant place in the Salon Carré, Louvre Museum , after having been stolen in 1911. Above the vacant wall space is Veronese 's The Feast at the House of Simon (now in the Museum of Château de Versailles), on one side, Titian"
   }
 }

@@ -1656,6 +1656,64 @@ module.exports = {
    ],
    music: { kind: 'guess', seed: 18381 },
    caption: "Look at the bottom left, on the corner of the pavement. That's thought to be the first person ever caught in a photograph. 📸\n\nLouis Daguerre pointed his camera out of a window in Paris in about 1838. The street was full of carriages and people walking. But his plate needed several minutes of light, so everything that moved left no mark. One man stayed in the same place long enough to show up. It looks as if someone is cleaning his boots, though nobody can be certain.\n\nWe still don't know his name. He almost certainly never knew either.\n\nDid you find him? Send it to someone with sharp eyes. 👇\n\nSources: History.com; Artnet News; PetaPixel.\n\n#history #paris #photography #oldphotos #firstphoto",
+  },
+  {
+   "slug": "mona-lisa-gap",
+   "date": "2027-01-03",
+   "time": "23:00",
+   "kind": "reel",
+   "opening": "still",
+   "story": "fame",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "art-culture",
+   "format": "True story",
+   "test": "music:A",
+   "title": "True story: the empty space everyone went to see",
+   "openings": [
+    "The most famous gap in any museum.",
+    "They came to look at nothing.",
+    "Something is missing from this wall.",
+    "How do you not notice this is gone?",
+    "A museum was busiest when its painting was missing."
+   ],
+   "picture": {
+    "file": "mona-lisa-gap.jpg",
+    "at": "50% 100%",
+    "zoom": 0.15,
+    "focus": [
+     0.5,
+     0.8
+    ],
+    "shows": "the gap on the wall of the Louvre, Paris, August 1911. Photographer unknown."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>Thousands went to a Paris museum to see this&nbsp;gap.</h1>",
+     "intro"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>A painting had just been&nbsp;stolen.</h1>",
+     "twist1"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">True story</div><h1>It took more than a day for anyone to&nbsp;notice.</h1>",
+     "twist2"
+    ],
+    [
+     7,
+     "<div class=\"kicker\">True story</div><h2>It was the Mona&nbsp;Lisa.</h2><p class=\"big\">A man who'd worked there took it in 1911. He hid it for two years, and it became more famous than&nbsp;ever.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19110
+   },
+   "caption": "She drew a crowd without even being there. 🖼️\n\nOn 21 August 1911, the Mona Lisa vanished from the Louvre in Paris. It was more than a day before a visiting artist asked where she was. When the museum opened again, people poured in to stare at the bare wall and its hooks. The writer Franz Kafka was one of them.\n\nThe thief was Vincenzo Peruggia, an Italian who had worked at the museum. Police even interviewed him. He kept the painting hidden until December 1913, when he was caught trying to hand it to an art dealer in Florence.\n\nThe story was in newspapers around the world, and it helped make her the most famous painting on Earth.\n\nSend this to someone who never notices anything. 👇\n\nSources: Smithsonian Magazine; History.com; NPR.\n\n#history #monalisa #paris #arthistory #truestory"
   }
  ]
 };

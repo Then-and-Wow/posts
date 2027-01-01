@@ -107,6 +107,13 @@ One line per fact. Check here before using any fact, and never repeat one.
 - The Olympic tug of war, 1900 to 1920: Liverpool police beat the Americans in London, July 1908; protest over their boots rejected; they offered to pull barefoot; City of London police won the final. (The photo is from Stockholm, 1912.)
 - Shepherds on stilts in the Landes, France: flat, boggy moor; watching the flock, knitting; ended as pine forest was planted in the 1800s. Sylvain Dornon walked from Paris to Moscow on stilts in 1891. (Distance varies by source: leave it out.)
 - Boulevard du Temple, Paris, Daguerre, about 1838: thought to be the first photograph of a person; anything moving vanished. (Exposure time varies, 4 to 20 minutes: say "minutes". The boot cleaning is a guess.)
+- The Mona Lisa was stolen from the Louvre on 21 August 1911; more than a day before anyone noticed; crowds, Kafka among them, came to see the empty wall; Vincenzo Peruggia, who had worked there, was caught in Florence in December 1913. (Sentence and time served vary widely: don't give them.)
+
+## 4 January 2027, extra posts
+- (One picture) Auto polo: Ralph Hankinson, Ford dealer in Kansas, about 1912; driver and mallet man; 1,564 broken wheels, 538 burst tyres and six cars lost in 1924 ("said to"). (Sources disagree on Topeka or Kansas City, and a version existed in Boston in 1902: say "made it popular", not "invented".)
+- Pin boys, Brooklyn, April 1910, Lewis Hine: 1am, three smaller boys "kept out of the photo by Boss"; automatic pinsetter shown 1946, common in the 1950s.
+- Edith Garrud, about 4 ft 11, taught suffragettes jiu-jitsu; about 30 bodyguards for Emmeline Pankhurst from 1913 (sources say 25 to 30); Glasgow, March 1914; Punch cartoon 1910.
+- Girls delivering ice, United States, September 1918 (National Archives; some sites say Texas, the archive gives no place: leave it out). Iceboxes; window cards for 25 to 100 pounds.
 
 ## 4 to 6 January 2027, told stories
 - (Told story) A Trip Down Market Street, San Francisco, Miles Brothers, 1906: the Library of Congress dates it to 14 April 1906 and says the negative left for New York by train on 17 April (some researchers think late March: always say who dates it). The same few cars circle the camera, number plate 4867 again and again, probably staged. Earthquake 18 April, 5:12 am, about 3,000 killed, 225,000 of 400,000 homeless. The Ferry Building's tower survived and is still there.
@@ -136,3 +143,4 @@ One line per fact. Check here before using any fact, and never repeat one.
 - The Tesla photo with lightning in Colorado Springs (Dickenson Alley, about 1899) is a double exposure; Tesla said so in his notes; he signed a copy to Sir William Crookes, June 1901. (Sources disagree on which shot came first: don't say.)
 - (One picture, 2 January) Stockholm's telephone tower: put up in 1887, about 5,000 lines (some say 5,500), wires buried by 1913, weakened by a fire, pulled down 1953.
 - (One picture, 3 January) Walter Rothschild trained zebras and drove three of them and a pony to Buckingham Palace (sources disagree on the year, 1894 to 1898, and the number, so the post gives no year); rode a giant tortoise; his collection became the museum at Tring.
+- Houdini's fake photo with Abraham Lincoln's ghost, 1920s, to show how spirit photographs were faked; Scientific American's committee; spoke to Congress in 1926. (Not before 15 January: too like the Tesla trick photo.)

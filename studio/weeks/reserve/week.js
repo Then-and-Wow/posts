@@ -349,6 +349,65 @@ module.exports = {
     "seed": 18911
    },
    "caption": "One basket. In the whole game. 🏀\n\nIn December 1891, James Naismith had to find an indoor game for a restless class in Springfield, Massachusetts. He split 18 students into two teams of nine and gave them a football to throw. A student called William Chase scored the only point, reportedly from about 25 feet away.\n\nThe baskets still had their bottoms, so the ball stayed in. Some accounts say a man with a ladder got it out, others that someone waited on the balcony. It was years before nets were left open.\n\nSend this to someone who'd still have missed. 👇\n\nSources: FIBA; National Geographic; Smithsonian Magazine; History.com.\n\n#history #basketball #nba #sporthistory #historyfacts"
+  },
+  {
+   "slug": "houdini-lincoln",
+   "date": "reserve",
+   "time": "23:00",
+   "kind": "reel",
+   "opening": "still",
+   "story": "fame",
+   "source": "plan",
+   "hook": "question",
+   "topic": "hoaxes",
+   "format": "True story",
+   "test": "music:A",
+   "title": "True story: Houdini and Lincoln's ghost",
+   "openings": [
+    "Lincoln's ghost sat down with Houdini.",
+    "Houdini met a dead president.",
+    "This ghost photo fooled nobody. That was the point.",
+    "The magician who hated fake magic.",
+    "Could you spot a fake ghost?"
+   ],
+   "picture": {
+    "file": "houdini-lincoln.jpg",
+    "at": "50% 0%",
+    "down": 200, "zoom": 0.05,
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "shows": "Harry Houdini and the \"ghost\" of Abraham Lincoln, made for Houdini in the 1920s. Library of Congress."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>Houdini faked this photo with Lincoln's ghost.&nbsp;Why?</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>In the 1920s, some people paid to contact the&nbsp;dead.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">True story</div><h1>Some were sold photos of&nbsp;ghosts.</h1>",
+     "twist2"
+    ],
+    [
+     7,
+     "<div class=\"kicker\">True story</div><h2>He wanted to show how easy it&nbsp;was.</h2><p class=\"big\">Houdini, the famous escape artist, put two shots on one picture. He spent his last years exposing fake&nbsp;mediums.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19220
+   },
+   "caption": "Abraham Lincoln had been dead for nine years when Houdini was born. 👻\n\nHarry Houdini was the most famous escape artist in the world. He knew a trick when he saw one, and it made him angry to see people who'd lost someone pay for fake messages from the dead. So he had this picture made, to show how simply a \"spirit photograph\" could be faked.\n\nHe sat on a Scientific American committee that tested mediums, people who said they could speak to the dead. He published a booklet explaining one woman's tricks. In 1926 he even spoke to America's Congress, in support of a law against paid fortune-telling in the capital.\n\nHe died that Halloween.\n\nSend this to the friend who believes every ghost story. 👇\n\nSources: Library of Congress; National Geographic; Smithsonian Magazine; PBS.\n\n#history #houdini #abrahamlincoln #ghosts #truestory",
+   "note": "Not before 15 January 2027: the Tesla trick photo (31 December) is the same kind of story. Facts checked 1 January 2027."
   }
  ]
 };

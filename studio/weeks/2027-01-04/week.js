@@ -277,6 +277,226 @@ module.exports = {
     "seed": 19121
    },
    "caption": "He told the crowd he'd just been shot. Many didn't believe him, until he opened his coat.\n\nOn 14 October 1912, Theodore Roosevelt was leaving his hotel in Milwaukee, in the United States, when a man fired at him from close range. The bullet went through a metal glasses case and a thick speech, folded in his pocket, before it reached his chest. He insisted on speaking first. \"It takes more than that to kill a Bull Moose,\" he said, using his party's nickname.\n\nMost accounts say he spoke for about 80 or 90 minutes. Doctors decided it was safer to leave the bullet where it was. He lost the election three weeks later.\n\nWould you have gone on stage? 👇\n\nSources: Library of Congress; Smithsonian Magazine; History.com; Theodore Roosevelt Center.\n\n#history #theodoreroosevelt #truestory #ushistory #historyfacts"
+  },
+  {
+   "slug": "auto-polo",
+   "date": "2027-01-04",
+   "time": "10:00",
+   "kind": "reel",
+   "opening": "still",
+   "story": "power",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "sport",
+   "format": "One picture",
+   "test": "music:A",
+   "title": "One picture: polo, but with cars",
+   "openings": [
+    "Yes, he fell out of the car.",
+    "This was a real sport.",
+    "Horses were too safe, apparently.",
+    "No roof, no doors, no seat belts."
+   ],
+   "picture": {
+    "file": "auto-polo.jpg",
+    "at": "60% 50%",
+    "wide": 926,
+    "zoom": 0.02,
+    "shows": "auto polo in the United States, between about 1910 and 1915. Photographer unknown; Bain News Service, Library of Congress."
+   },
+   "frames": [
+    [
+     2.6,
+     "<div class=\"kicker\">America, about 1912</div><h1>Somebody decided polo should be played in&nbsp;cars.</h1>",
+     "intro"
+    ],
+    [
+     4.4,
+     "<div class=\"kicker\">America, about 1912</div><h1>Somebody decided polo should be played in&nbsp;cars.</h1>",
+     "twist1"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19121
+   },
+   "caption": "That man was in the car a moment ago. 🚗💥\n\nThis is auto polo: polo, but with cars instead of horses. Each car had a driver and a man with a mallet, who leaned out to hit the ball. There were usually no doors, roof or windscreen.\n\nA Ford dealer from Kansas, Ralph Hankinson, made it popular around 1912, as a way to sell cars. A match that July was reportedly watched by 5,000 people. Before long it was being played in big cities too.\n\nThe cars had a hard time. In 1924 alone, his teams are said to have got through 1,564 broken wheels, 538 burst tyres and six whole cars.\n\nWould you rather drive, or hold the mallet? 👇\n\nSources: Guinness World Records; The Public Domain Review; Library of Congress.\n\n#history #cars #polo #oldphotos #sporthistory",
+   "one": true,
+   "why": "third One picture Reel: an action photo that needs no explaining, a man in mid-air between two crashing cars"
+  },
+  {
+   "slug": "pin-boys",
+   "date": "2027-01-04",
+   "time": "12:00",
+   "kind": "reel",
+   "opening": "still",
+   "story": "origins",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "everyday-life",
+   "format": "Did you know?",
+   "test": "music:A",
+   "title": "Did you know? The boys who were the bowling machine",
+   "openings": [
+    "Who picked up the pins before machines?",
+    "Bowling alleys used to run on boys.",
+    "These boys should be in bed.",
+    "Look at the clock. Then look at their ages.",
+    "The boss hid three boys from this photo."
+   ],
+   "picture": {
+    "file": "pin-boys.jpg",
+    "at": "50% 0%",
+    "zoom": 0.12,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "shows": "boys setting up pins in a bowling alley in Brooklyn, New York, by Lewis Hine, April 1910."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Did you know?</div><h1>It's 1am. These boys are the bowling&nbsp;machine.</h1>",
+     "intro"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">Did you know?</div><h1>Every time the pins fell, they stood them up&nbsp;again.</h1>",
+     "twist1"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">Did you know?</div><h1>Their boss kept three smaller boys out of the&nbsp;photo.</h1>",
+     "twist2"
+    ],
+    [
+     7,
+     "<div class=\"kicker\">Did you know?</div><h2>Photos like this helped change the&nbsp;law.</h2><p class=\"big\">Lewis Hine took it in New York in 1910, to show America its working children. Machines took over in the&nbsp;1950s.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19101
+   },
+   "caption": "He wrote the time on the photo, because that was the point. 🎳\n\nBefore machines, every bowling alley needed \"pin boys\". They cleared the fallen pins, stood them up again and sent the ball back.\n\nLewis Hine was a teacher who became a photographer for a group trying to end child labour in America. His note for this one says the boys worked there at 1am every night, and that three smaller ones were \"kept out of the photo by Boss\". He took pictures in mines, mills and factories too, and they helped win new laws to protect children.\n\nA machine that set up the pins by itself was shown to the public in 1946, and caught on in the 1950s.\n\nWhat was your first job? 👇\n\nSources: Library of Congress; New York Public Library; Smithsonian; History.com.\n\n#history #bowling #newyork #oldphotos #historyfacts"
+  },
+  {
+   "slug": "jiu-jitsu-suffragette",
+   "date": "2027-01-04",
+   "time": "14:00",
+   "kind": "reel",
+   "opening": "still",
+   "story": "rebels",
+   "source": "plan",
+   "hook": "question",
+   "topic": "protest-rights",
+   "format": "True story",
+   "test": "music:A",
+   "title": "True story: the suffragette who knew jiu-jitsu",
+   "openings": [
+    "Don't try to arrest this woman.",
+    "She was under five feet tall. Policemen feared her.",
+    "The suffragettes had secret bodyguards.",
+    "A whole police force against one small woman.",
+    "They learned martial arts to win the vote."
+   ],
+   "picture": {
+    "file": "jiu-jitsu-suffragette.jpg",
+    "at": "62% 0%",
+    "down": 200, "zoom": 0.05,
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "shows": "\"The Suffragette that Knew Jiu-Jitsu\", a cartoon by Arthur Wallis Mills in the British magazine Punch, 1910."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">True story</div><h1>Why are these policemen scared of one&nbsp;woman?</h1>",
+     "intro"
+    ],
+    [
+     2.8,
+     "<div class=\"kicker\">True story</div><h1>She's a suffragette, fighting for women's right to&nbsp;vote.</h1>",
+     "twist1"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">True story</div><h1>And she knows jiu-jitsu, a Japanese martial&nbsp;art.</h1>",
+     "twist2"
+    ],
+    [
+     7,
+     "<div class=\"kicker\">True story</div><h2>The cartoon was a joke. The teacher was&nbsp;real.</h2><p class=\"big\">Edith Garrud was under five feet tall. She taught British suffragettes to fight, and trained their leader's secret&nbsp;bodyguards.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19102
+   },
+   "caption": "She was about 4 ft 11 (150 cm), and you wouldn't want to grab her arm. 🥋\n\nEdith Garrud ran a jiu-jitsu school in London with her husband. Suffragettes were being handled roughly at protests, so she taught them to defend themselves. This cartoon made fun of the idea in 1910.\n\nThen it got serious. By 1913 the police kept arresting Emmeline Pankhurst, the movement's leader, again and again. So a group of about 30 women became her bodyguards. Garrud trained them in secret places, and they hid wooden clubs under their dresses. In Glasgow in March 1914, they fought police on stage in front of a full hall.\n\nGarrud lived to be 99.\n\nSend this to the friend you'd want on your side. 👇\n\nSources: Oxford University Press (Journal of Victorian Culture); National Library of Scotland; Londonist; Mental Floss.\n\n#history #suffragettes #jiujitsu #womenshistory #truestory"
+  },
+  {
+   "slug": "ice-girls",
+   "date": "2027-01-04",
+   "time": "16:00",
+   "kind": "reel",
+   "opening": "still",
+   "story": "war",
+   "source": "plan",
+   "hook": "surprise",
+   "topic": "everyday-life",
+   "format": "Did you know?",
+   "test": "music:A",
+   "title": "Did you know? The girls who delivered the cold",
+   "openings": [
+    "These girls are delivering a fridge, sort of.",
+    "How did people keep milk cold in 1918?",
+    "This was a man's job until the war.",
+    "Your great-grandmother had ice delivered.",
+    "Imagine carrying this up the stairs."
+   ],
+   "picture": {
+    "file": "ice-girls.jpg",
+    "at": "52% 0%",
+    "down": 200, "zoom": 0.05,
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "shows": "girls delivering ice in the United States, 16 September 1918. International Film Service; US National Archives."
+   },
+   "frames": [
+    [
+     3,
+     "<div class=\"kicker\">Did you know?</div><h1>Before fridges, these girls brought the&nbsp;cold.</h1>",
+     "intro"
+    ],
+    [
+     2.6,
+     "<div class=\"kicker\">Did you know?</div><h1>Ice came to your door in blocks, by&nbsp;cart.</h1>",
+     "twist1"
+    ],
+    [
+     2.4,
+     "<div class=\"kicker\">Did you know?</div><h1>In America, this was a man's&nbsp;job.</h1>",
+     "twist2"
+    ],
+    [
+     7,
+     "<div class=\"kicker\">Did you know?</div><h2>Then the men went to&nbsp;war.</h2><p class=\"big\">So by 1918, girls were stepping&nbsp;in. At home, the ice went into an icebox, a cupboard that kept food&nbsp;cool.</p>",
+     "explain"
+    ]
+   ],
+   "music": {
+    "kind": "sametime",
+    "seed": 19180
+   },
+   "caption": "Imagine doing this all day, in September, in dungarees. 🧊\n\nMost homes had no electric fridge yet. They had an icebox: a cupboard with a space for a big block of ice. As it melted, somebody had to bring another.\n\nIn many American towns, families put a card in the window to say how much they wanted, often from 25 to 100 pounds (11 to 45 kg).\n\nIt was seen as men's work. Then America joined the First World War. The note kept with this photo says the job needed \"brawn\" as well as the \"patriotic ambition to help\".\n\nWhat would you miss most without a fridge? 👇\n\nSources: US National Archives; US National Park Service; La Crosse County Historical Society; PhillyHistory.\n\n#history #ww1 #womenshistory #oldphotos #everydaylife"
   }
  ]
 };
