@@ -306,8 +306,10 @@
     "music": "ours"
   },
   "2027-01-01-roosevelt-handshakes": {
-    "status": "publishing",
-    "at": "2027-01-01T08:00:19.467Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-01T08:00:59.970Z",
+    "media_id": "18187123957431877",
+    "permalink": "https://www.instagram.com/reel/DhpUsbcBi5E/",
+    "music": "trending"
   }
 }
