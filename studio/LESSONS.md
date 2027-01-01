@@ -24,7 +24,7 @@ What running these pages has taught us, shared by all of them. The owner's instr
 
 | Lesson | How we know | How sure | On a new page | Where it's built in |
 | --- | --- | --- | --- | --- |
-| Open on a genuine picture, never a plain card. | Pictures (7): 51% leave within 3 seconds and 5.3 s watched. Plain cards (23): 82% and 2.4 s. All 15 big history pages we looked at use real pictures. **The doubt:** a typical picture post has reached *fewer* people (6 against 24), though the best post so far is one. To be settled on 14 January. | Hunch | Start with it | `publish.py` asks for a picture |
+| Open on a genuine picture, never a plain card. | Pictures (10): 57% leave within 3 seconds and 5.2 s watched. Plain cards (23): 82% and 2.4 s. Fewer leaving is now *Strong* (luck does it 1 time in 100). Reach is level (21 against 24), so the earlier worry that pictures reach fewer people has gone. All 15 big history pages we looked at use real pictures. Reach to be settled on 14 January. | Strong for stopping people, hunch for reach | Start with it | `publish.py` asks for a picture |
 | Don't start with a date. | "In 1504," lost 85%. | Hunch | Start with it | "The front slide" |
 | A guessing question on a plain card is our weakest opening. | 10 posts: typical reach 12 against 27, and 86% leave against 78%. They're also our shortest posts, so it could be either. | Hunch | Start with it: let the picture be the puzzle instead. | Job C |
 | One strange photograph, with the story in the caption, is what big pages live on. | 47 to 50 of the last 50 posts on two big history pages, and 49 of 50 on a third (31 December). Ours start on 2 January. | Hunch | Test it first, by looking at that topic's own big pages. | "One picture" in `PAGE.md` |
