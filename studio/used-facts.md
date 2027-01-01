@@ -123,6 +123,7 @@ One line per fact. Check here before using any fact, and never repeat one.
 ## 5 and 6 January 2027, extra posts
 - (One picture) The Statue of Liberty's arm and torch on show at the Philadelphia exhibition, 1876, then in Madison Square, New York, until 1882; 50 cents to climb a ladder inside; statue unveiled 28 October 1886. (Sources disagree on when in 1876 it arrived, and whether it reached Madison Square in 1876 or 1877: leave both out.)
 - Ford's five-dollar day, 5 January 1914: eight hours, up from a little over two dollars for nine; crowds pushed back with fire hoses in freezing weather; the Sociological Department visited homes, checked savings and school attendance, expected English; mostly gone by 1921. (Crowd sizes vary: don't give one.)
+- (Posted 4 January) Hobble skirts, about 1910; New York's low-floor "hobble skirt car", spring 1912, door in the middle; other cities followed. (Step height varies, 6 to 10 inches, and the story that it was copied from a woman's tied skirt on a Wright brothers flight is disputed: leave both out.)
 - USS Recruit, wooden battleship in Union Square, New York, 1917 to 1920; about 40 crew; 25,000 recruits ("said to"); repainted in camouflage by women in 1918; taken apart for Coney Island and lost track of. (Some sources say it did get there: say "as far as anyone can tell".)
 
 ## 7 January 2027, told story

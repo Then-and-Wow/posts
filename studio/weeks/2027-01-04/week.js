@@ -326,17 +326,17 @@ module.exports = {
   },
   {
    "slug": "pin-boys",
-   "date": "2027-01-04",
-   "time": "12:00",
+   "date": "2027-01-05",
+   "time": "14:00",
    "kind": "reel",
    "opening": "still",
    "story": "origins",
    "source": "plan",
    "hook": "surprise",
    "topic": "everyday-life",
-   "format": "Did you know?",
+   "format": "True story",
    "test": "music:A",
-   "title": "Did you know? The boys who were the bowling machine",
+   "title": "True story: the boys who were the bowling machine",
    "openings": [
     "Who picked up the pins before machines?",
     "Bowling alleys used to run on boys.",
@@ -357,22 +357,22 @@ module.exports = {
    "frames": [
     [
      3,
-     "<div class=\"kicker\">Did you know?</div><h1>It's 1am. These boys are the bowling&nbsp;machine.</h1>",
+     "<div class=\"kicker\">True story</div><h1>It's 1am. These boys are the bowling&nbsp;machine.</h1>",
      "intro"
     ],
     [
      2.8,
-     "<div class=\"kicker\">Did you know?</div><h1>Every time the pins fell, they stood them up&nbsp;again.</h1>",
+     "<div class=\"kicker\">True story</div><h1>Every time the pins fell, they stood them up&nbsp;again.</h1>",
      "twist1"
     ],
     [
      2.8,
-     "<div class=\"kicker\">Did you know?</div><h1>Their boss kept three smaller boys out of the&nbsp;photo.</h1>",
+     "<div class=\"kicker\">True story</div><h1>Their boss kept three smaller boys out of the&nbsp;photo.</h1>",
      "twist2"
     ],
     [
      7,
-     "<div class=\"kicker\">Did you know?</div><h2>Photos like this helped change the&nbsp;law.</h2><p class=\"big\">Lewis Hine took it in New York in 1910, to show America its working children. Machines took over in the&nbsp;1950s.</p>",
+     "<div class=\"kicker\">True story</div><h2>Photos like this helped change the&nbsp;law.</h2><p class=\"big\">Lewis Hine took it in New York in 1910, to show America its working children. Machines took over in the&nbsp;1950s.</p>",
      "explain"
     ]
    ],
@@ -530,17 +530,17 @@ module.exports = {
    caption: "Double pay, but the boss gets to look round your house. Would you take it? 🏭\n\nOn 5 January 1914, Henry Ford's car company said it would pay workers five dollars a day, for eight hours. Most had been getting a little over two dollars for nine. Huge crowds turned up in the freezing cold, hoping for a job, and were pushed back with fire hoses.\n\nBut the extra money was called a share of the profits, and you had to earn it at home too. Ford set up a \"Sociological Department\". Its investigators visited without warning, looked at how clean the house was, and checked savings and school attendance. Workers who didn't speak English were expected to learn.\n\nThe department was mostly gone by 1921.\n\nWould you say yes? 👇\n\nSources: The Henry Ford museum; EBSCO; NPR.\n\n#history #ford #work #payrise #historyfacts",
   },
   {
-   slug: 'hobble-skirt', date: '2027-01-05', time: '14:00', kind: 'reel', opening: 'still',
-   story: 'fame', source: 'plan', hook: 'surprise', topic: 'everyday-life', format: 'True story', test: 'music:A',
-   why: 'ordinary life long ago, with a picture that is funny before you read a word',
-   title: 'True story: the streetcar made for a skirt',
+   slug: 'hobble-skirt', date: '2027-01-04', time: '12:00', kind: 'reel', opening: 'still',
+   story: 'fame', source: 'proven', hook: 'surprise', topic: 'everyday-life', format: 'Did you know?', test: 'music:A',
+   why: 'follow-up to the swimsuit police (105 people in under two hours): what women wore, and the fuss it caused, one step stranger',
+   title: 'Did you know? The streetcar made for a skirt',
    openings: ['This skirt was so tight that women could hardly walk.', 'Fashion once beat public transport.', 'The speed-limit skirt was real.', "She can't climb a step in that.", 'Nobody could run for a bus in this.'],
-   picture: { file: 'hobble-skirt.jpg', at: '60% 0%', focus: [0.65, 0.45], shows: 'a joke postcard about the hobble skirt, about 1911. Maker unknown.' },
+   picture: { file: 'hobble-skirt.jpg', at: '50% 0%', wide: 1000, zoom: 0.02, focus: [0.65, 0.5], shows: 'a joke postcard about the hobble skirt, about 1911. Maker unknown.' },
    frames: [
-    [3, `<div class="kicker">True story</div><h1>Skirts got so tight, New York got a special&nbsp;streetcar.</h1>`, 'intro'],
-    [2.8, `<div class="kicker">True story</div><h1>It was called the hobble skirt. You could only&nbsp;shuffle.</h1>`, 'twist1'],
-    [2.8, `<div class="kicker">True story</div><h1>And getting on a streetcar meant a big step&nbsp;up.</h1>`, 'twist2'],
-    [7, `<div class="kicker">True story</div><h2>So in 1912, the city got a car with a low&nbsp;floor.</h2><p class="big">People called it the hobble skirt car. Soon after, the skirt went out of&nbsp;fashion.</p>`, 'explain'],
+    [3, `<div class="kicker">Did you know?</div><h1>Skirts got so tight, New&nbsp;York got a special&nbsp;streetcar.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>It was called the hobble skirt. You could only&nbsp;shuffle.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>And getting on a streetcar meant a big step&nbsp;up.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>So in 1912, the city got a car with a low&nbsp;floor.</h2><p class="big">People called it the hobble skirt car. Soon after, the skirt went out of&nbsp;fashion.</p>`, 'explain'],
    ],
    music: { kind: 'sametime', seed: 19120 },
    caption: "The joke on this postcard calls it \"the speed-limit skirt\". 👗🚋\n\nAround 1910, a new fashion from Paris reached America: a skirt so narrow below the knee that women could only take tiny steps. It was called the hobble skirt, probably after the rope that stopped horses wandering off.\n\nStreetcars (trams) were a problem. You had to climb up into them from the road. So in spring 1912, New York tried a new kind, with a wide door in the middle and a floor close to the ground. Newspapers called it the hobble skirt car, and other cities soon tried their own.\n\nLow floors were easier for everybody, not only for women in tight skirts.\n\nWhat's the least practical thing you've ever worn? 👇\n\nSources: Spacing magazine; The Bowery Boys; EBSCO.\n\n#history #fashionhistory #newyork #1910s #oldphotos",
@@ -560,6 +560,15 @@ module.exports = {
    ],
    music: { kind: 'sametime', seed: 19170 },
    caption: "It had guns, a mast and a crew. It just didn't have any sea. ⚓\n\nIn 1917, America had joined the First World War and the navy needed sailors. So it built USS Recruit in Union Square, in the middle of New York. Everything you can see is wood, guns included. About 40 sailors worked on it, and visitors could look round.\n\nIn 1918, a group of women repainted it in wild, bright camouflage.\n\nIt stayed until 1920. Then it was taken apart, to be rebuilt at the Coney Island funfair. As far as anyone can tell, it never was, and nobody is sure where it went.\n\nSend this to someone who'd walk right past it. 👇\n\nSources: US Naval Institute; The Mariners' Museum; Library of Congress.\n\n#history #newyork #ww1 #navy #oldphotos",
+  }
+  ,
+  {
+   ...told('famous-shot', 'bm_george'),
+   slug: 'famous-shot', date: '2027-01-06', time: '08:00', story: 'fame', source: 'plan', hook: 'surprise', topic: 'crime-scandal',
+   why: 'famous names have done best so far, and this is a human quarrel told over film of the real woman',
+   title: 'Told story: the sharpshooter who sued 55 newspapers', cover: 'She sued 55 newspapers',
+   openings: ['This woman sued 55 newspapers.', 'Never print a lie about a woman who never misses.', 'The newspapers picked the wrong woman.', 'She read in the paper that she was in jail.'],
+   caption: "Annie Oakley hit almost everything she aimed at. Including the newspapers. 🎯\n\nIn August 1903, two Chicago papers owned by William Randolph Hearst said the famous sharpshooter was in jail for stealing to buy cocaine. Other papers copied the story. But the woman under arrest was a stage performer using the name \"Any Oakley\".\n\nMost papers took it back. Annie sued 55 of them anyway. By 1910 she had won or settled 54 cases. She is said to have spent more on it than she won, because what she wanted back was her name.\n\nWould you have let it go? 👇\n\nReal film of Annie Oakley from 1894. The Chicago street was filmed in 1897. The voice is a computer's.\n\nSources: Library of Congress; Smithsonian Magazine; History.com; Mental Floss.\n\n#history #annieoakley #wildwest #womenshistory #truestory"
   }
  ]
 };

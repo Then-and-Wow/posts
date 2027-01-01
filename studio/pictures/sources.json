@@ -366,5 +366,13 @@
     "date": "between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P131",
     "by": "Detroit Publishing Company",
     "what": "4 o'clock shift at the Ford Motor Company assembly plant in Detroit, Michigan (1910s)."
+  },
+  "hobble-skirt": {
+    "title": "File:HobbleSkirtPostcard.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HobbleSkirtPostcard.jpg",
+    "licence": "Public domain",
+    "date": "circa 1911",
+    "by": "Uncredited",
+    "what": "Joke postcard about the hobble skirt, about 1911; cropped and enlarged from 387x600"
   }
 }
