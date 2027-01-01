@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2027-01-01T06:36:22.116Z",
+  "updated": "2027-01-01T17:45:03.773Z",
   "music": [
     {
       "audio_id": "2368953103910396",
@@ -9,6 +9,15 @@
       "display_artist": "Olivia Dean",
       "audio_type": "music",
       "ig_username": "oliviadeano",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1614697563446126",
+      "duration_in_ms": 63000,
+      "title": "Skit",
+      "display_artist": "The Lekhak, Bad Junkie",
+      "audio_type": "music",
+      "ig_username": "official_thelekhak",
       "is_ads_eligible": false
     },
     {
@@ -29,120 +38,12 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1614697563446126",
-      "duration_in_ms": 63000,
-      "title": "Skit",
-      "display_artist": "The Lekhak, Bad Junkie",
-      "audio_type": "music",
-      "ig_username": "official_thelekhak",
-      "is_ads_eligible": false
-    },
-    {
       "audio_id": "158225598186321",
       "duration_in_ms": 219933,
       "title": "Best of My Love",
       "display_artist": "The Emotions",
       "audio_type": "music",
       "ig_username": "theemotionslegacy",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "800344256434955",
-      "duration_in_ms": 184927,
-      "title": "Ain't In LA",
-      "display_artist": "ADÉLA",
-      "audio_type": "music",
-      "ig_username": "adelajergova",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "370698360073920",
-      "duration_in_ms": 241426,
-      "title": "Viva La Vida",
-      "display_artist": "Coldplay",
-      "audio_type": "music",
-      "ig_username": "coldplay",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1213759944403168",
-      "duration_in_ms": 296673,
-      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-      "display_artist": "Hans Zimmer, Kara Talve, Anže Rozman",
-      "audio_type": "music",
-      "ig_username": "hanszimmer",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "286468258728327",
-      "duration_in_ms": 324569,
-      "title": "Sometimes",
-      "display_artist": "Fleetwood Mac",
-      "audio_type": "music",
-      "ig_username": "fleetwoodmac",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1453539419152545",
-      "duration_in_ms": 268822,
-      "title": "Staying Still",
-      "display_artist": "Noah Kahan",
-      "audio_type": "music",
-      "ig_username": "noahkahanmusic",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "929702656684530",
-      "duration_in_ms": 114464,
-      "title": "Free Bird",
-      "display_artist": "MOONLGHT",
-      "audio_type": "music",
-      "ig_username": "moonlght",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1167035222379446",
-      "duration_in_ms": 256293,
-      "title": "Built This Way - Slow Remix",
-      "display_artist": "Samantha Ronson",
-      "audio_type": "music",
-      "ig_username": "samantharonson",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "978616620756584",
-      "duration_in_ms": 360200,
-      "title": "Bitter Sweet Symphony",
-      "display_artist": "The Verve",
-      "audio_type": "music",
-      "ig_username": "officialtheverve",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "832229768738606",
-      "duration_in_ms": 159245,
-      "title": "End of Beginning",
-      "display_artist": "Djo",
-      "audio_type": "music",
-      "ig_username": "djotime",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1157578668836108",
-      "duration_in_ms": 197639,
-      "title": "Angel Of My Dreams",
-      "display_artist": "JADE",
-      "audio_type": "music",
-      "ig_username": "jadethirlwall",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "602373346883275",
-      "duration_in_ms": 252853,
-      "title": "Dog Days Are Over",
-      "display_artist": "Florence + The Machine",
-      "audio_type": "music",
-      "ig_username": "florenceandthemachine",
       "is_ads_eligible": false
     },
     {
@@ -155,11 +56,93 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1627547662013117",
-      "duration_in_ms": 107500,
-      "title": "Gingerbread Cookie",
-      "display_artist": "Godeye",
+      "audio_id": "978616620756584",
+      "duration_in_ms": 360200,
+      "title": "Bitter Sweet Symphony",
+      "display_artist": "The Verve",
       "audio_type": "music",
+      "ig_username": "officialtheverve",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "286468258728327",
+      "duration_in_ms": 324569,
+      "title": "Sometimes",
+      "display_artist": "Fleetwood Mac",
+      "audio_type": "music",
+      "ig_username": "fleetwoodmac",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "296928131130166",
+      "duration_in_ms": 89655,
+      "title": "The Months of the Year",
+      "display_artist": "The Kiboomers",
+      "audio_type": "music",
+      "ig_username": "thekiboomers",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1167035222379446",
+      "duration_in_ms": 256293,
+      "title": "Built This Way - Slow Remix",
+      "display_artist": "Samantha Ronson",
+      "audio_type": "music",
+      "ig_username": "samantharonson",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "832229768738606",
+      "duration_in_ms": 159245,
+      "title": "End of Beginning",
+      "display_artist": "Djo",
+      "audio_type": "music",
+      "ig_username": "djotime",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "685142263543991",
+      "duration_in_ms": 267256,
+      "title": "Northern Attitude",
+      "display_artist": "Noah Kahan, Hozier",
+      "audio_type": "music",
+      "ig_username": "noahkahanmusic",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1453539419152545",
+      "duration_in_ms": 268822,
+      "title": "Staying Still",
+      "display_artist": "Noah Kahan",
+      "audio_type": "music",
+      "ig_username": "noahkahanmusic",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "2141197403260645",
+      "duration_in_ms": 515482,
+      "title": "What's Up - Deep house",
+      "display_artist": "HARDMAX",
+      "audio_type": "music",
+      "ig_username": "hardmx_",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1569361427996417",
+      "duration_in_ms": 264066,
+      "title": "Happy New Year",
+      "display_artist": "ABBA",
+      "audio_type": "music",
+      "ig_username": "abba",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "602373346883275",
+      "duration_in_ms": 252853,
+      "title": "Dog Days Are Over",
+      "display_artist": "Florence + The Machine",
+      "audio_type": "music",
+      "ig_username": "florenceandthemachine",
       "is_ads_eligible": false
     },
     {
@@ -169,6 +152,24 @@
       "display_artist": "Lowtone Music",
       "audio_type": "music",
       "ig_username": "thelowtonemusic",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1213759944403168",
+      "duration_in_ms": 296673,
+      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+      "display_artist": "Hans Zimmer, Kara Talve, Anže Rozman",
+      "audio_type": "music",
+      "ig_username": "hanszimmer",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1676214624003358",
+      "duration_in_ms": 259135,
+      "title": "Thaniyana Neram (Thangamey) (From \"Irandu Vaanam\") (Tamil)",
+      "display_artist": "Dhibu Ninan Thomas, Srilakshmi Belmannu, Karthik Netha",
+      "audio_type": "music",
+      "ig_username": "dhibuninanthomas",
       "is_ads_eligible": false
     },
     {
@@ -190,14 +191,6 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1183886391162658",
-      "duration_in_ms": 194144,
-      "title": "Geeked",
-      "display_artist": "West Coast 4 Life",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
       "audio_id": "2163538184479393",
       "duration_in_ms": 140586,
       "title": "Solace",
@@ -207,45 +200,53 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "2141197403260645",
-      "duration_in_ms": 515482,
-      "title": "What's Up - Deep house",
-      "display_artist": "HARDMAX",
+      "audio_id": "2420906921744398",
+      "duration_in_ms": 273706,
+      "title": "Dreams",
+      "display_artist": "The Cranberries",
       "audio_type": "music",
-      "ig_username": "hardmx_",
+      "ig_username": "thecranberries",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1970232203021859",
-      "duration_in_ms": 386125,
-      "title": "Rang",
-      "display_artist": "Manni Sandhu, Hustinder",
+      "audio_id": "1627547662013117",
+      "duration_in_ms": 107500,
+      "title": "Gingerbread Cookie",
+      "display_artist": "Godeye",
       "audio_type": "music",
-      "ig_username": "mannisandhu",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1100877610669593",
+      "duration_in_ms": 187144,
+      "title": "Thunder",
+      "display_artist": "Imagine Dragons",
+      "audio_type": "music",
+      "ig_username": "imaginedragons",
       "is_ads_eligible": false
     }
   ],
   "original_sound": [
     {
-      "audio_id": "30149762561375966",
-      "duration_in_ms": 9233,
+      "audio_id": "28938153925821877",
+      "duration_in_ms": 9245,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "canti.ok"
+      "ig_username": "quase_esqueci"
     },
     {
-      "audio_id": "30017964074466412",
-      "duration_in_ms": 45378,
-      "title": "Original audio",
+      "audio_id": "28397533689919369",
+      "duration_in_ms": 55933,
+      "title": "2026 Recap Long Version by @northernelg",
       "audio_type": "original_sound",
-      "ig_username": "cine4phile"
+      "ig_username": "northernelg"
     },
     {
-      "audio_id": "29608407332186154",
-      "duration_in_ms": 7233,
+      "audio_id": "29295634050135355",
+      "duration_in_ms": 8666,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "bunnyy.beee"
+      "ig_username": "mannnzuraa"
     },
     {
       "audio_id": "29211556931803994",
@@ -255,18 +256,53 @@
       "ig_username": "northernelg"
     },
     {
-      "audio_id": "30780980768155970",
-      "duration_in_ms": 59000,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "turismosanmigueldeallende"
-    },
-    {
       "audio_id": "30128301890128073",
       "duration_in_ms": 20000,
       "title": "Wild Grateful Soul",
       "audio_type": "original_sound",
       "ig_username": "gratefullyjami"
+    },
+    {
+      "audio_id": "27325494123780316",
+      "duration_in_ms": 8817,
+      "title": "the archer x supercut",
+      "audio_type": "original_sound",
+      "ig_username": "cowboylikediane"
+    },
+    {
+      "audio_id": "41688654940725476",
+      "duration_in_ms": 9611,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "bloopiee_e"
+    },
+    {
+      "audio_id": "28669662316041661",
+      "duration_in_ms": 14000,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "nataliachamova"
+    },
+    {
+      "audio_id": "30739160372351475",
+      "duration_in_ms": 26866,
+      "title": "Mix",
+      "audio_type": "original_sound",
+      "ig_username": "w.4.y.maker"
+    },
+    {
+      "audio_id": "29405337902486415",
+      "duration_in_ms": 34284,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "knowthyself"
+    },
+    {
+      "audio_id": "28439230192337877",
+      "duration_in_ms": 9635,
+      "title": "Rip Aunt Dolly💗",
+      "audio_type": "original_sound",
+      "ig_username": "itsjorfav"
     },
     {
       "audio_id": "41221149337531188",
@@ -276,32 +312,11 @@
       "ig_username": "rocket_the_cat_official"
     },
     {
-      "audio_id": "29580435061599274",
-      "duration_in_ms": 14279,
-      "title": "Original audio",
+      "audio_id": "40815433028099908",
+      "duration_in_ms": 12266,
+      "title": "Same asshole, new calendar",
       "audio_type": "original_sound",
-      "ig_username": "itstartswithyou.jessica"
-    },
-    {
-      "audio_id": "29507820052177711",
-      "duration_in_ms": 16860,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "theegoldenboom"
-    },
-    {
-      "audio_id": "28134169596195018",
-      "duration_in_ms": 59140,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "malak.academy33"
-    },
-    {
-      "audio_id": "26555283360835515",
-      "duration_in_ms": 31016,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "vynra.mkv"
+      "ig_username": "catladylifts"
     },
     {
       "audio_id": "1048526387234935",
@@ -332,27 +347,6 @@
       "ig_username": "erewhon"
     },
     {
-      "audio_id": "1071729404559721",
-      "duration_in_ms": 39589,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "ayaibrahimx"
-    },
-    {
-      "audio_id": "1557001441730708",
-      "duration_in_ms": 24217,
-      "title": "M83 Outro",
-      "audio_type": "original_sound",
-      "ig_username": "alexcisse"
-    },
-    {
-      "audio_id": "25559395583748280",
-      "duration_in_ms": 12400,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "elyashik"
-    },
-    {
       "audio_id": "796523205870974",
       "duration_in_ms": 55518,
       "title": "Original audio",
@@ -367,18 +361,32 @@
       "ig_username": "evanjacobson"
     },
     {
+      "audio_id": "1557001441730708",
+      "duration_in_ms": 24217,
+      "title": "M83 Outro",
+      "audio_type": "original_sound",
+      "ig_username": "alexcisse"
+    },
+    {
+      "audio_id": "1071729404559721",
+      "duration_in_ms": 39589,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "ayaibrahimx"
+    },
+    {
+      "audio_id": "25559395583748280",
+      "duration_in_ms": 12400,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "elyashik"
+    },
+    {
       "audio_id": "285192784590236",
       "duration_in_ms": 39101,
       "title": "Gifts to your future self",
       "audio_type": "original_sound",
       "ig_username": "adam.dodson"
-    },
-    {
-      "audio_id": "835938957875597",
-      "duration_in_ms": 54287,
-      "title": "STILL DRE (SHILOHS VERSION)",
-      "audio_type": "original_sound",
-      "ig_username": "shilohrodriguez"
     },
     {
       "audio_id": "3629624960687524",
@@ -388,18 +396,11 @@
       "ig_username": "andreavanzo_composer"
     },
     {
-      "audio_id": "1695904877896386",
-      "duration_in_ms": 40239,
-      "title": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
-      "audio_type": "original_sound",
-      "ig_username": "altego_music"
-    },
-    {
-      "audio_id": "4824273211035600",
-      "duration_in_ms": 8707,
+      "audio_id": "26268368322859166",
+      "duration_in_ms": 9000,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "zedsly"
+      "ig_username": "i.art.it_"
     }
   ]
 }
