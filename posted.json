@@ -320,8 +320,10 @@
     "music": "ours"
   },
   "2027-01-01-no-weekend": {
-    "status": "publishing",
-    "at": "2027-01-01T12:00:33.444Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-01T12:02:07.566Z",
+    "media_id": "18093815537294409",
+    "permalink": "https://www.instagram.com/reel/DhpwTP8h4mp/",
+    "music": "ours"
   }
 }
