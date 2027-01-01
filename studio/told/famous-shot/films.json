@@ -1,0 +1,68 @@
+{
+ "annie": {
+  "from": 13.9,
+  "to": 25.9,
+  "film": "Annie Oakley (1894 film).webm",
+  "by": "Edison Manufacturing Company, William K. L. Dickson",
+  "year": "1894",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_(1894_film).webm"
+ },
+ "chicago": {
+  "from": 0,
+  "to": 30,
+  "film": "Corner Madison and State streets, Chicago -.webm",
+  "by": "Edison Manufacturing Company",
+  "year": "1897",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Corner_Madison_and_State_streets,_Chicago_-.webm"
+ },
+ "white": {
+  "from": 0,
+  "film": "Annie Oakley by White, 1903.jpg",
+  "by": "White, New York",
+  "year": "1903",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_by_White,_1903.jpg"
+ },
+ "stacy": {
+  "from": 0,
+  "film": "Annie Oakley by Stacy, 1894.jpg",
+  "by": "Charles E. Stacy, Brooklyn",
+  "year": "1894",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_by_Stacy,_1894.jpg"
+ },
+ "baker": {
+  "from": 0,
+  "film": "Annie Oakley by Baker's Art Gallery c1880s.jpg",
+  "by": "Baker's Art Gallery, Columbus, Ohio",
+  "year": "1880s",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_by_Baker's_Art_Gallery_c1880s.jpg"
+ },
+ "plaid": {
+  "from": 0,
+  "film": "Annie Oakley 1891.jpg",
+  "by": "Watson & Wilson, Glasgow",
+  "year": "1891",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_1891.jpg"
+ },
+ "newsboys": {
+  "from": 0,
+  "film": "Lewis Hine, Hartford Newsboys, 1909, NGA 115839.jpg",
+  "by": "Lewis Hine (1874-1940)",
+  "year": "1909",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hine,_Hartford_Newsboys,_1909,_NGA_115839.jpg"
+ },
+ "hearst": {
+  "from": 0,
+  "film": "William Randolph Hearst by Clinedinst cph.3b16392.jpg",
+  "by": "B. M. Clinedinst",
+  "year": "1904",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Randolph_Hearst_by_Clinedinst_cph.3b16392.jpg"
+ }
+}
