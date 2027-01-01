@@ -334,8 +334,10 @@
     "music": "ours"
   },
   "2027-01-01-swimsuit-police": {
-    "status": "publishing",
-    "at": "2027-01-01T16:00:19.771Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-01T16:01:00.760Z",
+    "media_id": "18138589510842549",
+    "permalink": "https://www.instagram.com/reel/DhqLoTTSxYc/",
+    "music": "trending"
   }
 }
