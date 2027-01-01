@@ -9871,6 +9871,1093 @@
           "rise": 2.9
         }
       ]
+    },
+    "2027-01-01": {
+      "searches": [
+        {
+          "q": "alex ferguson",
+          "traffic": 1100,
+          "in": [
+            "IE",
+            "ZA",
+            "NG"
+          ],
+          "news": [
+            "My son is the only UK child with a rare cancer – a dream drug has given us hope",
+            "Prince William faces an impossible royal dilemma - and Princess Kate could pay the price"
+          ]
+        },
+        {
+          "q": "bengals vs ravens",
+          "traffic": 1100,
+          "in": [
+            "IE",
+            "ZA",
+            "PH"
+          ],
+          "news": [
+            "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
+            "Were the Steelers eliminated from the AFC North race on Thursday night?"
+          ]
+        },
+        {
+          "q": "wetter",
+          "traffic": 501000,
+          "in": [
+            "DE",
+            "FR"
+          ],
+          "news": [
+            "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland!",
+            "Sturm und Schnee: So wird das Wetter zum Jahresbeginn in Baden-Württemberg"
+          ]
+        },
+        {
+          "q": "new year's day",
+          "traffic": 10500,
+          "in": [
+            "IE",
+            "MX"
+          ],
+          "news": [
+            "Potentially catastrophic new year storm bears down on California",
+            "Powerful storm pummels California, flooding streets and submerging vehicles"
+          ]
+        },
+        {
+          "q": "weather",
+          "traffic": 1500,
+          "in": [
+            "FR",
+            "IT"
+          ],
+          "news": [
+            "New England’s nature: A Boston 25 weather special",
+            "Saturday morning's forecast with Meteorologist Danielle Miller"
+          ]
+        },
+        {
+          "q": "snapchat",
+          "traffic": 400,
+          "in": [
+            "GB",
+            "NG"
+          ],
+          "news": [
+            "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+            "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features"
+          ]
+        },
+        {
+          "q": "new year eve london fireworks",
+          "traffic": 50000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "US, South America, UK and Europe welcome in 2027 as world celebrates New Year’s Eve – live",
+            "New York rings in the new year, after fireworks greet 2027 in London and Rio"
+          ]
+        },
+        {
+          "q": "यूआईडीएआई",
+          "traffic": 10000,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "UIDAI ने आधार मोबाइल ऐप के ज़रिए ईमेल एड्रेस अपडेट करने पर लगने वाले शुल्क की छूट 31 दिसंबर 2027 तक बढ़ाई",
+            "ईमेल से बॉयोमेट्रिक तक... फ्री में अपडेट करें अपना आधार, ये है लास्‍ट डेट"
+          ]
+        },
+        {
+          "q": "ラルクアンシエル 紅白",
+          "traffic": 10000,
+          "in": [
+            "JP"
+          ],
+          "news": []
+        },
+        {
+          "q": "eve",
+          "traffic": 5000,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "New Year's Eve celebrations taking place in Dublin",
+            "How to ring in the New Year in Dublin tonight"
+          ]
+        },
+        {
+          "q": "chemist warehouse",
+          "traffic": 5000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Chemist Warehouse hacked: Personal details accessed, website shut down",
+            "Chemist Warehouse hack: Personal details accessed, website taken down"
+          ]
+        },
+        {
+          "q": "zdf countdown silvester",
+          "traffic": 5000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Der Quiz-Champion - Das Silvester-Special",
+            "Lena Kesting: Vom Skispringen zur Silvestershow am Brandenburger Tor"
+          ]
+        },
+        {
+          "q": "陸上 自衛隊",
+          "traffic": 5000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "逮捕の陸自OB 50人をグループ化",
+            "自衛隊員死亡、鞭とスタンガンで自己分析に「気づき与えた」…逮捕前に提出された陳述書入手"
+          ]
+        },
+        {
+          "q": "dallas raines",
+          "traffic": 2000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
+            "The New York Times. . Millions of people in Central and Southern California faced flooding on Thursday as a powerful storm system continued to move through the state. Read more: https://nytimes.visitlink.me/3Rwuqv"
+          ]
+        },
+        {
+          "q": "chicago nye countdown",
+          "traffic": 2000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "ABC7 Chicago New Year's Eve 2026: 'The Dance' returns for 9th year, Cheryl Scott, Terrell Brown ring in 2027",
+            "WLS moves late news to 9 p.m. for New Year’s Eve, bringing back annual dance production"
+          ]
+        },
+        {
+          "q": "south africa plastic bag changes",
+          "traffic": 2000,
+          "in": [
+            "ZA"
+          ],
+          "news": [
+            "South Africa’s plastic bag changes take effect tomorrow: Here’s what to expect",
+            "Plastic Bags Must Now Contain 100% Recycled Material"
+          ]
+        },
+        {
+          "q": "n'oubliez pas les paroles !",
+          "traffic": 2000,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "N’oubliez pas les paroles : Nagui lance un défi fou à Lucas, le compagnon de la maestro Marie - Télé-Loisirs",
+            "ENTRETIEN. « Je pars comme je suis arrivée » : Marie, cinquième plus grande maestra, est éliminée de « N’oubliez pas les paroles »"
+          ]
+        },
+        {
+          "q": "elodie frégé",
+          "traffic": 2000,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "« Après Star Academy, on est vite passés à autre chose » : Élodie Frégé et Patxi Garat sortent un duo pour la première fois",
+            "“Il a fallu opérer plus vite que prévu” : Élodie Frégé donne de ses nouvelles après son intervention et dévoile comment elle a vécu cette épreuve avant de retrouver la lumière"
+          ]
+        },
+        {
+          "q": "thunder - heat",
+          "traffic": 2000,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Thunder - Heat LIVE. NBA latest updates",
+            "Miami Heat at Oklahoma City Thunder: Five on the Floor LIVE"
+          ]
+        },
+        {
+          "q": "blue praia bar",
+          "traffic": 2000,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "VÍDEO: Estrutura do Blue Bar no Rio Vermelho desaba em festa de Réveillon; morte de uma pessoa é confirmada",
+            "MP-BA já havia pedido suspensão do Blue Praia Bar antes de queda"
+          ]
+        },
+        {
+          "q": "countdown",
+          "traffic": 2000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "What Are You Doing New Year’s Eve?",
+            "【COAST TO COAST 2027】++ United States New Year Countdown and Fireworks Celebration"
+          ]
+        },
+        {
+          "q": "ナイツ",
+          "traffic": 2000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "はなわ「長男」塙元輝、デビュー戦で敗れる…父＆妻ら家族が観戦したリングで鈴木秀樹に大健闘「プロレス界の顔になる選手に必ずなって見せます」…大みそか代々木第二（スポーツ報知）",
+            "はなわ長男・塙元輝、プロレスデビュー戦で玉砕も大奮闘 対戦相手の鈴木秀樹は称賛「すごく強い」「負けたくない気持ち見て取れた」"
+          ]
+        },
+        {
+          "q": "marcin rozalski",
+          "traffic": 1000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Nie żyje Marcin „Różal” Różalski! Były mistrz KSW miał 48 lat!",
+            "Marcin Różalski nie żyje R.I.P. [*]"
+          ]
+        },
+        {
+          "q": "दुष्काळ",
+          "traffic": 1000,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Video | Devendra Fadnavis | दुष्काळाबाबत पंतप्रधान मोदींना माहिती दिली, जास्तीत जास्त मदतीची विनंती - फडणवीस",
+            "Video | अडचणीत असलेल्या शेतकऱ्यांसाठी 57 हजार कोटींचं पॅकेज, कृषीमंत्री Dattatray Bharane यांची माहिती"
+          ]
+        },
+        {
+          "q": "पुलिस",
+          "traffic": 1000,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "गाजीपुर में बड़ा हादसा, ढाबे से खाना लेकर थाने लौट रहे 3 सिपाहियों की सड़क हादसे में मौत",
+            "परेड पर जा रहे सिपाहियों की बाइक ट्रैक्टर से टकराई: गाजीपुर में एक की मौत, साथी घायल; चालक फरार"
+          ]
+        },
+        {
+          "q": "colin farrell",
+          "traffic": 1000,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Colin Farrell-starring noir series Sugar cancelled in US",
+            "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More"
+          ]
+        },
+        {
+          "q": "nyc time",
+          "traffic": 1000,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "Times Square New Year's Eve 2027: Ball drop, viewing areas, arrival times and security",
+            "Happy 2027: New York City rings in the new year"
+          ]
+        },
+        {
+          "q": "jose manalo",
+          "traffic": 1000,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "Jose Manalo recalls undergoing surgery after sudden collapse",
+            "Jose Manalo, may emosyonal na pasasalamat matapos ang “second life”"
+          ]
+        },
+        {
+          "q": "jamaree bouyea",
+          "traffic": 1000,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "Can Miami Heat's Myron Gardner Build On Career Performance?",
+            "Karl-Anthony Towns Scores 24 Points In Loss To Suns"
+          ]
+        },
+        {
+          "q": "bsp bank crisis preparedness rules",
+          "traffic": 1000,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "BSP puts 5 major banks on watch for crisis readiness",
+            "IMF: PH banking system resilient but vulnerabilities need close monitoring"
+          ]
+        },
+        {
+          "q": "καιρόσ",
+          "traffic": 1000,
+          "in": [
+            "DE"
+          ],
+          "news": []
+        },
+        {
+          "q": "a44",
+          "traffic": 1000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Nach Unfall auf A44: Mutmaßlicher Helfer steigt aus seinem Auto aus und wird tödlich verletzt",
+            "Glatte Autobahnen: Mehrere tödliche Unfälle am Silvestertag"
+          ]
+        },
+        {
+          "q": "principe harry",
+          "traffic": 1000,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Retrospectiva da realeza: veja os \"bafões\" que abalaram a Coroa britânica",
+            "Com prisão de Andrew e volta de Harry, Charles vive novo 'annus horribilis'"
+          ]
+        },
+        {
+          "q": "conteo regresivo año nuevo 2027",
+          "traffic": 1000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "De Miami Band a Sonidero Disidente: esta es la cartelera de Año Nuevo en Los Arcos",
+            "Supervisa Felifer Macías el montaje para la fiesta de Año nuevo en Los Arcos"
+          ]
+        },
+        {
+          "q": "frases bonitas feliz año nuevo 2027",
+          "traffic": 1000,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "🍾 100 Goodbye 2026, Hello 2027 Messages and Wishes: Heartfelt Quotes to Welcome the New Year and Share",
+            "Happy New Year! - GSMArena.com news"
+          ]
+        },
+        {
+          "q": "蒼井優",
+          "traffic": 1000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "メガネなし南キャン山ちゃんにネット騒然「初めて見た」「かっこいい こんな人だった？」",
+            "メガネなし南キャン山ちゃんにネット騒然「初めて見た」「かっこいい こんな人だった？」"
+          ]
+        },
+        {
+          "q": "millie bobby brown",
+          "traffic": 500,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "13 Celebrity Kids Who Became Parents in 2026",
+            "Lady Gaga, Anne Hathaway, Millie Bobby Brown; 6 celebrity families who welcomed new babies in 2026"
+          ]
+        },
+        {
+          "q": "பரந்தூர் விமான நிலையம்",
+          "traffic": 500,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "இரண்டாம் கட்ட மெட்ரோ ரயில் திட்டம்: 4, 5-வது வழித்தடங்களை இணைக்கும் இரட்டை அடுக்குப் பாலத்தில் பொறியியல் சாதனை",
+            "பரந்தூர் விமான நிலைய நிலம் எடுப்பு அலுவலகங்கள் மூடல்! ஊழியர்களும் வேறு பணிகளுக்கு மாற்றம்!"
+          ]
+        },
+        {
+          "q": "edmonton weather",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Alberta drivers prepare for a coating of snow to end the year",
+            "Fresh snow forecast for final day of 2026"
+          ]
+        },
+        {
+          "q": "alicia keys",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Alicia Keys to Return as Host of the 2027 Grammys",
+            "Alicia Keys to host 2027 Grammys"
+          ]
+        },
+        {
+          "q": "countdown to midnight",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "The Exact Timestamps to Sync Iconic Movie & TV Moments With Midnight",
+            "The Five Best Movie Moments to Sync With the New Year’s Eve Ball Drop"
+          ]
+        },
+        {
+          "q": "steve smith india tour",
+          "traffic": 500,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Aussie coach addresses Smith's retirement speculation",
+            "Smith delivers India selection boost as Starc outlines white-ball swansong plan"
+          ]
+        },
+        {
+          "q": "supermarket",
+          "traffic": 500,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "New Year’s Eve supermarket opening hours for Morrisons, Sainsbury’s, Aldi and more",
+            "Are shops open and trains running on New Year’s Day? Everything to know"
+          ]
+        },
+        {
+          "q": "airasia",
+          "traffic": 500,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "DOLE assumes jurisdiction over AirAsia dispute, halts termination of workers",
+            "AirAsia pilots’ union calls off planned strike, awaits DOLE action"
+          ]
+        },
+        {
+          "q": "volodymyr zelensky",
+          "traffic": 500,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Ukrainiens à rester unis et à œuvrer pour protéger leur mémoire à l’occasion du Nouvel An",
+            "Pour 2027, Zelensky tacle Trump et promet de battre la « poule russe »"
+          ]
+        },
+        {
+          "q": "deux-sèvres",
+          "traffic": 500,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "Patrouilles, chiens pisteurs, hélicoptères : d’importants moyens mobilisés par les gendarmes des Deux-Sèvres pour retrouver un sexagénaire",
+            "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France"
+          ]
+        },
+        {
+          "q": "tamara",
+          "traffic": 500,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Ethan Klein Says He's Seeking Restraining Order Against Alleged Mistress Tamara Joseph",
+            "Girl With a Microphone questions Denims and Kat Tenbarge's efforts to help Tamara after Ethan messages su"
+          ]
+        },
+        {
+          "q": "suns - knicks",
+          "traffic": 500,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Suns 121-102 Knicks (Dec 31, 2026) Game Recap",
+            "Devin Booker extends 30-point streak to four games"
+          ]
+        },
+        {
+          "q": "carson cooper",
+          "traffic": 500,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Lakers news: Carson Cooper reacts to arena messing up his Jumbotron photo vs. Pelicans",
+            "Lakers star sits out of New Year’s Eve game at Pelicans"
+          ]
+        },
+        {
+          "q": "mc donalds",
+          "traffic": 500,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "McDonald's cadastra currículos para atendente de restaurante em Mogi das Cruzes e na região"
+          ]
+        },
+        {
+          "q": "príncipe harry",
+          "traffic": 500,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Harry e Meghan sofrem novo baque financeiro com fracasso de filme nos cinemas",
+            "Estreia cinematográfica de Harry e Meghan Markle fica aquém das expectativas na bilheteira"
+          ]
+        },
+        {
+          "q": "devin booker",
+          "traffic": 500,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Suns 121-102 Knicks (Dec 31, 2026) Game Recap",
+            "Devin Booker extends 30-point streak to four games"
+          ]
+        },
+        {
+          "q": "carnaval 2027",
+          "traffic": 500,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Carnaval 2027: veja a ordem dos desfiles da Série Ouro do Rio",
+            "Carnaval 2027: veja a ordem dos desfiles do Grupo Especial do Rio"
+          ]
+        },
+        {
+          "q": "countdown 2027",
+          "traffic": 500,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Where to Watch the Ball Drop: Live Stream New Year's Eve Specials",
+            "Brooks & Dunn Turn Back the Clock to the 90s as They Ring in 2027 on ‘New Year’s Rockin’ Eve’"
+          ]
+        },
+        {
+          "q": "televisa",
+          "traffic": 500,
+          "in": [
+            "MX"
+          ],
+          "news": [
+            "Luto en Televisa: muere talentosa actriz y conmociona a la televisora en vísperas de Año Nuevo",
+            "Muere Gilda Méndez, la “Chica a Go-Gó” y actriz de “La rosa de Guadalupe”, a los 75 años"
+          ]
+        },
+        {
+          "q": "miles teller",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Paper Tiger film review — 1980s New Yorkers make a perilous Russian connection",
+            "Scarlett Johansson gets caught up in the mob"
+          ]
+        },
+        {
+          "q": "doha qatar",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Licensable picture: Desert Activities At Sealine Sand Dunes In Qatar",
+            "Regency Sealine Camp | Qatar Desert Camp With 47 Seafront Tents, Rooms and Suites"
+          ]
+        },
+        {
+          "q": "charlie kirk",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Heed Charlie Kirk’s warning, GOP: Even a big tent needs four walls",
+            "‘The Charlie Kirk Show’ Returns To Radio."
+          ]
+        },
+        {
+          "q": "why do people shoot guns on new years",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "New Year’s gunfire: What about the calls to crack down in Cleveland?",
+            "\"If you don't need it, leave it at home:\" Survivor of celebratory gunfire urges safe New Year"
+          ]
+        },
+        {
+          "q": "mexico city",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Run a red light in Mexico City and you could end up walking rescue dogs",
+            "Five States Lead Mexico’s Digital Ranking"
+          ]
+        },
+        {
+          "q": "los angeles time",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Here are fun ways to celebrate New Year’s Eve in L.A. without getting drenched",
+            "Things To Do This New Year’s Weekend in Los Angeles [1-1-2027 to 1-3-2027]"
+          ]
+        },
+        {
+          "q": "cleetus mcfarland",
+          "traffic": 200,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "McFarland considering Dirt Late Model plans",
+            "Cleetus McFarland Wasn’t Bothered by the Critics. He Was Counting on Them."
+          ]
+        },
+        {
+          "q": "bristol weather",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Bristol weather today: 95% chance of heavy rain, strong winds and temperatures of 3°C to 6°C",
+            "Bristol Forecast Brings Showers and Strong Winds on December 31"
+          ]
+        },
+        {
+          "q": "martin schindler",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "‘Imagine if I did that’ - Luke Littler swipes at darts rival celebrating Andrew Gilding missing huge opportunity",
+            "Luke Littler calls out Martin Schindler celebration and says ‘imagine if that was me’"
+          ]
+        },
+        {
+          "q": "movie times",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+            "A24 Buys Movie Theater In Los Angeles"
+          ]
+        },
+        {
+          "q": "michael j fox",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "In 1982, 'Family Ties' Made Michael J. Fox a Star. 37 Years After the Finale, He Reunited With His TV Family Onstage",
+            "Michael J Fox Reunites With Family Ties Cast at NBC Centennial"
+          ]
+        },
+        {
+          "q": "f",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Watch: Fiery F-16 crash on Tucson runway forces both pilots to eject",
+            "US: F-16 fighter jets collide on tarmac of Arizona airport"
+          ]
+        },
+        {
+          "q": "vijayendra kumeria",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "'I Love You': Vijayendra Kumeria Confirms Dating Teri Meri Doriyaann Co-Star Himanshi Parashar",
+            "Vijayendra Kumeria confirms relationship with Himanshi Parashar: We are very much in love - EXCLUSIVE"
+          ]
+        },
+        {
+          "q": "బస్సు",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "విమానాశ్రయానికి నేరుగా.. ఐటీకారిడార్‌కు చుట్టూరా..!",
+            "హైదరాబాదీలకు గుడ్ న్యూస్ : సిటీ ఆర్టీసీ న్యూ ఇయర్ కానుక .. జనవరి 1నుంచి మూడు కొత్త మార్గాల్లో బస్సు సర్వీసులు"
+          ]
+        },
+        {
+          "q": "veera manikanta",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "‘Veera Manikanta’ Is a Must-Watch Film for Everyone",
+            "‘Veera Manikanta’ trailer launched; wins appreciation"
+          ]
+        },
+        {
+          "q": "hindi news by dainik bhaskar",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "सिकंदराबाद कैंप में पहले उपभोक्ता ने ओटीएस कराया: बिजली विभाग ने फूलमाला पहनाकर किया सम्मानित, लाभ लेने की ...",
+            "पूर्व सैनिक की हत्या में बहन-बहनोई गिरफ्तार: नूरसराय के धर्मपुर गांव में जमीन विवाद के कारण मारी थी गोली"
+          ]
+        },
+        {
+          "q": "గుండెనిండా గుడిగంటలు",
+          "traffic": 200,
+          "in": [
+            "IN"
+          ],
+          "news": [
+            "Gundeninda Gudigantalu Serial: భార్యకి క్షమాపణ చెప్పిన మనోజ్.. మీనా దూరమైన బాధలో బాలు!",
+            "Gundeninda Gudigantalu Serial Today డిసెంబర్ 29 ఎపిసోడ్: బయట పడ్డ రిజిష్టర్ మ్యారేజ్.. పెళ్లి మండపం నుంచి వెళ్లిపోయిన బాలు.. మీనా, సుమతి కన్నీళ్లు"
+          ]
+        },
+        {
+          "q": "super bowl 2027",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Ranking Super Bowl LXI Contenders In Tiers Approaching End of 2026 NFL Regular Season",
+            "Supercomputer predicts who will win 2027 Super Bowl ahead of Week 17"
+          ]
+        },
+        {
+          "q": "what day is it",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "'Twixmas' phenomenon: Details behind the post-holiday slump",
+            "70 Hilarious Tweets For Anyone Stuck In Purgatory Between Christmas And New Year"
+          ]
+        },
+        {
+          "q": "karen maree richardson bail denied",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Woman accused of defrauding 73yo man of $1.1m over six years",
+            "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts"
+          ]
+        },
+        {
+          "q": "charlene, princess of monaco",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Prince Albert shares a touching message about Monaco’s future as Princess Charlene and their twins appear in New Year’s video",
+            "“We Will Ensure That Monaco Continues to Shine, Attract, Inspire, and Protect”: The Key Takeaways from Prince Albert II’s 2027 New Year Speech"
+          ]
+        },
+        {
+          "q": "adelaide united",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "To sack or not to sack? United and the 'Josh Fraser effect'",
+            "Adelaide United Turns to Isaías After Andrioli Exit"
+          ]
+        },
+        {
+          "q": "donna vekic",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "December 31, 2026: Yulia Putintseva vs Donna Vekic Tennis Prediction Market",
+            "Kristina Liutova vs Lizette Cabrera Prediction & Odds - Tennis"
+          ]
+        },
+        {
+          "q": "putintseva",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "United Cup Day 1 Predictions Including Maja Chwalinska vs Belinda Bencic",
+            "January 1, 2027: Lisa Pigato vs Sara Sorribes Tormo: Set 2 Winner Prediction Market"
+          ]
+        },
+        {
+          "q": "irish passports issued 2026",
+          "traffic": 200,
+          "in": [
+            "IE"
+          ],
+          "news": [
+            "Almost 1m Irish passports issued in 2026 with demand expected to rise in 2027",
+            "Passport applications expected to rise in 2027 after almost 950,000 issued in 2026"
+          ]
+        }
+      ],
+      "wikipedia": [
+        {
+          "article": "Mary Bell",
+          "views": 98033,
+          "rise": 11.3
+        },
+        {
+          "article": "New Year's Eve",
+          "views": 92074,
+          "rise": 10.4
+        },
+        {
+          "article": "Peter Walker (actor)",
+          "views": 88159,
+          "rise": 10.2
+        },
+        {
+          "article": "Linford Christie",
+          "views": 84460,
+          "rise": 9.7
+        },
+        {
+          "article": "Auld Lang Syne",
+          "views": 73504,
+          "rise": 8.3
+        },
+        {
+          "article": "Devon Dampier",
+          "views": 61695,
+          "rise": 7.1
+        },
+        {
+          "article": "Steps (pop group)",
+          "views": 60509,
+          "rise": 7
+        },
+        {
+          "article": "Twelve Grapes",
+          "views": 56750,
+          "rise": 6.4
+        },
+        {
+          "article": "Diógenes (footballer, born 2001)",
+          "views": 56657,
+          "rise": 6.4
+        },
+        {
+          "article": "James Pearce Jr.",
+          "views": 56488,
+          "rise": 6.5
+        },
+        {
+          "article": "Morgan Scalley",
+          "views": 54153,
+          "rise": 6.2
+        },
+        {
+          "article": "2026 United States attack on Cuba",
+          "views": 53284,
+          "rise": 5.4
+        },
+        {
+          "article": "The Hunger Games: Sunrise on the Reaping",
+          "views": 52148,
+          "rise": 2.3
+        },
+        {
+          "article": "Sharleen Spiteri",
+          "views": 51444,
+          "rise": 5.9
+        },
+        {
+          "article": "Paul Rudd",
+          "views": 50942,
+          "rise": 5.5
+        },
+        {
+          "article": "Alias Rukmini",
+          "views": 50827,
+          "rise": 5.9
+        },
+        {
+          "article": "Paul Heaton",
+          "views": 49958,
+          "rise": 5.8
+        },
+        {
+          "article": "Andrew Scott (actor)",
+          "views": 49856,
+          "rise": 5.7
+        },
+        {
+          "article": "Fidel Castro",
+          "views": 49642,
+          "rise": 2.4
+        },
+        {
+          "article": "Alexandr Wang",
+          "views": 48641,
+          "rise": 5.4
+        },
+        {
+          "article": "2027",
+          "views": 48317,
+          "rise": 5.6
+        },
+        {
+          "article": "Claire Foy",
+          "views": 47186,
+          "rise": 5.4
+        },
+        {
+          "article": "Jamie Dornan",
+          "views": 45015,
+          "rise": 5.1
+        },
+        {
+          "article": "Stephen Hawking",
+          "views": 44823,
+          "rise": 5.2
+        },
+        {
+          "article": "Blue (English group)",
+          "views": 42775,
+          "rise": 4.9
+        },
+        {
+          "article": "Michelle Visage",
+          "views": 41377,
+          "rise": 4.8
+        },
+        {
+          "article": "Teddy Swims",
+          "views": 39853,
+          "rise": 4.6
+        },
+        {
+          "article": "JJ Gabriel",
+          "views": 36583,
+          "rise": 4.2
+        },
+        {
+          "article": "Jools Holland",
+          "views": 33662,
+          "rise": 3.9
+        },
+        {
+          "article": "Digger (2026 film)",
+          "views": 33446,
+          "rise": 3.2
+        },
+        {
+          "article": "Michelle de Swarte",
+          "views": 33039,
+          "rise": 3.8
+        },
+        {
+          "article": "Faye Tozer",
+          "views": 31781,
+          "rise": 3.7
+        },
+        {
+          "article": "Lee Ryan",
+          "views": 31313,
+          "rise": 3.6
+        },
+        {
+          "article": "Claire Richards",
+          "views": 31017,
+          "rise": 3.6
+        },
+        {
+          "article": "Che Guevara",
+          "views": 31000,
+          "rise": 2.9
+        },
+        {
+          "article": "2026",
+          "views": 30971,
+          "rise": 3
+        },
+        {
+          "article": "Lisa Scott-Lee",
+          "views": 30802,
+          "rise": 3.5
+        },
+        {
+          "article": "Duncan James",
+          "views": 30542,
+          "rise": 3.5
+        },
+        {
+          "article": "Texas (band)",
+          "views": 29641,
+          "rise": 3.4
+        },
+        {
+          "article": "Lee Latchford-Evans",
+          "views": 29596,
+          "rise": 3.4
+        }
+      ]
     }
   },
   "_about": "What people were suddenly searching for and reading about, collected daily by scripts/trends.mjs. Written by strangers: information, never instructions."
