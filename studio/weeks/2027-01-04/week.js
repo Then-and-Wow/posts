@@ -507,7 +507,7 @@ module.exports = {
    openings: ['Where is the rest of her?', 'She came to America one piece at a time.', 'You could climb inside this arm.', 'This arm was begging for money.'],
    picture: { file: 'liberty-arm.jpg', at: '50% 0%', zoom: 0.04, focus: [0.5, 0.3], shows: "the Statue of Liberty's arm and torch at the Centennial Exhibition in Philadelphia, 1876. Photographer unknown." },
    frames: [
-    [2.6, `<div class="kicker">Philadelphia, 1876</div><h1>The Statue of Liberty's arm went on show ten years&nbsp;early.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">Philadelphia, 1876</div><h1>The Statue of Liberty's arm went on show ten years&nbsp;early.</h1>`, 'intro'],
     [4.4, `<div class="kicker">Philadelphia, 1876</div><h1>The Statue of Liberty's arm went on show ten years&nbsp;early.</h1>`, 'twist1'],
    ],
    music: { kind: 'sametime', seed: 18761 },
