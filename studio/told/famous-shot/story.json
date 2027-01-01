@@ -1,0 +1,91 @@
+{
+ "title": "She sued<br>55 newspapers",
+ "seed": 19031,
+ "beats": {
+  "stop": "wrong",
+  "big": "score"
+ },
+ "strong": [
+  "She wasn't.",
+  "It wasn't her.",
+  "She sues them.",
+  "He finds nothing.",
+  "54.",
+  "She hardly ever missed.",
+  "Follow Then & Wow."
+ ],
+ "fix": [],
+ "lines": [
+  {
+   "id": "hook",
+   "say": "The newspapers said this woman was in jail. She wasn't.",
+   "cap": "The newspapers said|this woman was in jail.|She wasn't.",
+   "after": 0.4
+  },
+  {
+   "id": "who",
+   "say": "This is Annie Oakley, in eighteen ninety-four. She's one of the best shots in the world.",
+   "cap": "This is Annie Oakley,|in 1894.|She's one of the best shots|in the world."
+  },
+  {
+   "id": "balls",
+   "say": "She's shooting for Thomas Edison's new film camera. Watch her hit the targets.",
+   "cap": "She's shooting for|Thomas Edison's new film camera.|Watch her hit the targets."
+  },
+  {
+   "id": "chicago",
+   "say": "Nine years later, two papers in Chicago print a story. Annie Oakley, they say, stole a man's trousers to buy cocaine.",
+   "cap": "Nine years later, two papers|in Chicago print a story.|Annie Oakley, they say,|stole a man's trousers|to buy cocaine."
+  },
+  {
+   "id": "spread",
+   "say": "Papers all over America copy it.",
+   "cap": "Papers all over America|copy it."
+  },
+  {
+   "id": "wrong",
+   "say": "There's just one problem. It wasn't her.",
+   "cap": "There's just one problem.|It wasn't her.",
+   "after": 0.7
+  },
+  {
+   "id": "any",
+   "say": "The woman they arrested was a stage performer. She called herself Any Oakley.",
+   "cap": "The woman they arrested|was a stage performer.|She called herself|Any Oakley."
+  },
+  {
+   "id": "sue",
+   "say": "Most of the papers take it back. That's not enough for Annie. She sues them. Fifty-five newspapers.",
+   "cap": "Most of the papers|take it back.|That's not enough for Annie.|She sues them.|55 newspapers."
+  },
+  {
+   "id": "hearst",
+   "say": "The man who owns the Chicago papers sends a detective to dig up dirt on her. He finds nothing.",
+   "cap": "The man who owns|the Chicago papers|sends a detective|to dig up dirt on her.|He finds nothing.",
+   "after": 0.3
+  },
+  {
+   "id": "years",
+   "say": "The court cases go on for six years.",
+   "cap": "The court cases go on|for six years."
+  },
+  {
+   "id": "score",
+   "say": "Fifty-five cases. She wins, or settles, fifty-four.",
+   "cap": "55 cases.|She wins, or settles,|54.",
+   "after": 0.5
+  },
+  {
+   "id": "end",
+   "say": "She hardly ever missed.",
+   "cap": "She hardly ever missed.",
+   "after": 0.4
+  },
+  {
+   "id": "follow",
+   "say": "Follow Then and Wow. The past was weirder than you were taught.",
+   "cap": "Follow Then & Wow.|The past was weirder|than you were taught.",
+   "after": 0.8
+  }
+ ]
+}

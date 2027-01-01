@@ -342,5 +342,29 @@
     "date": "1911-08",
     "by": "Unknown author Unknown author",
     "what": "The Mona Lisa 's vacant place in the Salon Carré, Louvre Museum , after having been stolen in 1911. Above the vacant wall space is Veronese 's The Feast at the House of Simon (now in the Museum of Château de Versailles), on one side, Titian"
+  },
+  "liberty-arm": {
+    "title": "File:Statue of Liberty Arm, 1876, Phildadelphis Centennial Exposition BW.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_Arm,_1876,_Phildadelphis_Centennial_Exposition_BW.jpg",
+    "licence": "Public domain",
+    "date": "1876",
+    "by": "Unknown author Unknown author",
+    "what": "Statue of Liberty Arm, 1876, Phildadelphis Centennial Exposition."
+  },
+  "park-battleship": {
+    "title": "File:USS Recruit (1917).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:USS_Recruit_(1917).jpg",
+    "licence": "Public domain",
+    "date": "1917",
+    "by": "George Grantham Bain Collection",
+    "what": "New York, 1917. \"Landship Recruit on Union Square.\" The U.S.S. Recruit, a wooden battleship erected by the Navy, served as a World War I recruiting station at Union Square from 1917 to 1920, when it \"set sail\" for Coney Island."
+  },
+  "ford-inspectors": {
+    "title": "File:Change of work shift at Ford Motor Company.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Change_of_work_shift_at_Ford_Motor_Company.jpg",
+    "licence": "Public domain",
+    "date": "between 1910 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P131",
+    "by": "Detroit Publishing Company",
+    "what": "4 o'clock shift at the Ford Motor Company assembly plant in Detroit, Michigan (1910s)."
   }
 }

@@ -498,5 +498,68 @@ module.exports = {
    },
    "caption": "Imagine doing this all day, in September, in dungarees. 🧊\n\nMost homes had no electric fridge yet. They had an icebox: a cupboard with a space for a big block of ice. As it melted, somebody had to bring another.\n\nIn many American towns, families put a card in the window to say how much they wanted, often from 25 to 100 pounds (11 to 45 kg).\n\nIt was seen as men's work. Then America joined the First World War. The note kept with this photo says the job needed \"brawn\" as well as the \"patriotic ambition to help\".\n\nWhat would you miss most without a fridge? 👇\n\nSources: US National Archives; US National Park Service; La Crosse County Historical Society; PhillyHistory.\n\n#history #ww1 #womenshistory #oldphotos #everydaylife"
   }
+  ,
+  {
+   slug: 'liberty-arm', date: '2027-01-05', time: '10:00', kind: 'reel', opening: 'still', one: true,
+   story: 'hoaxes', source: 'plan', hook: 'surprise', topic: 'places-travel', format: 'One picture', test: 'music:A',
+   why: 'a One picture Reel of something everybody knows, looking impossible: a giant arm sticking out of a kiosk',
+   title: "One picture: the Statue of Liberty's arm, all by itself",
+   openings: ['Where is the rest of her?', 'She came to America one piece at a time.', 'You could climb inside this arm.', 'This arm was begging for money.'],
+   picture: { file: 'liberty-arm.jpg', at: '50% 0%', zoom: 0.04, focus: [0.5, 0.3], shows: "the Statue of Liberty's arm and torch at the Centennial Exhibition in Philadelphia, 1876. Photographer unknown." },
+   frames: [
+    [2.6, `<div class="kicker">Philadelphia, 1876</div><h1>The Statue of Liberty's arm went on show ten years&nbsp;early.</h1>`, 'intro'],
+    [4.4, `<div class="kicker">Philadelphia, 1876</div><h1>The Statue of Liberty's arm went on show ten years&nbsp;early.</h1>`, 'twist1'],
+   ],
+   music: { kind: 'sametime', seed: 18761 },
+   caption: "Look at the people standing on the torch. 🗽\n\nThis is the Statue of Liberty's right arm, on its own, at a huge exhibition in Philadelphia. The statue was a gift from France, but there wasn't enough money to finish it or to build something for it to stand on. So the arm went on tour to drum up interest.\n\nFor 50 cents, you could climb a ladder inside and stand by the flame.\n\nAfterwards it stood in Madison Square, a park in the middle of New York, until 1882. The whole statue wasn't unveiled until October 1886.\n\nWould you have climbed it? Send this to someone who's been to New York. 👇\n\nSources: US National Park Service; New York Public Library; Library of Congress.\n\n#history #statueofliberty #newyork #oldphotos #philadelphia",
+  },
+  {
+   slug: 'ford-inspectors', date: '2027-01-05', time: '12:00', kind: 'reel', opening: 'still',
+   story: 'power', source: 'trend', hook: 'contrast', topic: 'work-money', format: 'Did you know?', test: 'music:A',
+   why: 'the announcement was made on this day in 1914, in the first working week of January, when everyone is thinking about their job',
+   title: 'Did you know? The pay rise that came with home inspections',
+   openings: ['Would you let your boss inspect your home?', 'The best pay rise ever had a catch.', 'Ford paid double, if your house was clean.', 'Your boss wants to see your bank book.', 'They got double pay. Then came a knock at the door.'],
+   picture: { file: 'ford-inspectors.jpg', at: '45% 0%', focus: [0.5, 0.45], shows: 'workers outside the Ford Motor Company in Detroit as the shifts change, between 1910 and 1920. Detroit Publishing Company, Library of Congress.' },
+   frames: [
+    [3, `<div class="kicker">Did you know?</div><h1>Ford doubled their pay. Then it inspected their&nbsp;homes.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>In 1914, its car workers were offered five dollars a&nbsp;day.</h1>`, 'twist1'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>But they had to live the way Ford&nbsp;liked.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>So inspectors knocked on the&nbsp;door.</h2><p class="big">Was the house clean? Were the children at school? How much was in the&nbsp;bank?</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19140 },
+   caption: "Double pay, but the boss gets to look round your house. Would you take it? 🏭\n\nOn 5 January 1914, Henry Ford's car company said it would pay workers five dollars a day, for eight hours. Most had been getting a little over two dollars for nine. Huge crowds turned up in the freezing cold, hoping for a job, and were pushed back with fire hoses.\n\nBut the extra money was called a share of the profits, and you had to earn it at home too. Ford set up a \"Sociological Department\". Its investigators visited without warning, looked at how clean the house was, and checked savings and school attendance. Workers who didn't speak English were expected to learn.\n\nThe department was mostly gone by 1921.\n\nWould you say yes? 👇\n\nSources: The Henry Ford museum; EBSCO; NPR.\n\n#history #ford #work #payrise #historyfacts",
+  },
+  {
+   slug: 'hobble-skirt', date: '2027-01-05', time: '14:00', kind: 'reel', opening: 'still',
+   story: 'fame', source: 'plan', hook: 'surprise', topic: 'everyday-life', format: 'True story', test: 'music:A',
+   why: 'ordinary life long ago, with a picture that is funny before you read a word',
+   title: 'True story: the streetcar made for a skirt',
+   openings: ['This skirt was so tight that women could hardly walk.', 'Fashion once beat public transport.', 'The speed-limit skirt was real.', "She can't climb a step in that.", 'Nobody could run for a bus in this.'],
+   picture: { file: 'hobble-skirt.jpg', at: '60% 0%', focus: [0.65, 0.45], shows: 'a joke postcard about the hobble skirt, about 1911. Maker unknown.' },
+   frames: [
+    [3, `<div class="kicker">True story</div><h1>Skirts got so tight, New York got a special&nbsp;streetcar.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">True story</div><h1>It was called the hobble skirt. You could only&nbsp;shuffle.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">True story</div><h1>And getting on a streetcar meant a big step&nbsp;up.</h1>`, 'twist2'],
+    [7, `<div class="kicker">True story</div><h2>So in 1912, the city got a car with a low&nbsp;floor.</h2><p class="big">People called it the hobble skirt car. Soon after, the skirt went out of&nbsp;fashion.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19120 },
+   caption: "The joke on this postcard calls it \"the speed-limit skirt\". 👗🚋\n\nAround 1910, a new fashion from Paris reached America: a skirt so narrow below the knee that women could only take tiny steps. It was called the hobble skirt, probably after the rope that stopped horses wandering off.\n\nStreetcars (trams) were a problem. You had to climb up into them from the road. So in spring 1912, New York tried a new kind, with a wide door in the middle and a floor close to the ground. Newspapers called it the hobble skirt car, and other cities soon tried their own.\n\nLow floors were easier for everybody, not only for women in tight skirts.\n\nWhat's the least practical thing you've ever worn? 👇\n\nSources: Spacing magazine; The Bowery Boys; EBSCO.\n\n#history #fashionhistory #newyork #1910s #oldphotos",
+  },
+  {
+   slug: 'park-battleship', date: '2027-01-05', time: '16:00', kind: 'reel', opening: 'still',
+   story: 'war', source: 'plan', hook: 'surprise', topic: 'war-spies', format: 'Did you know?', test: 'music:A',
+   why: 'an odd thing from the war archives, and a picture that looks like a mistake',
+   title: 'Did you know? The battleship in the middle of New York',
+   openings: ["There's a battleship in this park.", 'This warship never touched water.', 'How did a battleship get here?', 'The navy parked a warship in Manhattan.', 'New York once had a battleship with no sea.'],
+   picture: { file: 'park-battleship.jpg', at: '48% 0%', focus: [0.47, 0.35], zoom: 0.08, shows: 'USS Recruit being built in Union Square, New York, 1917. Bain News Service, Library of Congress.' },
+   frames: [
+    [3, `<div class="kicker">Did you know?</div><h1>New York built a battleship in the middle of a&nbsp;park.</h1>`, 'intro'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>It was made of wood. So were its&nbsp;guns.</h1>`, 'twist1'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>But it had a captain and a real&nbsp;crew.</h1>`, 'twist2'],
+    [7.2, `<div class="kicker">Did you know?</div><h2>It was there to find&nbsp;sailors.</h2><p class="big">America had just joined the First World War. About 25,000 people are said to have joined the navy&nbsp;here.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19170 },
+   caption: "It had guns, a mast and a crew. It just didn't have any sea. ⚓\n\nIn 1917, America had joined the First World War and the navy needed sailors. So it built USS Recruit in Union Square, in the middle of New York. Everything you can see is wood, guns included. About 40 sailors worked on it, and visitors could look round.\n\nIn 1918, a group of women repainted it in wild, bright camouflage.\n\nIt stayed until 1920. Then it was taken apart, to be rebuilt at the Coney Island funfair. As far as anyone can tell, it never was, and nobody is sure where it went.\n\nSend this to someone who'd walk right past it. 👇\n\nSources: US Naval Institute; The Mariners' Museum; Library of Congress.\n\n#history #newyork #ww1 #navy #oldphotos",
+  }
  ]
 };

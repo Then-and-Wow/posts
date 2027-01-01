@@ -120,6 +120,11 @@ One line per fact. Check here before using any fact, and never repeat one.
 - (Told story) Roundhay Garden Scene, Leeds, 14 October 1888, the oldest film known to survive, about two seconds. Sarah Whitley, who is in it, died ten days later. Louis Le Prince disappeared on 16 September 1890 on his way from Dijon to Paris; his brother was the last person known to have seen him; no body or luggage; declared dead 1897. Edison filed for film camera patents 24 August 1891; Lizzie Le Prince suspected him, with no proof.
 - (Told story) Nosferatu, 1922: made without permission from Dracula; Count Orlok; the programme at the opening named Dracula; Florence Stoker got an unsigned letter from Berlin with the programme; the studio (Prana) went bankrupt; a German court ordered every copy destroyed, July 1925; copies had already gone abroad. First vampire killed by sunlight on film; in the novel Dracula can walk about by day.
 
+## 5 and 6 January 2027, extra posts
+- (One picture) The Statue of Liberty's arm and torch on show at the Philadelphia exhibition, 1876, then in Madison Square, New York, until 1882; 50 cents to climb a ladder inside; statue unveiled 28 October 1886. (Sources disagree on when in 1876 it arrived, and whether it reached Madison Square in 1876 or 1877: leave both out.)
+- Ford's five-dollar day, 5 January 1914: eight hours, up from a little over two dollars for nine; crowds pushed back with fire hoses in freezing weather; the Sociological Department visited homes, checked savings and school attendance, expected English; mostly gone by 1921. (Crowd sizes vary: don't give one.)
+- USS Recruit, wooden battleship in Union Square, New York, 1917 to 1920; about 40 crew; 25,000 recruits ("said to"); repainted in camouflage by women in 1918; taken apart for Coney Island and lost track of. (Some sources say it did get there: say "as far as anyone can tell".)
+
 ## 7 January 2027, told story
 - Montparnasse, Paris, 22 October 1895: the Granville express (131 passengers) ran through the station wall; air brake; all passengers lived; Marie-Augustine Aguilard, minding her husband's newspaper stand, was killed; driver fined 50 francs, guard 25; a team of horses failed to move the engine; it was hardly damaged. (Sources disagree on speed, minutes late, number of horses and the spelling of her name.)
 
