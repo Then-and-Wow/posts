@@ -313,8 +313,10 @@
     "music": "trending"
   },
   "2027-01-01-pigeon-cameras": {
-    "status": "publishing",
-    "at": "2027-01-01T10:00:24.991Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-01T10:01:39.459Z",
+    "media_id": "18067750739571594",
+    "permalink": "https://www.instagram.com/reel/DhpigOXA3m1/",
+    "music": "ours"
   }
 }
