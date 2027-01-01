@@ -341,8 +341,10 @@
     "music": "trending"
   },
   "2027-01-01-crash-at-crush": {
-    "status": "publishing",
-    "at": "2027-01-01T19:00:23.384Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-01T19:00:57.734Z",
+    "media_id": "18198454141406256",
+    "permalink": "https://www.instagram.com/reel/DhqgPPJJHRe/",
+    "music": "ours"
   }
 }
