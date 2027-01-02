@@ -387,6 +387,11 @@
     "at": "2027-01-02T16:02:04.097Z",
     "media_id": "17914006344332254",
     "permalink": "https://www.instagram.com/reel/Dhswi2xv_9z/",
-    "music": "ours"
+    "music": "ours",
+    "story": {
+      "status": "posted",
+      "at": "2027-01-02T16:03:05.332Z",
+      "media_id": "17924924565521232"
+    }
   }
 }
