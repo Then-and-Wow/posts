@@ -9865,897 +9865,918 @@
     "2027-01-02": {
       "searches": [
         {
-          "q": "dubai",
-          "traffic": 1400,
+          "q": "espanyol vs barcelona",
+          "traffic": 72600,
           "in": [
+            "IN",
+            "AU",
             "IE",
+            "NZ",
             "ZA",
+            "PH",
+            "JP"
+          ],
+          "news": [
+            "Espanyol aim brutal Negreira and Lionel Messi handball digs at Barcelona in fiery Catalan derby video",
+            "Sarabia challenges Barcelona ahead of derby: 'We will play with courage and we can beat them!'"
+          ]
+        },
+        {
+          "q": "hornets vs cavaliers",
+          "traffic": 2800,
+          "in": [
+            "AU",
+            "NZ",
+            "PH",
+            "NG"
+          ],
+          "news": [
+            "Cavs at Hornets: preview, odds, injury report, TV",
+            "Jarrett Allen (knee) downgraded to out vs. CHA"
+          ]
+        },
+        {
+          "q": "monaco fc",
+          "traffic": 1500,
+          "in": [
+            "US",
+            "ZA",
+            "BR",
             "MX"
           ],
           "news": [
-            "Indian national killed, two injured after debris falls on building in Dubai",
-            "Indian killed in Dubai after missile debris falls on building in Nad Al Sheba"
+            "Monaco vs Nice: French Ligue 1 stats & head-to-head",
+            "Preview: Monaco vs Nice - prediction, team news, lineups"
           ]
         },
         {
-          "q": "jazz vs celtics",
-          "traffic": 1100,
+          "q": "rcd espanyol - barcelona",
+          "traffic": 101500,
           "in": [
-            "GB",
-            "NZ",
-            "ZA"
-          ],
-          "news": [
-            "Boston Celtics vs Utah Jazz Prediction, Picks & Odds | NBA Friday",
-            "Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win"
-          ]
-        },
-        {
-          "q": "météo",
-          "traffic": 1100,
-          "in": [
-            "DE",
+            "FR",
             "ES",
             "IT"
           ],
           "news": [
-            "Météo. La météo du samedi 2 janvier 2027 à Chemillé-en-Anjou et ses environs",
-            "Neige en Aveyron : circulation délicate sur des routes du Nord et du Centre"
+            "Preview: Espanyol vs Barcelona - prediction, team news, lineups",
+            "+*!!Pirlo TV - Fútbol en Vivo Gratis, Elitegol, Tarjeta Roja y Liga MX"
           ]
         },
         {
-          "q": "bbc news",
-          "traffic": 500,
+          "q": "monza vs milan",
+          "traffic": 4200,
           "in": [
             "IE",
+            "ZA",
+            "NG"
+          ],
+          "news": [
+            "Preview: Monza vs AC Milan - prediction, team news, lineups",
+            "GdS: The tale of contrasting No.9s – why Ramos and Varela’s battle headlines Monza-Milan"
+          ]
+        },
+        {
+          "q": "lamine yamal",
+          "traffic": 900,
+          "in": [
+            "US",
+            "GB",
+            "IN"
+          ],
+          "news": [
+            "Flick confirms Lamine Yamal fit for Barcelona vs. Espanyol",
+            "Barcelona's Lamine Yamal available for Espanyol derby after month out"
+          ]
+        },
+        {
+          "q": "dani olmo",
+          "traffic": 600,
+          "in": [
+            "US",
+            "IN",
+            "BR"
+          ],
+          "news": [
+            "Dani Olmo recalls leaving Espanyol academy for Barcelona: ‘I cried because I wanted to stay with my friends’",
+            "Stats: Dani Olmo finishes 2026 as Barcelona’s most-used player"
+          ]
+        },
+        {
+          "q": "ebrima tunkara",
+          "traffic": 600,
+          "in": [
+            "US",
+            "IN",
+            "MX"
+          ],
+          "news": [
+            "Barcelona talent's former teachers recall his arrival in Catalonia - \"The world opened up for him\"",
+            "Ebrima Tunkara impresses in Barcelona training – when could the 16-year-old make his first-team debut?"
+          ]
+        },
+        {
+          "q": "monza - milan",
+          "traffic": 6000,
+          "in": [
             "FR",
             "ES"
           ],
           "news": [
-            "David Miliband says 2027 'shaping up to be year of living dangerously'",
-            "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks"
+            "LIVE Alle 20.45 Monza-Milan, le ufficiali: Amorim con Jashari. Juric punta su Robinson",
+            "Monza - Milan (0-0) Serie A 2026"
           ]
         },
         {
-          "q": "wetter",
-          "traffic": 20500,
-          "in": [
-            "DE",
-            "IT"
-          ],
-          "news": [
-            "Schnee und Sturmböen im neuen Jahr: Winter meldet sich in NRW zurück",
-            "Weiterer Schnee in Eifel und Hunsrück erwartet - Unwetterwarnungen nur im Süden"
-          ]
-        },
-        {
-          "q": "weather",
-          "traffic": 3000,
-          "in": [
-            "ES",
-            "IT"
-          ],
-          "news": [
-            "Legambiente Report: 244 extreme weather events since 2015, Lazio the hardest-hit region in Italy",
-            "Environmental report: 244 extreme weather events in Italy since 2015"
-          ]
-        },
-        {
-          "q": "ramadan 2027",
-          "traffic": 2100,
-          "in": [
-            "GB",
-            "FR"
-          ],
-          "news": [
-            "Islamic calendar 2027: What are the key Hijri 1448–1449 dates?",
-            "Less Than 50 Days Until Ramadan 1448AH: Countdown Begins"
-          ]
-        },
-        {
-          "q": "wizards vs spurs",
-          "traffic": 1200,
+          "q": "leinster vs ulster",
+          "traffic": 5200,
           "in": [
             "IE",
-            "NG"
+            "ZA"
           ],
           "news": [
-            "Celtics, Spurs extend winning streaks into 2027",
-            "The San Antonio Spurs held firm inside, weathering Washington's fourth-quarter surge."
+            "Live: United Rugby Championship: Leinster v Ulster updates",
+            "Leinster v Ulster: Juarno Augustus returns as teams announced for derby"
           ]
         },
         {
-          "q": "michelle randolph",
-          "traffic": 1100,
+          "q": "oilers vs red wings",
+          "traffic": 4000,
+          "in": [
+            "US",
+            "CA"
+          ],
+          "news": [
+            "PRE-GAME REPORT: Oilers at Red Wings | Edmonton Oilers",
+            "Edmonton Oilers vs Detroit Red Wings Prediction, Picks & Odds | 02 Jan 2027"
+          ]
+        },
+        {
+          "q": "gracie abrams",
+          "traffic": 2500,
           "in": [
             "AU",
             "NZ"
           ],
           "news": [
-            "Nina Dobrev Meets Up with Ex Glen Powell & His Girlfriend Michelle Randolph for Dinner in St. Barts (Photos)",
-            "Nina Dobrev Meets Up with Ex Glen Powell & His Girlfriend Michelle Randolph for Dinner in St. Barts (Photos)"
+            "Gracie Abrams announces engagement to actor Paul Mescal",
+            "Gracie Abrams and Paul Mescal Are Engaged"
           ]
         },
         {
-          "q": "park bo young",
-          "traffic": 1100,
+          "q": "magistrate",
+          "traffic": 2200,
           "in": [
-            "AU",
+            "GB",
+            "IE"
+          ],
+          "news": [
+            "‘Don’t ever come back to court’ Wolverhampton magistrate warns would-be burglar who was caught in the act",
+            "Magistrate reprimanded after drink-driving conviction"
+          ]
+        },
+        {
+          "q": "ruud van nistelrooy",
+          "traffic": 2000,
+          "in": [
+            "GB",
+            "DE"
+          ],
+          "news": [
+            "Voetbalicoon Ruud van Nistelrooij (50) duikt teleurgesteld op bij WK darts: 'Ik hoopte dat hij hier zou spelen'",
+            "Nederlandse oud-topspits duikt op in 'Ally Pally': 'Bijzonder om hier te zijn'"
+          ]
+        },
+        {
+          "q": "roberto fernández",
+          "traffic": 700,
+          "in": [
+            "IN",
+            "ES"
+          ],
+          "news": [
+            "'He wants to stay!' - Eder Sarabia addresses Roberto Fernandez transfer talk ahead of Barcelona derby"
+          ]
+        },
+        {
+          "q": "texas vs wake forest",
+          "traffic": 700,
+          "in": [
+            "CA",
             "MX"
           ],
           "news": [
-            "Park Bo Young And Gong Myoung Reported To Be Dating By Dispatch; Agency Currently \"Checking\"",
-            "Gong Myoung to attend drama wrap party after confirming relationship with Park Boyoung"
+            "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+            "Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl"
           ]
         },
         {
-          "q": "погода",
+          "q": "monaco vs nice",
           "traffic": 700,
           "in": [
-            "ES",
-            "IT"
-          ],
-          "news": [
-            "Морозы не отпускают. Какой будет погода 2 января в Алтайском крае",
-            "2027 год начинается с небольших морозов на Алтае"
-          ]
-        },
-        {
-          "q": "marcus sasser",
-          "traffic": 700,
-          "in": [
-            "BR",
+            "NG",
             "MX"
           ],
           "news": [
-            "Is more Myron Gardner needed in the Heat’s rotation? ‘He can be the heart and soul of a unit’",
-            "Nikola Vucevic Scores 15 Points In Loss To Pistons"
+            "ASM – OGCN : les compositions probable",
+            "【REGARDER@!】Nice - Monaco en direct Streaming gratuit en ligne le 02 Janvier 2027"
           ]
         },
         {
-          "q": "in a world full of zombies i'm the only one who doesn't get attacked",
-          "traffic": 600,
+          "q": "naz reid",
+          "traffic": 400,
           "in": [
             "US",
             "PH"
           ],
           "news": [
-            "The Winter 2027 Anime Preview Guide - I am the only one who is not attacked in the world filled with zombies - 18+",
-            "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked Anime to Stream on OceanVeil"
+            "Lakers Receive Naz Reid Trade News From NBA Insider as Deadline Closes In",
+            "Warriors Not Trading For Naz Reid As Of Now, Insider Says"
           ]
         },
         {
-          "q": "qatar",
+          "q": "إسبانيول ضد برشلونة",
           "traffic": 400,
           "in": [
-            "GB",
-            "CA"
+            "FR",
+            "ES"
           ],
           "news": [
-            "Qatar Says It Intercepted Aerial Attacks",
-            "Qatar Airways issues statement to passengers"
+            "فليك يفاجئ إسبانيول في تشكيل برشلونة: قرار صعب في خط الوسط",
+            "مباشر.. مباراة برشلونة ضد إسبانيول في الدوري الإسباني.. لحظة بلحظة"
           ]
         },
         {
-          "q": "emirates",
+          "q": "sporting vs santa clara",
           "traffic": 300,
           "in": [
-            "NZ",
-            "PH"
+            "GB",
+            "ZA"
           ],
           "news": [
-            "Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks",
-            "Iran fires missiles after new joint US-Israeli attack"
+            "Sporting-Santa Clara: leão começa o ano num teste contra a equipa sensação",
+            "Ouça o relato do Sporting-Santa Clara na CM Rádio"
           ]
         },
         {
-          "q": "rockets vs mavericks",
+          "q": "formula 1",
+          "traffic": 300,
+          "in": [
+            "CA",
+            "NZ"
+          ],
+          "news": [
+            "Yuki Tsunoda to leave Red Bull family and join rival F1 team",
+            "Tsunoda Finds a Place at Cadillac"
+          ]
+        },
+        {
+          "q": "toulouse vs angers",
           "traffic": 300,
           "in": [
             "ZA",
             "NG"
           ],
           "news": [
-            "Zaccharie Risacher impresses as Mavs see off Rockets",
-            "Santi Aldama scores game-high 23 points vs. HOU"
+            "« Il est temps de taper du poing sur la table » : Cristian Casseres attend un déclic au TFC",
+            "【DIRECT@!】Angers - Toulouse en direct Streaming gratuit en ligne le 02 Janvier 2026"
           ]
         },
         {
-          "q": "skispringen",
+          "q": "météo demain",
+          "traffic": 200000,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "EN DIRECT, tempête Eric : un homme retrouvé mort noyé dans le Lot-et-Garonne ; huit départements restent en vigilance orange samedi soir",
+            "Tempête Éric et accident de personne : retards monstres sur les trains ce samedi après-midi"
+          ]
+        },
+        {
+          "q": "mario giuliacci",
+          "traffic": 200000,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Meteo, arriva il gelo artico sull’Italia: temperature a picco e raffiche fino a 150 km/h. Poi neve in pianura",
+            "Irruzione fredda dall'Artico, venti forti e neve fino alle porte della pianura: sarà una domenica invernale"
+          ]
+        },
+        {
+          "q": "meteo di domani",
+          "traffic": 100000,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Proroga di avviso di allerta meteo per fenomeni meteorologici avversi dalle ore 6:00 di sabato 2 gennaio alle ore 18:00 di domenica 3 gennaio 2027",
+            "Allerta gialla in Campania, chiusi domani i parchi"
+          ]
+        },
+        {
+          "q": "why did claire leave traitors",
+          "traffic": 20000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+            "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant"
+          ]
+        },
+        {
+          "q": "darts",
+          "traffic": 20000,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "World Darts Championship results: Luke Littler beats Rob Cross, will play Luke Humphries in semi-final",
+            "World Darts Championship LIVE: Semifinal updates, scores as Luke Litter and Luke Humphries face off"
+          ]
+        },
+        {
+          "q": "pistenraupe",
           "traffic": 20000,
           "in": [
             "DE"
           ],
           "news": [
-            "Vierschanzentournee: Hoffnungsschimmer der DSV-Adler beim Windlotto in Garmisch",
-            "Vierschanzentournee: Wind-Chaos! Springen in Garmisch abgebrochen"
+            "Lawine reißt Pistenraupe mit! Fahrer (41) tot",
+            "Pistenraupenfahrer erfasst und getötet"
           ]
         },
         {
-          "q": "guerre iran états unis",
+          "q": "sport1 live",
           "traffic": 10000,
           "in": [
-            "FR"
+            "DE"
           ],
           "news": [
-            "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
-            "Frappes en Iran: Donald Trump tiendra une conférence de presse ce samedi à 15 heures"
-          ]
-        },
-        {
-          "q": "jetblue plane crash fort lauderdale",
-          "traffic": 5000,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-            "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport"
-          ]
-        },
-        {
-          "q": "grant",
-          "traffic": 5000,
-          "in": [
-            "ZA"
-          ],
-          "news": [
-            "Attention social grant beneficiaries: important payment dates for January 2027 announced by SASSA",
-            "Sassa January 2027 grant dates: Here’s when beneficiaries will be paid"
-          ]
-        },
-        {
-          "q": "le point",
-          "traffic": 5000,
-          "in": [
-            "FR"
-          ],
-          "news": [
-            "Les échecs du double quinquennat d’Emmanuel Macron",
-            "Billet. Emmanuel Marcon a débuté l’exercice périlleux de l’inventaire"
-          ]
-        },
-        {
-          "q": "rosario dawson",
-          "traffic": 2000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Star Wars: Ahsoka Season 2 - Final Trailer Revealed",
-            "Disney rings in the new year with full trailer for Ahsoka S2"
-          ]
-        },
-        {
-          "q": "are banks open today",
-          "traffic": 2000,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "Bank holiday today: Are banks open or closed on January 1?",
-            "New Year's day 2027: Know what is open and closed across India on January 1"
-          ]
-        },
-        {
-          "q": "etats unis attaque iran",
-          "traffic": 2000,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "Conflit au Moyen-Orient | Les États-Unis et Israël lancent de nouvelles frappes contre l’Iran",
-            "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran"
-          ]
-        },
-        {
-          "q": "nikita kucherov hockey",
-          "traffic": 2000,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "Kucherov suspended without pay by Lightning, will be traded",
-            "Three best landing spots for Nikita Kucherov"
-          ]
-        },
-        {
-          "q": "tasmania jackjumpers",
-          "traffic": 2000,
-          "in": [
-            "AU"
-          ],
-          "news": [
-            "Watch NBL - Season 2026/27 - New Year's Day: Tas JackJumpers vs Perth Wildcats | Highlights",
-            "Perth Wildcats thump Tasmania JackJumpers in NBL New Year's Day thumping"
-          ]
-        },
-        {
-          "q": "iran",
-          "traffic": 2000,
-          "in": [
-            "IE"
-          ],
-          "news": [
-            "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-            "Explosions reported in Tehran, other Iranian cities"
-          ]
-        },
-        {
-          "q": "lower hutt",
-          "traffic": 2000,
-          "in": [
-            "NZ"
-          ],
-          "news": [
-            "Local state of emergency declared in Lower Hutt as heavy rain hits central NZ",
-            "Local state of emergency declared in Lower Hutt"
-          ]
-        },
-        {
-          "q": "wellington phoenix vs newcastle jets",
-          "traffic": 2000,
-          "in": [
-            "NZ"
-          ],
-          "news": [
-            "Grace Jale scores twice in her 100th game as Wellington Phoenix rally to beat Newcastle Jets",
-            "Football: Phoenix kick off NY with a win as Jale scores a double in milestone match"
-          ]
-        },
-        {
-          "q": "a noite estrelada",
-          "traffic": 2000,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Manifestante joga tinta sobre 'A Noite Estrelada', de Van Gogh, no MoMA; veja",
-            "Homem joga tinta vermelha sobre quadro ‘A Noite Estrelada’, de Van Gogh, em Nova York"
-          ]
-        },
-        {
-          "q": "さんまのまんま",
-          "traffic": 2000,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "さんまと口論 女優が飲んでたワインを顔面にバシャッ…戦慄のスタジオで衝撃展開「さんまのまんま」過去の名場面を陣内智則が振り返る（デイリースポーツ）",
-            "明石家さんま「さんまのまんま」で女優にワインをかけられイラッ→とっさの機転で笑いに"
-          ]
-        },
-        {
-          "q": "箱根 駅伝 メンバー 変更",
-          "traffic": 2000,
-          "in": [
-            "JP"
-          ],
-          "news": [
-            "Q.「箱根駅伝」で補欠だったエースが当日にメンバーに入っていて驚きました。ずるくないですか？ ライバルに作戦を隠すためでしょうか？（THE ANSWER）",
-            "【箱根駅伝】平地？登り？下り？SNS話題の“青学大・石川浩輝問題”サプライズ起用の可能性は"
-          ]
-        },
-        {
-          "q": "superbad",
-          "traffic": 1000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Hilary Duff Reveals the Most ‘Emotional’ Part of Her Year Ahead of New Year’s Rockin’ Eve Performance (Exclusive)",
-            "Hilary Duff Enlists Help From McLovin’ For New Year's Eve Performance and Fans Can’t Get Enough"
-          ]
-        },
-        {
-          "q": "chris evans",
-          "traffic": 1000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Chris Evans Shares the Biggest Way the Holidays Have Changed Since Welcoming Daughter Alma (Exclusive)",
-            "Chris Evans Reveals How Christmas Has Changed Since He and Alba Baptista Welcomed Daughter Alma"
-          ]
-        },
-        {
-          "q": "fundraiser",
-          "traffic": 1000,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "The final prize: Christian Brothers Academy holds last Corvette raffle fundraiser after 36 years",
-            "CBA holds last Corvette Raffle drawing"
-          ]
-        },
-        {
-          "q": "starry night painting",
-          "traffic": 1000,
-          "in": [
-            "CA"
-          ],
-          "news": [
-            "Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA",
-            "Vincent Van Gogh masterpiece vandalized at MoMA: police"
-          ]
-        },
-        {
-          "q": "volkanovski joe lopez split",
-          "traffic": 1000,
-          "in": [
-            "AU"
-          ],
-          "news": [
-            "'Different directions': Volk splits with 15-year coach in shock move",
-            "Alexander Volkanovski makes shock change"
-          ]
-        },
-        {
-          "q": "sky news",
-          "traffic": 1000,
-          "in": [
-            "IE"
-          ],
-          "news": [
-            "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
-            "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks"
-          ]
-        },
-        {
-          "q": "doctor foster season 3",
-          "traffic": 1000,
-          "in": [
-            "IE"
-          ],
-          "news": [
-            "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
-            "Doctor Foster is still the mother of all revenge dramas"
-          ]
-        },
-        {
-          "q": "donación",
-          "traffic": 1000,
-          "in": [
-            "ES"
-          ],
-          "news": [
-            "Impuesto a las donaciones en Chile: quiénes pueden pagar la mitad con la rebaja y cómo declararla ante el SII",
-            "Debuta la rebaja del impuesto a las donaciones y advierten nuevas exigencias para las familias"
-          ]
-        },
-        {
-          "q": "paul george",
-          "traffic": 1000,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
-            "Celtics vs. Jazz Predictions, Player Props & Best Bets"
-          ]
-        },
-        {
-          "q": "santi aldama",
-          "traffic": 1000,
-          "in": [
-            "BR"
-          ],
-          "news": [
-            "Mavericks Face Rockets With Six Key Players Sidelined",
-            "Short-handed Mavs got out of Houston with surprising 114-104 win over Rockets"
-          ]
-        },
-        {
-          "q": "ricky martin",
-          "traffic": 1000,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "Ricky Martin shares rare photo of 4 kids from Puerto Rico beach home",
-            "Ricky Martin welcomes 2027 with a message of gratitude, love and letting go of the past"
-          ]
-        },
-        {
-          "q": "wellington phoenix - newcastle jets",
-          "traffic": 1000,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "Wellington Phoenix Men enter New Year confident after gritty A-League win",
-            "Jale celebrates milestone with match-winning brace"
-          ]
-        },
-        {
-          "q": "claude anthropic",
-          "traffic": 1000,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "Anthropic's data scandal grows as more tracking tools surface",
-            "AI Companies Face Backlash Over Mishandling of User Data"
-          ]
-        },
-        {
-          "q": "canelo álvarez",
-          "traffic": 1000,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "Canelo Alvarez’s Undisputed Days Are Over Because Of Osleys Iglesias?",
-            "Iglesias Holds IBF Belt as Alvarez Faces 2027 Fight Decisions"
-          ]
-        },
-        {
-          "q": "phoenix weather",
-          "traffic": 500,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Massive California storm heads toward Arizona",
-            "Rain overnight into Saturday, Winter Storm Warning for mountains"
-          ]
-        },
-        {
-          "q": "heath ledger",
-          "traffic": 500,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Heath Ledger Signed His Will at 24 and Left Everything to His Parents and Sisters. His Daughter Was Born Two Years Later, and He Never Changed It",
-            "Heath Ledger's Unchanged Will Excluded Daughter From Estate"
-          ]
-        },
-        {
-          "q": "holger rune",
-          "traffic": 500,
-          "in": [
-            "US"
-          ],
-          "news": [
-            "Exclusive: Holger Rune Is the Face of Fila’s Tennis Comeback",
-            "Big news: Rune leaves Nike for a multimillion-dollar contract with FILA"
-          ]
-        },
-        {
-          "q": "news headlines",
-          "traffic": 500,
-          "in": [
-            "GB"
-          ],
-          "news": [
-            "Five-day blackouts in power grid crisis plan",
-            "Winter energy blackouts ‘could be Andy Burnham’s Black Wednesday moment’"
-          ]
-        },
-        {
-          "q": "blue light card cyber attack",
-          "traffic": 500,
-          "in": [
-            "GB"
-          ],
-          "news": [
-            "Swindon hospital and Bath clinic hit by cyber incident",
-            "Cyberattack on Britain’s biggest private hospital group"
-          ]
-        },
-        {
-          "q": "കലണ്ടര്",
-          "traffic": 500,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "‘ഇഎംഎസിന്റെ ജന്മദിനം കലണ്ടറിലില്ലേ? ഹിന്ദുക്കളുടെ വിശേഷദിനം ഉൾപ്പെടുത്തുന്നതിൽ CPM ഭ്രാന്തുപിടിക്കുന്നതെന്തിന്?’ | സർക്കാർ കലണ്ടറിൽ അയോധ്യ പ്രതിഷ്ഠാദിനം: നിലപാട് വ്യക്തമാക്കി ബിജ",
-            "സംസ്ഥാന സർക്കാർ കലണ്ടറിൽ അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം- Kerala Chief Minister | Ayodhya"
-          ]
-        },
-        {
-          "q": "ராசி பலன்",
-          "traffic": 500,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "மீனம் - இன்றைய ராசி பலன் (02.01.2027)",
-            "இன்றைய ராசிப்பலன் - 02.01.2027"
-          ]
-        },
-        {
-          "q": "केन्द्रीय अन्वेषण ब्यूरो",
-          "traffic": 500,
-          "in": [
-            "IN"
-          ],
-          "news": []
-        },
-        {
-          "q": "बॉर्डर-गावस्कर ट्रॉफी",
-          "traffic": 500,
-          "in": [
-            "IN"
-          ],
-          "news": [
-            "'AUS को हराने के लिए क्या लगेगा... याद है न', BGT से पहले टीम इंडिया को 'कोच' गावस्कर की 'क्लास', गंभीर कहां 'गायब'?",
-            "बीजीटी टीम चयन से पहले तेज गेंदबाजी के आखिरी स्थान और रिजर्व बल्लेबाजों के चयन पर रहेगी नजर"
-          ]
-        },
-        {
-          "q": "bushfire perth",
-          "traffic": 500,
-          "in": [
-            "AU"
-          ],
-          "news": [
-            "LEAVE NOW: Bushfire threatens homes in Perth’s south-east",
-            "Terrifying house and bush fires rage across Perth as brutal hot, windy conditions set in"
-          ]
-        },
-        {
-          "q": "inheritance",
-          "traffic": 500,
-          "in": [
-            "AU"
-          ],
-          "news": [
-            "Are we too wealthy to dodge super’s ‘death tax’?",
-            "Italian court clarifies inheritance liability"
-          ]
-        },
-        {
-          "q": "christian horner",
-          "traffic": 500,
-          "in": [
-            "IE"
-          ],
-          "news": [
-            "F1: Christian Horner in the running to be Ferrari team boss",
-            "Ferrari signs Christian Horner, Lewis Hamilton retires and more ridiculously early predictions for F1 2027"
+            "Darts-WM: Littler, Humphries, Smith und Joyce - die vier Halbfinalisten im Porträt",
+            "Psychologischer Vorteil im Gigantenduell? Das sagt Humphries"
           ]
         },
         {
           "q": "wayne mardle",
-          "traffic": 500,
+          "traffic": 5000,
           "in": [
             "IE"
           ],
           "news": [
-            "Luke Littler reveals doubts over Premier League Darts 2027 participation after reaching World Championship semi-finals",
-            "Sky Sports commentator Wayne Mardle predicts Premier League Darts line-up ahead of major format shake-up for 2027"
+            "World Darts Championship results: Luke Littler beats Rob Cross, will play Luke Humphries in semi-final",
+            "World Darts Championship LIVE: Semifinal updates, scores as Luke Litter and Luke Humphries face off"
           ]
         },
         {
-          "q": "fort lauderdale jetblue emergency landing",
+          "q": "memphis vs la tech",
+          "traffic": 2000,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "Memphis vs. Louisiana Tech: What to know for First Responder Bowl",
+            "Memphis vs. Louisiana Tech odds, prediction, time: 2027 First Responder Bowl picks from advanced model"
+          ]
+        },
+        {
+          "q": "bournemouth vs aston villa",
+          "traffic": 2000,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Bournemouth 1-1 Aston Villa: John McGinn goal secures Premier League draw",
+            "Bournemouth 1-1 Aston Villa: Zion Suzuki produces 'save of the season' contender as John McGinn cancels out Rayan opener"
+          ]
+        },
+        {
+          "q": "lottery",
+          "traffic": 2000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Washington Lottery Winning Numbers Dec 31: Hit 5 6-17-24-28-35",
+            "Washington Lottery Cash Pop, Pick 3 results for Dec. 31, 2026"
+          ]
+        },
+        {
+          "q": "philippine airlines",
+          "traffic": 2000,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "PAL Statement on Middle East Flights (Jan. 02, 2027)",
+            "Air travel chaos in Middle East after US-Israeli strikes on Iran"
+          ]
+        },
+        {
+          "q": "paul mescal",
+          "traffic": 2000,
+          "in": [
+            "PH"
+          ],
+          "news": [
+            "Gracie Abrams announces engagement to actor Paul Mescal",
+            "Gracie Abrams and Paul Mescal Are Engaged"
+          ]
+        },
+        {
+          "q": "ryan joyce",
+          "traffic": 2000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Darts-WM: Klare Kante nach Halbfinal-Einzug! Droht diesem Star jetzt Ärger?",
+            "Liveticker Ross Smith - Ryan Joyce 1:0 LIVE | Halbfinale, PDC Weltmeisterschaft 2027"
+          ]
+        },
+        {
+          "q": "ross smith darts",
+          "traffic": 2000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "World Darts Championship results: Luke Littler beats Rob Cross, will play Luke Humphries in semi-final",
+            "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened"
+          ]
+        },
+        {
+          "q": "camille lellouche",
+          "traffic": 2000,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "Cette incroyable vidéo de Léa Seydoux, qui fait sensation en dansant comme Michael Jackson sur Smooth Criminal",
+            "Pour le réveillon, apprenez à danser sur Michael Jackson avec Léa Seydoux"
+          ]
+        },
+        {
+          "q": "classement ligue 2",
+          "traffic": 2000,
+          "in": [
+            "FR"
+          ],
+          "news": [
+            "Jean-Luc Ettori nommé président d'honneur du club des supporters de Monaco",
+            "Jean-Luc Ettori, bientôt Président d’Honneur du CSM"
+          ]
+        },
+        {
+          "q": "mike kelly toronto maple leafs",
+          "traffic": 1000,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Maple Leafs hiring Mike Kelly as assistant coach under Gerald Gallant",
+            "Leafs hire Mike Kelly as assistant coach under Gerard Gallant"
+          ]
+        },
+        {
+          "q": "flooding",
+          "traffic": 1000,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Flooding and mudslides inundate Southern California amid New Year’s storm",
+            "300+ cm: Extreme snow, flash flooding hitting California"
+          ]
+        },
+        {
+          "q": "arsenal f.c. vs ipswich town standings",
+          "traffic": 1000,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Arsenal vs Ipswich Town: Martin Odegaard double helps Gunners extend lead at top",
+            "Ødegaard double extends Arsenal lead with win over Ipswich as Benítez watches on"
+          ]
+        },
+        {
+          "q": "twin netflix",
+          "traffic": 1000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Daher kommen euch Adam und Lee aus The Twin bei Netflix so bekannt vor: Ihr Darsteller spielte in einem der größten Skandalfilme der letzten 15 Jahre",
+            "Noch vor \"Der Herr der Ringe\": Ab heute seht ihr den neuen Aragorn in einer Thriller-Doppelrolle auf Netflix"
+          ]
+        },
+        {
+          "q": "jenna ortega",
+          "traffic": 1000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Heute erstmals im TV: Einer der größten Fantasy-Hits 2024 – darauf haben wir 36 Jahre gewartet!",
+            "Heute im TV: Fantasy-Hit mit einem der größten Netflix-Stars feiert Premiere im deutschen Programm"
+          ]
+        },
+        {
+          "q": "guido maria kretschmer",
+          "traffic": 1000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Guido Maria Kretschmer aus Münster wird heute Abend von einer Zehnjährigen herausgefordert",
+            "Guido Maria Kretschmer ist gerührt, wenn er nachts aufwacht"
+          ]
+        },
+        {
+          "q": "sandra bullock",
+          "traffic": 1000,
+          "in": [
+            "DE"
+          ],
+          "news": [
+            "Sandra Bullock Shares Rare Throwback Photos and Videos of Her Son Louis in Touching Tribute for His 17th Birthday",
+            "#TSRBirfdayz: Too sweet! Actress #SandraBullock wished her son #Lou a happy 17th birthday with a touching post.🥹🥳(SWIPE)✍🏾:#TSRStaffJR"
+          ]
+        },
+        {
+          "q": "real madrid castilla club de fútbol contra club esportiu europa",
+          "traffic": 1000,
+          "in": [
+            "ES"
+          ],
+          "news": [
+            "Castilla starts the year with a thrashing",
+            "Mourinho watches CE Europa against Castilla ahead of Real Madrid’s Copa del Rey clash"
+          ]
+        },
+        {
+          "q": "esine",
+          "traffic": 1000,
+          "in": [
+            "IT"
+          ],
+          "news": [
+            "Brescia, ubriaco al volante causa incidente e una ragazza muore: alcol test 7 volte sopra il limite",
+            "Schianto sulla Statale, Beatrice è morta al Civile a 29 anni: donati gli organi"
+          ]
+        },
+        {
+          "q": "catar",
+          "traffic": 1000,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Brasileiros são impedidos de embarcar em aeroporto no Catar após ataques ao Irã: 'Deixem suas malas e busquem abrigo'",
+            "Espaço aéreo do Irã fica vazio após retomada de ataques; veja vídeo"
+          ]
+        },
+        {
+          "q": "エスパニョール 対 バルセロナ",
+          "traffic": 1000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "【1月3日】エスパニョールvsバルセロナのテレビ放送/ネット配信予定・キックオフ時間｜ラ・リーガ第18節",
+            "世界スポーツ紙：アルベロラがエスパニョール対バルセロナのカタルーニャダービーを裁く"
+          ]
+        },
+        {
+          "q": "浜辺美波",
+          "traffic": 1000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "紅白ゲスト審査員の浜辺美波 衣装にネット騒然「泣いた」「びっくりした…」「輪郭が」「凄すぎる」「人類の宝」（スポーツ報知）",
+            "「かわちぃー」「美人すぎる」浜辺美波、２０２６年ラストにノースリ姿！着物姿！「大河に映画に大活躍の一年でしたね！」"
+          ]
+        },
+        {
+          "q": "関越道 渋滞",
+          "traffic": 1000,
+          "in": [
+            "JP"
+          ],
+          "news": [
+            "【速報】関越道で渋滞…19キロメートル 通過に1時間50分（埼玉新聞）",
+            "【速報】関越道下り、三芳PA付近の事故処理続く 渋滞11キロに"
+          ]
+        },
+        {
+          "q": "apple iphone duo 2 news",
+          "traffic": 500,
+          "in": [
+            "US"
+          ],
+          "news": [
+            "We Broke Apple’s Precious iPhone Duo After More Than 1.4 Million Folds",
+            "After 1.4 million folds, the iPhone Duo screen finally cracks"
+          ]
+        },
+        {
+          "q": "pdc order of merit",
+          "traffic": 500,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Gerwyn Price takes aim at World Darts Championship prize money and rankings in angry blast just days after shock exit",
+            "Gerwyn Price challenges the PDC world ranking system"
+          ]
+        },
+        {
+          "q": "emily blunt",
+          "traffic": 500,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "A Quiet Place review: Emily Blunt gives birth where a scream means death",
+            "The Candid Confession Tom Cruise Made To Emily Blunt During Their Rough Edge Of Tomorrow Shoot"
+          ]
+        },
+        {
+          "q": "lane hutson",
+          "traffic": 500,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Lane Hutson earns Molson Cup honor for December",
+            "Lane Hutson wins December Molson Cup for Canadiens"
+          ]
+        },
+        {
+          "q": "australia national cricket team",
           "traffic": 500,
           "in": [
             "NZ"
           ],
           "news": [
-            "Passengers use slides to evacuate JetBlue plane that crash-landed at Fort Lauderdale airport",
-            "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up"
+            "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+            "Mitchell Starc drops fitness hint before must-win Sydney Test against New Zealand"
           ]
         },
         {
-          "q": "south africa future load-shedding threats",
+          "q": "oil prices",
+          "traffic": 500,
+          "in": [
+            "NZ"
+          ],
+          "news": [
+            "Oil price seen surging towards $100 after US attacks on Iran",
+            "Middle East conflict likely to renew pressure on energy prices"
+          ]
+        },
+        {
+          "q": "johannesburg metropolitan police department",
           "traffic": 500,
           "in": [
             "ZA"
           ],
           "news": [
-            "Eskom closes 2026 with strengthened energy security, a full year without loadshedding, six-year-high EAF of 68.08% and a 94% reduction in customers affected by load reduction",
-            "Perfect storm that could bring back load-shedding in South Africa"
+            "Suspended JMPD chief Rikhotso lifts lid on alleged robbery syndicate amid R1.5m theft case | Madlanga Commission",
+            "JMPD chief reveals police syndicate targeting businesspeople while under scrutiny at commission"
           ]
         },
         {
-          "q": "south africa powerball results 2027",
+          "q": "liverpool vs coventry",
           "traffic": 500,
           "in": [
-            "ZA"
+            "PH"
           ],
           "news": [
-            "Here are the Powerball and Powerball Xtra results",
-            "Five South Africans ring in the New Year as multimillionaires"
+            "Mac Allister scores stoppage-time winner as Liverpool beat Coventry",
+            "Liverpool 2-1 Coventry highlights"
           ]
         },
         {
-          "q": "jimoh ibrahim un envoy recall",
+          "q": "bua refinery",
           "traffic": 500,
           "in": [
             "NG"
           ],
           "news": [
-            "Cuba row: How US phone call sealed Jimoh Ibrahim’s fate",
-            "Remarks by Senator Jimoh Ibrahim on Cuba do not Represent The Position of The Federal Government"
+            "CBN Forecasts N21.18tn Fresh Borrowing In 2027",
+            "CBN projects BUA’s 200,000 bpd refinery to commence operation in 2027"
           ]
         },
         {
-          "q": "how to register for tony elumelu grant",
-          "traffic": 500,
-          "in": [
-            "NG"
-          ],
-          "news": [
-            "ICYMI: How to apply for Tony Elumelu’s $5,000 grant in 2027",
-            "The Tony Elumelu Foundation Entrepreneurship Programme (TEEP) 2027 for young African Entrepreneurs. ($5,000 in Seed Capital)"
-          ]
-        },
-        {
-          "q": "hava durumu",
-          "traffic": 500,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "Kocaeli'de bugün hava nasıl?",
-            "Kocaeli’de bahar havası sürecek! Meteoroloji yağmur için tarih verdi"
-          ]
-        },
-        {
-          "q": "időjárás",
-          "traffic": 500,
-          "in": [
-            "DE"
-          ],
-          "news": [
-            "Belföld - Hóval köszönthet be az új év, többfelé havazhat a következő napokban",
-            "Csapadékban gazdag lesz az új év eleje"
-          ]
-        },
-        {
-          "q": "welche app schaltet google ab",
-          "traffic": 500,
-          "in": [
-            "DE"
-          ],
-          "news": []
-        },
-        {
-          "q": "avalanche grand-bornand",
+          "q": "petits meurtres en correze",
           "traffic": 500,
           "in": [
             "FR"
           ],
           "news": [
-            "Avalanche au Grand-Bornand : un homme de 54 ans secouru grâce à sa montre connectée",
-            "Skieur enseveli sous une avalanche au Grand-Bornand : comment les secouristes ont pu lui sauver la vie en pleine nuit"
+            "« Je suis toujours sous le choc » : Benoît Michel (Petits meurtres en Corrèze) bouleversé par la mort de l’un de ses partenaires de jeu",
+            "Benoît Michel fidèle à ses racines : malgré les plateaux parisiens, il garde un lien précieux avec Bordeaux où il a grandi et a fait ses armes"
           ]
         },
         {
-          "q": "jazz – celtics",
+          "q": "loto 2 janvier 2027",
           "traffic": 500,
           "in": [
             "FR"
           ],
           "news": [
-            "Celtics, Spurs extend winning streaks into 2027",
-            "Jayson Tatum (rest) questionable Friday vs. Utah"
+            "Résultats Loto FDJ : tirage du samedi 2 janvier",
+            "Super Loto du Nouvel An : ils frôlent le jackpot de 13 millions d'euros, mais commencent 2027 avec un joli pactole"
           ]
         },
         {
-          "q": "temps",
-          "traffic": 500,
-          "in": [
-            "ES"
-          ],
-          "news": [
-            "Météo. Quel temps est-il prévu à Nevers et ses environs le samedi 2 janvier 2027 ?",
-            "« Je me suis trompé » : les confidences de Bruno Retailleau, prêt à renoncer à la présidentielle de 2027"
-          ]
-        },
-        {
-          "q": "jazz - celtics",
-          "traffic": 500,
-          "in": [
-            "ES"
-          ],
-          "news": [
-            "Celtics could be without 2 key players against Utah Jazz",
-            "Jazz - Celtics LIVE. NBA latest updates"
-          ]
-        },
-        {
-          "q": "probabili formazioni",
+          "q": "davide santon",
           "traffic": 500,
           "in": [
             "IT"
           ],
           "news": [
-            "Moreira e Pulisic non al meglio: rischio panchina a Monza. Pronto Jashari",
-            "MONZA-MILAN: I CONVOCATI"
+            "Davide – The Child",
+            "L'esordio a 18 anni e quella volta contro Cristiano Ronaldo: Inter, buon compleanno a Santon"
           ]
         },
         {
-          "q": "lebron james",
+          "q": "demissão",
           "traffic": 500,
           "in": [
             "BR"
           ],
           "news": [
-            "76ers vs. Bucks Predictions, Player Props & Best Bets",
-            "LeBron James posts another triple-double, Sixers complete 4-1 road trip"
+            "Caixa anuncia programa de demissão voluntária para até 4 mil funcionários",
+            "Caixa lança PDV para demissão de até 4.000 funcionários, dizem sindicatos"
           ]
         },
         {
-          "q": "dean wade",
+          "q": "campeonato francês",
           "traffic": 500,
           "in": [
             "BR"
           ],
           "news": [
-            "PHI starts Maxey, Brown, James, Wade, Embiid",
-            "Dean Wade News: Starting sans Edgecombe"
+            "Troyes x Rennes: assista, ao vivo e com imagens, à transmissão da Itatiaia pelo Francês",
+            "Onde assistir a Troyes x Rennes ao vivo hoje: TV e streaming"
           ]
         },
         {
-          "q": "cubanos",
+          "q": "menino",
+          "traffic": 500,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Menino de 4 anos com paralisia cerebral morre em SP; babá diz que não buscou socorro por acreditar ter 'poder da cura'",
+            "Criança de 4 anos com paralisia cerebral é encontrada morta em São Paulo"
+          ]
+        },
+        {
+          "q": "engavetamento",
+          "traffic": 500,
+          "in": [
+            "BR"
+          ],
+          "news": [
+            "Engavetamento entre cinco carros deixa vítima ferida e causa congestionamento no Contorno Sul, em Curitiba; vídeo",
+            "Engavetamento com cinco carros deixa vítima ferida no Contorno Sul de Curitiba"
+          ]
+        },
+        {
+          "q": "milan",
           "traffic": 500,
           "in": [
             "MX"
           ],
           "news": [
-            "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU.",
-            "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba"
+            "Licensable picture: Serie A - Monza v AC Milan",
+            "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal"
           ]
         },
         {
-          "q": "katherine schwarzenegger",
-          "traffic": 500,
-          "in": [
-            "MX"
-          ],
-          "news": [
-            "Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold",
-            "Exclusive | Emotional reason Arnold Schwarzenegger’s children with ex Maria Shriver have refused to embrace his love child Joseph Baena"
-          ]
-        },
-        {
-          "q": "宇垣美里",
+          "q": "角田裕毅",
           "traffic": 500,
           "in": [
             "JP"
           ],
           "news": [
-            "富士山頂照らす“2027年の初日の出” 上空から撮影、新年の幕開け飾る（静岡新聞DIGITAL）",
-            "オリコンニュース：安住紳一郎アナ、元旦から仕事・緊迫の生中継「揺れております」→見事な景色「おーーー！」"
+            "アストンマーティン・ホンダの不振に高い関心。角田裕毅の去就にも熱視線／2026年F1記事ランキング",
+            "電撃移籍！角田裕毅が「経験買われ」レッドブルを離れライバルのキャデラックへ…今季リザーブドライバーとして契約合意も「ボッタスへプレッシャーをかける狙いが」海外専門メディア報道（RONSPO）"
           ]
         },
         {
-          "q": "hayden christensen",
+          "q": "umass basketball",
           "traffic": 200,
           "in": [
             "US"
           ],
           "news": [
-            "In Ahsoka Season 2, Hayden Christensen Added Elements of Another Anakin Skywalker Performer’s Work",
-            "Hayden Christensen Doesn't Think Ahsoka Was Chosen As Anakin Skywalker's Jedi Padawan By Complete Chance: Yoda Saw the Good in Him"
+            "Minutewomen Open 2027 With Matchup Against Akron",
+            "Women's Basketball Set to Ring in New Year With MAC Opener Against UMass"
           ]
         },
         {
-          "q": "jumanji cast",
+          "q": "mason posa",
           "traffic": 200,
           "in": [
             "US"
           ],
           "news": [
-            "Audiences Officially Deliver Their Verdict on Dwayne Johnson's New 126-Minute Action-Adventure Hit",
-            "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally"
+            "Badgers All-American LB Mason Posa catches up with media Wednesday at theme park event",
+            "Mason Posa grew up an OU football fan. Now, the Wisconsin LB faces the Sooners | Carlson"
           ]
         },
         {
-          "q": "uae missiles",
+          "q": "van nistelrooy",
           "traffic": 200,
           "in": [
             "GB"
           ],
           "news": [
-            "Jordan Says It Intercepted Missiles in Its Airspace",
-            "Jordan says it shot down seven ballistic missiles fired by Iran"
+            "“I hoped he would be playing here” – Ruud van Nistelrooy misses Michael van Gerwen during visit to the World Darts Championship",
+            "Voetbalicoon Ruud van Nistelrooij (50) duikt teleurgesteld op bij WK darts: 'Ik hoopte dat hij hier zou spelen'"
+          ]
+        },
+        {
+          "q": "darts prize money",
+          "traffic": 200,
+          "in": [
+            "GB"
+          ],
+          "news": [
+            "Luke Humphries vows to buy quarterfinal rival snooker table if he wins world title",
+            "Luke Humphries has 'unethical' World Darts Championship prize money plans rejected"
+          ]
+        },
+        {
+          "q": "eve marie lortie",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "« Il me rend très heureuse » : Eve-Marie Lortie se confie sur sa relation amoureuse alors qu’elle et son conjoint vivent dans deux villes différentes",
+            "«On a un couple atypique»: Ève-Marie Lortie se confie sur sa vie amoureuse"
+          ]
+        },
+        {
+          "q": "barkov",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Annunen, Predators top Panthers in shootout to extend point streak",
+            "NHL roundup: Steven Stamkos scores shootout winner as Predators defeat Panthers"
+          ]
+        },
+        {
+          "q": "marc dupre bye bye",
+          "traffic": 200,
+          "in": [
+            "CA"
+          ],
+          "news": [
+            "Céline envahit le plateau du jour de l'An!",
+            "Les coulisses de la surprise pour Véronique Claveau"
+          ]
+        },
+        {
+          "q": "news headlines",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Community in shock, arrest video released after woman killed in random attack",
+            "Man in custody after woman dies and another hospitalised following alleged attack in WA"
+          ]
+        },
+        {
+          "q": "bbc",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Motherwell vs St Johnstone: Scottish Premiership text updates & match report",
+            "Preview: Motherwell vs St Johnstone - prediction, team news, lineups"
+          ]
+        },
+        {
+          "q": "premier league standings",
+          "traffic": 200,
+          "in": [
+            "AU"
+          ],
+          "news": [
+            "Supercomputer Predicts Final Premier League Standings on New Year’s Day",
+            "Supercomputer Predicted Entire 2026-27 Premier League Table in August - Man Utd 4th"
           ]
         }
       ],
