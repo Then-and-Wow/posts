@@ -1,6 +1,6 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2027-01-01T17:45:03.773Z",
+  "updated": "2027-01-02T06:19:38.711Z",
   "music": [
     {
       "audio_id": "2368953103910396",
@@ -347,20 +347,6 @@
       "ig_username": "erewhon"
     },
     {
-      "audio_id": "796523205870974",
-      "duration_in_ms": 55518,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "sierramarie.1"
-    },
-    {
-      "audio_id": "879178747518812",
-      "duration_in_ms": 31648,
-      "title": "Sparks by Evan Jacobson",
-      "audio_type": "original_sound",
-      "ig_username": "evanjacobson"
-    },
-    {
       "audio_id": "1557001441730708",
       "duration_in_ms": 24217,
       "title": "M83 Outro",
@@ -375,11 +361,25 @@
       "ig_username": "ayaibrahimx"
     },
     {
+      "audio_id": "796523205870974",
+      "duration_in_ms": 55518,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "sierramarie.1"
+    },
+    {
       "audio_id": "25559395583748280",
       "duration_in_ms": 12400,
       "title": "Original audio",
       "audio_type": "original_sound",
       "ig_username": "elyashik"
+    },
+    {
+      "audio_id": "879178747518812",
+      "duration_in_ms": 31648,
+      "title": "Sparks by Evan Jacobson",
+      "audio_type": "original_sound",
+      "ig_username": "evanjacobson"
     },
     {
       "audio_id": "285192784590236",
@@ -396,11 +396,11 @@
       "ig_username": "andreavanzo_composer"
     },
     {
-      "audio_id": "26268368322859166",
-      "duration_in_ms": 9000,
-      "title": "Original audio",
+      "audio_id": "420743174048876",
+      "duration_in_ms": 37569,
+      "title": "TOO SWEET X RIVERS - ALTEGO MIX",
       "audio_type": "original_sound",
-      "ig_username": "i.art.it_"
+      "ig_username": "altego_music"
     }
   ]
 }
