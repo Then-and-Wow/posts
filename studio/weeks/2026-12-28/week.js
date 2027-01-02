@@ -1715,5 +1715,22 @@ module.exports = {
    },
    "caption": "She drew a crowd without even being there. 🖼️\n\nOn 21 August 1911, the Mona Lisa vanished from the Louvre in Paris. It was more than a day before a visiting artist asked where she was. When the museum opened again, people poured in to stare at the bare wall and its hooks. The writer Franz Kafka was one of them.\n\nThe thief was Vincenzo Peruggia, an Italian who had worked at the museum. Police even interviewed him. He kept the painting hidden until December 1913, when he was caught trying to hand it to an art dealer in Florence.\n\nThe story was in newspapers around the world, and it helped make her the most famous painting on Earth.\n\nSend this to someone who never notices anything. 👇\n\nSources: Smithsonian Magazine; History.com; NPR.\n\n#history #monalisa #paris #arthistory #truestory"
   }
+  ,
+  {
+   slug: 'in-the-news', date: '2027-01-03', time: '19:00', kind: 'reel', opening: 'still', week: 'The darts final',
+   story: 'power', source: 'trend', hook: 'news', topic: 'royals-power', format: 'In the news', test: 'music:A',
+   why: 'the World Darts Championship final is tonight, and Beau Greaves has just become the first woman to reach its last 16',
+   title: 'In the news: the Queen who beat the King at darts',
+   openings: ['This woman made darts fashionable.', 'The King lost at darts. To his wife.', 'Before the darts champions, there was the Queen.', 'Three throws that got women playing darts.', 'Would you let the King win?'],
+   picture: { file: 'queen-darts.jpg', at: '40% 0%', down: 220, zoom: 0.08, focus: [0.5, 0.3], shows: 'the future King George VI and Queen Elizabeth at their engagement, January 1923. Possibly by Carl Vandyk.' },
+   frames: [
+    [3, `<div class="kicker">In the news</div><h1>She became queen. Then she beat the King at&nbsp;darts.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">In the news</div><h1>Darts was a pub game, played mostly by&nbsp;men.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">In the news</div><h1>In 1937, the royal couple tried it on a&nbsp;visit.</h1>`, 'twist2'],
+    [7.2, `<div class="kicker">In the news</div><h2>She scored 21. He scored&nbsp;less.</h2><p class="big">It made the papers, and British women are said to have followed her. This year, one reached the world's last&nbsp;16.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19371 },
+   caption: "Tonight is the final of the World Darts Championship in London. This year Beau Greaves became the first woman ever to reach its last 16. 🎯👑\n\nNinety years ago, darts was mostly a game for men in pubs. Then, in December 1937, King George VI and Queen Elizabeth (the mother of Elizabeth II) visited a new community centre in Slough, a town near London, and had a go. With her three darts the Queen scored 21. The King got 18 or 19, depending on which newspaper you read.\n\nThe Queen's game made the news. Women were already starting to play, and darts historians say the royal visit gave them a big push.\n\nSend this to someone who takes darts far too seriously. 👇\n\nSources: The National Archives (UK); The Dominion, December 1937; Patrick Chaplin, darts historian; Sky Sports; ESPN.\n\n#history #darts #worlddartschampionship #royalfamily #womeninsport",
+  }
  ]
 };

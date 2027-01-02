@@ -153,6 +153,8 @@ One line per fact. Check here before using any fact, and never repeat one.
 - (One picture, 3 January) Walter Rothschild trained zebras and drove three of them and a pony to Buckingham Palace (sources disagree on the year, 1894 to 1898, and the number, so the post gives no year); rode a giant tortoise; his collection became the museum at Tring.
 - Houdini's fake photo with Abraham Lincoln's ghost, 1920s, to show how spirit photographs were faked; Scientific American's committee; spoke to Congress in 1926. (Not before 15 January: too like the Tesla trick photo.)
 
+- (3 January, 19:00) Queen Elizabeth beat George VI at darts at Slough's social centre, December 1937: 21 to her, 18 or 19 to him (papers differ: give no single figure); said to have got more women playing. Beau Greaves, first woman in the last 16 of the PDC World Championship, December 2026.
+
 ## 4 to 6 January 2027, extra posts (made 2 January)
 - Sarah Bernhardt kept a white satin coffin in her bedroom and learned her parts in it; slept in it while her dying sister had the bed; the undertakers found two coffins and a second hearse was sent for (her own memoir, 1907: always "she said"). Date of the photo varies, 1873 to 1880: say "probably 1870s".
 - The Sphinx's nose: Norden's drawing (1737 or 1738, printed 1755) shows it already gone, so Napoleon's soldiers (1798) didn't do it; Mark Lehner thinks it was broken off with tools; buried to the shoulders, fully dug out 1925 to the 1930s. (Who and when is disputed: say nobody knows.)
