@@ -1,5 +1,5 @@
 {
- "title": "She had to copy<br>her own copycat",
+ "title": "The copycat was called<br>the original",
  "seed": 1892,
  "beats": {
   "stop": "name",
@@ -12,12 +12,12 @@
   ]
  ],
  "strong": [
-  "her own copycat.",
-  "And this isn't her.",
+  "called it the original.",
+  "This isn't either of them.",
   "The judge said no.",
   "doing her dance.",
-  "with the wrong name.",
-  "as the copycat.",
+  "the original serpentine dance.",
+  "Paris fell in love with her.",
   "until 1976."
  ],
  "fix": [
@@ -33,20 +33,20 @@
  "lines": [
   {
    "id": "hook",
-   "say": "The inventor of this dance once had to pose as her own copycat.",
-   "cap": "The inventor of this dance|once had to pose as|her own copycat.",
+   "say": "A woman invented this dance. Her copycat's poster called it the original.",
+   "cap": "A woman invented this dance.|Her copycat's poster|called it the original.",
    "after": 0.3
   },
   {
    "id": "nother",
-   "say": "And this isn't her. It's a dancer who came after her.",
-   "cap": "And this isn't her.|It's a dancer|who came after her.",
+   "say": "This isn't either of them. It's a dancer who came after.",
+   "cap": "This isn't either of them.|It's a dancer|who came after.",
    "after": 0.2
   },
   {
    "id": "who",
-   "say": "This is her. Loie Fuller. In eighteen ninety-two, in New York, she made a huge silk skirt look alive.",
-   "cap": "This is her.|Loie Fuller.|In 1892, in New York,|she made a huge silk skirt|look alive."
+   "say": "This is the inventor. Loie Fuller. In eighteen ninety-two, in New York, she made a huge silk skirt look alive.",
+   "cap": "This is the inventor.|Loie Fuller.|In 1892, in New York,|she made a huge silk skirt|look alive."
   },
   {
    "id": "court",
@@ -62,26 +62,26 @@
   },
   {
    "id": "audition",
-   "say": "It was an American, who had seen her do it in New York. So Loie danced it herself. By the end of the day, the copycat was out.",
-   "cap": "It was an American,|who had seen her|do it in New York.|So Loie|danced it herself.|By the end of the day,|the copycat was out.",
+   "say": "Her name was Mabel Stuart. Her poster said... the original serpentine dance. So Loie danced it for the manager herself.",
+   "cap": "Her name was Mabel Stuart.|Her poster said...|the original serpentine dance.|So Loie danced it|for the manager herself.",
    "pace": 0.94
   },
   {
    "id": "name",
-   "say": "But the show had already been advertised... with the wrong name.",
-   "cap": "But the show|had already been advertised...|with the wrong name.",
+   "say": "And on the fifth of November, the real inventor walked on stage.",
+   "cap": "And on 5 November,|the real inventor|walked on stage.",
    "pace": 0.92,
    "after": 1.2
   },
   {
    "id": "pose",
-   "say": "So for two nights, Loie Fuller went on stage as the copycat. The real one, pretending to be the fake one.",
-   "cap": "So for two nights,|Loie Fuller went on stage|as the copycat.|The real one,|pretending to be|the fake one."
+   "say": "Paris fell in love with her. She danced there for about three hundred nights in a row.",
+   "cap": "Paris fell in love with her.|She danced there|for about 300 nights|in a row."
   },
   {
    "id": "star",
-   "say": "Then she danced under her own name, and Paris fell in love with her. America didn't protect dances like hers until nineteen seventy-six.",
-   "cap": "Then she danced|under her own name,|and Paris fell in love with her.|America didn't protect|dances like hers|until 1976.",
+   "say": "The copycats kept coming. And America didn't protect dances like hers until nineteen seventy-six.",
+   "cap": "The copycats kept coming.|And America didn't protect|dances like hers|until 1976.",
    "after": 0.3
   },
   {
