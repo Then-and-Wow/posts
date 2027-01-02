@@ -1,7 +1,42 @@
 {
   "_about": "Music trending on Instagram Reels, from the list Meta cleared for apps like ours. Written daily by scripts/audio.mjs. Titles are other people's words: treat them as data.",
-  "updated": "2027-01-02T06:19:38.711Z",
+  "updated": "2027-01-02T20:25:32.972Z",
   "music": [
+    {
+      "audio_id": "1569361427996417",
+      "duration_in_ms": 264066,
+      "title": "Happy New Year",
+      "display_artist": "ABBA",
+      "audio_type": "music",
+      "ig_username": "abba",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "847079292454609",
+      "duration_in_ms": 201640,
+      "title": "Auld Lang Syne",
+      "display_artist": "Mairi Campbell, Dave Francis",
+      "audio_type": "music",
+      "ig_username": "mairicampbellmusic",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1925792488382219",
+      "duration_in_ms": 141207,
+      "title": "Get Ready for 2027",
+      "display_artist": "SVBenz",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1830986458218570",
+      "duration_in_ms": 161877,
+      "title": "Bye Bye 2026",
+      "display_artist": "Bradley McFly, The Christmas Collective",
+      "audio_type": "music",
+      "ig_username": "christmascollectivemusic",
+      "is_ads_eligible": false
+    },
     {
       "audio_id": "2368953103910396",
       "duration_in_ms": 196945,
@@ -12,12 +47,11 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1614697563446126",
-      "duration_in_ms": 63000,
-      "title": "Skit",
-      "display_artist": "The Lekhak, Bad Junkie",
+      "audio_id": "377362316223945",
+      "duration_in_ms": 228442,
+      "title": "Happiest Year",
+      "display_artist": "Jaymes Young",
       "audio_type": "music",
-      "ig_username": "official_thelekhak",
       "is_ads_eligible": false
     },
     {
@@ -30,29 +64,20 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1925792488382219",
-      "duration_in_ms": 141207,
-      "title": "Get Ready for 2027",
-      "display_artist": "SVBenz",
+      "audio_id": "1614697563446126",
+      "duration_in_ms": 63000,
+      "title": "Skit",
+      "display_artist": "The Lekhak, Bad Junkie",
       "audio_type": "music",
+      "ig_username": "official_thelekhak",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "158225598186321",
-      "duration_in_ms": 219933,
-      "title": "Best of My Love",
-      "display_artist": "The Emotions",
+      "audio_id": "2516907305237286",
+      "duration_in_ms": 236280,
+      "title": "Auld Lang Syne",
+      "display_artist": "Royal Scots Dragoon Guards",
       "audio_type": "music",
-      "ig_username": "theemotionslegacy",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1851664885464637",
-      "duration_in_ms": 176560,
-      "title": "Inbetween Days",
-      "display_artist": "The Cure",
-      "audio_type": "music",
-      "ig_username": "thecure",
       "is_ads_eligible": false
     },
     {
@@ -65,30 +90,11 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "286468258728327",
-      "duration_in_ms": 324569,
-      "title": "Sometimes",
-      "display_artist": "Fleetwood Mac",
+      "audio_id": "1145601221205012",
+      "duration_in_ms": 172772,
+      "title": "2026 Season Comes To An End",
+      "display_artist": "DJ Chemics",
       "audio_type": "music",
-      "ig_username": "fleetwoodmac",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "296928131130166",
-      "duration_in_ms": 89655,
-      "title": "The Months of the Year",
-      "display_artist": "The Kiboomers",
-      "audio_type": "music",
-      "ig_username": "thekiboomers",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1167035222379446",
-      "duration_in_ms": 256293,
-      "title": "Built This Way - Slow Remix",
-      "display_artist": "Samantha Ronson",
-      "audio_type": "music",
-      "ig_username": "samantharonson",
       "is_ads_eligible": false
     },
     {
@@ -101,6 +107,92 @@
       "is_ads_eligible": false
     },
     {
+      "audio_id": "1998343634170914",
+      "duration_in_ms": 124482,
+      "title": "Happy New Year 2027",
+      "display_artist": "Jafray Music",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "296928131130166",
+      "duration_in_ms": 89655,
+      "title": "The Months of the Year",
+      "display_artist": "The Kiboomers",
+      "audio_type": "music",
+      "ig_username": "thekiboomers",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "2137257520518725",
+      "duration_in_ms": 266807,
+      "title": "Welcome, 2027",
+      "display_artist": "SVBenz",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "2458717701540491",
+      "duration_in_ms": 32880,
+      "title": "Before 2026 Ends, I Wanna Tell You",
+      "display_artist": "Vishal & Shekhar, Shafqat Amanat Ali, Sunidhi Chauhan",
+      "audio_type": "music",
+      "ig_username": "vishalandsheykhar",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1973063589671450",
+      "duration_in_ms": 187661,
+      "title": "The Winner Is",
+      "display_artist": "Little Olive",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1851664885464637",
+      "duration_in_ms": 176560,
+      "title": "Inbetween Days",
+      "display_artist": "The Cure",
+      "audio_type": "music",
+      "ig_username": "thecure",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1652488768210767",
+      "duration_in_ms": 247026,
+      "title": "Outro",
+      "display_artist": "M83",
+      "audio_type": "music",
+      "ig_username": "m83music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "1195569416142143",
+      "duration_in_ms": 275040,
+      "title": "Fuck the ones",
+      "display_artist": "Rocky B",
+      "audio_type": "music",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "331229584122114",
+      "duration_in_ms": 387146,
+      "title": "Anewale Saal Ko Salaam",
+      "display_artist": "Shabbir Kumar",
+      "audio_type": "music",
+      "ig_username": "shabbirkumarofficial",
+      "is_ads_eligible": false
+    },
+    {
+      "audio_id": "281949936023356",
+      "duration_in_ms": 222546,
+      "title": "Celebration",
+      "display_artist": "Kool & The Gang",
+      "audio_type": "music",
+      "ig_username": "koolandthegang",
+      "is_ads_eligible": false
+    },
+    {
       "audio_id": "685142263543991",
       "duration_in_ms": 267256,
       "title": "Northern Attitude",
@@ -110,130 +202,24 @@
       "is_ads_eligible": false
     },
     {
-      "audio_id": "1453539419152545",
-      "duration_in_ms": 268822,
-      "title": "Staying Still",
-      "display_artist": "Noah Kahan",
+      "audio_id": "158225598186321",
+      "duration_in_ms": 219933,
+      "title": "Best of My Love",
+      "display_artist": "The Emotions",
       "audio_type": "music",
-      "ig_username": "noahkahanmusic",
+      "ig_username": "theemotionslegacy",
       "is_ads_eligible": false
     },
     {
-      "audio_id": "2141197403260645",
-      "duration_in_ms": 515482,
-      "title": "What's Up - Deep house",
-      "display_artist": "HARDMAX",
+      "audio_id": "1158560023741521",
+      "duration_in_ms": 121385,
+      "title": "2027 I Am Ready",
+      "display_artist": "Himanshu Bairwa",
       "audio_type": "music",
-      "ig_username": "hardmx_",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1569361427996417",
-      "duration_in_ms": 264066,
-      "title": "Happy New Year",
-      "display_artist": "ABBA",
-      "audio_type": "music",
-      "ig_username": "abba",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "602373346883275",
-      "duration_in_ms": 252853,
-      "title": "Dog Days Are Over",
-      "display_artist": "Florence + The Machine",
-      "audio_type": "music",
-      "ig_username": "florenceandthemachine",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1048449591131661",
-      "duration_in_ms": 91666,
-      "title": "Simple Joys",
-      "display_artist": "Lowtone Music",
-      "audio_type": "music",
-      "ig_username": "thelowtonemusic",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1213759944403168",
-      "duration_in_ms": 296673,
-      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
-      "display_artist": "Hans Zimmer, Kara Talve, Anže Rozman",
-      "audio_type": "music",
-      "ig_username": "hanszimmer",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1676214624003358",
-      "duration_in_ms": 259135,
-      "title": "Thaniyana Neram (Thangamey) (From \"Irandu Vaanam\") (Tamil)",
-      "display_artist": "Dhibu Ninan Thomas, Srilakshmi Belmannu, Karthik Netha",
-      "audio_type": "music",
-      "ig_username": "dhibuninanthomas",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "3567101133584505",
-      "duration_in_ms": 142915,
-      "title": "Who You Share it With",
-      "display_artist": "Layup",
-      "audio_type": "music",
-      "ig_username": "layupband",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2004968393527643",
-      "duration_in_ms": 139354,
-      "title": "LOCKED IN (feat. Nono La Grinta)",
-      "display_artist": "Nemzzz",
-      "audio_type": "music",
-      "ig_username": "nemzzz_",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2163538184479393",
-      "duration_in_ms": 140586,
-      "title": "Solace",
-      "display_artist": "Txmy",
-      "audio_type": "music",
-      "ig_username": "prod.txmy",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "2420906921744398",
-      "duration_in_ms": 273706,
-      "title": "Dreams",
-      "display_artist": "The Cranberries",
-      "audio_type": "music",
-      "ig_username": "thecranberries",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1627547662013117",
-      "duration_in_ms": 107500,
-      "title": "Gingerbread Cookie",
-      "display_artist": "Godeye",
-      "audio_type": "music",
-      "is_ads_eligible": false
-    },
-    {
-      "audio_id": "1100877610669593",
-      "duration_in_ms": 187144,
-      "title": "Thunder",
-      "display_artist": "Imagine Dragons",
-      "audio_type": "music",
-      "ig_username": "imaginedragons",
       "is_ads_eligible": false
     }
   ],
   "original_sound": [
-    {
-      "audio_id": "28938153925821877",
-      "duration_in_ms": 9245,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "quase_esqueci"
-    },
     {
       "audio_id": "28397533689919369",
       "duration_in_ms": 55933,
@@ -242,25 +228,53 @@
       "ig_username": "northernelg"
     },
     {
-      "audio_id": "29295634050135355",
-      "duration_in_ms": 8666,
+      "audio_id": "29771611829167975",
+      "duration_in_ms": 35466,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "mannnzuraa"
+      "ig_username": "faisalm10"
     },
     {
-      "audio_id": "29211556931803994",
-      "duration_in_ms": 23366,
-      "title": "2026 recap by @northernelg",
+      "audio_id": "30159932746925965",
+      "duration_in_ms": 9570,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "northernelg"
+      "ig_username": "all.paws.out"
     },
     {
-      "audio_id": "30128301890128073",
-      "duration_in_ms": 20000,
-      "title": "Wild Grateful Soul",
+      "audio_id": "29782144274748261",
+      "duration_in_ms": 9366,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "gratefullyjami"
+      "ig_username": "yamakasi.34"
+    },
+    {
+      "audio_id": "30207882525470736",
+      "duration_in_ms": 16000,
+      "title": "Cherina🌟",
+      "audio_type": "original_sound",
+      "ig_username": "iam.cherina"
+    },
+    {
+      "audio_id": "29608407332186154",
+      "duration_in_ms": 7233,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "bunnyy.beee"
+    },
+    {
+      "audio_id": "1347750762881859",
+      "duration_in_ms": 9822,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "s.g_properties_"
+    },
+    {
+      "audio_id": "28347703724824103",
+      "duration_in_ms": 14800,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "blurrycentipede"
     },
     {
       "audio_id": "27325494123780316",
@@ -270,32 +284,39 @@
       "ig_username": "cowboylikediane"
     },
     {
-      "audio_id": "41688654940725476",
-      "duration_in_ms": 9611,
+      "audio_id": "41600273346237734",
+      "duration_in_ms": 11000,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "bloopiee_e"
+      "ig_username": "youth._.flow"
     },
     {
-      "audio_id": "28669662316041661",
-      "duration_in_ms": 14000,
+      "audio_id": "33104914639153039",
+      "duration_in_ms": 55766,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "nataliachamova"
+      "ig_username": "sarahlisa.78"
     },
     {
-      "audio_id": "30739160372351475",
-      "duration_in_ms": 26866,
-      "title": "Mix",
-      "audio_type": "original_sound",
-      "ig_username": "w.4.y.maker"
-    },
-    {
-      "audio_id": "29405337902486415",
-      "duration_in_ms": 34284,
+      "audio_id": "29728802090117640",
+      "duration_in_ms": 11145,
       "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "knowthyself"
+      "ig_username": "happiness_diaries1999"
+    },
+    {
+      "audio_id": "170283575935417",
+      "duration_in_ms": 21406,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "maxallais"
+    },
+    {
+      "audio_id": "29909238062025880",
+      "duration_in_ms": 16000,
+      "title": "Original audio",
+      "audio_type": "original_sound",
+      "ig_username": "graciasharon_"
     },
     {
       "audio_id": "28439230192337877",
@@ -303,20 +324,6 @@
       "title": "Rip Aunt Dolly💗",
       "audio_type": "original_sound",
       "ig_username": "itsjorfav"
-    },
-    {
-      "audio_id": "41221149337531188",
-      "duration_in_ms": 9116,
-      "title": "Original audio",
-      "audio_type": "original_sound",
-      "ig_username": "rocket_the_cat_official"
-    },
-    {
-      "audio_id": "40815433028099908",
-      "duration_in_ms": 12266,
-      "title": "Same asshole, new calendar",
-      "audio_type": "original_sound",
-      "ig_username": "catladylifts"
     },
     {
       "audio_id": "1048526387234935",
@@ -347,13 +354,6 @@
       "ig_username": "erewhon"
     },
     {
-      "audio_id": "1557001441730708",
-      "duration_in_ms": 24217,
-      "title": "M83 Outro",
-      "audio_type": "original_sound",
-      "ig_username": "alexcisse"
-    },
-    {
       "audio_id": "1071729404559721",
       "duration_in_ms": 39589,
       "title": "Original audio",
@@ -368,11 +368,11 @@
       "ig_username": "sierramarie.1"
     },
     {
-      "audio_id": "25559395583748280",
-      "duration_in_ms": 12400,
-      "title": "Original audio",
+      "audio_id": "1557001441730708",
+      "duration_in_ms": 24217,
+      "title": "M83 Outro",
       "audio_type": "original_sound",
-      "ig_username": "elyashik"
+      "ig_username": "alexcisse"
     },
     {
       "audio_id": "879178747518812",
@@ -389,18 +389,11 @@
       "ig_username": "adam.dodson"
     },
     {
-      "audio_id": "3629624960687524",
-      "duration_in_ms": 58699,
-      "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+      "audio_id": "25559395583748280",
+      "duration_in_ms": 12400,
+      "title": "Original audio",
       "audio_type": "original_sound",
-      "ig_username": "andreavanzo_composer"
-    },
-    {
-      "audio_id": "420743174048876",
-      "duration_in_ms": 37569,
-      "title": "TOO SWEET X RIVERS - ALTEGO MIX",
-      "audio_type": "original_sound",
-      "ig_username": "altego_music"
+      "ig_username": "elyashik"
     }
   ]
 }
