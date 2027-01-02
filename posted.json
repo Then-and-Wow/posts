@@ -376,8 +376,10 @@
     "music": "ours"
   },
   "2027-01-02-fake-tree": {
-    "status": "publishing",
-    "at": "2027-01-02T14:00:24.874Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-02T14:01:08.394Z",
+    "media_id": "18666540508005002",
+    "permalink": "https://www.instagram.com/reel/Dhsis0jOY5h/",
+    "music": "ours"
   }
 }
