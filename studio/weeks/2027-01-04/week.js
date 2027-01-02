@@ -619,5 +619,95 @@ module.exports = {
    music: { kind: 'sametime', seed: 19270 },
    caption: "She came as the main course. She stayed as one of the family. 🦝\n\nIn November 1926, a supporter in Mississippi sent President Calvin Coolidge a live raccoon to eat for Thanksgiving. The Coolidges didn't want to eat her. They named her Rebecca and kept her as a pet.\n\nShe had the run of the White House and went for walks on a lead. In this photo the First Lady, Grace Coolidge, is showing her off at the Easter Egg Roll, the children's party on the White House lawn.\n\nWhen the Coolidges moved out in 1929, Rebecca went to live at the zoo in Washington.\n\nSend this to someone who'd have kept her too. 👇\n\nSources: Library of Congress; White House Historical Association; History.com.\n\n#history #whitehouse #raccoon #animals #oldphotos",
   }
+  ,
+  {
+   slug: 'bean-king', date: '2027-01-06', time: '12:00', kind: 'reel', opening: 'still',
+   story: 'origins', source: 'trend', hook: 'surprise', topic: 'food-drink', format: 'Did you know?',
+   why: 'today is Epiphany, when people in France, Spain, Mexico and New Orleans are cutting a cake with something hidden in it',
+   title: 'Did you know? The king chosen by a bean',
+   openings: ['This king was chosen by a cake.', 'He isn\'t a king. He found a bean.', 'Once a year, a cake picked the king.', 'The best slice of cake made you royal.', 'Everyone shouts when he takes a sip.'],
+   picture: { file: 'bean-king.jpg', at: '48% 30%', focus: [0.5, 0.35], zoom: 0.12, shows: 'The King Drinks, by Jacob Jordaens, about 1640. Royal Museums of Fine Arts of Belgium.' },
+   frames: [
+    [2.8, `<div class="kicker">Did you know?</div><h1>This man is king because he found a&nbsp;bean.</h1>`, 'intro'],
+    [3, `<div class="kicker">Did you know?</div><h1>It was hidden in a cake. Even a servant could find&nbsp;it.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>When he drank, they all had to shout, "The king&nbsp;drinks!"</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>It was a party for 6&nbsp;January.</h2><p class="big">He was king for one night, with a pretend queen and court. France still hides a tiny figure in the&nbsp;cake.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 16401 },
+   caption: "One slice of cake, and everyone had to do what you said. 👑🫘\n\nFor hundreds of years, families in much of Europe ended Christmas with a cake that had a dried bean baked inside. Whoever got the bean was king for the night, whatever their job was the rest of the year. He chose a queen and a pretend court, and every time he lifted his glass, the whole room had to shout, \"The king drinks!\"\n\nThe Flemish artist Jacob Jordaens loved the party so much that he painted it again and again.\n\nIn France, the cake is still eaten every January. The bean is usually a little china figure now, and the winner gets a paper crown.\n\nWhat's the first thing you'd order everyone to do? 👇\n\nSources: Kunsthistorisches Museum, Vienna; Museo del Prado; English Heritage; Smithsonian Libraries.\n\n#history #epiphany #kingcake #foodhistory #arthistory",
+  }
+  ,
+  {
+   slug: 'bicycle-face', date: '2027-01-06', time: '14:00', kind: 'reel', opening: 'still',
+   story: 'rebels', source: 'plan', hook: 'surprise', topic: 'medicine-body', format: 'True story',
+   title: 'True story: the illness invented for women on bikes',
+   openings: ['They said cycling would ruin her face.', 'Women were warned about "bicycle face".', 'Don\'t cycle, ladies. Think of your face.', 'The illness you could only catch on a bike.', 'This woman was risking her face.'],
+   picture: { file: 'bicycle-face.jpg', at: '50% 12%', focus: [0.42, 0.16], zoom: 0.14, shows: 'Marie Tual, a French racing cyclist, 1896 or 1897. By Jules Beau.' },
+   frames: [
+    [2.8, `<div class="kicker">True story</div><h1>Women were warned that cycling would ruin their&nbsp;faces.</h1>`, 'intro'],
+    [2.6, `<div class="kicker">True story</div><h1>It even had a name: "bicycle&nbsp;face".</h1>`, 'twist1'],
+    [3, `<div class="kicker">True story</div><h1>Tight lips, tired eyes, all from trying not to fall&nbsp;off.</h1>`, 'twist2'],
+    [7, `<div class="kicker">True story</div><h2>It wasn't a real&nbsp;illness.</h2><p class="big">But bikes were a real change. In the 1890s, a woman with a bike could go where she liked, on her&nbsp;own.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 18951 },
+   caption: "Side effects of cycling may include: going wherever you want. 🚲\n\nIn 1895, magazines and newspapers were full of a new worry, \"bicycle face\". Riders were said to get drawn lips, dark shadows under the eyes and a worn-out look, from the strain of keeping their balance. Men could catch it too, but women got most of the warnings. Plenty of doctors didn't believe a word of it.\n\nWomen kept riding. In 1896 the American campaigner Susan B. Anthony said the bicycle had done more to free women than anything else in the world.\n\nThe woman in the photo is Marie Tual, who raced bikes for a living. Her face looks fine to us.\n\nSend this to the friend who cycles everywhere. 👇\n\nSources: University of Auckland; National Women's History Museum; The Oldie; The Literary Digest (1895).\n\n#history #cycling #womenshistory #victorian #oldphotos",
+  }
+  ,
+  {
+   slug: 'penny-lick', date: '2027-01-06', time: '16:00', kind: 'reel', opening: 'still',
+   story: 'origins', source: 'plan', hook: 'surprise', topic: 'food-drink', format: 'Did you know?',
+   title: 'Did you know? The ice cream glass everyone licked',
+   openings: ['Everyone here is licking the same glasses.', 'You licked the glass clean, then gave it back.', 'Before cones, you borrowed the glass.', 'The next customer got your glass.', 'This ice cream came with everyone else\'s germs.'],
+   picture: { file: 'penny-lick.jpg', at: '45% 22%', focus: [0.42, 0.3], zoom: 0.16, shows: 'Halfpenny Ices, London, 1877. By John Thomson.' },
+   frames: [
+    [2.8, `<div class="kicker">Did you know?</div><h1>He's licking the glass clean for the next&nbsp;customer.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>Ice cream had no cone yet. You borrowed a little&nbsp;glass.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>You licked it, gave it back, and they filled it&nbsp;again.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>It was called a penny&nbsp;lick.</h2><p class="big">The glasses were hardly washed. London banned them in the late 1890s, because people feared they spread&nbsp;disease.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 18771 },
+   caption: "Next time someone asks for a lick of your ice cream, show them this. 🍦\n\nIn Victorian London, street sellers served ice cream in tiny, thick glasses. They looked fuller than they were. You licked yours empty, handed it back, and it was filled for the next person, often after no more than a quick rinse or a wipe.\n\nDoctors blamed the glasses for spreading illness, and London banned them at the end of the 1890s. In the years after that, the edible cone took over. You ate it, so nobody had to lick it after you.\n\nThis photo was taken in London in 1877. The price was half a penny.\n\nSend this to someone who won't share a spoon. 👇\n\nSources: London Museum; Atlas Obscura; Tyne & Wear Museums; LSE Library.\n\n#history #icecream #foodhistory #victorian #london",
+  }
+  ,
+  {
+   slug: 'titanic-camel', date: '2027-01-06', time: '23:00', kind: 'reel', opening: 'still',
+   story: 'hoaxes', source: 'plan', hook: 'surprise', topic: 'technology', format: 'Did you know?',
+   why: 'a name everybody knows, then the part they don\'t; famous things have travelled best so far, two of the best at 23:00',
+   title: 'Did you know? The electric camel on the Titanic',
+   openings: ['The Titanic had an electric camel.', 'This is the gym on the Titanic.', 'You could ride a camel on the Titanic.', 'She\'s on an exercise bike, on the Titanic.', 'The strangest machine on the Titanic had a hump.'],
+   picture: { file: 'titanic-camel.jpg', at: '60% 12%', focus: [0.6, 0.25], zoom: 0.12, shows: 'Two people trying the exercise bikes in the Titanic\'s gym, 1912. Central News.' },
+   frames: [
+    [2.8, `<div class="kicker">Did you know?</div><h1>This is the Titanic's gym. It had an electric&nbsp;camel.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>You sat on it, and it rocked like a real&nbsp;one.</h1>`, 'twist1'],
+    [2.6, `<div class="kicker">Did you know?</div><h1>There was an electric horse&nbsp;too.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>Then came the&nbsp;iceberg.</h2><p class="big">That night, some passengers waited for the lifeboats in here. The man who ran the gym didn't&nbsp;survive.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 19121 },
+   caption: "Exercise bikes, a rowing machine, and a camel you had to plug in. 🐫\n\nThe Titanic's gym was on the top deck, for first-class passengers only. The electric horse and the electric camel were motor-driven saddles that copied the way each animal walks. Children had their own hours in the afternoon.\n\nThe gym instructor was Thomas McCawley, who wore white flannels and was about 36. On the night of 14 April 1912, some passengers waited in the gym while the lifeboats were made ready. He was not among those who were saved.\n\nThe camel isn't in this picture, only the bikes.\n\nSend this to someone who knows everything about the Titanic. 👇\n\nSources: Encyclopedia Titanica; Titanic Pages; ESPN.\n\n#history #titanic #1912 #gym #oldphotos",
+  }
+  ,
+  {
+   slug: 'alligator-baby', date: '2027-01-07', time: '10:00', kind: 'reel', one: true,
+   story: 'origins', source: 'plan', hook: 'surprise', topic: 'everyday-life', format: 'One picture',
+   why: 'the most alarming family photograph we have found, and it needs no introduction',
+   title: 'One picture: the baby in the alligator pen',
+   openings: ['Somebody put this baby down and picked up a camera.', 'Yes, those are alligators.', 'The babysitters were alligators.', 'A family day out, about 1900.'],
+   picture: { file: 'alligator-baby.jpg', at: '50% 50%', wide: 1000, zoom: 0.02, focus: [0.5, 0.5], shows: 'a baby with young alligators at an alligator farm, possibly in Los Angeles, about 1900. Photographer not known.' },
+   frames: [
+    [2.6, `<div class="kicker">About 1900</div><h1>Somebody put this baby down and picked up a&nbsp;camera.</h1>`, 'intro'],
+    [4.4, `<div class="kicker">About 1900</div><h1>Somebody put this baby down and picked up a&nbsp;camera.</h1>`, 'twist1'],
+   ],
+   music: { kind: 'sametime', seed: 19001 },
+   caption: "Yes, they're real. Yes, they're alligators. 🐊👶\n\nAlligator farms were a popular day out in America in the early 1900s. This photo was taken at one of them, possibly in Los Angeles.\n\nThe best known opened there in 1907. For 25 cents, you could see more than 1,000 alligators, have a picnic beside them, and let your children sit on a saddled one or play with the babies. As the Los Angeles library points out, plenty of children soon found out that baby alligators bite.\n\nSend this to the most relaxed parent you know. 👇\n\nSources: California Historical Society (photo); Los Angeles Public Library; Smithsonian Magazine.\n\n#history #alligator #losangeles #california #oldphotos",
+  }
+  ,
+  {
+   ...told('serpentine', 'bf_emma'),
+   slug: 'serpentine', date: '2027-01-07', time: '08:00', story: 'fame', source: 'plan', hook: 'surprise', topic: 'art-culture',
+   why: 'a human quarrel over moving colour from the 1890s, which hardly anyone knows exists',
+   title: 'Told story: the dancer who had to copy her own copycat', cover: 'She had to copy<br>her own copycat',
+   openings: ['This film was coloured by hand, one picture at a time.', 'Everyone stole this dance.', 'She sailed to Paris and found someone already being her.', 'A judge said anyone could steal this dance.'],
+   caption: "Imagine crossing an ocean to show off your invention, and finding someone already doing it. 💃\n\nLoie Fuller was an American who turned yards of silk, two hidden sticks and coloured light into the most copied dance of the 1890s. In 1892 a New York judge refused to stop a copycat, because the dance told no story. That autumn, at the Folies Bergère in Paris, she found Maybelle Stewart of New York already performing it. The manager switched to Loie, but Stewart had been advertised, so for the first two nights Loie danced under Stewart's name. She appeared as herself on 5 November 1892, and became a star.\n\nHas anyone ever taken credit for your idea? 👇\n\nReal films from the 1890s and 1900s. The dancers in them are not Loie Fuller, and the colours were added at the time, by hand. The voice is a computer's.\n\nSources: The Public Domain Review; Musée d'Orsay; Dance Research Journal; Fuller v. Bemis (1892).\n\n#history #dance #loiefuller #silentfilm #paris"
+  }
  ]
 };
