@@ -20,7 +20,7 @@
     },
     "instagram": ["history", "historyphotographed", "historyinmemes", "historycoolkids", "historyhit", "historyextra", "smithsonianmagazine", "britishmuseum", "metmuseum", "imperialwarmuseums", "worldhistoryart", "tastinghistorywithmaxmiller"]
   },
-  "sisters": [],
+  "sisters": ["Then-and-Wow/far-and-wow"],
   "follow_line": "Follow for weird history every day",
   "limits": { "grim": 2 },
   "stories_a_week": 4,
