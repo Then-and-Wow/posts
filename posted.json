@@ -362,8 +362,10 @@
     "music": "ours"
   },
   "2027-01-02-phone-tower": {
-    "status": "publishing",
-    "at": "2027-01-02T10:00:23.958Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-02T10:01:13.406Z",
+    "media_id": "18097321706244587",
+    "permalink": "https://www.instagram.com/reel/DhsHPVWCmv9/",
+    "music": "ours"
   }
 }
