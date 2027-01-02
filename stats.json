@@ -10,13 +10,14 @@
     "2026-12-29": 1,
     "2026-12-30": 1,
     "2026-12-31": 1,
-    "2027-01-01": 1
+    "2027-01-01": 1,
+    "2027-01-02": 1
   },
   "posts": {
     "2026-12-23-start-here": {
       "posted": "2026-12-23T18:02:01.987Z",
       "latest": {
-        "age_days": 9,
+        "age_days": 9.5,
         "likes": 2,
         "comments": 0,
         "views": 13,
@@ -56,7 +57,7 @@
       "posted": "2026-12-23T19:01:12.264Z",
       "story": {},
       "latest": {
-        "age_days": 8.9,
+        "age_days": 9.5,
         "likes": 1,
         "comments": 0,
         "views": 8,
@@ -96,7 +97,7 @@
       "posted": "2026-12-24T12:01:01.109Z",
       "story": {},
       "latest": {
-        "age_days": 8.2,
+        "age_days": 8.8,
         "likes": 2,
         "comments": 0,
         "views": 17,
@@ -136,7 +137,7 @@
       "posted": "2026-12-24T19:01:16.215Z",
       "story": {},
       "latest": {
-        "age_days": 7.9,
+        "age_days": 8.5,
         "likes": 2,
         "comments": 0,
         "views": 8,
@@ -176,7 +177,7 @@
       "posted": "2026-12-24T23:01:27.994Z",
       "story": {},
       "latest": {
-        "age_days": 7.8,
+        "age_days": 8.3,
         "likes": 2,
         "comments": 0,
         "views": 35,
@@ -216,7 +217,7 @@
       "posted": "2026-12-25T08:01:20.266Z",
       "story": {},
       "latest": {
-        "age_days": 7.4,
+        "age_days": 7.9,
         "likes": 2,
         "comments": 0,
         "views": 16,
@@ -256,7 +257,7 @@
       "posted": "2026-12-25T12:01:04.708Z",
       "story": {},
       "latest": {
-        "age_days": 7.2,
+        "age_days": 7.8,
         "likes": 2,
         "comments": 0,
         "views": 12,
@@ -296,7 +297,7 @@
       "posted": "2026-12-25T16:01:03.008Z",
       "story": {},
       "latest": {
-        "age_days": 7.1,
+        "age_days": 7.6,
         "likes": 2,
         "comments": 0,
         "views": 3,
@@ -335,7 +336,7 @@
     "2026-12-25-dark-side": {
       "posted": "2026-12-25T19:00:58.000Z",
       "latest": {
-        "age_days": 6.9,
+        "age_days": 7.5,
         "likes": 2,
         "comments": 0,
         "views": 3,
@@ -357,12 +358,24 @@
         "total_interactions": 2,
         "follows": 0,
         "profile_visits": 0
+      },
+      "d7": {
+        "age_days": 7.5,
+        "likes": 2,
+        "comments": 0,
+        "views": 3,
+        "reach": 3,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "follows": 0,
+        "profile_visits": 0
       }
     },
     "2026-12-26-good-werewolf": {
       "posted": "2026-12-26T08:01:48.375Z",
       "latest": {
-        "age_days": 6.4,
+        "age_days": 6.9,
         "likes": 2,
         "comments": 0,
         "views": 59,
@@ -389,7 +402,7 @@
     "2026-12-26-boxing-day": {
       "posted": "2026-12-26T12:01:21.498Z",
       "latest": {
-        "age_days": 6.2,
+        "age_days": 6.8,
         "likes": 1,
         "comments": 0,
         "views": 4,
@@ -416,7 +429,7 @@
     "2026-12-26-wonderful-life": {
       "posted": "2026-12-26T16:00:58.962Z",
       "latest": {
-        "age_days": 6.1,
+        "age_days": 6.6,
         "likes": 1,
         "comments": 0,
         "views": 2,
@@ -443,7 +456,7 @@
     "2026-12-26-myth-vs-fact": {
       "posted": "2026-12-26T19:00:53.659Z",
       "latest": {
-        "age_days": 5.9,
+        "age_days": 6.5,
         "likes": 0,
         "comments": 0,
         "views": 22,
@@ -470,7 +483,7 @@
     "2026-12-26-boxing-day-1963": {
       "posted": "2026-12-26T23:00:57.076Z",
       "latest": {
-        "age_days": 5.8,
+        "age_days": 6.3,
         "likes": 0,
         "comments": 0,
         "views": 114,
@@ -497,7 +510,7 @@
     "2026-12-27-peter-pan-dust": {
       "posted": "2026-12-27T08:01:04.783Z",
       "latest": {
-        "age_days": 5.4,
+        "age_days": 5.9,
         "likes": 0,
         "comments": 0,
         "views": 64,
@@ -524,7 +537,7 @@
     "2026-12-27-marathon-by-car": {
       "posted": "2026-12-27T12:00:55.489Z",
       "latest": {
-        "age_days": 5.2,
+        "age_days": 5.8,
         "likes": 1,
         "comments": 0,
         "views": 67,
@@ -551,7 +564,7 @@
     "2026-12-27-swiss-vote": {
       "posted": "2026-12-27T16:01:12.205Z",
       "latest": {
-        "age_days": 5.1,
+        "age_days": 5.6,
         "likes": 0,
         "comments": 0,
         "views": 41,
@@ -578,7 +591,7 @@
     "2026-12-27-in-the-news": {
       "posted": "2026-12-27T19:01:00.875Z",
       "latest": {
-        "age_days": 4.9,
+        "age_days": 5.5,
         "likes": 1,
         "comments": 0,
         "views": 109,
@@ -605,7 +618,7 @@
     "2026-12-27-nobel-medals": {
       "posted": "2026-12-27T23:01:03.194Z",
       "latest": {
-        "age_days": 4.8,
+        "age_days": 5.3,
         "likes": 1,
         "comments": 0,
         "views": 8,
@@ -632,7 +645,7 @@
     "2026-12-28-lisztomania": {
       "posted": "2026-12-28T08:00:59.940Z",
       "latest": {
-        "age_days": 4.4,
+        "age_days": 4.9,
         "likes": 0,
         "comments": 0,
         "views": 74,
@@ -659,7 +672,7 @@
     "2026-12-28-seven-hour-fight": {
       "posted": "2026-12-28T12:01:01.875Z",
       "latest": {
-        "age_days": 4.2,
+        "age_days": 4.8,
         "likes": 0,
         "comments": 0,
         "views": 47,
@@ -686,7 +699,7 @@
     "2026-12-28-first-hacker": {
       "posted": "2026-12-28T16:00:56.516Z",
       "latest": {
-        "age_days": 4.1,
+        "age_days": 4.6,
         "likes": 1,
         "comments": 0,
         "views": 25,
@@ -713,7 +726,7 @@
     "2026-12-28-first-cinema": {
       "posted": "2026-12-28T19:00:59.427Z",
       "latest": {
-        "age_days": 3.9,
+        "age_days": 4.5,
         "likes": 0,
         "comments": 0,
         "views": 6,
@@ -740,7 +753,7 @@
     "2026-12-28-buried-cheese": {
       "posted": "2026-12-28T23:01:24.019Z",
       "latest": {
-        "age_days": 3.8,
+        "age_days": 4.3,
         "likes": 0,
         "comments": 0,
         "views": 12,
@@ -767,7 +780,7 @@
     "2026-12-29-voltaire-lottery": {
       "posted": "2026-12-29T08:01:05.404Z",
       "latest": {
-        "age_days": 3.4,
+        "age_days": 3.9,
         "likes": 0,
         "comments": 0,
         "views": 23,
@@ -794,7 +807,7 @@
     "2026-12-29-invented-spies": {
       "posted": "2026-12-29T12:01:11.732Z",
       "latest": {
-        "age_days": 3.2,
+        "age_days": 3.8,
         "likes": 0,
         "comments": 0,
         "views": 71,
@@ -821,7 +834,7 @@
     "2026-12-29-nintendo-van-gogh": {
       "posted": "2026-12-29T16:00:52.022Z",
       "latest": {
-        "age_days": 3.1,
+        "age_days": 3.6,
         "likes": 1,
         "comments": 0,
         "views": 46,
@@ -848,7 +861,19 @@
     "2026-12-29-guess-first": {
       "posted": "2026-12-29T19:01:00.449Z",
       "latest": {
-        "age_days": 2.9,
+        "age_days": 3.5,
+        "likes": 0,
+        "comments": 0,
+        "views": 7,
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 4069,
+        "reels_skip_rate": 57.1
+      },
+      "d3": {
+        "age_days": 3.5,
         "likes": 0,
         "comments": 0,
         "views": 7,
@@ -863,7 +888,19 @@
     "2026-12-29-agatha-christie-vanished": {
       "posted": "2026-12-29T23:00:55.715Z",
       "latest": {
-        "age_days": 2.8,
+        "age_days": 3.3,
+        "likes": 0,
+        "comments": 0,
+        "views": 7,
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1943,
+        "reels_skip_rate": 85.7
+      },
+      "d3": {
+        "age_days": 3.3,
         "likes": 0,
         "comments": 0,
         "views": 7,
@@ -878,7 +915,7 @@
     "2026-12-30-first-cricket-international": {
       "posted": "2026-12-30T08:01:08.829Z",
       "latest": {
-        "age_days": 2.4,
+        "age_days": 2.9,
         "likes": 0,
         "comments": 0,
         "views": 30,
@@ -893,7 +930,7 @@
     "2026-12-30-fake-paris": {
       "posted": "2026-12-30T12:01:07.839Z",
       "latest": {
-        "age_days": 2.2,
+        "age_days": 2.8,
         "likes": 0,
         "comments": 0,
         "views": 69,
@@ -908,7 +945,7 @@
     "2026-12-30-champagne-masks": {
       "posted": "2026-12-30T16:01:24.317Z",
       "latest": {
-        "age_days": 2.1,
+        "age_days": 2.6,
         "likes": 0,
         "comments": 0,
         "views": 0,
@@ -923,7 +960,7 @@
     "2026-12-30-moon-hoax": {
       "posted": "2026-12-30T19:01:04.878Z",
       "latest": {
-        "age_days": 1.9,
+        "age_days": 2.5,
         "likes": 0,
         "comments": 0,
         "views": 2,
@@ -938,7 +975,7 @@
     "2026-12-30-dracula-oscar-wilde": {
       "posted": "2026-12-30T23:01:03.282Z",
       "latest": {
-        "age_days": 1.8,
+        "age_days": 2.3,
         "likes": 0,
         "comments": 0,
         "views": 118,
@@ -953,7 +990,7 @@
     "2026-12-31-dead-pope-trial": {
       "posted": "2026-12-31T08:01:05.993Z",
       "latest": {
-        "age_days": 1.4,
+        "age_days": 1.9,
         "likes": 0,
         "comments": 0,
         "views": 40,
@@ -968,7 +1005,7 @@
     "2026-12-31-same-time": {
       "posted": "2026-12-31T12:01:56.384Z",
       "latest": {
-        "age_days": 1.2,
+        "age_days": 1.8,
         "likes": 0,
         "comments": 0,
         "views": 123,
@@ -983,37 +1020,37 @@
     "2026-12-31-new-year-ball": {
       "posted": "2026-12-31T16:01:16.812Z",
       "latest": {
-        "age_days": 1.1,
+        "age_days": 1.6,
         "likes": 0,
         "comments": 0,
-        "views": 87,
-        "reach": 71,
+        "views": 88,
+        "reach": 72,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4387,
-        "reels_skip_rate": 62
+        "ig_reels_avg_watch_time": 4364,
+        "reels_skip_rate": 61.1
       }
     },
     "2026-12-31-niagara-barrel": {
       "posted": "2026-12-31T19:01:37.440Z",
       "latest": {
-        "age_days": 0.9,
+        "age_days": 1.5,
         "likes": 0,
         "comments": 0,
-        "views": 56,
-        "reach": 45,
+        "views": 58,
+        "reach": 47,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5574,
-        "reels_skip_rate": 55.6
+        "ig_reels_avg_watch_time": 5468,
+        "reels_skip_rate": 55.3
       }
     },
     "2026-12-31-tesla-fake-photo": {
       "posted": "2026-12-31T23:01:05.208Z",
       "latest": {
-        "age_days": 0.8,
+        "age_days": 1.3,
         "likes": 0,
         "comments": 0,
         "views": 145,
@@ -1028,67 +1065,67 @@
     "2027-01-01-roosevelt-handshakes": {
       "posted": "2027-01-01T08:00:59.970Z",
       "latest": {
-        "age_days": 0.4,
+        "age_days": 0.9,
         "likes": 0,
         "comments": 0,
-        "views": 21,
-        "reach": 17,
+        "views": 35,
+        "reach": 31,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4100,
-        "reels_skip_rate": 45
+        "ig_reels_avg_watch_time": 3465,
+        "reels_skip_rate": 67.7
       }
     },
     "2027-01-01-pigeon-cameras": {
       "posted": "2027-01-01T10:01:39.459Z",
       "latest": {
-        "age_days": 0.3,
+        "age_days": 0.8,
         "likes": 1,
         "comments": 0,
-        "views": 32,
-        "reach": 30,
+        "views": 67,
+        "reach": 61,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 3781,
+        "ig_reels_avg_watch_time": 4036,
         "reels_skip_rate": 51.6
       }
     },
     "2027-01-01-no-weekend": {
       "posted": "2027-01-01T12:02:07.566Z",
       "latest": {
-        "age_days": 0.2,
+        "age_days": 0.8,
         "likes": 0,
         "comments": 0,
-        "views": 9,
-        "reach": 7,
+        "views": 10,
+        "reach": 8,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6743,
-        "reels_skip_rate": 71.4
+        "ig_reels_avg_watch_time": 5996,
+        "reels_skip_rate": 75
       }
     },
     "2027-01-01-open-air-school": {
       "posted": "2027-01-01T14:01:11.046Z",
       "latest": {
-        "age_days": 0.2,
+        "age_days": 0.7,
         "likes": 0,
         "comments": 0,
-        "views": 37,
-        "reach": 34,
+        "views": 128,
+        "reach": 108,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3502,
+        "ig_reels_avg_watch_time": 4800,
         "reels_skip_rate": 50
       }
     },
     "2027-01-01-swimsuit-police": {
       "posted": "2027-01-01T16:01:00.760Z",
       "latest": {
-        "age_days": 0.1,
+        "age_days": 0.6,
         "likes": 0,
         "comments": 0,
         "views": 119,
@@ -1099,7 +1136,37 @@
         "ig_reels_avg_watch_time": 4277,
         "reels_skip_rate": 56.2
       }
+    },
+    "2027-01-01-crash-at-crush": {
+      "posted": "2027-01-01T19:00:57.734Z",
+      "latest": {
+        "age_days": 0.5,
+        "likes": 0,
+        "comments": 0,
+        "views": 70,
+        "reach": 60,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 4699,
+        "reels_skip_rate": 65
+      }
+    },
+    "2027-01-01-plane-listener": {
+      "posted": "2027-01-01T23:01:01.938Z",
+      "latest": {
+        "age_days": 0.3,
+        "likes": 0,
+        "comments": 0,
+        "views": 105,
+        "reach": 100,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 3649,
+        "reels_skip_rate": 60
+      }
     }
   },
-  "updated": "2027-01-01T17:45:01.013Z"
+  "updated": "2027-01-02T06:19:36.401Z"
 }
