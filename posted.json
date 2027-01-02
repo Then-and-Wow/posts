@@ -355,8 +355,10 @@
     "music": "ours"
   },
   "2027-01-02-before-the-quake": {
-    "status": "publishing",
-    "at": "2027-01-02T08:00:25.671Z",
-    "attempts": 1
+    "status": "posted",
+    "at": "2027-01-02T08:01:33.342Z",
+    "media_id": "17945526993408938",
+    "permalink": "https://www.instagram.com/reel/Dhr5gzOiVC_/",
+    "music": "ours"
   }
 }
