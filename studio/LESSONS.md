@@ -38,6 +38,13 @@ What running these pages has taught us, shared by all of them. The owner's instr
 | Famous people and things travel. | Best so far: Tesla (114), Dracula and Oscar Wilde (103), Harry Potter's alchemist (101), 66 goals in one day (99), Liszt's fans (70). | Hunch | Start with it: something they already know, then the part they don't. | "Pick" |
 | Ordinary life long ago, train crashes and small human quarrels travel. | The best posts on the big history pages. | Hunch | Only this page. Find that topic's own list first. | Job C |
 
+## What makes people follow
+
+| Lesson | How we know | How sure | On a new page | Where it's built in |
+| --- | --- | --- | --- | --- |
+| Ask for the follow early, not on the last screen. | Since pictures came in, people watch about 5 seconds, and the ask came after about 8. About 1,300 people were reached from 30 December to 2 January, and 1 followed. Shown from the second screen on posts from 3 January. | Hunch | Start with it | `build.js`; to be checked on 12 January |
+| A told story with a voice holds people far longer. | The first one (2 January): 15.6 seconds watched on average against about 5, and our widest reach (116) in half a day. Only one so far. | Hunch | Test it in the first week | Job C |
+
 ## How we work
 
 | Lesson | How we know | On a new page |

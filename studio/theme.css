@@ -115,3 +115,4 @@ body.pic{background:#101114}
 .pic.reel.one .corner{width:400px;height:400px}
 .pic.reel.one h1{font-size:88px;line-height:1.06;letter-spacing:-2.5px}
 .pic.reel.one .main{gap:30px}
+.reel:not(.story-pic):not(.one) .bottom{margin-top:22px}

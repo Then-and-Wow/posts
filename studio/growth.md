@@ -6,6 +6,7 @@ The growth review's board (Job D in `PLAYBOOK.md`), every other day. Newest numb
 
 | Date | Followers | People reached a day (average, last 2 full days) | Leave within 3 seconds | Watched | New followers per 1,000 reached | What's holding us back |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2 January 2027, 20:25 | 2 | posts of 31 December: 373; 1 January: 510; 2 January: 292 so far (30 December ended on 195) | 57% | about 5 s | about 1 | **They watch, but they don't follow.** About 1,300 people since 30 December, 1 new follower, 3 likes. |
 | 30 December 2026, 20:25 (first review) | 1 | about 143 (28th: 149, 29th: 136; the 27th was 253) | 80% | 2.6 s | about 1 | **Nobody's being shown them.** Reach is falling with the number of posts level, and since the 27th at 19:00 no post after 4pm has reached more than 10 people. |
 | 30 December 2026 | 1 | about 120 | 80% | 2.6 s | about 1 | People are shown it and leave. Then: too few chances. |
 
@@ -15,21 +16,27 @@ The growth review's board (Job D in `PLAYBOOK.md`), every other day. Newest numb
 
 | Bet | Since | Check on | It's working if |
 | --- | --- | --- | --- |
-| **The opening:** a real picture that moves, on every post | 30 December, 19:00 | 14 January | under 72% leave within 3 seconds, over 3.5 seconds watched |
-| **How many, and when:** seven a day, with the two extra at 10:00 and 14:00 instead of 21:00 | 1 January | 9 January | total reached a day is over 190 (up by a third). If the total stays level and the first posts of the day take it all, Instagram is giving a new page a fixed helping: then don't go to ten, make better ones |
+| **The ask:** "Follow for weird history every day" from the second screen (about 3 seconds in), not only at the end | 3 January | 12 January, after about 4,000 people reached | at least 2 new followers per 1,000 reached. We're at about 1 |
+| **How many, and when:** seven a day from 1 January (10:00 and 14:00 added), **ten from 7 January** | 1 January | 9 January for seven (1 January alone reached 510), 14 January for ten | total reached a day is over 190 (up by a third). If the total stays level and the first posts of the day take it all, Instagram is giving a new page a fixed helping: then don't go to ten, make better ones |
 | **The format:** two new kinds against our usual Reels: told stories with a voice (08:00), and One picture Reels (10:00 or 12:00), one of each a day | 2 January | 12 January, after 10 of each | told stories: more followers per 1,000 reached than our usual, or watched for over 12 seconds. One picture: under 65% leave within 3 seconds, or a like from more than 1 in 25 |
+
+## Bets closed
+
+- **The opening, a real picture on every post: it worked** (closed 2 January, twelve days early). 57% leave within 3 seconds against 82% for plain cards, and 5.1 seconds watched against 2.4. Luck would do that 1 time in 100. Kept for good. Careful with the reach, which also rose as the page got older: 51 against 24 isn't settled.
 
 ## Next moves, best first
 
-1. **The same videos on YouTube Shorts, then TikTok.** The most views we could add without asking more of Instagram. The owner has been asked to open the YouTube channel (30 December). Our own robot can post there.
-2. **If evenings stay dead, move 19:00 to the morning** (06:00 or 09:00). Leave 23:00 for now: two of our three best posts went out then. Look on 5 January: at least eight more evening posts will have had a day to settle.
-3. **A series people have to come back for.** One big story told over three days, each part ending on the question the next one answers. Good for "they watch but don't follow".
-4. **"What's wrong with this photo?" as a regular.** The picture is the puzzle. First one on 31 December, 23:00.
-5. **Follow a hit within a day.** When a post does three times our usual, its follow-up goes in the next free time, not within three days.
-6. **Topics that travel for the big pages:** ordinary life long ago (school, food, homes), train crashes, small human quarrels, odd film from war archives. Aim for half of all extra posts.
-7. **A pinned "best of" row.** Once three posts have clearly done best, ask the owner to pin them, so a visitor sees the best first.
-8. **Trial Reels,** at about 200 followers: the same story with three different openings, shown only to strangers.
-9. **Joint posts with other small history pages,** once ours has something to offer.
+1. **Two told stories a day,** if the next three (3, 4 and 5 January) also hold people for over 10 seconds. The first did 15.6. Decide at the review on 6 January.
+2. **Funny people.** On @historydefined, two wry stories about one odd person did 38 and 33 times its usual: the last emperor of China making prank phone calls, and a man who "just drank beer for 30 years". Find our own in that spirit, never theirs. At least one a day from 7 January.
+3. **The same videos on YouTube Shorts, then TikTok.** The most views we could add without asking more of Instagram. The owner has been asked to open the YouTube channel (30 December). Our own robot can post there.
+4. **If evenings stay dead, move 19:00 to the morning** (06:00 or 09:00). Leave 23:00 for now: two of our three best posts went out then. Look on 5 January: at least eight more evening posts will have had a day to settle.
+5. **A series people have to come back for.** One big story told over three days, each part ending on the question the next one answers. Good for "they watch but don't follow".
+6. **"What's wrong with this photo?" as a regular.** The picture is the puzzle. First one on 31 December, 23:00.
+7. **Follow a hit within a day.** When a post does three times our usual, its follow-up goes in the next free time, not within three days.
+8. **Topics that travel for the big pages:** ordinary life long ago (school, food, homes), train crashes, small human quarrels, odd film from war archives. Aim for half of all extra posts.
+9. **A pinned "best of" row.** Once three posts have clearly done best, ask the owner to pin them, so a visitor sees the best first.
+10. **Trial Reels,** at about 200 followers: the same story with three different openings, shown only to strangers.
+11. **Joint posts with other small history pages,** once ours has something to offer.
 
 ## What the other pages showed (30 December 2026)
 
@@ -39,6 +46,8 @@ The growth review's board (Job D in `PLAYBOOK.md`), every other day. Newest numb
 - Instagram itself: one web search found nothing new this fortnight beyond the AI label (2 December), which we already use.
 
 ## Moves made
+
+- 2 January 2027, 20:25: the follow line now shows from the second screen; 27 waiting Reels were rebuilt with it. Ten a day brought forward from 11 to 7 January: the last four days reached about 1,370 people against about 730 in the four before, each post reached as many at seven a day as at five (about 73 and 75), and no Reel has had a warning. Same change made on Far & Wow.
 
 - 30 December 2026: pictures on every post, a reason to follow at the end of each, seven a day from 1 January, told stories from 4 January, a second daily run, and this review.
 - 30 December 2026, evening: the first told stories are scheduled (San Francisco before the earthquake on the 4th, the oldest film on the 5th). In a practice upload Instagram accepted the "made with AI" label. The files of posts older than 30 days now clear themselves, because ten posts a day plus a told story would have filled the 1 GB web space in about six weeks.

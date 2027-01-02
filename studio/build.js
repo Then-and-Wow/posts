@@ -33,8 +33,9 @@ function backdrop(pic) {
 }
 
 function page(body, { reel, tall, paper, story, theme, week, n, total, first, picture, one }) {
-  // A Reel ends with a reason to follow.
-  const bottom = one ? `<div class="bottom"${n < total ? ' style="visibility:hidden"' : ''}><div class="pill">The story is in the caption</div></div>` : reel ? (n === total && total > 1 && PAGE.follow_line ? `<div class="bottom"><div class="pill">${PAGE.follow_line}</div></div>` : '') : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
+  // From its second screen on, a Reel gives a reason to follow: most people leave after about
+  // 5 seconds, so at the end hardly anyone saw it (2 January 2027).
+  const bottom = one ? `<div class="bottom"${n < total ? ' style="visibility:hidden"' : ''}><div class="pill">The story is in the caption</div></div>` : reel ? (n > 1 && PAGE.follow_line ? `<div class="bottom"><div class="pill">${PAGE.follow_line}</div></div>` : '') : tall ? `<div class="bottom"><div class="pill">New post: tap our name to read it</div></div>` : `<div class="bottom"><span class="h">@${PAGE.account}</span>${first ? '<span class="swipe">Swipe<i></i></span>' : `<span>${n}/${total}</span>`}</div>`;
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${CSS}"></head>
 <body class="${reel ? 'reel' : ''} ${tall ? 'reel story-pic' : ''} ${story || ''} ${paper ? 'paper' : ''} ${picture ? 'pic' : ''} ${one ? 'one' : ''}">${backdrop(picture)}<div class="frame">
 <div class="top"><div class="logo"><span>T&amp;<span class="w">W</span></span></div><div class="theme">${theme}<span>${week}</span></div></div>
