@@ -1,0 +1,66 @@
+{
+ "lumiere": {
+  "from": 0,
+  "film": "Danse serpentine (Lumière, 1897).webm",
+  "by": "Lumière brothers; camera operator and dancer not known",
+  "year": "1897",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Danse_serpentine_(Lumière,_1897).webm"
+ },
+ "butterfly": {
+  "from": 0,
+  "film": "The Butterfly Dance.mpg",
+  "by": "W. K. L. Dickson and William Heise, Edison; dancer Annabelle Whitford",
+  "year": "1890s",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Butterfly_Dance.mpg"
+ },
+ "loie1": {
+  "from": 0,
+  "film": "Loie Fuller Dancing MET DP267663.jpg",
+  "by": "Samuel Joshua Beckett",
+  "year": "about 1900",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loie_Fuller_Dancing_MET_DP267663.jpg"
+ },
+ "loie2": {
+  "from": 0,
+  "film": "Loie Fuller Dancing MET DP267670.jpg",
+  "by": "Samuel Joshua Beckett",
+  "year": "about 1900",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loie_Fuller_Dancing_MET_DP267670.jpg"
+ },
+ "loie3": {
+  "from": 0,
+  "film": "Loie Fuller Dancing MET DP267661.jpg",
+  "by": "Samuel Joshua Beckett",
+  "year": "about 1900",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Loie_Fuller_Dancing_MET_DP267661.jpg"
+ },
+ "loie4": {
+  "from": 0,
+  "film": "Loie Fuller.jpg",
+  "by": "Frederick Whitman Glasier",
+  "year": "1902",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Loie_Fuller.jpg"
+ },
+ "poster": {
+  "from": 0,
+  "film": "Loie Fuller Folies Bergere 02.jpg",
+  "by": "Jean de Paleologu (Pal)",
+  "year": "1897",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Loie_Fuller_Folies_Bergere_02.jpg"
+ },
+ "poster2": {
+  "from": 0,
+  "film": "FOLIES-BERGERE La Loïe Fuller, AFF1121.jpg",
+  "by": "Jules Chéret",
+  "year": "1893",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:FOLIES-BERGERE_La_Lo%C3%AFe_Fuller,_AFF1121.jpg"
+ }
+}

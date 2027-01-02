@@ -1,0 +1,20 @@
+{
+ "title": "She had to copy<br>her own copycat",
+ "seed": 1892,
+ "beats": { "stop": "name", "big": "pose" },
+ "projector": [["hook", "nother"]],
+ "strong": ["her own copycat.", "And this isn't her.", "The judge said no.", "doing her dance.", "with the wrong name.", "as the copycat.", "until 1976."],
+ "fix": [["lˈɔɪ","lˈəʊi"], ["lɔɪ","ləʊi"]],
+ "lines": [
+  { "id": "hook", "say": "The inventor of this dance once had to pose as her own copycat.", "cap": "The inventor of this dance|once had to pose as|her own copycat.", "after": 0.3 },
+  { "id": "nother", "say": "And this isn't her. It's one of the many dancers who did it after her.", "cap": "And this isn't her.|It's one of the many dancers|who did it after her.", "after": 0.2 },
+  { "id": "who", "say": "This is her. Loie Fuller. In eighteen ninety-two, in New York, she made a huge silk skirt look alive.", "cap": "This is her.|Loie Fuller.|In 1892, in New York,|she made a huge silk skirt|look alive." },
+  { "id": "court", "say": "Other dancers copied it, so she went to court. The judge said no. Her dance didn't tell a story, so the law couldn't protect it.", "cap": "Other dancers copied it,|so she went to court.|The judge said no.|Her dance didn't tell a story,|so the law couldn't protect it.", "after": 0.3 },
+  { "id": "paris", "say": "That autumn, she took it to a famous theatre in Paris. And somebody there was already doing her dance.", "cap": "That autumn, she took it|to a famous theatre in Paris.|And somebody there|was already|doing her dance.", "after": 0.4 },
+  { "id": "audition", "say": "It was an American, who had seen her do it in New York. So Loie danced it herself, in the empty theatre. By the end of the day, the copycat was out.", "cap": "It was an American,|who had seen her|do it in New York.|So Loie danced it herself,|in the empty theatre.|By the end of the day,|the copycat was out." },
+  { "id": "name", "say": "But the show had already been advertised... with the wrong name.", "cap": "But the show|had already been advertised...|with the wrong name.", "pace": 0.92, "after": 1.2 },
+  { "id": "pose", "say": "So for two nights, Loie Fuller went on stage as the copycat. The real one, pretending to be the fake one.", "cap": "So for two nights,|Loie Fuller went on stage|as the copycat.|The real one,|pretending to be|the fake one." },
+  { "id": "star", "say": "Then she danced under her own name, and Paris fell in love with her. America didn't protect dances like hers until nineteen seventy-six.", "cap": "Then she danced|under her own name,|and Paris fell in love with her.|America didn't protect|dances like hers|until 1976.", "after": 0.3 },
+  { "id": "follow", "say": "Follow Then and Wow. The past was weirder than you were taught.", "cap": "Follow Then & Wow.|The past was weirder|than you were taught.", "after": 0.8 }
+ ]
+}

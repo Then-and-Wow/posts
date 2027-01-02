@@ -14,7 +14,6 @@ plate 4867 in `before-the-quake`).
 | --- | --- | --- |
 | The first film with sound | Dickson Experimental Sound Film, 1894 or 1895 | Two men dance to a violin. The sound was on a broken cylinder, and nobody could play the two together for a century |
 | The moving pavement | Panorama from the Moving Boardwalk, Paris, 1900 | A travelator in 1900. Watch people try to step on |
-| The coloured dancer | Serpentine Dance, Lumière or Edison, 1890s | Colour film before colour film: painted by hand, one picture at a time |
 | The snowball fight | Bataille de boules de neige, Lumière, 1897 | A cyclist rides into the wrong street |
 | Boxing cats | The Boxing Cats, Edison, 1894 | Cat videos are older than cinemas |
 | The sneeze | Fred Ott's Sneeze, Edison, 1894 | One of the first films anyone could own the rights to is a man sneezing |
