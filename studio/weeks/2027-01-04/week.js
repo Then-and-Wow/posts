@@ -570,5 +570,54 @@ module.exports = {
    openings: ['This woman sued 55 newspapers.', 'Never print a lie about a woman who never misses.', 'The newspapers picked the wrong woman.', 'She read in the paper that she was in jail.'],
    caption: "Annie Oakley hit almost everything she aimed at. Including the newspapers. 🎯\n\nIn August 1903, two Chicago papers owned by William Randolph Hearst said the famous sharpshooter was in jail for stealing to buy cocaine. Other papers copied the story. But the woman under arrest was a stage performer using the name \"Any Oakley\".\n\nMost papers took it back. Annie sued 55 of them anyway. By 1910 she had won or settled 54 cases. She is said to have spent more on it than she won, because what she wanted back was her name.\n\nWould you have let it go? 👇\n\nReal film of Annie Oakley from 1894. The Chicago street was filmed in 1897. The voice is a computer's.\n\nSources: Library of Congress; Smithsonian Magazine; History.com; Mental Floss.\n\n#history #annieoakley #wildwest #womenshistory #truestory"
   }
+  ,
+  {
+   slug: 'coffin-bed', date: '2027-01-04', time: '23:00', kind: 'reel', opening: 'still',
+   story: 'fame', source: 'plan', hook: 'surprise', topic: 'art-culture', format: 'True story', test: 'music:A',
+   why: 'famous people have travelled best so far, two of our best posts went out at 23:00, and this photograph stops you before you know who she is',
+   title: 'True story: the actress who slept in a coffin',
+   openings: ['The most famous actress alive had a strange bed.', 'This is a real photo, and she\'s fine.', 'She kept a coffin in her bedroom.', 'Would you sleep in this?', 'The undertakers nearly took the wrong coffin.'],
+   picture: { file: 'coffin-bed.jpg', at: '50% 50%', wide: 1000, zoom: 0.02, focus: [0.72, 0.35], shows: 'Sarah Bernhardt posing in her coffin, probably in the 1870s. Photographer not named; printed in her memoirs in 1907.' },
+   frames: [
+    [3, `<div class="kicker">True story</div><h1>She isn't dead. This is where she learned her&nbsp;lines.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">True story</div><h1>Sarah Bernhardt was one of the most famous actresses on&nbsp;Earth.</h1>`, 'twist1'],
+    [2.4, `<div class="kicker">True story</div><h1>She kept this coffin in her&nbsp;bedroom.</h1>`, 'twist2'],
+    [7.2, `<div class="kicker">True story</div><h2>It nearly left without&nbsp;her.</h2><p class="big">When her sister died, the undertakers found two coffins in the room. Sarah said she only just stopped them taking&nbsp;hers.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 18801 },
+   caption: "She was famous for her death scenes. She took the preparation seriously. ⚰️🎭\n\nSarah Bernhardt was a French actress, and one of the first stars known all over the world. In the 1870s she kept a coffin lined with white satin in her bedroom. In her memoirs she says she often lay down in it to learn her parts.\n\nThen her younger sister fell ill and came to stay. Sarah gave her the bed, and slept in the coffin. When her sister died, the undertakers' men found two coffins waiting, and a second hearse was sent for. By her own account, Sarah got back just in time to stop it.\n\nThe papers loved the story, and she knew it. She posed for this photo in it, too.\n\nSend this to the most dramatic person you know. 👇\n\nSources: Sarah Bernhardt, My Double Life (1907); Art Institute of Chicago; National Museum of Women in the Arts.\n\n#history #sarahbernhardt #theatre #paris #oldphotos",
+  }
+  ,
+  {
+   slug: 'sphinx-nose', date: '2027-01-05', time: '23:00', kind: 'reel', opening: 'still',
+   story: 'hoaxes', source: 'plan', hook: 'myth', topic: 'hoaxes', format: 'Did you know?', test: 'music:A',
+   why: 'a place and a name everybody knows, then the part they have wrong; famous things have travelled best so far',
+   title: 'Did you know? Who broke the Sphinx\'s nose',
+   openings: ['Napoleon is innocent.', 'The Sphinx lost its nose long before Napoleon.', 'Most of the Sphinx is missing from this photo.', 'You\'ve been told the wrong story about this nose.', 'Who broke this nose?'],
+   picture: { file: 'buried-sphinx.jpg', at: '46% 0%', focus: [0.47, 0.2], zoom: 0.16, shows: 'the Great Sphinx, still half buried, by the Bonfils studio, 1860s to 1880s.' },
+   frames: [
+    [3, `<div class="kicker">Did you know?</div><h1>Who broke the Sphinx's nose? Everyone blames&nbsp;Napoleon.</h1>`, 'intro'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>They say his soldiers shot it off in&nbsp;1798.</h1>`, 'twist1'],
+    [2.8, `<div class="kicker">Did you know?</div><h1>But a Danish traveller drew it about 60 years&nbsp;before.</h1>`, 'twist2'],
+    [7, `<div class="kicker">Did you know?</div><h2>It had no nose then&nbsp;either.</h2><p class="big">One expert who studied the face thinks someone broke it off with tools, many centuries ago. Nobody knows&nbsp;who.</p>`, 'explain'],
+   ],
+   music: { kind: 'sametime', seed: 17371 },
+   caption: "Napoleon did plenty. He didn't do this. 👃\n\nThe story goes that French soldiers used the Great Sphinx of Egypt for target practice in 1798. But Frederic Louis Norden, a Danish naval officer, sketched it in the 1730s, and his drawing, printed in 1755, shows no nose.\n\nThe archaeologist Mark Lehner found signs that it was broken off on purpose, with tools, perhaps more than a thousand years ago. An Egyptian writer in the 1400s blamed a man who was angry that people left offerings to it, but experts still argue over who and when.\n\nLook at the sand, too. For much of its history the Sphinx was buried up to its shoulders. The body was only fully dug out in the 1920s and 1930s.\n\nSend this to someone who still blames Napoleon. 👇\n\nSources: Smithsonian Magazine; Smithsonian Journeys; Artnet News; History Hit.\n\n#history #egypt #sphinx #napoleon #ancienthistory",
+  }
+  ,
+  {
+   slug: 'white-house-raccoon', date: '2027-01-06', time: '10:00', kind: 'reel', one: true,
+   story: 'power', source: 'plan', hook: 'surprise', topic: 'royals-power', format: 'One picture',
+   why: 'an animal where it has no business being, in a photograph that needs no introduction',
+   title: 'One picture: the raccoon sent to the White House for dinner',
+   openings: ['Dinner moved in.', 'The White House once had a pet raccoon.', 'She was meant to be eaten.', 'The president said no to this dinner.'],
+   picture: { file: 'white-house-raccoon.jpg', at: '50% 50%', wide: 1000, zoom: 0.02, focus: [0.5, 0.7], shows: 'Grace Coolidge, the president\'s wife, with Rebecca the raccoon, 18 April 1927. National Photo Company, Library of Congress.' },
+   frames: [
+    [2.6, `<div class="kicker">Washington, 1927</div><h1>Someone sent the White House this raccoon for&nbsp;dinner.</h1>`, 'intro'],
+    [4.4, `<div class="kicker">Washington, 1927</div><h1>Someone sent the White House this raccoon for&nbsp;dinner.</h1>`, 'twist1'],
+   ],
+   music: { kind: 'sametime', seed: 19270 },
+   caption: "She came as the main course. She stayed as one of the family. 🦝\n\nIn November 1926, a supporter in Mississippi sent President Calvin Coolidge a live raccoon to eat for Thanksgiving. The Coolidges didn't want to eat her. They named her Rebecca and kept her as a pet.\n\nShe had the run of the White House and went for walks on a lead. In this photo the First Lady, Grace Coolidge, is showing her off at the Easter Egg Roll, the children's party on the White House lawn.\n\nWhen the Coolidges moved out in 1929, Rebecca went to live at the zoo in Washington.\n\nSend this to someone who'd have kept her too. 👇\n\nSources: Library of Congress; White House Historical Association; History.com.\n\n#history #whitehouse #raccoon #animals #oldphotos",
+  }
  ]
 };
